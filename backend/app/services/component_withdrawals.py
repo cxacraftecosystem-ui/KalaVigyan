@@ -23,7 +23,6 @@ __all__ = [
     "Withdrawable",
     "ask_withdrawal",
     "reason_problem",
-    "replacement_waits",
     "retirement_waits",
     "withdrawable_piece",
     "withdrawal_decision",
@@ -59,12 +58,6 @@ async def retirement_waits(session: AsyncSession, user: User, piece: KnowledgePi
     if await stewards_piece(session, user, piece):
         return True
     raise Refused(NOT_RETIRING, NOT_YOURS.format(label=piece.label))
-
-
-async def replacement_waits(session: AsyncSession, user: User, label: str | None) -> bool:
-    if label is None:
-        return False
-    return await retirement_waits(session, user, await live_piece(session, label))
 
 
 async def withdrawable_piece(

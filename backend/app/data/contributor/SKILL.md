@@ -363,9 +363,15 @@ Two kinds of task are completed by a component, each named as the proposal's `ta
 - A new layer for the site's own maps goes the same way with a `layer` and a GeoJSON file in
   place of the CSV (`datasets.md`, Map layers over MCP). It is drawn nowhere until an Admin
   approves it and an engineer ships it.
-- To retire a figure you made, put its label under the draft's `withdrawals`; to improve it,
-  propose the new one with `replaces` set to the old label, and approval moves it into the old
-  one's place on every layout (`components.md`, Withdrawing, replacing and borrowing).
+- To retire a figure you made, put its label under the draft's `withdrawals`. A better figure of
+  the same kind is sent once more under its existing label, `replaces` left out: it stays where it
+  was laid out and whose it was, and once registered every page shows that version while the
+  earlier one stays on record. To change what it is, give the new one its own label and set
+  `replaces` to the old: approval moves it into the old one's place on every layout, and with no
+  craft named it belongs to the craft the old one belonged to. In one bundle the replacements land
+  first, so its layout may name either label and is still judged against the version you read;
+  there is no need to withdraw what it replaces (`components.md`, Withdrawing, replacing and
+  borrowing).
 - Read a library component's facts before you link it or lay it out on another page: if this page
   lacks any of them the server refuses it by those ids, and the cure is a component of the same
   kind built from this page's facts.

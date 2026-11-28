@@ -23,6 +23,8 @@ Amended by [decision 0248](0248-what-the-fresh-agent-could-not-fix-on-sanganeri.
 
 Amended by [decision 0254](0254-a-preview-refuses-what-the-confirm-refuses-a-layout-names-only-what-exists-and-a-duplicate-shows-the-same-thing.md): a layout placing a label nothing holds, a component its bundle failed to make among them, is refused with the labels named, and every part passes the confirm's own checks, the ones `preview_page` runs, before it writes.
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): a bundle's replacements are written into its own page's layout as one version before its layout is judged, a withdrawal of a label the bundle replaced answers that it was replaced, a component's proposer or an Admin delivers its next version under the same label, and a replacement keeps the owner of what it replaces.
+
 | For | Read |
 |---|---|
 | Who may withdraw, and the consent rule it amends | [decision 0101](0101-knowledge-architecture-for-every-craft.md), items 8 and 12 |

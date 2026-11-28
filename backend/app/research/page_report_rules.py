@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import re
 from collections import Counter
-from collections.abc import Callable, Mapping
+from collections.abc import Callable, Mapping, Sequence
 from dataclasses import dataclass, field
 
 from .component_specs_general import is_declared
@@ -56,6 +56,9 @@ GAP = re.compile(
 )
 SYMBOL = re.compile(r"[A-Z][a-z]?")
 DENSE_PASSED = "each of {fields} fields has {least} or more cited sentences, in its prose or its figures"
+MECHANISMS_PASSED = (
+    "every mechanism is told in {least} or more sentences, in the prose or the figures: {told}"
+)
 GAP_TEXT = "edit_draft: remove {unit} and add it back saying what its facts state"
 GAP_FACT = (
     "{unit} draws fact {facts}; propose_facts a fact of {field} stating what its source does find, and an "
@@ -170,11 +173,13 @@ def _signature(page: ReadPage, given: ReportInput) -> Verdict:
         return JUDGE, ["name the signature fact in the draft's lists to have it checked"]
     wanted = str(signature)
     statement = given.statements.get(wanted)
-    told = [
-        s.unit_id
-        for s in page.sentences
-        if wanted in s.claim_ids or (statement is not None and quote_key(s.text) == quote_key(statement))
-    ]
+    told = list(
+        dict.fromkeys(
+            page.place(s.unit_id)
+            for s in page.told
+            if wanted in s.claim_ids or (statement is not None and quote_key(s.text) == quote_key(statement))
+        )
+    )
     if not told:
         return FAIL, [f"the signature fact {wanted} is on no sentence of the page"]
     if len(told) > 1:
@@ -229,17 +234,18 @@ def _ambiguous(page: ReadPage, given: ReportInput) -> Verdict:
     terms = given.lists.ambiguous_terms if given.lists is not None else []
     if not terms:
         return JUDGE, ["list the page's ambiguous terms in the draft to see where each is used"]
-    return JUDGE, [f"'{term}' is used in {len(_naming(page, term))} sentences" for term in terms]
+    return JUDGE, [f"'{term}' is used in {len(_naming(page.sentences, term))} sentences" for term in terms]
 
 
 def _mechanisms(page: ReadPage, given: ReportInput) -> Verdict:
     mechanisms = given.lists.mechanisms if given.lists is not None else []
     if not mechanisms:
         return JUDGE, ["list the page's mechanisms in the draft to have their depth counted"]
-    counts = {name: len(_naming(page, name)) for name in mechanisms}
+    drawn = page.told_once()
+    counts = {name: len(_naming(drawn, name)) for name in mechanisms}
     thin = [f"'{name}' is told in {n} sentences" for name, n in counts.items() if n < MECHANISM_MIN]
     told = ", ".join(f"{name} {n}" for name, n in counts.items())
-    return _verdict(thin, f"every mechanism is told in {MECHANISM_MIN} or more sentences: {told}")
+    return _verdict(thin, MECHANISMS_PASSED.format(least=MECHANISM_MIN, told=told))
 
 
 def _equations(page: ReadPage, given: ReportInput) -> Verdict:
@@ -337,9 +343,9 @@ def _drawable(page: ReadPage, given: ReportInput) -> Verdict:
     return (PASS if passed else JUDGE), evidence
 
 
-def _naming(page: ReadPage, term: str) -> list[str]:
+def _naming(sentences: Sequence[Sentence], term: str) -> list[str]:
     pattern = re.compile(rf"\b{re.escape(term.casefold())}\b")
-    return [s.unit_id for s in page.sentences if pattern.search(s.text.casefold())]
+    return [s.unit_id for s in sentences if pattern.search(s.text.casefold())]
 
 
 def _elements(formula: str) -> set[str]:

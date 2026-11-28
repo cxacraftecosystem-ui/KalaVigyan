@@ -85,7 +85,9 @@ async def _component(run: PartRun, index: int, component: PageComponent) -> Chec
     draft = resolved_component(component, run.facts)
     refuse_on(keyed_problem(run.bundle, run.subject, index, draft))
     refuse_on(await borrowed_problem(run.session, run.subject, linked_labels([component])))
-    return await checked_proposal(run.session, run.user, draft, known=known_texts(run.facts, draft))
+    page = None if run.subject.kind == CATEGORY else run.subject.slug
+    known = known_texts(run.facts, draft)
+    return await checked_proposal(run.session, run.user, draft, known=known, page=page)
 
 
 async def _layout(run: PartRun, index: int, part: PageLayoutPart) -> None:

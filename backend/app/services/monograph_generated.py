@@ -85,7 +85,7 @@ async def generated_parts(
     sources = {str(key): stored_source(knowledge_view.source_ref(row)) for key, row in rows.items()}
     record = await subject_record(session, subject)
     kin = await subject_kin(session, subject, record.kicker)
-    layout = additions.layout if additions.layout is not None else await layout_of(session, subject)
+    layout = additions.laid(None if additions.layout is not None else await layout_of(session, subject))
     return GeneratedParts(
         subject_kind=subject.kind,
         subject_slug=subject.slug,

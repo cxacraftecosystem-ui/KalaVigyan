@@ -10,6 +10,7 @@ from app.models.enums import DISCIPLINES
 from app.research.monograph_page import CitedSource
 from app.research.page_layout import PageLayout
 
+from .component_layout_swaps import all_swapped
 from .knowledge_view import ClaimView
 from .monograph_generated_parts import RegisteredComponent, StoredSection
 from .monograph_generated_pictures import PlateSource
@@ -30,6 +31,13 @@ class PageAdditions:
     layout: PageLayout | None = None
     given: tuple[PlateSource, ...] = ()
     withdrawn: frozenset[str] = frozenset()
+    replaced: Mapping[str, str] = field(default_factory=dict)
+
+    def laid(self, published: PageLayout | None) -> PageLayout | None:
+        layout = self.layout if self.layout is not None else published
+        if layout is None or not self.replaced:
+            return layout
+        return layout.model_copy(update={"entries": all_swapped(layout.entries, self.replaced)})
 
     def pictures(self, found: Sequence[PlateSource]) -> tuple[PlateSource, ...]:
         held = {picture.key for picture in found}
@@ -45,8 +53,8 @@ class PageAdditions:
         return sorted(by_field.values(), key=lambda section: FIELD_ORDER.get(section.field, len(FIELD_ORDER)))
 
     def components(self, found: Sequence[RegisteredComponent]) -> tuple[RegisteredComponent, ...]:
-        replaced = {component.label for component in self.delivered} | self.withdrawn
-        kept = [component for component in found if component.label not in replaced]
+        removed = {component.label for component in self.delivered} | self.withdrawn | set(self.replaced)
+        kept = [component for component in found if component.label not in removed]
         drawn = [*kept, *(component for component in self.delivered if component.label not in self.withdrawn)]
         return tuple(sorted(drawn, key=lambda component: component.label))
 

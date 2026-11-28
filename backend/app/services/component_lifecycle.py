@@ -17,7 +17,7 @@ from app.research.page_revalidation import PageOwners
 from . import audit
 from .component_layout_swaps import swap_in_layouts
 from .component_library_applies import applies_on, registered_pieces
-from .component_retirers import may_retire, proposal_of
+from .component_retirers import may_retire, own_proposals, proposal_of
 from .open_work_subjects import CATEGORY, WorkSubject
 from .page_revalidation import claim_owners, craft_owners, merged_owners
 from .stored_document_versions import drop_kept_versions
@@ -41,7 +41,6 @@ __all__ = [
 REMOVED_ACTION = "component.removed"
 REPLACED_ACTION = "component.replaced"
 PIECE_TARGET = "KnowledgePiece"
-APPROVED = "APPROVED"
 WITHDRAWN = "WITHDRAWN"
 NOT_RETIRING = "not_yours"
 NOT_REGISTERED = "No registered component has the label {label}; list_components gives the labels."
@@ -120,7 +119,9 @@ async def take_off_pages(
     return Retired(piece.id, str(piece.label), owners)
 
 
-async def retire_replaced(session: AsyncSession, row: ComponentProposal, piece_id: uuid.UUID) -> int:
+async def retire_replaced(
+    session: AsyncSession, row: ComponentProposal, piece_id: uuid.UUID, *, own_page: uuid.UUID | None = None
+) -> int:
     if row.replacesLabel is None:
         return 0
     old = await session.scalar(
@@ -133,7 +134,7 @@ async def retire_replaced(session: AsyncSession, row: ComponentProposal, piece_i
     old.supersededById = piece_id
     await session.flush()
     actor = None if row.reviewedById is None else await session.get(User, row.reviewedById)
-    swapped = await swap_in_layouts(session, row.replacesLabel, row.label, actor=actor)
+    swapped = await swap_in_layouts(session, row.replacesLabel, row.label, actor=actor, skip=own_page)
     await audit.record(
         session,
         action=REPLACED_ACTION,
@@ -170,15 +171,10 @@ async def withdrawn_owners(session: AsyncSession, parts: Sequence[PartReport]) -
 
 async def _hidden(session: AsyncSession, actor: User, piece: KnowledgePiece, now: datetime) -> PageOwners:
     piece.hiddenAt, piece.hiddenById = now, actor.id
-    proposal_id = proposal_of(piece)
-    if proposal_id is not None:
+    if proposal_of(piece) is not None:
         await session.execute(
             update(ComponentProposal)
-            .where(
-                ComponentProposal.id == proposal_id,
-                ComponentProposal.proposerId == actor.id,
-                ComponentProposal.status == APPROVED,
-            )
+            .where(ComponentProposal.proposerId == actor.id, *own_proposals(piece))
             .values(status=WITHDRAWN)
         )
     await session.flush()

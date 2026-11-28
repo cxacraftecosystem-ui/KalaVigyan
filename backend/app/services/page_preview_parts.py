@@ -38,6 +38,7 @@ class PreviewDraft:
     layout: PageLayout | None = None
     pictures: list[PlateSource] = field(default_factory=list)
     withdrawn: set[str] = field(default_factory=set)
+    replaced: dict[str, str] = field(default_factory=dict)
 
     def drafted(
         self, key: str, field_name: str, statement: str, sources: Sequence[ProposedSource]
@@ -69,6 +70,7 @@ class PreviewDraft:
             layout=self.layout,
             given=tuple(self.pictures),
             withdrawn=frozenset(self.withdrawn),
+            replaced=dict(self.replaced),
         )
 
     def _source(self, source: ProposedSource) -> uuid.UUID:

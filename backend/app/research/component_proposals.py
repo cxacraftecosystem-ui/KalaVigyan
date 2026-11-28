@@ -107,7 +107,10 @@ KIND_DESCRIPTION = (
     "resources/templates/list names"
 )
 REPLACES_DESCRIPTION = "The label of a registered component this one takes the place of on every page"
-REPLACES_ITSELF = "a replacement takes a label of its own and is never a SUBJECT_LINK"
+REPLACES_ITSELF = (
+    "a replacement takes a label of its own and is never a SUBJECT_LINK; a new version of your own component "
+    "is delivered under its label without replaces"
+)
 
 
 class ComponentProposalDraft(BaseModel):

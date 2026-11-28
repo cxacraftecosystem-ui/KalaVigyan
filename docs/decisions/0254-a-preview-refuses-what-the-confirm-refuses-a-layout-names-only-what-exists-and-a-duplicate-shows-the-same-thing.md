@@ -21,6 +21,8 @@ before submitting), `docs/contracts/page-layout.md` (how a document is ordered) 
 `docs/contracts/knowledge-writes.md` (Section proposals), with the cookbook, the component guide and
 the contributor skill.
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): a bundle's layout is judged against the version its own replacements wrote, with their old labels swapped for the new.
+
 | For | Read |
 |---|---|
 | The preview and its checklist report | [decision 0195](0195-a-preview-drawn-seen-and-checked-before-it-is-proposed.md), [decision 0110](0110-contributor-supplied-sources.md) |

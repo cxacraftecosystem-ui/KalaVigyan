@@ -16,6 +16,8 @@ unit ranges by origin). The contracts are `docs/contracts/page-layout.md` (Colou
 (Label masthead), `docs/contracts/monograph-document.md` and
 `docs/contracts/component-specs-general.md` (the delivered range).
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): beside a photograph the masthead's label no longer repeats the craft's name, so a reader sees it once, in the `h1`.
+
 | For | Read |
 |---|---|
 | The generated masthead and the label on its plate | [decision 0183](0183-the-shared-template-draws-the-approved-page.md) |

@@ -38,12 +38,14 @@ from app.research.structure_proposals import REFUSED as STRUCTURE_REFUSED, Struc
 from app.research.structured import StructuredModel
 from app.research.upload_links import OPEN, SlotDeclaration, UploadSlot, UploadStart
 
+from .component_layout_swaps import swap_page
 from .component_lifecycle import withdraw_registered
-from .component_proposals import CheckedProposal, stored_proposal
+from .component_proposals import CheckedProposal, registers_at_once, stored_proposal
 from .component_withdrawals import ASKED_STATUS, ask_withdrawal, withdrawable_piece
 from .fact_proposals import ProposalAdapters, propose_fact
 from .open_work_subjects import WorkSubject, subject_by_key
-from .page_layout_proposals import propose_layout
+from .page_bundle_order import BundleOrder, replaced_withdrawal
+from .page_layout_proposals import current_version, propose_layout
 from .page_layouts import subject_path
 from .page_part_checks import PartRun, part_checked
 from .page_preview_pictures import given_picture_report
@@ -90,6 +92,7 @@ class _Run:
     tools: PageTools
     now: datetime
     checks: PartRun
+    order: BundleOrder
     reports: list[PartReport] = field(default_factory=list)
 
     @property
@@ -103,13 +106,14 @@ async def propose_page(
     subject = await subject_by_key(session, bundle.subject.kind, bundle.subject.slug)
     await refuse_a_failed_drawing(session, user.id, subject, now=now)
     checks = PartRun(session, user, bundle, subject, BundleFacts(), now)
-    run = _Run(session, user, bundle, subject, tools, now, checks)
+    run = _Run(session, user, bundle, subject, tools, now, checks, BundleOrder())
     for index, fact in enumerate(bundle.facts):
         await _record(run, FACT, index, partial(_fact, run, index, fact))
     for index, item in enumerate(bundle.structure):
         await _record(run, STRUCTURE, index, partial(_structure, run, index, item))
     for index, component in enumerate(bundle.components):
         await _record(run, COMPONENT, index, partial(_component, run, index, component))
+    await _swap_replaced(run)
     if bundle.layout is not None:
         await _record(run, LAYOUT, 0, partial(_layout, run, bundle.layout))
     for index, picture in enumerate(bundle.pictures):
@@ -122,11 +126,23 @@ async def propose_page(
         await _record(run, WITHDRAWAL, index, partial(_withdrawal, run, index, withdrawal))
     for index, section in enumerate(bundle.sections):
         await _record(run, SECTION, index, partial(_section, run, index, section))
+    return _result(run)
+
+
+async def _swap_replaced(run: _Run) -> None:
+    order = run.order
+    if not order.replaced:
+        return
+    order.start = await current_version(run.session, run.subject)
+    order.swapped = await swap_page(run.session, run.subject, order.replaced, actor=run.user)
+
+
+def _result(run: _Run) -> PageProposalResult:
     count = sum(report.outcome == REFUSED for report in run.reports)
     total = len(run.reports)
     return PageProposalResult(
         subject=PageSubject(kind=run.subject.kind, slug=run.subject.slug),
-        page_url=f"{tools.site}{subject_path(run.subject)}",
+        page_url=f"{run.tools.site}{subject_path(run.subject)}",
         accepted=total - count,
         refused=count,
         parts=run.reports,
@@ -171,13 +187,17 @@ async def _component(run: _Run, index: int, component: PageComponent) -> PartRep
     checked: CheckedProposal = await _checked(run, COMPONENT, index, component)
     if checked.refused is not None:
         return component_report(index, checked.refused)
-    result = await stored_proposal(run.session, run.user, checked, now=run.now)
+    at_once = registers_at_once(run.user, checked)
+    result = await stored_proposal(run.session, run.user, checked, now=run.now, own_page=run.subject.id)
     run.checks.made.add(checked.draft.label)
+    if at_once and checked.draft.replaces is not None:
+        run.order.replaced[checked.draft.replaces] = checked.draft.label
     return component_report(index, result)
 
 
 async def _layout(run: _Run, part: PageLayoutPart) -> PartReport:
     await run.tools.spend(LAYOUT_PROPOSALS)
+    part = run.order.laid(part)
     await _checked(run, LAYOUT, 0, part)
     draft = LayoutProposalDraft(
         subject=LayoutSubject(kind=run.subject.kind, slug=run.subject.slug),
@@ -202,6 +222,9 @@ async def _section(run: _Run, index: int, part: SectionPart) -> PartReport:
 
 async def _withdrawal(run: _Run, index: int, withdrawal: PageWithdrawal) -> PartReport:
     await run.tools.spend(COMPONENT_PROPOSALS)
+    replaced = replaced_withdrawal(run.order.replaced, index, withdrawal.label, outcome=ACCEPTED)
+    if replaced is not None:
+        return replaced
     await _checked(run, WITHDRAWAL, index, withdrawal)
     found = await withdrawable_piece(run.session, run.user, withdrawal.label, run.subject, lock=True)
     if found.waits:

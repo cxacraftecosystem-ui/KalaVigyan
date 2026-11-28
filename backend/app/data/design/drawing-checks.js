@@ -5,8 +5,7 @@
   const PAGE_PROBLEMS_MAX = 60;
   const TOLERANCE_PX = 2;
   const PAGE = "page";
-  const SCROLL_PAUSE_MS = 40;
-  const SCROLL_STEPS_MAX = 240;
+  const SCROLL = Object.freeze({ views: 2, pauseMs: 40, stepsMax: 240, leastPx: 200 });
   const SHAPES = ["path", "rect", "circle", "ellipse", "line", "polyline", "polygon", "image", "use"];
   const PICTURES = ["canvas", "img", "video"];
   const GRAPHICS = "svg, img, canvas, video, picture";
@@ -242,10 +241,10 @@
   }
 
   async function settle(most) {
-    const step = Math.max(200, Math.floor(window.innerHeight * 0.9));
-    for (let y = 0, at = 0; y < document.documentElement.scrollHeight && at < SCROLL_STEPS_MAX; y += step, at += 1) {
+    const step = Math.max(SCROLL.leastPx, Math.floor(window.innerHeight * SCROLL.views));
+    for (let y = 0, at = 0; y < document.documentElement.scrollHeight && at < SCROLL.stepsMax; y += step, at += 1) {
       window.scrollTo(0, y);
-      await pause(SCROLL_PAUSE_MS);
+      await pause(SCROLL.pauseMs);
     }
     window.scrollTo(0, 0);
     const images = [...document.images];
@@ -255,5 +254,5 @@
     return pending.length;
   }
 
-  globalThis.kvDrawing = Object.freeze({ limits: LIMITS, componentProblems, review, settle, chapters });
+  globalThis.kvDrawing = Object.freeze({ limits: LIMITS, scroll: SCROLL, componentProblems, review, settle, chapters });
 })();

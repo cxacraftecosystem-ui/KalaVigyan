@@ -8,9 +8,11 @@ export type DrawingPlan = { components: DrawnComponent[]; masthead: string | nul
 export type DrawnProblem = { label: string; problem: string };
 export type DrawingReview = { problems: DrawnProblem[]; chapters: { key: string; top: number; height: number }[]; height: number };
 export type DrawingLimits = { iconView: number; iconLeast: number; iconWidth: number; figureText: number; svgText: number };
+export type DrawingScroll = { views: number; pauseMs: number; stepsMax: number; leastPx: number };
 
 type DrawingKit = {
   limits: DrawingLimits;
+  scroll: DrawingScroll;
   componentProblems: (element: Element) => string[];
   review: (plan: DrawingPlan) => DrawingReview;
   settle: (most: number) => Promise<number>;
@@ -36,4 +38,14 @@ export async function drawingReview(page: Page, plan: DrawingPlan): Promise<Draw
 export async function drawingLimits(page: Page): Promise<DrawingLimits> {
   await installDrawingChecks(page);
   return page.evaluate(() => ({ ...(globalThis as unknown as { kvDrawing: DrawingKit }).kvDrawing.limits }));
+}
+
+export async function drawingScroll(page: Page): Promise<DrawingScroll> {
+  await installDrawingChecks(page);
+  return page.evaluate(() => ({ ...(globalThis as unknown as { kvDrawing: DrawingKit }).kvDrawing.scroll }));
+}
+
+export async function drawingSettle(page: Page, most: number): Promise<number> {
+  await installDrawingChecks(page);
+  return page.evaluate((wait) => (globalThis as unknown as { kvDrawing: DrawingKit }).kvDrawing.settle(wait), most);
 }

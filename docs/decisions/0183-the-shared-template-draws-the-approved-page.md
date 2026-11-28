@@ -15,6 +15,8 @@ item 3 (the one renderer). The contracts are `docs/contracts/monograph-renderer.
 `docs/contracts/monograph-document.md` (The generated document) and `docs/contracts/open-work.md`
 (the page report's rule 5).
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): a generated masthead's label lies on paper under its photograph, no longer on it, and the `h1` alone draws the craft's name.
+
 | For | Read |
 |---|---|
 | One renderer for every page | [decision 0106](0106-one-monograph-template-for-every-page.md) |

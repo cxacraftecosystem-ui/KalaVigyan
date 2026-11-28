@@ -173,12 +173,13 @@ The plan (`pagePlan`) is pure and tested:
   the name as `h1.kv-q`, then "The monograph" over the lede as `p.t-lede.ans-lede`, the tools
   (`div.kv-open-act`: Listen with an `audio_player`, Cite this monograph to the `citation_tool`'s
   anchor or else to the page's citation, `#kv-cite-this`) and the counts (`p.kv-open-prov`, as the
-  masthead above), and the photograph as `figure.plate.kv-open-photo` (`div.kv-open-stage >
+  masthead above), and the photograph as `figure.plate.kv-open-photo.kv-open-paper` (`div.kv-open-stage >
   div.ph > img` at the standard Commons widths, its focal box as `object-position`) with the label
-  card on it (`div.label-card.mast-label.on-photo.kv-open-label`, `data-size` `title` for a name of
-  18 characters or fewer, else `h1`: the kicker's parts, the name as `p.lc-title` hidden from
-  screen readers, since the `h1` already names the page, the GI line with its seal and the place)
-  and the caption units and credit under it (`p.cap`, `p.cap.kv-look`, `p.credit`). Without a
+  card on paper under it, never over it (`div.label-card.kv-open-label`: the kicker's parts, the GI
+  line with its seal and the place; no name, since the `h1` alone draws it, decision 0256), and the
+  caption units and credit under it (`p.cap`, `p.cap.kv-look`, `p.credit`); from 1024 px the
+  photograph spans the figure and the label and the caption stand side by side beneath it
+  (`documentPage.css`). Without a
   photograph the stage holds the family's typographic plate (its texture, the knocked-out kicker
   and name, hidden from screen readers) and, over it, a label of the GI line and the place alone
   (`div.lc-meta`), or no label when the craft has neither, so the name is drawn by the title and

@@ -62,10 +62,10 @@ stateDiagram-v2
 | My tasks (held, completed, outcomes) | `services/contribution_queue_tasks.py`, contract `research/my_tasks.py` |
 | Stewardship | `services/stewardship.py`, contract `research/stewardship.py`, table `CraftSteward` (`models/contributions.py`, migration `0048_contribution_queue`) |
 | A component proposal | `services/component_proposals.py` (`checked_proposal`, the checks, and `stored_proposal`); what a component shows `research/component_showing.py`, the library's showings `services/component_library.library_showings` and `showing_components`; the delivered spec `component_proposals_spec.py`, registration `component_proposals_register.py` (`component-specs-general.md`) |
-| Withdrawing, replacing and taking a component off a page | `services/component_lifecycle.py` (`take_off_pages`, `withdraw_registered`, `retire_replaced`), `component_retirers.py` (who may), `component_withdrawals.py` (at once or asked, and the bundle's page), `component_layout_swaps.py`; tables `KnowledgePieceUnlink` and `PageHold` (`models/component_lifecycle.py`, migration `0103_component_lifecycle`) |
+| Withdrawing, replacing and taking a component off a page | `services/component_lifecycle.py` (`take_off_pages`, `withdraw_registered`, `retire_replaced`), `component_retirers.py` (who may), `component_withdrawals.py` (at once or asked, and the bundle's page), `component_layout_swaps.py`, a component's next version and a replacement's owner `component_versions.py` (decision 0256); tables `KnowledgePieceUnlink` and `PageHold` (`models/component_lifecycle.py`, migration `0103_component_lifecycle`) |
 | Borrowed components and the facts a page holds | `services/borrowed_placements.py`, `services/page_held_facts.py`, `services/component_places_held.held_by_place`; the preview's links and withdrawals `services/page_preview_lifecycle.py` |
 | A page held for one confirmation | `research/page_holds.py`, `services/page_holds.py`, `services/trust_tiers.publishes_at_once`; routes `api/routes/page_holds.py` |
-| `propose_page` and `preview_page` | `research/page_proposals.py` (the bundle and its reports), the one set of part checks both run `services/page_part_checks.py` (`PART_CHECKS`) with the layout's `services/page_layout_checks.py`, `services/page_proposals.py` with `page_proposals_parts.py`, `services/page_preview.py` with `page_preview_parts.py`, `page_preview_additions.py` and `page_preview_links.py` |
+| `propose_page` and `preview_page` | `research/page_proposals.py` (the bundle and its reports), the one set of part checks both run `services/page_part_checks.py` (`PART_CHECKS`) with the layout's `services/page_layout_checks.py`, `services/page_proposals.py` with `page_proposals_parts.py` and the bundle's order `page_bundle_order.py`, `services/page_preview.py` with `page_preview_parts.py`, `page_preview_additions.py` and `page_preview_links.py` |
 | Tables | `models/open_work.py` (`TaskReservation`, `ComponentProposal`), migration `0038_open_work`; the delivered spec's columns and `models/page_previews.py` (`PagePreview`), migration `0049_delivered_components` |
 | MCP tools | `api/mcp_work_tools.py` (`WORK_TOOLS`: `list_open_work`, `my_work`, `reserve_tasks`, `steward_craft`) and `api/mcp_page_tools.py` (`PAGE_TOOLS`: `edit_draft`, `preview_page`, `propose_page`, with `mcp_page_arguments.py` and `mcp_page_texts.py`) and `api/mcp_compose_tools.py` (`COMPOSE_TOOLS`: `compose_component`, its service `services/compose_components.py` with `compose_reads.py` and a module a kind), registered in `api/mcp_tools.py`; each names its group in `_meta["kalavigyan/group"]` |
 | MCP prompts and resources | `api/mcp_prompts.py`, `api/mcp_resources.py`, dispatched in `api/mcp_tools.py` |
@@ -469,11 +469,11 @@ A proposal that names a task ends the proposer's reservation:
 | `description` | 40 to 600 characters, written for a model |
 | `kind` | a piece kind |
 | `field`, `fields[]` | its field and fields |
-| `craft_slug?` | the owning craft; none for a shared component |
+| `craft_slug?` | the owning craft; none for a shared component, except that a replacement without it keeps the owner of what it replaces (Withdrawn, replaced, borrowed and held, below) |
 | `subjects[{kind, key}]` | 1 to 20: a craft by slug, a concept or compound by id, a place by `lgd:<code>` or `basin:<id>` |
 | `considered_labels[]` | registered labels only |
 | `extends?` with `extension` | `SUBJECT_LINK` keeps the extended label; `VARIANT` takes a new one |
-| `replaces?` | a registered component it takes the place of (Withdrawn, replaced, borrowed and held, below); a label of its own, never with `SUBJECT_LINK` |
+| `replaces?` | a registered component it takes the place of (Withdrawn, replaced, borrowed and held, below); a label of its own, never with `SUBJECT_LINK`; a delivery under a registered label without `replaces` is that component's next version (below) |
 | `task_key?` | the task it completes (the checks, below) |
 | `spec` | the delivery: the kind's spec data, any of the 25 contributable kinds, authored or declared (a `timeline_map` declared only) |
 | `units` | the delivery's units, `{u0001: {text, claimIds}}` |
@@ -486,12 +486,14 @@ The delivery, `spec` and `units`, is required on MCP except for a `SUBJECT_LINK`
   `FLAGSHIP` task the delivered proposal meets (The family flagships, above), so a proposal never
   closes another task; every considered or extended label is registered; every subject exists
   (a concept must be open); no live proposal holds the label (a subject link excepted, and a
-  concurrent duplicate is refused by the partial unique index on `label`).
+  concurrent duplicate is refused by the partial unique index on `label`), or, for a component's
+  next version, no other version of it waits (`ComponentProposal_label_version_waiting_key`).
 - **The library search**: `component_library.library_components` on the title and description, and
   for the owning craft and each craft subject with the proposal's kind, plus the registered piece
   holding the same label and, for a delivered proposal, every registered piece of its kind that
   cites one of its facts or draws from its dataset (`component_library.showing_components`).
-- **A close match** is the same label, or a component that shows the same thing (decision 0254,
+- **A close match** is the same label (never the component a new version improves), or a component
+  that shows the same thing (decision 0254,
   `research/component_showing.py`). What a component shows is its data, the dataset it draws from
   (`spec.dataset.code`) and the cells of it it draws (each point's, place's or row's `cell`, whose
   column is the variable and its unit), and the facts its units cite (a registered piece's
@@ -552,7 +554,21 @@ The delivery, `spec` and `units`, is required on MCP except for a `SUBJECT_LINK`
   registered (an Admin's approval, or at once for a reviewer's own), the same change supersedes the
   old piece (`supersededById`) and writes each page layout naming it again with the new label in its
   place (`component_layout_swaps`, a new version each, `PAGE_LAYOUT_WRITTEN`), audited
-  `component.replaced`. An old one gone meanwhile leaves nothing to retire.
+  `component.replaced`. An old one gone meanwhile leaves nothing to retire. A replacement without a
+  `craft_slug` keeps the owner of the component it replaces; a label under `shared/` stays shared,
+  and the replacement of a shared component in a craft page's bundle takes that page
+  (`component_versions.proposal_owner`, decision 0256). Registered at once inside a page's bundle,
+  a replacement leaves that page's layout to the bundle (Pages delivered whole, below).
+- **A new version** of a registered component is delivered under its own label, without `replaces`,
+  by the component's proposer (of the proposal it draws, or of its first) or an Admin; anyone
+  else, a steward included, is refused, naming who may (`component_versions.version_target`). It
+  keeps the component's kind, replaces nothing else and needs a delivered component (a curated
+  one is improved by a replacement); it is stored with `versionOf` and the component's owner,
+  approved at once or reviewed by the usual rule, one waiting at a time. Registering it updates the
+  piece in place (its payload, facts, sources, title, description and fields; its label, owner,
+  subjects, unlinks and layout places stay), so every page that draws it draws the new version at
+  its next refresh. The old version stays in the record: its proposal with its spec and units,
+  and an audited `component.versioned` whose `before` holds the content it replaced (decision 0256).
 - **Taken off one page.** An Admin's staged removal (`review-queue.md`, Staged over MCP) takes a
   component off every page as a withdrawal does, or off the one page it names: a
   `KnowledgePieceUnlink` row (the piece and a craft or a category) that `applies_to` and a category
@@ -954,7 +970,8 @@ Admin), and a picture by starting its upload (the link and slot of `give_picture
 true`, `mcp_picture_tools.start_picture`, reported in the part's `upload`); a translation's passages
 are checked next, each reported on its own, then withdrawals, each taking its component off every
 page (`status WITHDRAWN`, its piece's id) or, for a steward, asking an Admin to (`status STAGED`),
-and counting as a component proposal, and sections last, each through its checks and its judge,
+and counting as a component proposal (one of a label the bundle itself replaced answers
+`ACCEPTED`, `status REPLACED`, naming the component in its place), and sections last, each through its checks and its judge,
 stored refused, waiting for review or written at once (`status REFUSED`, `PENDING` or `APPROVED`, its
 proposal's id) and counting as a structure item. A `SUBJECT_LINK` or
 a layout placing a borrowed component that cannot pass is refused (Withdrawn, replaced, borrowed and
@@ -962,8 +979,15 @@ held, above), and so is a layout placing a label that no registered component, n
 proposal, no component of this bundle that was accepted and nothing the page draws holds
 (`services/page_layout_checks.layout_problem`, a picture's label aside): a component the bundle
 failed to make is never written into the page's layout, and the layout is refused with the labels
-named and the tools that make them. A whole page from an account that publishes at once is held
-instead of run. Each
+named and the tools that make them. A bundle applies as one change, judged against the page as it
+leaves it (`services/page_bundle_order.BundleOrder`, decision 0256): a replacement it registers at
+once swaps every other page's layout and leaves its own page's to the bundle, which, after its
+components, reads that page's layout version (the one it started from, since no earlier part
+writes a layout) and writes that page's layout once
+with every replaced label swapped for its replacement (`component_layout_swaps.swap_page`); its
+layout part has the same labels swapped, and one built on the version the bundle started from is
+judged against the version the bundle just wrote, while one built on any other version is refused
+as stale. A whole page from an account that publishes at once is held instead of run. Each
 part of a bundle of more than one part counts against its kind's hour sized for one whole page
 (`api/proposal_limits.PAGE_PART_LIMITS`: 200 facts, 100 structure items, 200 components and
 withdrawals, each kind's bucket shared with single proposals; decision 0233), and the bundle also
@@ -992,9 +1016,9 @@ plus the bundle (`PageAdditions` into `monograph_generated.generated_parts`):
 |---|---|
 | A fact, and a structure item that states a fact | one more sentence at the end of its field's section, citing its proposed sources (unstored sources, numbered after the page's), once its page and task checks pass, and for a structure item its owner, target and stated checks; a conflict is listed only |
 | A component | drawn from its delivered spec where the page will draw it once registered, once the confirm's own checks pass: the page it is keyed to, a borrowed link, its task, every considered or extended label registered, its subjects, the library search for one that shows the same thing (refused with the matches and the two ways on) and the delivery checks; a `SUBJECT_LINK` whose facts the page holds is drawn as the registered component (listed when another craft owns it, since only that craft's page draws it) |
-| A withdrawal | the component is left off the page, checked as `propose_page` would check who may retire it, its reason and an Admin's request already waiting |
+| A withdrawal | the component is left off the page, checked as `propose_page` would check who may retire it, its reason and an Admin's request already waiting; one of a label the bundle replaces at once is shown as replaced |
 | A section | drawn in place of its field's published section, the bundle's facts in that field after it, once its first four checks pass (`knowledge-writes.md`, Section proposals); refused with the confirm's own words otherwise; its judge reads it when it is proposed |
-| The layout | replaces the page's own as its next version, refused when its base version is stale, when it places a label nothing holds (the components of the bundle the preview refused among them) or a borrowed one that cannot pass |
+| The layout | replaces the page's own as its next version, the labels the bundle replaces swapped for their replacements, refused when its base version is stale, when it places a label nothing holds (the components of the bundle the preview refused among them) or a borrowed one that cannot pass |
 | Pictures | a given one is drawn in place; a new one is listed, once its upload slot passes `give_pictures`'s checks: they are drawn once uploaded and approved |
 
 The preview and the confirm run the same functions on the same part, so a part the confirm would
@@ -1052,7 +1076,7 @@ same copy Monograph parity runs on live pages. It returns `RenderResult {problem
 problem}], images[{name, caption, width, height, data}], blocked[], seconds}`: the first screen at
 both widths (the desktop's at half size) and each chapter at 1440 px from its top, 1600 px at most,
 at two fifths size, JPEG, at most 1 MB in all, kept in that order (`kept_images`). `blocked` names
-what the browser was kept from. A renderer that is down, busy for 5 s, slower than 35 s or that
+what the browser was kept from. A renderer that is down, busy for 5 s, slower than 50 s or that
 cannot open the link answers `RenderUnmade {reason UNREACHABLE | BUSY | TIMEOUT | REFUSED | BROWSER |
 ELSEWHERE, message}` and the report is given all the same. The verdict is kept on the preview
 (`PagePreview.drawing` CHECKED, FAILED or UNMADE, `drawingProblems`).
@@ -1090,7 +1114,9 @@ contributor writes and, where the registry has a composer for it, `compose_compo
 as a shortcut. A sentence is a placed `p` unit with facts outside a component; a field's told
 sentences, for rules 23 and 24 and the report's `fields`, also count the distinct cited sentences its
 figures draw (a cited unit inside a component that ends as a sentence, a `related_crafts` component's
-left out) and the cited sentences of its `answer_block` structure blocks (`ReadPage.told_by_field`); the lede
+left out) and the cited sentences of its `answer_block` structure blocks (`ReadPage.told_by_field`); rule 6
+finds the signature fact in those same drawn sentences, a figure counted once, and rule 20 counts each
+mechanism's distinct drawn sentences (`ReadPage.told_once`, decision 0256); the lede
 is the sentences of the opening; a picture is a `picture_plate`.
 
 The report also carries `critique?` and `designRead?` (decision 0237), neither of which changes a

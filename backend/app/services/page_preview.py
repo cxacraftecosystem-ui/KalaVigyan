@@ -34,7 +34,8 @@ from app.research.page_proposals import (
 from app.research.section_proposals import SENTENCES, SectionPart
 from app.research.structure_proposals import CONFLICT, StructureProposal
 
-from .component_proposals import CheckedProposal
+from .component_layout_swaps import all_swapped
+from .component_proposals import CheckedProposal, registers_at_once
 from .monograph_document import has_authored_content
 from .monograph_generated import generated_parts
 from .monograph_generated_assembly import assembled_document
@@ -215,10 +216,13 @@ async def _component(run: PartRun, draft: PreviewDraft, index: int, component: P
         draft.components.append(previewed_component(resolved, checked.delivery))
         report = _report(COMPONENT, index, SHOWN, SHOWN_COMPONENT)
     run.made.add(resolved.label)
+    if resolved.replaces is not None and registers_at_once(run.user, checked):
+        draft.replaced[resolved.replaces] = resolved.label
     return report
 
 
-async def _layout(run: PartRun, draft: PreviewDraft, part: PageLayoutPart) -> PartReport:
+async def _layout(run: PartRun, draft: PreviewDraft, given: PageLayoutPart) -> PartReport:
+    part = given.model_copy(update={"entries": all_swapped(given.entries, draft.replaced)})
     await part_checked(run, LAYOUT, 0, part)
     subject = run.subject
     draft.layout = PageLayout(
