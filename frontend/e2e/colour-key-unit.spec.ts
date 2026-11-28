@@ -153,10 +153,13 @@ function withoutPhotograph(): MonographDocument {
   return document;
 }
 
-test("the masthead names the craft once to a screen reader, with or without its photograph, as its title", async ({ page }) => {
-  for (const document of [generatedDocument(), withoutPhotograph()]) {
-    const html = mastheadOf(document);
-    expect(await readAloud(page, html)).toEqual({ shown: 2, read: 1 });
+test("the masthead names the craft once to a screen reader, with or without its photograph, as its title, and beside a photograph writes it nowhere else", async ({ page }) => {
+  const mastheads = [
+    { document: generatedDocument(), shown: 1 },
+    { document: withoutPhotograph(), shown: 2 }
+  ];
+  for (const { document, shown } of mastheads) {
+    expect(await readAloud(page, mastheadOf(document))).toEqual({ shown, read: 1 });
     await expect(page.getByRole("heading", { level: 1, name: NAME })).toHaveCount(1);
   }
 });
