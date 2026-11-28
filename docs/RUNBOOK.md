@@ -167,7 +167,7 @@ the copy Monograph parity runs) and takes the first screen at both widths and ea
 | Unit | `infra/deploy/units/kv-renderer.service`: `python -m app.renderer`, `DynamicUser=yes`, `ProtectSystem=strict`, private ranges and link-local blocked, MemoryHigh 1200M, MemoryMax 1536M, no swap, 512 tasks, restarted with the workers on every release |
 | Browser | `infra/deploy/chromium.pin` (Chrome for Testing's chrome-headless-shell, version, URL and SHA-256), installed by `infra/deploy/install_renderer.sh` into `/opt/chrome-headless-shell/<version>`, with the Debian libraries its `deb.deps` names (GTK, wget and xdg-utils left out) and checked with `ldd` |
 | What it may reach | the site (`PUBLIC_WEB_URL` from `renderer.env`) and, for pictures only, `upload.wikimedia.org`: every other request is refused in the browser, and no other host name resolves |
-| Limits | one render at a time; a second waits 5 s and is told the renderer is busy; a render stops at 35 s; the API waits 45 s |
+| Limits | one render at a time; a second waits 5 s and is told the renderer is busy; a render stops at 50 s; the API waits 60 s; the log names the time at each width (decision 0256) |
 | When it is down | the preview's report is still given; rule 28 says the pictures could not be made and why, and is the agent's to judge on the link; `propose_page` refuses only a page whose latest preview failed the checks |
 
 To look at it:

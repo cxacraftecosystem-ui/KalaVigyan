@@ -21,6 +21,8 @@ system. The contracts are `docs/contracts/open-work.md` (Drafts), `docs/contract
 
 Amended by [decision 0252](0252-field-photographs-and-reaction-scenes-drawn-in-a-preview-and-on-the-page.md): a portal photograph placed by its label is seen by the agent as a thumbnail and drawn in the preview's pictures, and a generated masthead names its label for the drawing checks.
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): the renderer's bound is 50 s, measured on a page of 43 components.
+
 | For | Read |
 |---|---|
 | The audit this answers | `.lead/data/ux-1126/audit.md` |

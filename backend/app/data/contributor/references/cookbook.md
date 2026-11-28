@@ -63,6 +63,10 @@ component's label or a text unit's id; `order` counts from 1 within the chapter,
 A layout places only a label the library holds, one waiting for review, one its own bundle makes
 and the preview shows or the page already draws; a layout naming any other is refused with the
 labels named, so a component the bundle failed to make never stands named on the page.
+A layout sent in the bundle that replaces components may name the old labels or the new: the
+bundle's replacements are written into the page first, the old labels in its layout become the
+new, and it is judged against the version `get_page` gave. To make a figure you registered better,
+deliver it again under its own label, with no `replaces`; it keeps its place in the layout.
 
 - **Chapters.** A generated page has `opening` (the masthead), `glance`, `made`, `chem`, `why`,
   `history`, `market`, `whatif`, `people`, `kin` and `sources`. Ajrakh's `answer` is `opening`,

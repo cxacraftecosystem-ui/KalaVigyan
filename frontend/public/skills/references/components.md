@@ -240,9 +240,19 @@ stated by their units.
   `{label, reason}` in a draft's or bundle's `withdrawals` (up to 10 a call and 100 a draft), or Withdraw on Your
   components on the site. It stays in the record, hidden, and keeps its label, so whatever comes next
   takes a label of its own.
-- **Replacing.** Propose the better one with `replaces` naming the old label. It is never refused as
-  a copy of the one it replaces, it is never a `SUBJECT_LINK`, and once it is registered the old one
-  is retired and every page layout that named the old label names the new one in the same place.
+- **A new version.** To improve your own registered component, deliver it again under the same
+  label, with no `replaces`. It keeps its kind, its owner and its place in every layout; once it is
+  registered (at once, or after review as any proposal of yours) every page draws the new version,
+  and the old one stays in the record. One version waits at a time, and another account's delivery
+  under your label is refused.
+- **Replacing.** Propose the better one under a label of its own, with `replaces` naming the old
+  label. It is never refused as a copy of the one it replaces, it is never a `SUBJECT_LINK`, and once
+  it is registered the old one is retired and every page layout that named the old label names the
+  new one in the same place. With no `craft_slug` it keeps the old one's owning craft, unless its
+  label starts `shared/`. In one bundle with a layout and withdrawals, the replacements come first:
+  the bundle writes them into its page's layout as one version, swaps the old labels in its own
+  layout, judges that layout against the version you read, and answers a withdrawal of a label it
+  replaced as `REPLACED`, so there is nothing to withdraw separately.
 - **Borrowing.** On your page a component another craft owns, or a shared one, is borrowed. Linking it
   (`SUBJECT_LINK`) or naming its label in the page's layout is refused when its units cite facts the
   page does not hold, and the refusal names them: build the page's own component of that kind on the

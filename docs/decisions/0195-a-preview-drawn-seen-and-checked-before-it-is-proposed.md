@@ -18,6 +18,8 @@ Amended by [decision 0252](0252-field-photographs-and-reaction-scenes-drawn-in-a
 
 Amended by [decision 0254](0254-a-preview-refuses-what-the-confirm-refuses-a-layout-names-only-what-exists-and-a-duplicate-shows-the-same-thing.md): the preview runs the confirm's own part checks on each part, with the same reasons, and names a published layout's missing labels.
 
+Amended by [decision 0256](0256-a-page-bundle-applies-as-one-change-a-component-improves-under-its-own-label-and-a-photograph-masthead-shows-its-photograph.md): a render may take 50 s and the API waits 60 s, and the drawing checks' settle scroll stops every two screens.
+
 | For | Read |
 |---|---|
 | The preview, the draft and the checklist report it changes | [decision 0110](0110-contributor-supplied-sources.md) |

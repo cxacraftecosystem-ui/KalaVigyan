@@ -83,7 +83,10 @@ decision 0254).
   of every layout whose newest version names the old label, with the new label in the old one's
   entry (chapter, order, role, crop, size and caption kept), or without the old entry when the
   layout already names the new one (`services/component_layout_swaps.swap_in_layouts`), each one
-  `PAGE_LAYOUT_WRITTEN` by the approver. A withdrawn, hidden or unlinked component keeps its entry:
+  `PAGE_LAYOUT_WRITTEN` by the approver. A page bundle that registers replacements at once writes
+  its own page's layout once for all of them (`component_layout_swaps.swap_page`) before its layout
+  part, which is judged against that version (decision 0256, `open-work.md`, Pages delivered whole).
+  A component's next version under its own label keeps every entry as it is. A withdrawn, hidden or unlinked component keeps its entry:
   a layout orders only what the page draws, so the entry places nothing until the component is
   shown again.
 - `services/page_layouts_backfill.backfill_page_layouts(session)` gives every curated craft, family
