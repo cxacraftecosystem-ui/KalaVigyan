@@ -89,12 +89,12 @@ timings on the box.
 
 ## Decision
 
-1. **A bundle applies as one change.** `propose_page` reads the page's layout version when the bundle
-   starts (`page_bundle_order.BundleOrder`). A replacement the bundle registers at once leaves the
+1. **A bundle applies as one change.** A replacement the bundle registers at once leaves the
    bundle's own page out of its layout swap (`register_component(own_page=…)`, `swap_in_layouts(skip=…)`);
    every other page that places the old label is swapped as before. After the components, the bundle
-   writes its own page's layout once with every old label swapped for its new one
-   (`component_layout_swaps.swap_page`). Its layout part has its old labels swapped the same way, and
+   reads its page's layout version, the one it started from since no earlier part writes a layout
+   (`page_bundle_order.BundleOrder`), and writes that page's layout once with every old label swapped
+   for its new one (`component_layout_swaps.swap_page`). Its layout part has its old labels swapped the same way, and
    a layout built on the version the bundle started from is judged against the version the bundle
    just wrote; one built on any other version is refused as stale, as before. A withdrawal of a label
    the same bundle replaced answers `ACCEPTED`, status `REPLACED`, naming the label that stands in its

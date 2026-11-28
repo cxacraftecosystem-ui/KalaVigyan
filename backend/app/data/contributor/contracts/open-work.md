@@ -980,9 +980,10 @@ proposal, no component of this bundle that was accepted and nothing the page dra
 (`services/page_layout_checks.layout_problem`, a picture's label aside): a component the bundle
 failed to make is never written into the page's layout, and the layout is refused with the labels
 named and the tools that make them. A bundle applies as one change, judged against the page as it
-leaves it (`services/page_bundle_order.BundleOrder`, decision 0256): it reads the page's layout
-version when it starts; a replacement it registers at once swaps every other page's layout and
-leaves its own page's to the bundle, which, after its components, writes that page's layout once
+leaves it (`services/page_bundle_order.BundleOrder`, decision 0256): a replacement it registers at
+once swaps every other page's layout and leaves its own page's to the bundle, which, after its
+components, reads that page's layout version (the one it started from, since no earlier part
+writes a layout) and writes that page's layout once
 with every replaced label swapped for its replacement (`component_layout_swaps.swap_page`); its
 layout part has the same labels swapped, and one built on the version the bundle started from is
 judged against the version the bundle just wrote, while one built on any other version is refused
