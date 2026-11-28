@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import logging
 import time
 from dataclasses import dataclass
 
@@ -34,6 +35,8 @@ BLOCKED_MAX = 20
 CHAPTER_CAPTION = "Chapter {key} at 1440 px wide: its first {height} px, at two fifths of their size"
 BROWSER_FAILED = "the browser failed while it drew the page: {error}"
 
+logger = logging.getLogger("kalavigyan.renderer")
+
 
 @dataclass(frozen=True)
 class BrowserRenderer:
@@ -57,6 +60,7 @@ async def rendered(cdp: Cdp, request: RenderRequest, guard: RequestGuard) -> Ren
     for width in WIDTHS:
         problems += await tab.reviewed(width, request.preview_url, request.plan)
         images.append(await tab.first_screen(width))
+        logger.info("drew %d px by %.1f s", width, time.monotonic() - started)
     images += await chapter_shots(tab, request.plan.chapters, spent=sum(map(image_bytes, images)))
     return RenderResult(
         problems=problems,

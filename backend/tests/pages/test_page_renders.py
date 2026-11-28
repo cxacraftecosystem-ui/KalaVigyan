@@ -73,9 +73,9 @@ async def test_a_renderer_that_is_down_or_slow_never_stops_the_report() -> None:
         reason="UNREACHABLE", message="the renderer is not running on the API's box just now."
     )
     assert await answering(httpx.MockTransport(slow)).render(REQUEST) == RenderUnmade(
-        reason="TIMEOUT", message="the renderer did not answer within 45 s."
+        reason="TIMEOUT", message="the renderer did not answer within 60 s."
     )
-    assert RENDER_CLIENT_SECONDS == 45.0
+    assert RENDER_CLIENT_SECONDS == 60.0
 
 
 def test_the_api_reaches_the_renderer_on_the_box_by_default() -> None:
