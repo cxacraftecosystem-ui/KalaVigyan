@@ -3,7 +3,7 @@ import { focalPosition } from "@/components/monograph/kinds/plates/SpecPicture";
 import { unitNodes } from "@/components/monograph/UnitView";
 import { isCommonsFile } from "@/lib/commonsPicture";
 import type { MonographDocument } from "@/lib/monographDocument";
-import { titleSize, type DocumentLabel, type MastheadPlate } from "@/lib/monographMasthead";
+import type { DocumentLabel, MastheadPlate } from "@/lib/monographMasthead";
 import { pictureSources } from "@/lib/pictureSources";
 
 const SEAL_PATH = "M16.00 1.58 L20.23 5.80 L26.20 5.80 L26.20 11.77 L30.42 16.00 L26.20 20.23 L26.20 26.20 L20.23 26.20 L16.00 30.42 L11.77 26.20 L5.80 26.20 L5.80 20.23 L1.58 16.00 L5.80 11.77 L5.80 5.80 L11.77 5.80 Z";
@@ -34,13 +34,10 @@ function LabelMeta({ view }: { view: DocumentLabel }) {
 
 function LabelCard({ view }: { view: DocumentLabel }) {
   return (
-    <div className="label-card mast-label on-photo kv-open-label" data-size={titleSize(view.name)}>
+    <div className="label-card kv-open-label">
       <p className="lc-k">
         <span>{view.kicker}</span>
         {view.family ? <span>{view.family}</span> : null}
-      </p>
-      <p className="lc-title" aria-hidden="true">
-        {view.name}
       </p>
       <LabelMeta view={view} />
     </div>
@@ -110,7 +107,7 @@ export function MastheadPlateView({ document, view }: { document: MonographDocum
     );
   }
   return (
-    <figure className="plate kv-open-photo" data-component={view.plate.label}>
+    <figure className="plate kv-open-photo kv-open-paper" data-component={view.plate.label}>
       <div className="kv-open-stage">
         <Photo plate={view.plate} />
         <LabelCard view={view} />
