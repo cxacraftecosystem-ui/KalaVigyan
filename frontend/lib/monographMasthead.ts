@@ -11,6 +11,7 @@ import { parseShape } from "@/lib/shape";
 export const GI_TERM = "GI";
 export const MONOGRAPH_KICKER = "Monograph";
 export const LEDE_KICKER = "The monograph";
+export const TITLE_SIZE_MAX_CHARS = 18;
 
 export type MastheadPhoto = { src: string; alt: string; originalWidth: number; originalHeight: number; focal: FocalBox | undefined; caption: string; credit: string };
 export type MastheadPlate = { label: string; picture: Picture; captions: CaptionLine[]; credit: string };
@@ -95,4 +96,8 @@ export function documentLabel(document: MonographDocument, label: LabelMasthead)
     kin: split.kin.length,
     plate: mastheadPlate(document, label.picture)
   };
+}
+
+export function titleSize(name: string): "title" | "h1" {
+  return name.length <= TITLE_SIZE_MAX_CHARS ? "title" : "h1";
 }

@@ -1,6 +1,3 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
-
 import { expect, test, type Page } from "@playwright/test";
 import { createElement, type ReactElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
@@ -19,9 +16,7 @@ import { componentPlace } from "../lib/monographScopes";
 import { sourceGroups, sourceSplit, UNGRADED_GROUP } from "../lib/monographSources";
 
 import { CAPTION, COMMONS_FILE, CREDIT, generatedDocument, HERO, LEDE, MASTHEAD_UNITS } from "./generatedMonographFixture";
-import { FRONTEND } from "./moduleGraph";
 import { drawingReview, type DrawingPlan } from "./parity/drawingChecks";
-import { primitivesPage } from "./primitivesPage";
 
 const markup = (element: ReactElement) => renderToStaticMarkup(element);
 const provided = (element: ReactElement) => markup(createElement(AuthProvider, null, createElement(ThemeProvider, null, element)));
@@ -38,7 +33,7 @@ test("a generated document opens with its label: kicker, name, place, GI, the pi
   expect(railChapters(plan).map((chapter) => chapter.key)).toEqual(["chem", "sources"]);
 });
 
-test("the masthead is the approved page's: the name over the cited lede, its tools and counts, and under the photograph a label of its kicker, GI and place", () => {
+test("the masthead is the approved page's: the name over the cited lede, its tools and counts, and the label on the photograph", () => {
   const document = generatedDocument();
   const html = markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
   expect(html.match(/<h1/g)).toHaveLength(1);
@@ -48,9 +43,7 @@ test("the masthead is the approved page's: the name over the cited lede, its too
   expect(html).toContain('<p class="kv-open-prov"><span class="kv-prov-n">Drawn from 2 sources</span>');
   expect(html).toContain('aria-label="Reliability of the 2 sources: 1 graded A, 1 graded B"');
   expect(html).not.toContain("more for the kin crafts");
-  expect(html).toContain('<div class="label-card kv-open-label"><p class="lc-k"><span>Monograph</span><span>Textiles · Hand block printing</span></p><div class="lc-meta">');
-  expect(html).not.toContain("lc-title");
-  expect(html.match(/Bagh Print/g)).toHaveLength(1);
+  expect(html).toContain('<div class="label-card mast-label on-photo kv-open-label" data-size="title"><p class="lc-k"><span>Monograph</span><span>Textiles · Hand block printing</span></p><p class="lc-title" aria-hidden="true">Bagh Print</p>');
   expect(html).toContain("<span>Registered geographical indication</span></span><span>Madhya Pradesh</span></div>");
   expect(html).toContain("/thumb/a/ab/I02.jpg/960px-I02.jpg");
   expect(html).toMatch(/<img [^>]*width="1600" height="1200" alt="Picture I02" loading="eager" fetchPriority="high"/);
@@ -73,82 +66,10 @@ async function mastheadProblems(page: Page, html: string): Promise<string[]> {
 test("the masthead photograph is drawn in the slot its label names, so the release's drawing checks find it in the first screen", async ({ page }) => {
   const document = generatedDocument();
   const html = markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
-  expect(html).toContain(`<figure class="plate kv-open-photo kv-open-paper" data-component="${HERO}"><div class="kv-open-stage"><div class="ph"><img `);
+  expect(html).toContain(`<figure class="plate kv-open-photo" data-component="${HERO}"><div class="kv-open-stage"><div class="ph"><img `);
   expect(await mastheadProblems(page, html)).toEqual([]);
   const unlabelled = await mastheadProblems(page, html.replace(` data-component="${HERO}"`, ""));
   expect(unlabelled).toEqual(["the masthead picture is not drawn", "is placed in the layout but the page does not draw it"]);
-});
-
-const KIT_CSS = readFileSync(join(FRONTEND, "public", "monographs", "kit", "monograph.css"), "utf8");
-const PAGE_CSS = readFileSync(join(FRONTEND, "components", "monograph", "documentPage.css"), "utf8");
-const MASTHEAD_WIDTHS = [360, 1440] as const;
-const SCREEN_HEIGHT = 900;
-const LABEL_FRAME_PX = 6;
-const CRAFT_NAME = "Bagh Print";
-const KICKER_ROW = "<span>Textiles · Hand block printing</span></p>";
-const ON_PAPER = { figure: '<figure class="plate kv-open-photo kv-open-paper"', label: '<div class="label-card kv-open-label">' };
-const ON_PHOTO = { figure: '<figure class="plate kv-open-photo"', label: '<div class="label-card mast-label on-photo kv-open-label">' };
-
-type MastheadMeasure = { covered: number; names: string[] };
-
-function photoMasthead(): string {
-  const document = generatedDocument();
-  return markup(createElement(KitMasthead, { document, label: pagePlan(document).label! }));
-}
-
-function swapped(html: string, from: string, to: string): string {
-  expect(html).toContain(from);
-  return html.replace(from, to);
-}
-
-function labelOnPhoto(html: string): string {
-  return swapped(swapped(html, ON_PAPER.figure, ON_PHOTO.figure), ON_PAPER.label, ON_PHOTO.label);
-}
-
-function nameInLabel(html: string): string {
-  return swapped(html, KICKER_ROW, `${KICKER_ROW}<p class="lc-title">${CRAFT_NAME}</p>`);
-}
-
-async function drawnWithKit(page: Page, width: number, html: string): Promise<void> {
-  const shown = html.replace(/<img [^>]*>/, `<img src="${SWATCH}" width="1600" height="1200" alt="Picture I02" loading="eager">`);
-  await page.setViewportSize({ width, height: SCREEN_HEIGHT });
-  await page.setContent(primitivesPage(`<style>${KIT_CSS}</style><style>${PAGE_CSS}</style><div class="kv-monograph">${shown}</div>`));
-}
-
-function measureMasthead({ name, frame }: { name: string; frame: number }): MastheadMeasure {
-  const words = (text: string) => text.replace(/\s+/g, " ").trim().toLowerCase();
-  const sized = (box: DOMRect) => box.width > 1 && box.height > 1;
-  const shown = (node: Element) => node.checkVisibility({ opacityProperty: true, visibilityProperty: true }) && sized(node.getBoundingClientRect());
-  const naming = (node: Element) => node instanceof HTMLElement && shown(node) && words(node.innerText) === words(name);
-  const names = [...document.body.querySelectorAll("*")].filter((node) => naming(node) && ![...node.children].some(naming)).map((node) => node.tagName.toLowerCase());
-  const photo = document.querySelector(".kv-open-photo img")!.getBoundingClientRect();
-  const label = document.querySelector(".kv-open-label")!.getBoundingClientRect();
-  const across = Math.min(photo.right, label.right + frame) - Math.max(photo.left, label.left - frame);
-  const down = Math.min(photo.bottom, label.bottom + frame) - Math.max(photo.top, label.top - frame);
-  return { covered: Math.round(Math.max(0, across) * Math.max(0, down)), names };
-}
-
-async function measured(page: Page): Promise<MastheadMeasure> {
-  return page.evaluate(measureMasthead, { name: CRAFT_NAME, frame: LABEL_FRAME_PX });
-}
-
-test("at 360 and 1440px the label lies on paper under the photograph, its frame clear of the picture, and the name is drawn once, by the h1", async ({ page }) => {
-  for (const width of MASTHEAD_WIDTHS) {
-    await drawnWithKit(page, width, photoMasthead());
-    expect(await measured(page), `${width}px`).toEqual({ covered: 0, names: ["h1"] });
-    expect((await drawingReview(page, MASTHEAD_PLAN)).problems, `${width}px`).toEqual([]);
-  }
-});
-
-test("the same measure finds the old label lying over the photograph, and a second name drawn in the label, at 360 and 1440px", async ({ page }) => {
-  for (const width of MASTHEAD_WIDTHS) {
-    await drawnWithKit(page, width, labelOnPhoto(photoMasthead()));
-    const over = await measured(page);
-    expect(over.covered, `${width}px`).toBeGreaterThan(0);
-    expect(over.names, `${width}px`).toEqual(["h1"]);
-    await drawnWithKit(page, width, nameInLabel(photoMasthead()));
-    expect(await measured(page), `${width}px`).toEqual({ covered: 0, names: ["h1", "p"] });
-  }
 });
 
 test("a generated document without a licensed photograph shows its typographic plate at the masthead, the label holding only its GI and place", () => {

@@ -12,45 +12,6 @@
   border-block-start: 0;
 }
 
-.kv-monograph .kv-open-paper.kv-open-photo .kv-open-label {
-  position: static;
-  inline-size: auto;
-  max-inline-size: none;
-  margin-block: var(--space-4) 0;
-  margin-inline: var(--space-2);
-}
-
-@media (min-width: 1024px) {
-  .kv-monograph .kv-open-paper.kv-open-photo {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: var(--space-7);
-    align-items: start;
-  }
-
-  .kv-monograph .kv-open-paper.kv-open-photo > .kv-open-stage {
-    display: contents;
-  }
-
-  .kv-monograph .kv-open-paper.kv-open-photo .ph {
-    grid-column: 1 / -1;
-    grid-row: 1;
-  }
-
-  .kv-monograph .kv-open-paper.kv-open-photo .kv-open-label {
-    grid-column: 1;
-    grid-row: 2;
-  }
-
-  .kv-monograph .kv-open-paper.kv-open-photo figcaption {
-    grid-column: 2;
-    grid-row: 2;
-    margin-block-start: var(--space-4);
-    margin-inline-start: 0;
-    min-block-size: 0;
-  }
-}
-
 .kv-monograph .bx-pt > .screen:has(.pop.docked) {
   overflow-y: visible;
 }
