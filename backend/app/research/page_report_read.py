@@ -109,6 +109,16 @@ class ReadPage:
     def by_field(self) -> Counter[str]:
         return Counter(sentence.field for sentence in self.sentences if sentence.field)
 
+    def place(self, unit_id: str) -> str:
+        return self.within.get(unit_id, unit_id)
+
+    def told_once(self) -> tuple[Sentence, ...]:
+        kept: dict[str, Sentence] = {}
+        for sentence in self.told:
+            if sentence.text:
+                kept.setdefault(quote_key(sentence.text).casefold(), sentence)
+        return tuple(kept.values())
+
     def told_by_field(self) -> Counter[str]:
         told = dict.fromkeys((s.field, quote_key(s.text).casefold()) for s in self.told if s.field and s.text)
         return Counter(field for field, _ in told)

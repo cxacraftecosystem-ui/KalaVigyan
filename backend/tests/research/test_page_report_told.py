@@ -1,7 +1,9 @@
+import uuid
 from typing import Any
 
 from app.research.coverage import CoverageSubject, Holdings, field_coverage
 from app.research.monograph_document import MonographDocument
+from app.research.page_drafts import PageLists
 from app.research.page_report import ReportInput, page_report
 from app.research.page_report_read import ReadPage
 from app.research.page_report_rules import checked_rules
@@ -113,3 +115,60 @@ def test_a_unit_of_the_page_s_own_that_admits_a_gap_names_its_figure_and_edit_dr
         f"'No data on this colour' admits a gap: edit_draft: remove u5002 in {FIGURE} and add it back saying "
         "what its facts state"
     ]
+
+
+ONE_BATH = "0e000000-0000-4000-8000-0000000000d1"
+BATH = "One alizarin bath gives red on alum and black on iron."
+VAT = "Lime and jaggery keep the indigo vat reduced."
+AIR = "Air turns the indigo on the cloth blue again."
+
+
+def signature_evidence(document: MonographDocument) -> list[str]:
+    lists = PageLists(signature=uuid.UUID(ONE_BATH))
+    return checked_rules(ReportInput(document=document, lists=lists))[6][1]
+
+
+def mechanism(document: MonographDocument, term: str) -> tuple[str, list[str]]:
+    return checked_rules(ReportInput(document=document, lists=PageLists(mechanisms=[term])))[20]
+
+
+def test_a_signature_told_only_in_a_figure_is_told_once_there_and_its_label_alone_tells_nothing() -> None:
+    told = {
+        "chemistry-7": sentence("CHEMISTRY", BATH, ONE_BATH),
+        "u5007": sentence("CHEMISTRY", BATH, ONE_BATH),
+    }
+    figured = held_by(page_document(extra=told), set(told))
+    assert signature_evidence(figured) == [f"the signature fact is told once, in {FIGURE}"]
+    label = {"u5007": sentence("CHEMISTRY", "Red and black", ONE_BATH)}
+    labelled = held_by(page_document(extra=label), set(label))
+    assert signature_evidence(labelled) == [f"the signature fact {ONE_BATH} is on no sentence of the page"]
+
+
+def test_a_signature_told_in_the_prose_and_again_in_a_figure_is_told_twice() -> None:
+    told = {
+        "chemistry-7": sentence("CHEMISTRY", BATH, ONE_BATH),
+        "u5007": sentence("CHEMISTRY", BATH, ONE_BATH),
+    }
+    document = held_by(page_document(extra=told), {"u5007"})
+    assert signature_evidence(document) == [
+        f"the signature fact is told 2 times (chemistry-7, {FIGURE}); tell it once"
+    ]
+
+
+def test_a_mechanism_told_in_a_figure_or_a_structure_block_counts_and_its_labels_do_not() -> None:
+    told = {"chemistry-7": sentence("CHEMISTRY", VAT, "c7"), "chemistry-8": sentence("CHEMISTRY", AIR, "c8")}
+    assert mechanism(held_by(page_document(extra=told), set(told)), "indigo")[0] == "PASS"
+    labels = {
+        "u5007": sentence("CHEMISTRY", "Indigo", "c7"),
+        "u5008": sentence("CHEMISTRY", "Indigo vat", "c8"),
+    }
+    labelled = held_by(page_document(extra=labels), set(labels))
+    assert mechanism(labelled, "indigo") == ("FAIL", ["'indigo' is told in 0 sentences"])
+    assert mechanism(block_document(cited=True), "vat")[0] == "PASS"
+    assert mechanism(block_document(cited=False), "vat") == ("FAIL", ["'vat' is told in 1 sentences"])
+
+
+def test_a_mechanism_sentence_drawn_twice_counts_once() -> None:
+    again = {"chemistry-7": sentence("CHEMISTRY", AIR, "c8"), "u5007": sentence("CHEMISTRY", AIR, "c8")}
+    document = held_by(page_document(extra=again), {"u5007"})
+    assert mechanism(document, "indigo") == ("FAIL", ["'indigo' is told in 1 sentences"])
