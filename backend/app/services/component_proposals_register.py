@@ -10,16 +10,23 @@ from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.models import ClaimSource, ComponentProposal, KnowledgePiece, KnowledgePieceSubject
+from app.models import ClaimSource, ComponentProposal, KnowledgePiece, KnowledgePieceSubject, User
 from app.research.component_proposals import SUBJECT_LINK
 from app.research.component_specs_general_delivery import DELIVERED_KEY
 
-from . import knowledge_view
-from .component_lifecycle import retire_replaced
+from . import audit, knowledge_view
+from .component_lifecycle import PIECE_TARGET, retire_replaced
 from .open_work_components import registered_pieces
 from .review_queue_errors import DecisionConflict
 
-__all__ = ["TOPIC_PREFIX", "cited_sources", "content_hash", "register_component", "registers"]
+__all__ = [
+    "TOPIC_PREFIX",
+    "VERSIONED_ACTION",
+    "cited_sources",
+    "content_hash",
+    "register_component",
+    "registers",
+]
 
 TOPIC_PREFIX = "component:"
 TOPIC_KEY_MAX = 200
@@ -29,6 +36,22 @@ SUBJECT_COLUMNS = {"CRAFT": "craftId", "CONCEPT": "conceptId", "COMPOUND": "comp
 NOT_SHOWN = "The component rests on facts not shown on any page yet ({ids}): decide those facts first."
 NO_SOURCE = "The component's facts cite no source a reader can open, so it cannot be registered."
 TAKEN = "A component registered as {label} meanwhile; reload the queue."
+NO_LONGER = (
+    "The component {label} this new version improves is no longer in the library; reject the proposal."
+)
+VERSIONED_ACTION = "component.versioned"
+VERSION_COLUMNS = (
+    "kind",
+    "facet",
+    "payload",
+    "claimIds",
+    "sourceIds",
+    "contentHash",
+    "title",
+    "description",
+    "fields",
+)
+KEPT_COLUMNS = ("title", "description", "fields", "payload", "claimIds", "contentHash")
 GONE = "The component {label} this proposal links is no longer in the library; reject the proposal."
 
 
@@ -36,7 +59,9 @@ def registers(row: ComponentProposal) -> bool:
     return row.spec is not None or row.extension == SUBJECT_LINK
 
 
-async def register_component(session: AsyncSession, row: ComponentProposal) -> uuid.UUID:
+async def register_component(
+    session: AsyncSession, row: ComponentProposal, *, own_page: uuid.UUID | None = None
+) -> uuid.UUID:
     if row.extension == SUBJECT_LINK:
         return await _linked(session, row)
     claim_ids = list(row.claimIds)
@@ -47,15 +72,47 @@ async def register_component(session: AsyncSession, row: ComponentProposal) -> u
     source_ids = await cited_sources(session, claim_ids)
     if not source_ids:
         raise DecisionConflict(NO_SOURCE)
-    piece = KnowledgePiece(**_piece_values(row, claim_ids, source_ids))
+    values = _piece_values(row, claim_ids, source_ids)
+    if row.versionOf is not None:
+        return await _versioned(session, row, values)
+    piece = KnowledgePiece(**values)
     try:
         async with session.begin_nested():
             session.add(piece)
     except IntegrityError as taken:
         raise DecisionConflict(TAKEN.format(label=row.label)) from taken
     await _write_subjects(session, piece.id, row.subjects)
-    await retire_replaced(session, row, piece.id)
+    await retire_replaced(session, row, piece.id, own_page=own_page)
     return piece.id
+
+
+async def _versioned(session: AsyncSession, row: ComponentProposal, values: dict[str, Any]) -> uuid.UUID:
+    piece = await session.scalar(
+        select(KnowledgePiece)
+        .where(KnowledgePiece.id == row.versionOf, KnowledgePiece.label == row.label, *registered_pieces())
+        .with_for_update()
+    )
+    if piece is None:
+        raise DecisionConflict(NO_LONGER.format(label=row.label))
+    before = {name: getattr(piece, name) for name in KEPT_COLUMNS}
+    for name in VERSION_COLUMNS:
+        setattr(piece, name, values[name])
+    await _write_subjects(session, piece.id, row.subjects)
+    actor = None if row.reviewedById is None else await session.get(User, row.reviewedById)
+    await audit.record(
+        session,
+        action=VERSIONED_ACTION,
+        actor=actor,
+        target_type=PIECE_TARGET,
+        target_id=piece.id,
+        detail={"label": row.label, "proposal": str(row.id), "before": _kept(before)},
+    )
+    await session.flush()
+    return piece.id
+
+
+def _kept(before: dict[str, Any]) -> dict[str, Any]:
+    return {**before, "claimIds": [str(claim) for claim in before["claimIds"]]}
 
 
 async def _linked(session: AsyncSession, row: ComponentProposal) -> uuid.UUID:

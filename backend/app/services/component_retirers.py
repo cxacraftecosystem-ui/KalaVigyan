@@ -2,13 +2,16 @@ from __future__ import annotations
 
 import uuid
 
-from sqlalchemy import select
+from sqlalchemy import ColumnElement, and_, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.roles import Capability, can
 from app.models import ComponentProposal, CraftSteward, KnowledgePiece, User
+from app.research.component_proposals import SUBJECT_LINK
 
-__all__ = ["may_retire", "proposal_of", "stewards_piece"]
+__all__ = ["may_retire", "own_proposals", "proposal_of", "stewards_piece"]
+
+APPROVED = "APPROVED"
 
 
 def proposal_of(piece: KnowledgePiece) -> uuid.UUID | None:
@@ -25,10 +28,26 @@ async def may_retire(session: AsyncSession, user: User, piece: KnowledgePiece) -
     proposal_id = proposal_of(piece)
     if proposal_id is None:
         return False
-    proposer = await session.scalar(
-        select(ComponentProposal.proposerId).where(ComponentProposal.id == proposal_id)
+    proposed = await session.scalar(
+        select(ComponentProposal.id)
+        .where(
+            ComponentProposal.proposerId == user.id,
+            or_(
+                ComponentProposal.id == proposal_id,
+                and_(*own_proposals(piece), ComponentProposal.versionOf.is_(None)),
+            ),
+        )
+        .limit(1)
     )
-    return proposer == user.id
+    return proposed is not None
+
+
+def own_proposals(piece: KnowledgePiece) -> list[ColumnElement[bool]]:
+    return [
+        ComponentProposal.label == piece.label,
+        ComponentProposal.status == APPROVED,
+        ComponentProposal.extension.is_distinct_from(SUBJECT_LINK),
+    ]
 
 
 async def stewards_piece(session: AsyncSession, user: User, piece: KnowledgePiece) -> bool:

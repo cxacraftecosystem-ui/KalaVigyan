@@ -18,6 +18,7 @@ from .component_lifecycle import live_piece
 from .component_withdrawals import Withdrawable
 from .monograph_generated_parts import piece_subject_keys, registered_component
 from .open_work_subjects import CATEGORY, WorkSubject
+from .page_bundle_order import replaced_withdrawal
 from .page_part_checks import PartRun, part_checked
 from .page_preview_parts import SUBJECT_PREFIXES, PreviewDraft
 from .page_proposals_parts import checked_part
@@ -67,6 +68,9 @@ async def previewed_withdrawals(run: PartRun, draft: PreviewDraft) -> list[PartR
 
 
 async def _withdrawn(run: PartRun, draft: PreviewDraft, index: int, withdrawal: PageWithdrawal) -> PartReport:
+    replaced = replaced_withdrawal(draft.replaced, index, withdrawal.label, outcome=SHOWN)
+    if replaced is not None:
+        return replaced
     found: Withdrawable = await part_checked(run, WITHDRAWAL, index, withdrawal)
     draft.withdrawn.add(withdrawal.label)
     shown = SHOWN_ASKED if found.waits else SHOWN_WITHDRAWAL

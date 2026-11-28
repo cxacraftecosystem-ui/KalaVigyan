@@ -21,6 +21,9 @@ LIVE_PROPOSALS = ("PENDING", "APPROVED")
 REVIEWED_PROPOSALS = ("APPROVED", "REJECTED")
 NEW_COMPONENT = "\"extension\" IS DISTINCT FROM 'SUBJECT_LINK'"
 REPLACES_ANOTHER = f'"replacesLabel" IS NULL OR ("replacesLabel" <> "label" AND {NEW_COMPONENT})'
+FIRST_VERSION = f'{NEW_COMPONENT} AND "versionOf" IS NULL'
+A_VERSION = '"versionOf" IS NULL OR ("spec" IS NOT NULL AND "extension" IS NULL AND "replacesLabel" IS NULL)'
+VERSION_WAITING = '"status" = \'PENDING\' AND "versionOf" IS NOT NULL'
 DELIVERED_SPEC = (
     '("spec" IS NULL AND "units" IS NULL) OR '
     "(jsonb_typeof(\"spec\") = 'object' AND jsonb_typeof(\"units\") = 'object')"
@@ -81,6 +84,9 @@ class ComponentProposal(Base):
     extendsLabel: Mapped[str | None] = mapped_column(String(LABEL_COLUMN_CHARS))
     extension: Mapped[str | None] = mapped_column(String(STATUS_COLUMN_CHARS))
     replacesLabel: Mapped[str | None] = mapped_column(String(LABEL_COLUMN_CHARS))
+    versionOf: Mapped[uuid.UUID | None] = mapped_column(
+        UUID(as_uuid=True), ForeignKey("KnowledgePiece.id", ondelete="CASCADE")
+    )
     taskKey: Mapped[str | None] = mapped_column(String(TASK_KEY_COLUMN_CHARS))
     status: Mapped[str] = mapped_column(String(STATUS_COLUMN_CHARS), nullable=False, server_default="PENDING")
     reviewedById: Mapped[uuid.UUID | None] = mapped_column(
@@ -117,12 +123,20 @@ class ComponentProposal(Base):
             f'NOT {one_of("status", REVIEWED_PROPOSALS)} OR "reviewedAt" IS NOT NULL', name="reviewed"
         ),
         CheckConstraint(REPLACES_ANOTHER, name="replaces"),
+        CheckConstraint(A_VERSION, name="version"),
         Index(
             "ComponentProposal_label_live_key",
             "label",
             unique=True,
-            postgresql_where=text(f"{one_of('status', LIVE_PROPOSALS)} AND {NEW_COMPONENT}"),
+            postgresql_where=text(f"{one_of('status', LIVE_PROPOSALS)} AND {FIRST_VERSION}"),
         ),
+        Index(
+            "ComponentProposal_label_version_waiting_key",
+            "label",
+            unique=True,
+            postgresql_where=text(VERSION_WAITING),
+        ),
+        Index(None, "versionOf"),
         Index(None, "status", "createdAt"),
         Index(None, "proposerId"),
         Index(None, "craftId"),

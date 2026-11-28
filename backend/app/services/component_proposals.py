@@ -33,19 +33,22 @@ from app.research.open_work_texts import counted
 
 from .clip_stills import delivered_stills
 from .component_library import library_components, library_showings, showing_components
+from .component_lifecycle import live_piece
 from .component_proposals_register import register_component, registers
 from .component_proposals_spec import NO_KNOWN, CheckedDelivery, checked_delivery
-from .component_withdrawals import replacement_waits
+from .component_versions import proposal_owner, version_target
+from .component_withdrawals import retirement_waits
 from .knowledge_api import known_craft
 from .object_store import media_bucket
 from .open_work_components import registered_pieces
 from .review_queue_errors import DecisionConflict
 from .task_reservations import complete_task
 
-__all__ = ["CheckedProposal", "checked_proposal", "propose_component", "stored_proposal"]
+__all__ = ["CheckedProposal", "checked_proposal", "propose_component", "registers_at_once", "stored_proposal"]
 
 APPROVED = "APPROVED"
 PENDING = "PENDING"
+VERSION_WAITS = (PENDING,)
 OPEN_CONCEPT = "OPEN"
 PLACE_KEY = re.compile(PLACE_KEY_PATTERN)
 WAITING = "A proposal for {label} already waits for review or building."
@@ -85,6 +88,7 @@ class CheckedProposal:
     waits: bool
     delivery: CheckedDelivery | None
     refused: ComponentProposalResult | None = None
+    version_of: uuid.UUID | None = None
 
 
 async def propose_component(
@@ -107,37 +111,49 @@ async def checked_proposal(
     draft: ComponentProposalDraft,
     *,
     known: Mapping[uuid.UUID, Sequence[str]] = NO_KNOWN,
+    page: str | None = None,
 ) -> CheckedProposal:
     problem = task_problem(draft)
     if problem is not None:
         raise InvalidInput(problem)
-    await _check_labels(session, draft)
-    waits = await replacement_waits(session, user, draft.replaces)
-    owner = None if draft.craft_slug is None else await known_craft(session, draft.craft_slug)
+    version = await version_target(session, user, draft)
+    await _check_labels(session, draft, waiting=LIVE_PROPOSALS if version is None else VERSION_WAITS)
+    replaced = None if draft.replaces is None else await live_piece(session, draft.replaces)
+    waits = False if replaced is None else await retirement_waits(session, user, replaced)
+    owner = await proposal_owner(session, draft, version=version, replaced=replaced, page=page)
     await _check_subjects(session, draft)
-    candidates = await _candidates(session, draft)
+    candidates = [c for c in await _candidates(session, draft) if version is None or c.label != draft.label]
     showings = await library_showings(session, {candidate.label for candidate in candidates})
     matches = close_matches(draft, candidates, showings)
     if matches:
         return CheckedProposal(draft, owner, waits, None, _refused(draft, matches))
     delivery = await checked_delivery(session, draft, known=known) if draft.delivered else None
-    return CheckedProposal(draft, owner, waits, delivery)
+    version_of = None if version is None else version.id
+    return CheckedProposal(draft, owner, waits, delivery, version_of=version_of)
+
+
+def registers_at_once(user: User, checked: CheckedProposal) -> bool:
+    return has_rank(user, PROFESSOR) and not checked.waits and checked.delivery is not None
 
 
 async def stored_proposal(
-    session: AsyncSession, user: User, checked: CheckedProposal, *, now: datetime
+    session: AsyncSession,
+    user: User,
+    checked: CheckedProposal,
+    *,
+    now: datetime,
+    own_page: uuid.UUID | None = None,
 ) -> ComponentProposalResult:
     draft, delivery = checked.draft, checked.delivery
     approved = has_rank(user, PROFESSOR) and not checked.waits
-    owner = None if checked.owner is None else checked.owner.id
-    row = _proposal(draft, user, owner, delivery, now=now, approved=approved)
+    row = _proposal(checked, user, now=now, approved=approved)
     await _stored(session, row)
     if delivery is not None and delivery.clips:
         await delivered_stills(media_bucket(), delivery.clips)
     if draft.task_key is not None:
         await complete_task(session, user.id, draft.task_key, now=now)
     if row.status == APPROVED and registers(row):
-        await _registered_at_once(session, row)
+        await _registered_at_once(session, row, own_page)
     return ComponentProposalResult(
         outcome="STORED", proposal_id=row.id, status=row.status, label=draft.label, message=_message(row)
     )
@@ -168,14 +184,18 @@ async def _stored(session: AsyncSession, row: ComponentProposal) -> None:
         raise InvalidInput(WAITING.format(label=row.label)) from taken
 
 
-async def _registered_at_once(session: AsyncSession, row: ComponentProposal) -> None:
+async def _registered_at_once(
+    session: AsyncSession, row: ComponentProposal, own_page: uuid.UUID | None
+) -> None:
     try:
-        await register_component(session, row)
+        await register_component(session, row, own_page=own_page)
     except DecisionConflict as conflict:
         raise InvalidInput(str(conflict)) from None
 
 
-async def _check_labels(session: AsyncSession, draft: ComponentProposalDraft) -> None:
+async def _check_labels(
+    session: AsyncSession, draft: ComponentProposalDraft, *, waiting: Sequence[str]
+) -> None:
     named = [*draft.considered_labels, *([draft.extends] if draft.extends else [])]
     known = set(
         await session.scalars(
@@ -196,14 +216,14 @@ async def _check_labels(session: AsyncSession, draft: ComponentProposalDraft) ->
     )
     if retired is not None:
         raise InvalidInput(LABEL_KEPT.format(label=draft.label))
-    waiting = await session.scalar(
+    found = await session.scalar(
         select(ComponentProposal.id).where(
             ComponentProposal.label == draft.label,
-            ComponentProposal.status.in_(LIVE_PROPOSALS),
+            ComponentProposal.status.in_(list(waiting)),
             ComponentProposal.extension.is_distinct_from(SUBJECT_LINK),
         )
     )
-    if waiting is not None:
+    if found is not None:
         raise InvalidInput(WAITING.format(label=draft.label))
 
 
@@ -276,15 +296,8 @@ async def _same_label(session: AsyncSession, label: str) -> Sequence[ComponentSu
     ]
 
 
-def _proposal(
-    draft: ComponentProposalDraft,
-    user: User,
-    craft_id: uuid.UUID | None,
-    delivery: CheckedDelivery | None,
-    *,
-    now: datetime,
-    approved: bool,
-) -> ComponentProposal:
+def _proposal(checked: CheckedProposal, user: User, *, now: datetime, approved: bool) -> ComponentProposal:
+    draft, delivery = checked.draft, checked.delivery
     return ComponentProposal(
         spec=None if delivery is None else delivery.spec,
         units=None if delivery is None else delivery.units,
@@ -296,12 +309,13 @@ def _proposal(
         kind=draft.kind,
         field=draft.field,
         fields=list(draft.fields),
-        craftId=craft_id,
+        craftId=None if checked.owner is None else checked.owner.id,
         subjects=[subject.model_dump(mode="json") for subject in draft.subjects],
         consideredLabels=list(draft.considered_labels),
         extendsLabel=draft.extends,
         extension=draft.extension,
         replacesLabel=draft.replaces,
+        versionOf=checked.version_of,
         taskKey=draft.task_key,
         status=APPROVED if approved else PENDING,
         reviewedById=user.id if approved else None,

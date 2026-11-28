@@ -26,6 +26,7 @@ TITLE_COLUMN_CHARS = 200
 DESCRIPTION_MAX_CHARS = 600
 PLACE_KEY_COLUMN_CHARS = 64
 LABEL_PATTERN = "^[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*){2,}$"
+SHARED_LABEL_PREFIX = "shared/"
 PLACE_KEY_PATTERN = "^(" + "|".join(PLACE_KEY_PREFIXES) + "):[A-Za-z0-9_-]+$"
 SUBJECT_COLUMNS: Mapping[str, str] = MappingProxyType(
     {"CRAFT": "craftId", "CONCEPT": "conceptId", "PLACE": "placeKey", "COMPOUND": "compoundId"}

@@ -25,6 +25,7 @@ from app.models import (
     KnowledgePiece,
     KnowledgePieceSubject,
 )
+from app.models.knowledge_pieces import SHARED_LABEL_PREFIX
 from app.research.article_sections import SectionSentence
 from app.research.monograph_page import ComponentEntry, MonographContent, TextUnit
 
@@ -42,7 +43,7 @@ __all__ = [
 ]
 
 SECTION_TAGS = frozenset({"p", "li", "blockquote", "dd", "figcaption", "td"})
-SHARED_PREFIX = "shared/"
+
 TOPIC_PREFIX = "monograph:"
 TOPIC_KEY_MAX = 200
 LANGUAGE = "en"
@@ -270,7 +271,7 @@ def _piece_values(
         "sourceIds": source_ids,
     }
     return {
-        "craftId": None if component.label.startswith(SHARED_PREFIX) else craft.id,
+        "craftId": None if component.label.startswith(SHARED_LABEL_PREFIX) else craft.id,
         "kind": component.kind,
         "facet": component.field,
         "topicKey": f"{TOPIC_PREFIX}{component.label}"[:TOPIC_KEY_MAX],
