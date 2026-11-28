@@ -106,16 +106,14 @@ async def propose_page(
     subject = await subject_by_key(session, bundle.subject.kind, bundle.subject.slug)
     await refuse_a_failed_drawing(session, user.id, subject, now=now)
     checks = PartRun(session, user, bundle, subject, BundleFacts(), now)
-    order = BundleOrder(start=await current_version(session, subject))
-    run = _Run(session, user, bundle, subject, tools, now, checks, order)
+    run = _Run(session, user, bundle, subject, tools, now, checks, BundleOrder())
     for index, fact in enumerate(bundle.facts):
         await _record(run, FACT, index, partial(_fact, run, index, fact))
     for index, item in enumerate(bundle.structure):
         await _record(run, STRUCTURE, index, partial(_structure, run, index, item))
     for index, component in enumerate(bundle.components):
         await _record(run, COMPONENT, index, partial(_component, run, index, component))
-    if order.replaced:
-        order.swapped = await swap_page(session, subject, order.replaced, actor=user)
+    await _swap_replaced(run)
     if bundle.layout is not None:
         await _record(run, LAYOUT, 0, partial(_layout, run, bundle.layout))
     for index, picture in enumerate(bundle.pictures):
@@ -129,6 +127,14 @@ async def propose_page(
     for index, section in enumerate(bundle.sections):
         await _record(run, SECTION, index, partial(_section, run, index, section))
     return _result(run)
+
+
+async def _swap_replaced(run: _Run) -> None:
+    order = run.order
+    if not order.replaced:
+        return
+    order.start = await current_version(run.session, run.subject)
+    order.swapped = await swap_page(run.session, run.subject, order.replaced, actor=run.user)
 
 
 def _result(run: _Run) -> PageProposalResult:

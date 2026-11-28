@@ -22,12 +22,12 @@ SHOWN_REPLACED = (
 
 @dataclass
 class BundleOrder:
-    start: int
     replaced: dict[str, str] = field(default_factory=dict)
+    start: int | None = None
     swapped: int | None = None
 
     def laid(self, part: PageLayoutPart) -> PageLayoutPart:
-        rebased = self.swapped is not None and part.base_version == self.start
+        rebased = self.start is not None and part.base_version == self.start
         base = self.swapped if rebased and self.swapped is not None else part.base_version
         entries = all_swapped(part.entries, self.replaced)
         return part.model_copy(update={"entries": entries, "base_version": base})

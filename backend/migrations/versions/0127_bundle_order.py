@@ -43,7 +43,7 @@ WHERE proposal.id::text = pieces.payload ->> 'proposalId'
 
 
 def upgrade() -> None:
-    op.add_column(PROPOSALS, sa.Column("versionOf", sa.UUID(), nullable=True))
+    op.add_column("ComponentProposal", sa.Column("versionOf", sa.UUID(), nullable=True))
     op.create_foreign_key(
         op.f(f"{PROPOSALS}_versionOf_fkey"), PROPOSALS, PIECES, ["versionOf"], ["id"], ondelete="CASCADE"
     )
@@ -66,4 +66,4 @@ def downgrade() -> None:
     op.drop_constraint(op.f(f"{PROPOSALS}_version_check"), PROPOSALS, type_="check")
     op.drop_index(op.f(f"{PROPOSALS}_versionOf_idx"), table_name=PROPOSALS)
     op.drop_constraint(op.f(f"{PROPOSALS}_versionOf_fkey"), PROPOSALS, type_="foreignkey")
-    op.drop_column(PROPOSALS, "versionOf")
+    op.drop_column("ComponentProposal", "versionOf")
