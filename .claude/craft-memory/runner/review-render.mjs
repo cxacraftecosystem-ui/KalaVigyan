@@ -78,20 +78,66 @@ function chapterBox(id) {
   return { top: box.top + window.scrollY, height: box.height, width: document.documentElement.clientWidth };
 }
 
+function languageChoices(ids) {
+  const chapters = new Set(ids);
+  const choices = [];
+  for (const input of document.querySelectorAll('input[type="radio"][name$="-lang"]')) {
+    if (!input.id || input.defaultChecked) continue;
+    let holder = input.parentElement;
+    while (holder && !chapters.has(holder.id)) holder = holder.parentElement;
+    if (holder) choices.push({ id: input.id, lang: input.value || input.id, chapter: holder.id });
+  }
+  return choices;
+}
+
+function chooseLanguage(id) {
+  const input = document.getElementById(id);
+  if (!input) return;
+  input.checked = true;
+  input.dispatchEvent(new Event("change", { bubbles: true }));
+}
+
+function chooseDefaultLanguages(ids) {
+  for (const id of ids) {
+    const input = document.getElementById(id);
+    const first = input ? [...document.getElementsByName(input.name)].find((other) => other.defaultChecked) : null;
+    if (!first) continue;
+    first.checked = true;
+    first.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+}
+
+async function shootChapter(page, chapter, at, folder, suffix) {
+  const box = await page.evaluate(chapterBox, chapter.id);
+  if (box === null || box.height < 1) return 0;
+  const name = `${String(at + 1).padStart(2, "0")}-${chapter.id.replace(/[^A-Za-z0-9-]+/g, "-")}${suffix}`;
+  let shots = 0;
+  for (let part = 0; part * SLICE_PX < box.height; part += 1) {
+    const clip = { x: 0, y: box.top + part * SLICE_PX, width: box.width, height: Math.min(SLICE_PX, box.height - part * SLICE_PX) };
+    await page.screenshot({ path: join(folder, part === 0 ? `${name}.png` : `${name}-${part + 1}.png`), fullPage: true, clip });
+    shots += 1;
+  }
+  return shots;
+}
+
+async function shootLanguages(page, chapters, folder) {
+  const choices = await page.evaluate(languageChoices, chapters.map((chapter) => chapter.id));
+  let shots = 0;
+  for (const choice of choices) {
+    const at = chapters.findIndex((chapter) => chapter.id === choice.chapter);
+    await page.evaluate(chooseLanguage, choice.id);
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
+    shots += await shootChapter(page, chapters[at], at, folder, `-${choice.lang.replace(/[^A-Za-z0-9-]+/g, "-")}`);
+  }
+  if (choices.length > 0) await page.evaluate(chooseDefaultLanguages, choices.map((choice) => choice.id));
+  return shots;
+}
+
 async function shoot(page, chapters, folder) {
   mkdirSync(folder, { recursive: true });
   let shots = 0;
-  for (const [at, chapter] of chapters.entries()) {
-    const box = await page.evaluate(chapterBox, chapter.id);
-    if (box === null || box.height < 1) continue;
-    const name = `${String(at + 1).padStart(2, "0")}-${chapter.id.replace(/[^A-Za-z0-9-]+/g, "-")}`;
-    for (let part = 0; part * SLICE_PX < box.height; part += 1) {
-      const clip = { x: 0, y: box.top + part * SLICE_PX, width: box.width, height: Math.min(SLICE_PX, box.height - part * SLICE_PX) };
-      await page.screenshot({ path: join(folder, part === 0 ? `${name}.png` : `${name}-${part + 1}.png`), fullPage: true, clip });
-      shots += 1;
-    }
-  }
-  return shots;
+  for (const [at, chapter] of chapters.entries()) shots += await shootChapter(page, chapter, at, folder, "");
+  return shots + (await shootLanguages(page, chapters, folder));
 }
 
 async function audit(page, AxeBuilder) {
