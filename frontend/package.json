@@ -20,7 +20,7 @@
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "3dmol": "2.5.5",
+    "3dmol": "3.0.0",
     "any-ascii": "^0.3.3",
     "framer-motion": "^14.14.0",
     "katex": "^0.19.1",
