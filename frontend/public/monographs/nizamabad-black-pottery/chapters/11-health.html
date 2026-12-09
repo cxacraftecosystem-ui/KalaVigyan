@@ -1,0 +1,227 @@
+<section class="kv-ch" id="health" data-label="Mercury, lead and the hand" data-rail="Health" aria-labelledby="health-h">
+<style>
+#health .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#health .nbp-vase .v-body { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
+#health .nbp-vase .v-mouth { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#health .nbp-vase .v-lip, #health .nbp-vase .v-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#health .fig-body svg { display: block; width: 100%; height: auto; }
+#health .h-also { font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
+#health .h-also a { color: var(--indigo); text-underline-offset: 3px; }
+#health .hl-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: center; }
+#health .hl-pair > * { min-width: 0; }
+#health .hl-pair .plate .ph img { display: block; width: 100%; height: auto; }
+#health .fig-key { margin-bottom: var(--space-4); }
+#health .fig-key[hidden] { display: none; }
+#health .fig-key button { min-height: var(--target); }
+#health .ln { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+#health .ln-soft { fill: none; stroke: var(--ink-3); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#health .rule-dash { stroke: var(--rule-strong); stroke-width: 1px; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
+#health .black { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#health .wood { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#health .lead { fill: none; stroke: var(--ink-3); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#health .ring { fill: none; stroke: var(--madder); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#health .ring-n { fill: var(--madder); }
+#health .ring-t { fill: var(--ground); font: 600 calc(var(--text-caption) * var(--k, 1)) var(--font-ui); }
+#health .skin { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#health .body { fill: none; stroke: var(--ink-3); stroke-linecap: round; stroke-linejoin: round; }
+#health .head { fill: var(--ink-3); }
+#fig-table-shelf { --fig-drawing-max: 760px; }
+#fig-table-shelf .ts-obj { transition: none; }
+#fig-table-shelf[data-on] .ts-obj { opacity: 0.22; }
+#fig-table-shelf[data-on="cup"] .ts-obj[data-k="cup"], #fig-table-shelf[data-on="plate"] .ts-obj[data-k="plate"], #fig-table-shelf[data-on="glass"] .ts-obj[data-k="glass"], #fig-table-shelf[data-on="pot"] .ts-obj[data-k="pot"], #fig-table-shelf[data-on="vase"] .ts-obj[data-k="vase"] { opacity: 1; }
+#fig-table-shelf .plate .ph img { aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 45%; }
+#fig-exposure { --fig-drawing-max: 520px; }
+#fig-exposure .ex-path { fill: none; stroke: var(--chart-emph); stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+#fig-exposure .ex-dot { stroke-dasharray: 2 5; }
+#fig-exposure .ex-wave { stroke-dasharray: 6 5; }
+#fig-exposure .ex-head { fill: var(--chart-emph); }
+#fig-exposure .food { fill: var(--sunk); stroke: var(--ink-3); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-exposure .cloth { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-exposure[data-on] .ex-g { opacity: 0.2; }
+#fig-exposure[data-on="breath"] .ex-g[data-k="breath"], #fig-exposure[data-on="skin"] .ex-g[data-k="skin"], #fig-exposure[data-on="clothes"] .ex-g[data-k="clothes"], #fig-exposure[data-on="food"] .ex-g[data-k="food"] { opacity: 1; }
+#fig-fingerprint { --fig-drawing-max: 520px; }
+#fig-fingerprint .worn { fill: url(#fig-fingerprint-worn); stroke: none; }
+#fig-fingerprint .worn-line { stroke: var(--ink-3); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .glove { fill: none; stroke: var(--ink-2); stroke-width: 1.4px; stroke-dasharray: 7 4; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .paste { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .crack { fill: none; stroke: var(--madder); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint[data-on] .fp-m { opacity: 0.2; }
+#fig-fingerprint[data-on="tip"] .fp-m[data-k="tip"], #fig-fingerprint[data-on="skin"] .fp-m[data-k="skin"], #fig-fingerprint[data-on="ridges"] .fp-m[data-k="ridges"], #fig-fingerprint[data-on="glove"] .fp-m[data-k="glove"], #fig-fingerprint[data-on="cure"] .fp-m[data-k="cure"] { opacity: 1; }
+#fig-low-stool { --fig-drawing-max: 560px; }
+#fig-low-stool .when-chair { display: none; }
+#fig-low-stool[data-state="chair"] .when-chair { display: inline; }
+#fig-low-stool[data-state="chair"] .when-stool { display: none; }
+#fig-low-stool .floor { stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-low-stool .clay { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-ash-blanket { --fig-drawing-max: 760px; }
+#fig-ash-blanket .plate .ph img { aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 55%; }
+#fig-ash-blanket .earth { fill: var(--sunk); stroke: var(--ink-3); stroke-width: 0.8px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+#fig-ash-blanket .matka { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 2.4px; vector-effect: non-scaling-stroke; }
+#fig-ash-blanket .blanket { fill: url(#fig-ash-blanket-weave); stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-ash-blanket .weave { stroke: var(--ink-2); stroke-width: 1px; }
+#fig-ash-blanket .wv-bg { fill: var(--raised); }
+#fig-ash-blanket .ash { fill: var(--ink-3); }
+@media (min-width: 768px) {
+  #health .hl-pair { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+  #fig-ash-blanket .hl-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+}
+@media print { #health .fig-key { display: none; } #fig-table-shelf[data-on] .ts-obj, #fig-exposure[data-on] .ex-g, #fig-fingerprint[data-on] .fp-m { opacity: 1; } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="health-h">Metal on the shelf, never at the table, and the price paid by the hand</h2>
+<p class="t-lede"><span class="s" data-src="f62b808f">Potters stopped making everyday wares such as dinner and tea sets, Ram Prajapati said, after people said the mercury and zinc in the naqqashi was poisonous.</span> <span class="s" data-src="419d5ce8">The Indian Institute of Crafts and Design calls black pottery as safe for cooking as red earthenware, but advises against using pieces with nakashi, whose lead, zinc and mercury can be harmful.</span></p>
+</div>
+<aside class="margin note keep" aria-label="Sources in this passage"><ul data-notes></ul><figure class="plate" id="pic-health-money-bank">
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-inlay-on-elephant-money-bank-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-inlay-on-elephant-money-bank-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-inlay-on-elephant-money-bank-960.jpg 960w" sizes="(min-width: 1200px) 240px, 100vw" width="960" height="540" alt="Two hands turn a black elephant-headed money bank on a black plate, a fine line of silver along its trunk." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Deepak Prajapati turns a black elephant-headed money bank, its trunk lined with silver, in the Centre’s film of the lead, zinc and mercury fill, 2026.</p><p class="credit" data-credit="workshop-film-inlay-on-elephant-money-bank"></p></figcaption>
+</figure></aside>
+</div>
+<div class="spread">
+<div class="main prose"><p><span class="s" data-src="bb1acd85">Some customers hesitate over the lead, a potter at the Centre’s 2026 workshop said, and some refuse to buy once told what the pot contains.</span></p>
+<p class="h-also">The metals in the paste: <a href="#fig-eight-recipes">one silver, eight recipes, and a potter’s word that the lead has been removed</a>.</p></div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread"><figure class="kv-fig wide" id="fig-table-shelf" data-script="/monographs/nizamabad-black-pottery/figures/fig-table-shelf.js" data-facts="20f45055 f62b808f 4cb3f61e 24fe8954" aria-labelledby="fig-table-shelf-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-table-shelf-t">Black-fired for the table; the metal stays on the shelf</h3>
+<p class="chart-dek"><span class="s" data-src="20f45055">A potter at the Centre’s 2026 workshop said the metals go only on decorative pieces for display, while cups, plates, glasses and large cooking pots are black-fired without the metal work.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" hidden aria-label="Show one piece and its rule"><button type="button" aria-pressed="false" data-v="cup">Cup</button><button type="button" aria-pressed="false" data-v="plate">Plate</button><button type="button" aria-pressed="false" data-v="glass">Glass</button><button type="button" aria-pressed="false" data-v="pot">Cooking pot</button><button type="button" aria-pressed="false" data-v="vase">Display vase</button></div><div class="fig-dn">
+<div class="fig-drawing"><div class="hl-pair"><div><svg viewBox="0 0 328 352" data-fit role="img" aria-labelledby="fig-table-shelf-st fig-table-shelf-sd"><title id="fig-table-shelf-st">A table of everyday wares above, a display shelf below</title><desc id="fig-table-shelf-sd">On the table stand a cup, a plate, a glass and a large cooking pot, all black, none with a silver band. Below, on a wall shelf, stands the inlaid vase with its silver band: the metal goes only on display pieces.</desc>
+<text class="lab strong" x="10" y="18">The table: black-fired, no metal</text>
+<g class="ts-obj" data-k="cup"><path class="black" d="M36 96 L66 96 L62 132 L40 132 Z"/><path class="ln" d="M66 104 C80 104 80 124 63 124"/></g>
+<g class="ts-obj" data-k="plate"><path class="black" d="M86 118 C100 112 140 112 154 118 C150 128 138 132 120 132 C102 132 90 128 86 118 Z"/><path class="ln-soft" d="M96 119 C108 116 132 116 144 119"/></g>
+<g class="ts-obj" data-k="glass"><path class="black" d="M172 76 L198 76 L194 132 L176 132 Z"/></g>
+<g class="ts-obj" data-k="pot"><path class="black" d="M242 82 L282 82 L279 90 C304 94 312 114 302 124 C296 130 284 132 262 132 C240 132 228 130 222 124 C212 114 220 94 245 90 Z"/></g>
+<line class="ln" x1="8" y1="132" x2="320" y2="132"/><line class="ln" x1="22" y1="132" x2="22" y2="150"/><line class="ln" x1="306" y1="132" x2="306" y2="150"/>
+<text class="lab" x="51" y="168" text-anchor="middle">Cup</text><text class="lab" x="120" y="168" text-anchor="middle">Plate</text><text class="lab" x="185" y="168" text-anchor="middle">Glass</text><text class="lab" x="262" y="168" text-anchor="middle">Cooking pot</text>
+<line class="rule-dash" x1="8" y1="186" x2="320" y2="186"/>
+<text class="lab strong" x="10" y="208">The shelf: metal on display pieces</text>
+<g class="ts-obj" data-k="vase"><g class="nbp-vase" transform="translate(110 220) scale(0.74)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g></g>
+<line class="ln" x1="40" y1="334" x2="200" y2="334"/><path class="ln" d="M58 334 L58 348 L80 334"/><path class="ln" d="M182 334 L182 348 L160 334"/>
+<path class="lead" d="M144 254 L196 254"/><text class="lab" x="200" y="250">silver band:</text><text class="lab" x="200" y="266">zinc, lead and</text><text class="lab" x="200" y="282">mercury paste</text>
+</svg></div><figure class="plate" id="pic-health-two-pieces">
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-and-plain-bottle-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-and-plain-bottle-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-and-plain-bottle-960.jpg 960w" sizes="(min-width: 768px) 320px, 100vw" width="960" height="1707" alt="A finished black vase with a silver flower stands beside a plain black bottle on a green sheet." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Two finished pieces after the last cleaning: the inlaid vase, and a plain black bottle with no metal.</p><p class="credit" data-credit="workshop-film-inlaid-vase-and-plain-bottle"></p></figcaption>
+</figure></div></div>
+<div class="fig-notes"><div><h4>Earthenware at the table</h4><p><span class="s" data-src="4cb3f61e">A 2021 review of Indian cooking practices states that earthen, copper, iron and soapstone cookwares have been shown not to leach toxic trace elements into food.</span></p></div><div><h4>Ask before cooking in it</h4><p><span class="s" data-src="24fe8954">Bhaktilipi advises buyers that decorated black pottery may carry surface materials not meant for food contact, so whether a piece is food-safe should be confirmed by its maker or seller.</span></p></div><div class="keep"><h4>Not measured</h4><p>What a Nizamabad pot gives off into food has no measure in these sources: <a href="#not-measured">what nobody has measured</a>.</p></div></div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 5 pieces</summary><div class="fig-scroll" role="region" aria-label="Each piece and its rule, as a table" tabindex="0"><table><caption>Each piece and its rule</caption><thead><tr><th scope="col">Piece</th><th scope="col">Where it goes</th><th scope="col">Metal</th></tr></thead><tbody><tr><th scope="row">Cup</th><td>the table</td><td>none: black-fired only</td></tr><tr><th scope="row">Plate</th><td>the table</td><td>none: black-fired only</td></tr><tr><th scope="row">Glass</th><td>the table</td><td>none: black-fired only</td></tr><tr><th scope="row">Large cooking pot</th><td>the table</td><td>none: black-fired only</td></tr><tr><th scope="row">Display vase</th><td>the shelf</td><td>zinc, lead and mercury paste in the carved band</td></tr></tbody></table></div></details></div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-exposure" data-script="/monographs/nizamabad-black-pottery/figures/fig-exposure.js" data-facts="7d2d0322 910ca49d b00f0762 8603daab 76091e62 9c19148d 7b4f31a5 19320287 2854d270 be5ebab9" aria-labelledby="fig-exposure-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-exposure-t">Breath, skin, clothes and food: four ways in for the metal</h3>
+<p class="chart-dek"><span class="s" data-src="7d2d0322">CAMEO records mercury as highly toxic by inhalation and skin absorption, and its poisoning as causing inflammation of the mouth, muscle spasms and excess saliva.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" hidden aria-label="Show one way in"><button type="button" aria-pressed="false" data-v="breath">Breath</button><button type="button" aria-pressed="false" data-v="skin">Skin</button><button type="button" aria-pressed="false" data-v="clothes">Clothes</button><button type="button" aria-pressed="false" data-v="food">Food</button></div><div class="fig-dn">
+<div class="fig-drawing"><svg viewBox="0 0 328 392" data-fit role="img" aria-labelledby="fig-exposure-st fig-exposure-sd"><title id="fig-exposure-st">Four ways the metals reach a body: breath, skin, clothes and food</title><desc id="fig-exposure-sd">Above, a thumb rubs the paste into the inlaid band of a vase. A wavy line rises from the paste to the air: mercury vapour, breathed in. A short arrow runs from the paste into the thumb: through the skin. A dotted line runs from the hand to a folded cloth: dust carried home on clothes, as the WHO study of Bhutan's metal workshops found. Below, a cup in section holds food, with arrows from its wall into the food: the release of lead that India's standard IS 9806 limits for foodware.</desc>
+<defs><marker id="fig-exposure-ah" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="ex-head" d="M0 0 L8 4 L0 8 Z"/></marker></defs>
+<g class="nbp-vase" transform="translate(86 54) scale(1)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g>
+<path class="skin" d="M134 96 C134 84 144 77 160 77 L248 81 C259 82 264 89 264 98 L264 110 C264 119 258 125 247 125 L160 125 C144 125 134 112 134 96 Z"/>
+<path class="ln-soft" d="M214 80 C210 94 210 110 214 124"/>
+<g class="ex-g" data-k="breath"><path class="ex-path ex-wave" d="M132 82 C120 70 144 60 132 48 C120 36 144 26 132 14" marker-end="url(#fig-exposure-ah)"/><text class="lab strong" x="150" y="22">Breath</text><text class="lab" x="150" y="38">mercury vapour</text></g>
+<g class="ex-g" data-k="skin"><path class="ex-path" d="M138 112 L170 112" marker-end="url(#fig-exposure-ah)"/><text class="lab strong" x="150" y="148">Skin</text><text class="lab" x="150" y="164">mercury through the skin</text></g>
+<g class="ex-g" data-k="clothes"><path class="ex-path ex-dot" d="M262 124 C282 150 286 180 274 204" marker-end="url(#fig-exposure-ah)"/><path class="cloth" d="M236 210 L308 210 L300 230 L244 230 Z"/><path class="ln-soft" d="M246 220 L298 220"/><text class="lab strong" x="182" y="252">Clothes</text><text class="lab" x="182" y="268">dust carried home</text></g>
+<line class="rule-dash" x1="8" y1="282" x2="320" y2="282"/>
+<path class="black" d="M40 300 L48 384 L120 384 L128 300 L118 300 L111 374 L57 374 L50 300 Z"/>
+<path class="food" d="M53 322 L115 322 L111 372 L57 372 Z"/>
+<g class="ex-g" data-k="food"><path class="ex-path" d="M52 340 L70 340" marker-end="url(#fig-exposure-ah)"/><path class="ex-path" d="M116 352 L98 352" marker-end="url(#fig-exposure-ah)"/><text class="lab strong" x="146" y="318">Food</text><text class="lab" x="146" y="334">lead released from</text><text class="lab" x="146" y="350">a ware into what it</text><text class="lab" x="146" y="366">holds: IS 9806 limits it</text></g>
+</svg></div>
+<div class="fig-notes"><div><h4>Lead and zinc</h4><p><span class="s" data-src="910ca49d">CAMEO records lead as cumulatively toxic when its dust, fumes or salts are ingested or inhaled, and as able to cause anaemia, weakness, vomiting and convulsions.</span> <span class="s" data-src="b00f0762">It records powdered zinc as highly flammable, giving off toxic fumes when it burns.</span></p></div><div><h4>The food</h4><p><span class="s" data-src="8603daab">India’s standard IS 9806 sets permissible limits for the lead and cadmium that ceramic foodware releases, earthenware glazed or not among it, against the hazards of glazes and decorations improperly formulated, applied and fired.</span></p></div><div><h4>In Bhutan’s metal workshops</h4><p><span class="s" data-src="76091e62">The metal artisans of a WHO case study in Bhutan most often reported burning or watery eyes (58%), headaches (58%), anxiety (51.9%), muscle aches (47.3%), stomach cramps or pain (43.5%) and more tiredness (38.2%).</span> <span class="s" data-src="9c19148d">Their families were exposed too, through dust on clothing, and workers were advised not to work at home.</span></p><p><span class="s" data-src="7b4f31a5">After the study the units replaced coal heating with electric heating for the amalgamation, changed their protective equipment and made sure the workplace was ventilated.</span> <span class="s" data-src="19320287">The study recommends electroplating to cut workers’ exposure to mercury and lead, noting that rules may be needed to move the industry away from amalgamation.</span></p></div><div><h4>Blue pottery’s lead</h4><p><span class="s" data-src="2854d270">A 2003 CGCRI paper reports that its intervention eliminated lead, a toxic material and proven health hazard, from blue pottery, and made the body five times stronger.</span> <span class="s" data-src="be5ebab9">The Federal reports that lead was traditionally used in the blue pottery glaze, but that modern techniques have moved towards lead-free coatings.</span></p></div><div class="keep"><h4>Not measured</h4><p>Mercury and lead in Nizamabad’s own workshops, makers and pots: <a href="#not-measured">what nobody has measured</a>.</p></div></div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 4 ways in</summary><div class="fig-scroll" role="region" aria-label="Each way in, its metal and its source, as a table" tabindex="0"><table><caption>Each way in, its metal and its source</caption><thead><tr><th scope="col">Way in</th><th scope="col">Metal</th><th scope="col">What the source records</th></tr></thead><tbody><tr><th scope="row">Breath</th><td>mercury; lead dust and fumes</td><td>CAMEO: toxic by inhalation</td></tr><tr><th scope="row">Skin</th><td>mercury</td><td>CAMEO: toxic by skin absorption</td></tr><tr><th scope="row">Clothes</th><td>mercury and lead dust</td><td>WHO, Bhutan: families exposed through dust on clothing</td></tr><tr><th scope="row">Food</th><td>lead and cadmium</td><td>IS 9806: permissible limits for release from ceramic foodware</td></tr></tbody></table></div></details></div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-fingerprint" data-script="/monographs/nizamabad-black-pottery/figures/fig-fingerprint.js" data-facts="42c8b33f f8934609 99b2cb89 2f64a7cf" aria-labelledby="fig-fingerprint-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-fingerprint-t">The thumb writes the silver, and the work wears the thumb</h3>
+<p class="chart-dek"><span class="s" data-src="42c8b33f">A potter at the Centre’s 2026 workshop said filling tin, mercury and lead into the engraving injures the thumb, and packing the paste beyond the limit damages the thumb’s skin.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" hidden aria-label="Show one mark on the thumb"><button type="button" aria-pressed="false" data-v="tip">1 The tip</button><button type="button" aria-pressed="false" data-v="skin">2 The skin</button><button type="button" aria-pressed="false" data-v="ridges">3 The ridges</button><button type="button" aria-pressed="false" data-v="glove">4 The glove</button><button type="button" aria-pressed="false" data-v="cure">5 The cure</button></div><div class="fig-dn">
+<div class="fig-drawing"><svg viewBox="0 0 328 330" data-fit role="img" aria-labelledby="fig-fingerprint-st fig-fingerprint-sd"><title id="fig-fingerprint-st">A thumb from its pad side, with five marks</title><desc id="fig-fingerprint-sd">The thumb's outline, seen from the pad. Mark 1, at the tip, where the paste of tin, mercury and lead is pressed into the engraving: the injury. Mark 2, on the skin of the pad, cracks where the paste is packed past the limit. Mark 3, a shaded patch on the pad: ridges worn down by feeling the pots, until the Aadhaar machine cannot read them. Mark 4, a dashed outline round the thumb: a rubber glove that tears after two or three uses. Mark 5, at the base: desi ghee kept for cuts and swellings.</desc>
+<defs><pattern id="fig-fingerprint-worn" width="6" height="6" patternUnits="userSpaceOnUse"><circle class="head" cx="3" cy="3" r="0.9"/></pattern></defs>
+<path class="skin" d="M164 30 C206 30 232 66 234 122 L232 232 C231 266 214 290 192 296 L136 296 C114 290 97 266 96 232 L94 122 C96 66 122 30 164 30 Z"/>
+<path class="ln-soft" d="M112 214 C140 222 190 222 218 214"/>
+<g class="fp-m" data-k="glove"><path class="glove" d="M164 18 C214 18 246 60 248 122 L246 236 C244 276 222 304 194 310 L134 310 C106 304 84 276 82 236 L80 122 C82 60 114 18 164 18 Z"/><path class="crack" d="M247 150 L240 156 L248 162 L241 168"/><circle class="ring-n" cx="270" cy="150" r="10"/><text class="ring-t" x="270" y="154" text-anchor="middle">4</text></g>
+<g class="fp-m" data-k="tip"><path class="paste" d="M136 44 C150 36 178 36 192 44 L188 52 C176 47 152 47 140 52 Z"/><circle class="ring" cx="164" cy="48" r="20"/><circle class="ring-n" cx="118" cy="20" r="10"/><text class="ring-t" x="118" y="24" text-anchor="middle">1</text><path class="lead" d="M126 26 L148 36"/></g>
+<g class="fp-m" data-k="skin"><path class="crack" d="M124 92 L132 98 L126 104 L134 110"/><path class="crack" d="M200 86 L194 94 L202 100 L196 108"/><circle class="ring" cx="164" cy="98" r="44"/><circle class="ring-n" cx="72" cy="98" r="10"/><text class="ring-t" x="72" y="102" text-anchor="middle">2</text><path class="lead" d="M82 98 L120 98"/></g>
+<g class="fp-m" data-k="ridges"><path class="worn" d="M122 150 C130 134 198 134 206 150 C212 170 206 196 164 200 C122 196 116 170 122 150 Z"/><path class="worn-line" d="M122 150 C130 134 198 134 206 150 C212 170 206 196 164 200 C122 196 116 170 122 150 Z"/><circle class="ring-n" cx="72" cy="170" r="10"/><text class="ring-t" x="72" y="174" text-anchor="middle">3</text><path class="lead" d="M82 170 L118 170"/></g>
+<g class="fp-m" data-k="cure"><circle class="ring-n" cx="164" cy="258" r="10"/><text class="ring-t" x="164" y="262" text-anchor="middle">5</text></g>
+<text class="lab" x="262" y="186">1 the tip</text><text class="lab" x="262" y="204">2 the skin</text><text class="lab" x="262" y="222">3 the ridges</text><text class="lab" x="262" y="240">4 the glove</text><text class="lab" x="262" y="258">5 the cure</text>
+</svg></div>
+<div class="fig-notes"><div><h4>3 The ridges</h4><p><span class="s" data-src="f8934609">Feeling the pots by hand sometimes wears the potters’ fingerprints down, a potter there said, until the Aadhaar machine cannot register them.</span></p></div><div><h4>4 The glove</h4><p><span class="s" data-src="99b2cb89">Rubber gloves tear after two or three uses in the filling, so the potters want a finger grip that keeps the thumb safe and does not tear quickly.</span></p></div><div><h4>5 The cure</h4><p><span class="s" data-src="2f64a7cf">The potters keep desi ghee and put it on cuts, wounds and swellings, such as an injury from using a spade.</span></p></div><div class="keep"><h4>The thumb at work</h4><p>The thumb in the groove: <a href="#fig-thumb-work">how the paste is rubbed in</a>.</p></div></div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 5 marks</summary><div class="fig-scroll" role="region" aria-label="Each mark on the thumb, as a table" tabindex="0"><table><caption>Each mark on the thumb</caption><thead><tr><th scope="col">Mark</th><th scope="col">What the potters said</th></tr></thead><tbody><tr><th scope="row">1 The tip</th><td>filling tin, mercury and lead into the engraving injures the thumb</td></tr><tr><th scope="row">2 The skin</th><td>packing the paste beyond the limit damages the thumb’s skin</td></tr><tr><th scope="row">3 The ridges</th><td>feeling the pots wears fingerprints until the Aadhaar machine cannot register them</td></tr><tr><th scope="row">4 The glove</th><td>rubber gloves tear after two or three uses</td></tr><tr><th scope="row">5 The cure</th><td>desi ghee on cuts, wounds and swellings</td></tr></tbody></table></div></details></div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-low-stool" data-script="/monographs/nizamabad-black-pottery/figures/fig-low-stool.js" data-facts="c69533e7 4fad456a 4b118386 818dc3c2 a28c3fb9 05731ab3 07f0f320 cfbadfcd f700b2d7" aria-labelledby="fig-low-stool-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-low-stool-t">Low stool, bent back: an hour at the wheel, then a rest</h3>
+<p class="chart-dek"><span class="s" data-src="c69533e7">A potter at the Centre’s 2026 workshop said long hours seated at the work make the lower back ache, so the potters rest after about an hour, and eight or ten hours of production make the wrist, shoulder and back ache.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" hidden aria-label="Seat the potter"><button type="button" aria-pressed="true" data-v="stool">Low stool</button><button type="button" aria-pressed="false" data-v="chair">Chair</button></div><div class="fig-dn">
+<div class="fig-drawing"><svg viewBox="0 0 328 340" data-fit role="img" aria-labelledby="fig-low-stool-st fig-low-stool-sd"><title id="fig-low-stool-st">A potter at the wheel, on a low stool or on a chair</title><desc id="fig-low-stool-sd">Drawn from the Centre's film of a potter at the electric wheel, with no face drawn. On the low stool the knees rise and the back bends far forward to the wheel head; rings mark the lower back, the shoulder and the wrist, where long hours ache. On a chair the feet and hands have support, but the back still bends down to the wheel.</desc>
+<rect class="wood" x="214" y="214" width="96" height="88"/><path class="ln" d="M222 302 L222 214 M302 302 L302 214"/><ellipse class="wood" cx="252" cy="204" rx="46" ry="7"/><path class="ln" d="M252 211 L252 214"/><path class="clay" d="M236 200 C238 184 244 176 252 174 C260 176 266 184 268 200 Z"/><g class="when-stool"><rect class="wood" x="38" y="262" width="74" height="40"/>
+<path class="body" stroke-width="22" d="M84 250 C92 214 112 180 150 160"/><path class="body" stroke-width="18" d="M86 254 L160 226 L166 296"/><path class="body" stroke-width="13" d="M150 162 L190 188 L234 184"/><circle class="head" cx="170" cy="134" r="17"/>
+<circle class="ring" cx="88" cy="236" r="16"/><circle class="ring" cx="150" cy="160" r="15"/><circle class="ring" cx="226" cy="186" r="11"/></g><g class="when-chair"><rect class="wood" x="34" y="214" width="82" height="12"/><path class="ln" d="M40 226 L40 302 M110 226 L110 302 M40 214 L36 130"/>
+<path class="body" stroke-width="22" d="M80 206 C92 176 114 150 150 134"/><path class="body" stroke-width="18" d="M82 210 L158 206 L164 296"/><path class="body" stroke-width="13" d="M150 136 L192 176 L234 184"/><circle class="head" cx="170" cy="110" r="17"/>
+<circle class="ring" cx="84" cy="192" r="16"/><circle class="ring" cx="150" cy="134" r="15"/><circle class="ring" cx="226" cy="186" r="11"/></g>
+<line class="floor" x1="8" y1="302" x2="320" y2="302"/>
+<text class="lab strong" x="10" y="20">Where it aches</text>
+<text class="lab" x="10" y="38">rings: lower back, shoulder, wrist</text>
+<text class="lab when-stool" x="38" y="324">a low seat or stool</text>
+<text class="lab when-chair" x="34" y="324">a chair: feet and hands supported</text>
+<text class="lab" x="214" y="324">the wheel</text>
+</svg></div>
+<div class="fig-notes"><div><h4>Stool or chair</h4><p><span class="s" data-src="4fad456a">The potters sit on a low seat or stool; a chair still means bending down but gives the feet and hands support, while working standing makes the legs hurt.</span></p></div><div><h4>Their hours</h4><p><span class="s" data-src="4b118386">Theirs is home-based work done for themselves, not under anyone, often until late at night, with a walk or a rest every two hours.</span></p></div><div><h4>Clay workers of West Bengal</h4><p><span class="s" data-src="07f0f320">An ergonomics study of potters and sculptors in West Bengal’s unorganised sector found their awkward work postures harmful, with profound deviations from the natural curvature of various body parts.</span> <span class="s" data-src="a28c3fb9">A study of 50 clay doll sculptors and 30 non-sculptors in Ghurni, Krishnanagar, in Nadia district, found the sculptors complained most of pain in the shoulder and lower back.</span> <span class="s" data-src="05731ab3">Their working postures scored medium risk, and the study suggested breaks, such as 15 minutes after 2 hours of continuous work.</span></p></div><div><h4>Blue pottery’s workers</h4><p><span class="s" data-src="cfbadfcd">In a body-part discomfort survey of 30 male blue pottery workers, every one reported discomfort in the lower back and knee.</span> <span class="s" data-src="f700b2d7">Many blue pottery workers work in poor postures with a high risk of musculoskeletal disorders, a main reason for absence and for leaving the work.</span></p></div><div><h4>Insurance</h4><p><span class="s" data-src="818dc3c2">A review of Nizamabad’s black pottery business suggests that officials and private and public bodies step forward so that the potters can have insurance for their health and for damaged products.</span></p></div></div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 4 aches</summary><div class="fig-scroll" role="region" aria-label="Where the work aches, by source, as a table" tabindex="0"><table><caption>Where the work aches, by source</caption><thead><tr><th scope="col">Who</th><th scope="col">Where</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">Nizamabad’s potters</th><td>lower back after long hours; wrist, shoulder and back after eight or ten hours</td><td>the Centre’s 2026 workshop</td></tr><tr><th scope="row">Potters and sculptors, West Bengal</th><td>awkward postures, deviations from the body’s natural curvature</td><td>a comparative ergonomics study, 2013</td></tr><tr><th scope="row">Clay doll sculptors, Ghurni</th><td>shoulder and lower back; postures of medium risk</td><td>a study of 50 sculptors, 2024</td></tr><tr><th scope="row">Blue pottery workers</th><td>lower back and knee, in all 30</td><td>a working-table design study, 2016</td></tr></tbody></table></div></details></div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-ash-blanket" data-facts="e931b023 3cb39393 50ca8e18 6530c398 55fa988b 66ac6918" aria-labelledby="fig-ash-blanket-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-ash-blanket-t">Masks against the ash, gloves against the blanket</h3>
+<p class="chart-dek"><span class="s" data-src="e931b023">A potter at the Centre’s 2026 workshop said the potters wear masks and gloves at the bhatti, because the ash and the ceramic blanket make the skin itch and break out, and the masks keep flying ash from being inhaled.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing"><div class="hl-pair"><figure class="plate" id="pic-health-blanket">
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-furnace-under-ceramic-cloth-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-furnace-under-ceramic-cloth-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-furnace-under-ceramic-cloth-960.jpg 960w" sizes="(min-width: 768px) 320px, 100vw" width="960" height="1707" alt="A furnace in a grassy yard covered with a yellow ceramic cloth, bricks at its mouth." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">The furnace under its yellow ceramic cloth in the workshop’s yard.</p><p class="credit" data-credit="workshop-film-furnace-under-ceramic-cloth"></p></figcaption>
+</figure><div><svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-ash-blanket-st fig-ash-blanket-sd"><title id="fig-ash-blanket-st">The top of the furnace in section, under its ceramic blanket</title><desc id="fig-ash-blanket-sd">The matka sits in its pit, its mouth under the ceramic blanket. Ash rises from round it as dots. Labels: the ash flies, so masks are worn; the ash and the blanket make the skin itch and break out, so gloves are worn.</desc>
+<defs><pattern id="fig-ash-blanket-weave" width="8" height="8" patternUnits="userSpaceOnUse"><rect class="wv-bg" width="8" height="8"/><path class="weave" d="M0 4 L8 4 M4 0 L4 8"/></pattern></defs>
+<path class="earth" d="M8 170 L320 170 L320 292 L8 292 Z"/>
+<path class="matka" d="M96 170 C82 200 84 246 112 270 C134 288 194 288 216 270 C244 246 246 200 232 170"/>
+<path class="blanket" d="M70 168 C100 130 228 130 258 168 L264 182 C230 170 98 170 64 182 Z"/>
+<g><circle class="ash" cx="96" cy="112" r="2.4"/><circle class="ash" cx="120" cy="92" r="2"/><circle class="ash" cx="150" cy="104" r="2.6"/><circle class="ash" cx="186" cy="86" r="2"/><circle class="ash" cx="214" cy="108" r="2.4"/><circle class="ash" cx="240" cy="90" r="2"/><circle class="ash" cx="168" cy="66" r="2"/><circle class="ash" cx="132" cy="58" r="1.8"/><circle class="ash" cx="206" cy="52" r="1.8"/></g>
+<text class="lab strong" x="10" y="20">Ash flies: masks</text><text class="lab" x="10" y="36">so it is not breathed in</text>
+<text class="lab strong" x="196" y="20">Ash and blanket:</text><text class="lab strong" x="196" y="36">gloves</text><text class="lab" x="196" y="52">the skin itches</text><text class="lab" x="196" y="68">and breaks out</text>
+<path class="lead" d="M258 172 L292 200"/><text class="lab" x="232" y="216">the ceramic</text><text class="lab" x="232" y="232">blanket</text>
+<text class="lab" x="130" y="232">the matka</text>
+</svg></div></div></div>
+<div class="fig-notes"><div><h4>The smoke</h4><p><span class="s" data-src="3cb39393">A conference paper that documented Nizamabad’s firing problems says the use of solid fuels causes pollution and is dangerous for the potters’ health and environment.</span> <span class="s" data-src="50ca8e18">Its authors designed a new, affordable kiln using LPG for Nizamabad’s potters, meant to lessen pollution and ensure a healthier process.</span></p></div><div><h4>Other kilns in India</h4><p><span class="s" data-src="6530c398">A kiln design study says most rural potters in India fire in traditional kilns with firewood or coconut husk, and that the smoke brings serious health problems to pottery workers and their families.</span> <span class="s" data-src="55fa988b">Gaatha reports that Khavda’s potters in Kutch work under extreme temperatures and face serious health risks from hard physical work and from dust, gas and smoke at the bhatti.</span> <span class="s" data-src="66ac6918">A review of silicosis in India reports a prevalence of 15% among pottery workers in Gujarat, known for its agate and pottery industries.</span></p></div><div class="keep"><h4>The blanket itself</h4><p><a href="#fig-grass-to-blanket">How the blanket replaced grass and wet clay</a> on the furnace. Its fibre and that fibre’s hazard: <a href="#not-measured">what nobody has measured</a>.</p></div></div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+</div>
+</section>
