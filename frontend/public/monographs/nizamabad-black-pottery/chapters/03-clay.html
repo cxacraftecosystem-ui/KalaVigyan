@@ -1,5 +1,8 @@
 <section class="kv-ch" id="clay" data-label="Pond clay: judged by hand, and running out" data-rail="Clay" aria-labelledby="clay-h">
 <style>
+#clay { --cl-edge: var(--dye-nbp-line); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #clay { --cl-edge: var(--ink-1); } }
+:root[data-theme="dark"] #clay { --cl-edge: var(--ink-1); }
 #clay .tick, #clay .leader { stroke: var(--dye-nbp-line); stroke-width: 1; fill: none; }
 #clay .axis { stroke: var(--dye-nbp-line); stroke-width: 1.4; fill: none; }
 #clay svg[data-fit] .lab.cl-halo { paint-order: stroke; stroke: var(--sunk); stroke-width: 3px; stroke-linejoin: round; }
@@ -11,20 +14,21 @@
 #clay .cl-drawing .plate .ph { max-width: 420px; margin-inline: auto; }
 #clay .cl-noread { fill: url(#fig-three-ponds-noread); }
 #fig-three-ponds { --fig-drawing-max: 560px; }
-#fig-three-ponds .core { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
-#fig-three-ponds .core-top { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-three-ponds .core { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.4; }
+#fig-three-ponds .core-top { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.4; }
 #fig-three-ponds .nr { stroke: var(--rule-strong); stroke-width: 1; }
 #fig-three-ponds .field { stroke-dasharray: 4 3; }
 #fig-three-ponds .fired { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1; }
 #fig-three-ponds .sep { stroke: var(--rule-strong); stroke-width: 1; stroke-dasharray: 2 3; }
-#fig-three-ponds .coarse { fill: var(--earth-3); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
-#fig-three-ponds .fine { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
-#fig-three-ponds .grain { fill: var(--dye-nbp-line); }
+#fig-three-ponds .coarse { fill: var(--earth-3); stroke: var(--cl-edge); stroke-width: 1.2; }
+#fig-three-ponds .fine { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.2; }
+#fig-three-ponds .grain { fill: var(--dye-nbp-black); }
 #fig-mica { --fig-drawing-max: 560px; }
-#fig-mica .heap { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-mica .heap { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.2; }
 #fig-mica .lens { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.6; }
-#fig-mica .plt { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 0.8; }
-#fig-mica .mica { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-line); stroke-width: 0.8; }
+#fig-mica .plt { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 0.8; }
+#fig-mica .mica { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-black); stroke-width: 0.8; }
+#fig-mica .lens-s { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.6; }
 #fig-mica .glint { stroke: var(--raised); stroke-width: 1.2; }
 #fig-mica .film { fill: var(--series-rain); fill-opacity: 0.75; }
 #fig-mica .arrow { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
@@ -33,21 +37,21 @@
 #fig-judge-pond .path { fill: none; stroke: var(--rule-strong); stroke-width: 3; stroke-linecap: round; }
 #fig-judge-pond .path.on { stroke: var(--dye-nbp-line); }
 #fig-judge-pond .stn { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.6; }
-#fig-judge-pond .stn.go { fill: var(--dye-nbp-clay); }
+#fig-judge-pond .stn.go { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); }
 #fig-judge-pond .stn.no { fill: var(--madder); stroke: var(--madder); }
-#fig-judge-pond .num { font: 600 var(--text-caption)/1 var(--font-ui); fill: var(--ink-1); }
-#fig-judge-pond .pondmark { fill: var(--series-rain); fill-opacity: 0.6; stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-judge-pond svg[data-fit] .lab.num { fill: var(--dye-nbp-black); }
+#fig-judge-pond .pondmark { fill: var(--series-rain); fill-opacity: 0.6; stroke: var(--cl-edge); stroke-width: 1; }
 #fig-judge-pond[data-state="smooth"] .sandy, #fig-judge-pond[data-state="sandy"] .smooth { opacity: 0.25; }
 #fig-pond-lives { --fig-drawing-max: 560px; }
-#fig-pond-lives .bank { fill: var(--earth-2); stroke: var(--dye-nbp-line); stroke-width: 1; }
-#fig-pond-lives .bed { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-pond-lives .bank { fill: var(--earth-2); stroke: var(--cl-edge); stroke-width: 1; }
+#fig-pond-lives .bed { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1; }
 #fig-pond-lives .water { fill: var(--series-rain); fill-opacity: 0.55; }
-#fig-pond-lives .an { fill: var(--earth-4); stroke: var(--dye-nbp-line); stroke-width: 0.5; }
-#fig-pond-lives .peb { fill: var(--rule-strong); stroke: var(--dye-nbp-line); stroke-width: 0.6; }
-#fig-pond-lives .poly { fill: none; stroke: var(--madder); stroke-width: 1.4; stroke-linecap: round; }
-#fig-pond-lives .net { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1; stroke-dasharray: 2 2; }
-#fig-pond-lives .fish { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 0.8; }
-#fig-pond-lives .press { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2; stroke-linecap: round; }
+#fig-pond-lives .an { fill: var(--earth-4); stroke: var(--dye-nbp-black); stroke-width: 0.5; }
+#fig-pond-lives .peb { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-black); stroke-width: 0.8; }
+#fig-pond-lives .poly { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.8; stroke-linecap: round; }
+#fig-pond-lives .net { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.4; stroke-dasharray: 2 2; }
+#fig-pond-lives .fish { fill: var(--raised); stroke: var(--cl-edge); stroke-width: 0.8; }
+#fig-pond-lives .press { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.2; stroke-linecap: round; }
 #fig-pond-lives[data-state="then"] [data-show]:not([data-show~="then"]), #fig-pond-lives[data-state="now"] [data-show]:not([data-show~="now"]), #fig-pond-lives[data-state="fish"] [data-show]:not([data-show~="fish"]) { display: none; }
 #fig-lump-to-pinda .lp-wide { display: none; }
 @media (min-width: 1200px) { #fig-lump-to-pinda .lp-wide { display: block; } #fig-lump-to-pinda .lp-narrow { display: none; } }
@@ -60,11 +64,12 @@
 #fig-lump-to-pinda .nrl { stroke: var(--rule-strong); stroke-width: 1; }
 #fig-lump-to-pinda .clay { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1; }
 #fig-water-ladder { --fig-drawing-max: 560px; }
-#fig-water-ladder .vb { stroke: var(--dye-nbp-line); stroke-width: 1.6; }
-#fig-water-ladder .wet { fill: var(--earth-4); }
-#fig-water-ladder .damp { fill: var(--earth-2); }
-#fig-water-ladder .dry { fill: var(--dye-nbp-clay); }
-#fig-water-ladder .vl, #fig-water-ladder .vm { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-water-ladder .vunder { fill: var(--dye-nbp-black); }
+#fig-water-ladder .vunder ~ .vl, #fig-water-ladder .vunder ~ .vm { display: none; }
+#fig-water-ladder .vb { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.6; }
+#fig-water-ladder .wet { fill-opacity: 0.45; }
+#fig-water-ladder .damp { fill-opacity: 0.72; }
+#fig-water-ladder .vl, #fig-water-ladder .vm { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.2; }
 #fig-water-ladder .rung { fill: none; stroke: var(--rule-strong); stroke-width: 6; stroke-linecap: round; }
 #fig-water-ladder .rung.on { stroke: var(--indigo); }
 #fig-water-ladder .arrow { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
@@ -107,18 +112,18 @@
 <path class="leader" d="M108 222V230"/>
 <text class="lab" x="108" y="244" text-anchor="middle">1895: “whitish flaky clay</text>
 <text class="lab" x="108" y="258" text-anchor="middle">from one small pond”</text>
-<text class="lab strong" x="280" y="230" text-anchor="middle">up to 100%</text>
-<text class="lab" x="280" y="244" text-anchor="middle">in place of the</text>
-<text class="lab" x="280" y="258" text-anchor="middle">pond clays</text>
-<rect class="fired" x="10" y="274" width="48" height="12" rx="2"/>
-<text class="lab strong" x="66" y="285">fired: about 400 kg/cm² at about 850 °C</text>
+<text class="lab strong" x="324" y="230" text-anchor="end">up to 100%</text>
+<text class="lab" x="324" y="244" text-anchor="end">in place of</text>
+<text class="lab" x="324" y="258" text-anchor="end">the pond clays</text>
+<rect class="fired" x="10" y="274" width="30" height="12" rx="2"/>
+<text class="lab strong" x="46" y="285">about 400 kg/cm² at about 850 °C</text>
 </svg>
 <ul class="fig-legend" aria-hidden="true"><li><svg viewBox="0 0 22 12"><rect class="cl-noread" width="22" height="12"/></svg>no reading: the study’s tables are not open</li></ul>
 <p class="cl-sub" aria-hidden="true">The statement of case: two lakes, mixed one to one</p>
 <svg viewBox="0 0 328 104" data-fit role="img" aria-labelledby="fig-three-ponds-st2 fig-three-ponds-sd2"><title id="fig-three-ponds-st2">Two lakes’ clays mixed in equal parts</title><desc id="fig-three-ponds-sd2">Two equal heaps, lumpy coarse clay from one lake and fine sandy clay from another, joined into one, as the statement of case for the GI describes the clay in Uttar Pradesh.</desc>
 <path class="coarse" d="M14 70Q20 34 56 30Q92 34 98 70Z"/><g class="grain"><circle cx="40" cy="52" r="3"/><circle cx="58" cy="44" r="2.5"/><circle cx="72" cy="58" r="3.2"/><circle cx="50" cy="62" r="2"/><circle cx="84" cy="64" r="2.4"/></g>
 <path class="fine" d="M120 70Q126 34 162 30Q198 34 204 70Z"/><g class="grain"><circle cx="146" cy="52" r="0.9"/><circle cx="156" cy="44" r="0.9"/><circle cx="170" cy="58" r="0.9"/><circle cx="182" cy="50" r="0.9"/><circle cx="160" cy="62" r="0.9"/><circle cx="140" cy="62" r="0.9"/><circle cx="190" cy="62" r="0.9"/></g>
-<path class="leader" d="M100 50H118M206 50H224M220 46L226 50L220 54"/>
+<path class="leader" d="M103 50H115M109 44V56M206 50H224M220 46L226 50L220 54"/>
 <path class="coarse" d="M232 70Q236 40 264 36V70Z"/><path class="fine" d="M264 70V36Q292 40 296 70Z"/>
 <text class="lab" x="56" y="90" text-anchor="middle">lumpy, coarse</text><text class="lab" x="162" y="90" text-anchor="middle">fine, sandy</text><text class="lab strong" x="264" y="90" text-anchor="middle">equal parts</text>
 <text class="lab" x="56" y="16" text-anchor="middle">one lake</text><text class="lab" x="162" y="16" text-anchor="middle">a second lake</text>
@@ -155,7 +160,7 @@
 <div class="fig-drawing cl-drawing">
 <svg viewBox="0 0 328 236" data-fit role="img" aria-labelledby="fig-mica-st fig-mica-sd"><title id="fig-mica-st">A pinch of pond clay, a lens on it, and its plates wet or dry</title><desc id="fig-mica-sd">Left, a pinch of the dried clay with a lens over it. Middle, the lens’s view: many small flat plates of clay, with larger flat flakes of mica among them, glinting. Right, the plates seen edge on. Wet, thin films of water lie between them, so they slide past one another while holding together. Dry, the water has gone and the plates bond directly, rigid but fragile. Nothing is drawn to scale: no source gives the mica’s size.</desc>
 <path class="heap" d="M8 150Q16 104 48 100Q82 104 92 150Z"/>
-<circle class="lens" cx="56" cy="120" r="14" fill-opacity="0.2"/>
+<circle class="lens-s" cx="56" cy="120" r="14"/>
 <path class="leader" d="M68 112L114 74M68 128L114 166"/>
 <circle class="lens" cx="164" cy="120" r="52"/>
 <g class="plt"><rect x="128" y="92" width="22" height="4" rx="2" transform="rotate(-8 139 94)"/><rect x="156" y="84" width="20" height="4" rx="2" transform="rotate(6 166 86)"/><rect x="176" y="100" width="22" height="4" rx="2" transform="rotate(-4 187 102)"/><rect x="124" y="118" width="18" height="4" rx="2" transform="rotate(10 133 120)"/><rect x="184" y="124" width="20" height="4" rx="2" transform="rotate(-10 194 126)"/><rect x="136" y="144" width="22" height="4" rx="2" transform="rotate(4 147 146)"/><rect x="166" y="150" width="20" height="4" rx="2" transform="rotate(-6 176 152)"/><rect x="146" y="104" width="16" height="4" rx="2"/><rect x="190" y="144" width="14" height="4" rx="2" transform="rotate(12 197 146)"/></g>
@@ -173,7 +178,7 @@
 <text class="lab" data-show="wet" x="274" y="200" text-anchor="middle">they slide</text>
 <text class="lab" data-show="dry" x="274" y="140" text-anchor="middle">dry: bonded,</text>
 <text class="lab" data-show="dry" x="274" y="154" text-anchor="middle">rigid, fragile</text>
-<text class="lab" x="164" y="230" text-anchor="middle">not to scale: no source gives the mica’s size</text>
+<text class="lab" x="164" y="230" text-anchor="middle">not to scale: the mica’s size is not given</text>
 </svg>
 <div class="fig-key" role="toolbar" aria-label="Wet or dry clay" hidden><button type="button" aria-pressed="true" data-state="wet">Wet</button><button type="button" aria-pressed="false" data-state="dry">Dry</button></div>
 </div>
@@ -203,10 +208,10 @@
 <path class="path on sandy" d="M52 66H232"/>
 <path class="path on smooth" d="M52 196H232"/>
 <path class="path on" d="M248 66V230"/>
-<circle class="stn go" cx="40" cy="66" r="12"/><text class="num" x="40" y="70" text-anchor="middle">1</text>
-<circle class="stn go smooth" cx="40" cy="130" r="12"/><text class="num smooth" x="40" y="134" text-anchor="middle">2</text>
-<circle class="stn go smooth" cx="40" cy="196" r="12"/><text class="num smooth" x="40" y="200" text-anchor="middle">3</text>
-<circle class="stn go smooth" cx="40" cy="268" r="12"/><text class="num smooth" x="40" y="272" text-anchor="middle">4</text>
+<circle class="stn go" cx="40" cy="66" r="12"/><text class="lab strong num" x="40" y="70" text-anchor="middle">1</text>
+<circle class="stn go smooth" cx="40" cy="130" r="12"/><text class="lab strong num smooth" x="40" y="134" text-anchor="middle">2</text>
+<circle class="stn go smooth" cx="40" cy="196" r="12"/><text class="lab strong num smooth" x="40" y="200" text-anchor="middle">3</text>
+<circle class="stn go smooth" cx="40" cy="268" r="12"/><text class="lab strong num smooth" x="40" y="272" text-anchor="middle">4</text>
 <circle class="stn no" cx="248" cy="240" r="10"/>
 <ellipse class="pondmark" cx="248" cy="276" rx="26" ry="8"/>
 <text class="lab strong" x="76" y="24">a village pond</text>
@@ -263,7 +268,7 @@
 <div class="fig-notes">
 <div><h4>Now</h4><p><span class="s" data-src="ab7b2a60">The same potter said more pebbles and stones, and polythene, are now found in the ponds, damaging the products and gradually spoiling the clay.</span></p></div>
 <div><h4>A fish farm</h4><p><span class="s" data-src="56c5ab09">Village ponds turned to fish farming stay full of water for one to three years, a potter said, and clay can be dug from them only when the water dries up.</span></p></div>
-<div><h4>When clay cannot be dug</h4><p><span class="s" data-src="7809652d">When clay cannot be dug, a potter said, the potters apply to the Sub-Divisional Magistrate and have it excavated through the administration.</span> <span class="s" data-src="22dc1fcf">Another said the government should make clay available to every kumhar on time, a set amount at a set time, since when clay runs out the potters must search many ponds.</span></p></div>
+<div><h4>When clay cannot be dug</h4><p><span class="s" data-src="7809652d">When clay cannot be dug, a potter said, the potters apply to the Sub-Divisional Magistrate and have it excavated through the administration.</span> <span class="s" data-src="22dc1fcf">A potter also said the government should make clay available to every kumhar on time, a set amount at a set time, since when clay runs out the potters must search many ponds.</span></p></div>
 <div><h4>Seven to ten years</h4><p><span class="s" data-src="e2d986bf">A potter at the workshop said getting clay is the potters’ main problem and is growing harder, and that if clay is not available in seven to ten years their work will be finished.</span></p>
 <details class="differs"><summary>Sources differ: is the clay problem solved?</summary><div class="differs-body"><p><span class="s" data-src="82caf32a">An artisan told News18 that the art was once near extinction for want of clay and resources, and that with toolkits and electric wheels from the district industries office the clay problem has been solved.</span></p></div></details></div>
 </div>
@@ -286,7 +291,7 @@
 <defs><pattern id="fig-lump-to-pinda-noread" width="6" height="6" patternUnits="userSpaceOnUse"><path class="nrl" d="M0 0L6 6M6 0L0 6"/></pattern></defs>
 <path class="run" d="M24 28V64"/>
 <circle class="st" cx="24" cy="14" r="12"/><text class="lab strong" x="24" y="18" text-anchor="middle">1</text>
-<text class="lab strong" x="46" y="18">Carried by tractor</text><text class="lab" x="46" y="34">two loads a year for a family of eight</text>
+<text class="lab strong" x="46" y="18">Carried by tractor</text><text class="lab" x="46" y="34">two loads a year, family of eight</text>
 <rect class="nr" x="296" y="0" width="20" height="40" rx="3"/>
 <path class="run" d="M24 92V128"/>
 <circle class="st" cx="24" cy="78" r="12"/><text class="lab strong" x="24" y="82" text-anchor="middle">2</text>
@@ -306,7 +311,7 @@
 <rect class="tube" x="296" y="256" width="20" height="40" rx="3"/><rect class="wat" x="297" y="276.0" width="18" height="19.0" rx="2"/>
 <path class="run" d="M24 348V384"/>
 <circle class="st" cx="24" cy="334" r="12"/><text class="lab strong" x="24" y="338" text-anchor="middle">6</text>
-<text class="lab strong" x="46" y="338">Kneaded: feet once, a pug mill now</text><text class="lab" x="46" y="354">about 40% water in one account</text>
+<text class="lab strong" x="46" y="338">Kneaded: feet, now a pug mill</text><text class="lab" x="46" y="354">about 40% water in one account</text>
 <rect class="tube" x="296" y="320" width="20" height="40" rx="3"/><rect class="wat" x="297" y="344.0" width="18" height="15.0" rx="2"/>
 <circle class="st" cx="24" cy="398" r="12"/><text class="lab strong" x="24" y="402" text-anchor="middle">7</text>
 <text class="lab strong" x="46" y="402">Rolled into pinda</text><text class="lab" x="46" y="418">balls for the wheel</text>
@@ -343,8 +348,8 @@
 </div>
 <div class="fig-notes">
 <div><h4>Carried and beaten</h4><p><span class="s" data-src="789c6398">The written process says the pond clay is carried by tractor, and a family of eight needs at least two tractor loads of clay a year.</span> <span class="s" data-src="70d48acb">The GI journal says dry lumps of clay are beaten to a fine powder, water is added, and the clay is wedged by foot and then by hand to remove stones and coarse material.</span></p></div>
-<div><h4>Left to dry</h4><p><span class="s" data-src="5ddc089d">A potter at the Centre’s workshop said the filtered clay is left for about a week, until about half its water has dried, when it becomes fit for shaping on the wheel.</span> <span class="s" data-src="91c88c32">Another said the time it takes depends on the weather, and in very hot weather it is ready in 3 to 4 days.</span></p></div>
-<div><h4>Feet, then a machine</h4><p><span class="s" data-src="691fe77d">The clay was once softened by kneading it with the feet, a potter said, and a pug mill now softens it, which makes it easier to shape on the wheel.</span> <span class="s" data-src="ba8f6079">Rashmi Pratap watched one potter knead the soaked clay with his feet and, after about 15 minutes, further by hand to improve its elasticity.</span> <span class="s" data-src="8be0be35">The written process says the filtered clay is sun-dried until workable and rolled into round balls called pinda for the wheel, which a potter there described as small cylindrical balls shaped on the chakka to order.</span></p></div>
+<div><h4>Left to dry</h4><p><span class="s" data-src="5ddc089d">A potter at the Centre’s workshop said the filtered clay is left for about a week, until about half its water has dried, when it becomes fit for shaping on the wheel.</span> <span class="s" data-src="91c88c32">A potter said the time it takes depends on the weather, and in very hot weather it is ready in 3 to 4 days.</span></p></div>
+<div><h4>Feet, then a machine</h4><p><span class="s" data-src="691fe77d">The clay was once softened by kneading it with the feet, a potter said, and a pug mill now softens it, which makes it easier to shape on the wheel.</span> <span class="s" data-src="ba8f6079">Rashmi Pratap describes one potter kneading the soaked clay with his feet and then, after about 15 minutes, further by hand to improve its elasticity.</span> <span class="s" data-src="8be0be35">The written process says the filtered clay is sun-dried until workable and rolled into round balls called pinda for the wheel, which a potter there described as small cylindrical balls shaped on the chakka to order.</span></p></div>
 <div><h4>Other accounts</h4><p><span class="s" data-src="4c90bb89">Ceramics Technical describes the mud being soaked, turned fine in a chakki or stone grinder, sieved several times and kneaded with about 40 percent water.</span> <span class="s" data-src="ad285eba">In the potters’ units, another account says, the clay is filtered into small pits, mixed with water and left for some days until it thickens, then kneaded lump-free.</span> <span class="s" data-src="ba6ba84b">Folkartopedia says goat’s milk is sometimes added and the mud sieved for days to obtain clay free of the slightest impurities.</span></p></div>
 </div>
 </div></div>
@@ -372,13 +377,13 @@
 <div class="fig-drawing cl-drawing">
 <svg viewBox="0 0 328 232" data-fit role="img" aria-labelledby="fig-water-ladder-st fig-water-ladder-sd"><title id="fig-water-ladder-st">The traced vase three times, drying from dark to white</title><desc id="fig-water-ladder-sd">The page’s traced vase, three times along a ladder of drying. First, just thrown: dark, wet clay. Second, a pot that looks and feels dry but can still hold water. Third, completely white: the potters’ sign that the pot is dry and may go to the fire. The last is drawn in the colour sampled from the Centre’s photograph of unfired pots.</desc>
 <path class="rung step wet-s" d="M20 206H100"/><path class="rung step damp-s" d="M124 206H204"/><path class="rung step dry-s" d="M228 206H308"/>
-<g class="step wet-s"><g transform="translate(60 51.2) scale(0.95)"><path class="vb wet" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
-<g class="step damp-s"><g transform="translate(164 51.2) scale(0.95)"><path class="vb damp" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
-<g class="step dry-s"><g transform="translate(268 51.2) scale(0.95)"><path class="vb dry" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
+<g class="step wet-s"><g transform="translate(60 51.2) scale(0.95)"><path class="vunder" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(60 51.2) scale(0.95)"><path class="vb wet" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
+<g class="step damp-s"><g transform="translate(164 51.2) scale(0.95)"><path class="vunder" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(164 51.2) scale(0.95)"><path class="vb damp" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
+<g class="step dry-s"><g transform="translate(268 51.2) scale(0.95)"><path class="vunder" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(268 51.2) scale(0.95)"><path class="vb dry" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g></g>
 <path class="arrow" d="M104 120H120M114 115L120 120L114 125M208 120H224M218 115L224 120L218 125"/>
 <text class="lab strong step wet-s" x="60" y="20" text-anchor="middle">just thrown</text><text class="lab step wet-s" x="60" y="224" text-anchor="middle">wet, dark</text>
 <text class="lab strong step damp-s" x="164" y="20" text-anchor="middle">looks dry</text><text class="lab step damp-s" x="164" y="224" text-anchor="middle">still holds water</text>
-<text class="lab strong step dry-s" x="268" y="20" text-anchor="middle">completely white</text><text class="lab step dry-s" x="268" y="224" text-anchor="middle">dry: ready</text>
+<text class="lab strong step dry-s" x="324" y="20" text-anchor="end">completely white</text><text class="lab step dry-s" x="268" y="224" text-anchor="middle">dry: ready</text>
 </svg>
 <div class="fig-key" role="toolbar" aria-label="Light one rung" hidden><button type="button" aria-pressed="false" data-state="wet">Just thrown</button><button type="button" aria-pressed="false" data-state="damp">Looks dry</button><button type="button" aria-pressed="false" data-state="dry">White</button></div>
 <figure class="plate" id="pic-unfired-close">

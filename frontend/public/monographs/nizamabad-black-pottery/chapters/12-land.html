@@ -1,24 +1,26 @@
 <section class="kv-ch" id="land" data-label="Azamgarh’s ponds: the plain the clay comes from" data-rail="Land" aria-labelledby="land-h">
 <style>
-#land .ld-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: var(--space-5); align-items: start; }
+#land { --ld-edge: var(--dye-nbp-line); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #land { --ld-edge: var(--ink-1); } }
+:root[data-theme="dark"] #land { --ld-edge: var(--ink-1); }
+#land .ld-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: var(--space-5); }
 #land .ld-open > * { min-width: 0; }
 #land .ld-open .plate { margin: 0; }
-#land .ld-open .ph { max-width: 300px; margin-inline: auto; }
-#land .ld-open-text p + p { margin-top: var(--space-stack); }
-@media (min-width: 640px) { #land .ld-open { grid-template-columns: minmax(0, 1fr) minmax(0, 220px); column-gap: var(--space-6); } #land .ld-open .ph { max-width: none; } }
+#land .ld-open .ph img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 55%; }
 #land svg[data-fit] .lab.ld-halo { paint-order: stroke; stroke: var(--sunk); stroke-width: 3px; stroke-linejoin: round; }
 #land .ld-sub { margin-top: var(--space-5); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
 #land .ld-sub:first-child { margin-top: 0; }
 #land .ld-drawing svg + .ld-sub, #land .ld-drawing svg + svg { margin-top: var(--space-4); }
 #land .ld-drawing .plate { margin-top: var(--space-5); }
-#land .ld-drawing .plate .ph { max-width: 300px; margin-inline: auto; }
+#land .ld-drawing .plate .ph { max-width: 420px; margin-inline: auto; }
+#land .ld-drawing .plate .ph img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 80%; }
 #land .fig-key { margin-top: var(--space-4); }
 #land .fig-key button { min-height: var(--target); }
 #land .fig-legend { margin-top: var(--space-4); }
 #land .tick, #land .leader { stroke: var(--dye-nbp-line); stroke-width: 1; fill: none; }
 #land .axis { stroke: var(--dye-nbp-line); stroke-width: 1.4; fill: none; }
 #fig-nizamabad-tons { --fig-drawing-max: 560px; }
-#fig-nizamabad-tons .mp-land { fill: var(--map-land); stroke: var(--map-border-district); stroke-width: 0.8; }
+#fig-nizamabad-tons .mp-land { fill: var(--map-land); stroke: var(--dye-nbp-line); stroke-width: 0.9; }
 #fig-nizamabad-tons .mp-az { fill: var(--map-land); stroke: var(--dye-nbp-line); stroke-width: 1.6; stroke-linejoin: round; }
 #fig-nizamabad-tons .mp-place { fill: url(#fig-nizamabad-tons-hatch); stroke: none; }
 #fig-nizamabad-tons .mp-hatch { stroke: var(--terracotta); stroke-width: 1.2; }
@@ -29,15 +31,16 @@
 #fig-nizamabad-tons .mp-cross { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
 #fig-nizamabad-tons .dot { fill: var(--dye-nbp-line); }
 #fig-nizamabad-tons .dot.hollow { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
-#fig-nizamabad-tons .tn { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 0.6; }
+#fig-nizamabad-tons .tn { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 0.6; }
 #fig-nizamabad-tons[data-state="district"] [data-show="gi"], #fig-nizamabad-tons[data-state="gi"] [data-show="district"] { display: none; }
 #fig-ponds-by-use { --fig-drawing-max: 560px; }
-#fig-ponds-by-use .pd-earth { fill: var(--earth-2); stroke: var(--dye-nbp-line); stroke-width: 1; }
-#fig-ponds-by-use .pd-dry { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-ponds-by-use .pd-earth { fill: var(--earth-2); stroke: var(--ld-edge); stroke-width: 1; }
+#fig-ponds-by-use .pd-dry { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1; }
 #fig-ponds-by-use .pd-water { fill: var(--series-rain); fill-opacity: 0.55; }
-#fig-ponds-by-use .pd-pit { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
-#fig-ponds-by-use .pd-dim { stroke: var(--madder); stroke-width: 1.4; fill: none; }
-#fig-ponds-by-use .pd-load { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-ponds-by-use .pd-pit { fill: var(--sunk); stroke: var(--ld-edge); stroke-width: 1.4; }
+#fig-ponds-by-use .pd-dim { stroke: var(--ld-edge); stroke-width: 1.6; fill: none; }
+#fig-ponds-by-use .pd-lead { stroke: var(--ld-edge); stroke-width: 1; fill: none; }
+#fig-ponds-by-use .pd-load { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1; }
 #fig-ponds-by-use .pd-cart { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.6; stroke-linejoin: round; }
 #fig-ponds-by-use .pd-wheel { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.6; }
 #fig-ponds-by-use .pd-rail { stroke: var(--dye-nbp-line); stroke-width: 1.4; }
@@ -56,19 +59,19 @@
 #fig-potters-year .act.full { stroke: var(--series-rain); }
 #fig-potters-year .act.dig, #fig-potters-year .act.dung { stroke-width: 6; }
 #fig-potters-year .act-out { fill: none; stroke: var(--dye-nbp-line); stroke-width: 7.5; stroke-linecap: round; opacity: 0.35; }
-#fig-potters-year[data-act] .act, #fig-potters-year[data-act] .act-out { opacity: 0.2; }
+#fig-potters-year[data-act] [data-a] { opacity: 0.2; }
 #fig-potters-year[data-act="dig"] [data-a="dig"], #fig-potters-year[data-act="dung"] [data-a="dung"], #fig-potters-year[data-act="halt"] [data-a="halt"], #fig-potters-year[data-act="full"] [data-a="full"] { opacity: 1; }
 #fig-potters-year .nm { stroke: var(--dye-nbp-line); stroke-width: 2; }
 #fig-potters-year .nm-dot { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
 #fig-potters-year .nm-dot.data { fill: var(--series-rain); }
 #fig-usar-reh { --fig-drawing-max: 560px; }
-#fig-usar-reh .us-sand { fill: var(--earth-1); stroke: var(--dye-nbp-line); stroke-width: 1; }
-#fig-usar-reh .us-loam { fill: var(--earth-3); stroke: var(--dye-nbp-line); stroke-width: 1; }
-#fig-usar-reh .us-sodic { fill: url(#fig-usar-reh-crust); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-usar-reh .us-sand { fill: var(--earth-1); stroke: var(--ld-edge); stroke-width: 1; }
+#fig-usar-reh .us-loam { fill: var(--earth-3); stroke: var(--ld-edge); stroke-width: 1; }
+#fig-usar-reh .us-sodic { fill: url(#fig-usar-reh-crust); stroke: var(--ld-edge); stroke-width: 1; }
 #fig-usar-reh .us-crust-g { fill: var(--earth-2); }
 #fig-usar-reh .us-crust-d { fill: var(--dye-nbp-silver); }
-#fig-usar-reh .us-eroded { fill: var(--earth-5); stroke: var(--dye-nbp-line); stroke-width: 1; }
-#fig-usar-reh .us-split { stroke: var(--dye-nbp-line); stroke-width: 1.4; stroke-dasharray: 3 2; }
+#fig-usar-reh .us-eroded { fill: var(--earth-5); stroke: var(--sunk); stroke-width: 1; }
+#fig-usar-reh .us-split { stroke: var(--ld-edge); stroke-width: 1.4; stroke-dasharray: 3 2; }
 #fig-usar-reh .us-speck { fill: var(--madder); }
 #fig-under-ponds { --fig-drawing-max: 560px; }
 #fig-under-ponds .gs-new { fill: var(--earth-1); }
@@ -78,16 +81,17 @@
 #fig-under-ponds .gs-karail { fill: var(--dye-nbp-black); }
 #fig-under-ponds .gs-water { fill: var(--series-rain); fill-opacity: 0.7; }
 #fig-under-ponds .gs-line { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2; }
-#fig-under-ponds .gs-kankar { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 0.8; }
-#fig-under-ponds .gs-core { stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-under-ponds .gs-kankar { fill: var(--raised); stroke: var(--ld-edge); stroke-width: 0.8; }
+#fig-under-ponds .gs-core { stroke: var(--ld-edge); stroke-width: 1.2; }
+#fig-under-ponds .gs-c1.gs-core { stroke: var(--dye-nbp-black); }
 #fig-under-ponds .gs-c1 { fill: var(--dye-nbp-clay); }
 #fig-under-ponds .gs-c2 { fill: var(--earth-2); }
 #fig-under-ponds .gs-c3 { fill: var(--earth-3); }
 #fig-goats-cattle { --fig-drawing-max: 560px; }
-#fig-goats-cattle .an { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 0.7; stroke-linejoin: round; }
+#fig-goats-cattle .an { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 0.7; stroke-linejoin: round; }
 #fig-goats-cattle .an.buf { fill: var(--earth-4); }
 #fig-goats-cattle .an.cow { fill: var(--dye-nbp-silver); }
-#fig-goats-cattle .an.sheep { fill: var(--raised); }
+#fig-goats-cattle .an.sheep { fill: var(--raised); stroke: var(--ld-edge); }
 #fig-goats-cattle .an-none { fill: url(#fig-goats-cattle-none); stroke: var(--rule-strong); stroke-width: 1; }
 #fig-goats-cattle .an-x { stroke: var(--rule-strong); stroke-width: 1; }
 #fig-goats-cattle[data-state="y1909"] [data-show="y1971"], #fig-goats-cattle[data-state="y1971"] [data-show="y1909"] { display: none; }
@@ -101,11 +105,10 @@
 <div class="ld-open">
 <div class="ld-open-text">
 <p class="t-lede"><span class="s" data-src="1bfcb6ab">The 2013 application form for the GI says Nizamabad lies on the river Tons, which feeds several lakes on the outskirts of the town.</span></p>
-<p><span class="s" data-src="f86b4b7c">Nizamabad, in Azamgarh district of Uttar Pradesh, is renowned for its black pottery.</span></p>
 </div>
 <div class="ld-open-pic">
 <figure class="plate" id="pic-tamsa-mau">
-<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/tamsa-river-mau-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/tamsa-river-mau-500.jpg 500w, /monographs/nizamabad-black-pottery/img/tamsa-river-mau-960.jpg 960w" sizes="(min-width: 640px) 220px, 300px" width="960" height="1280" alt="A slow brown river between low, grassy banks under a grey sky, trees on the far bank." loading="lazy" decoding="async"></div>
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/tamsa-river-mau-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/tamsa-river-mau-500.jpg 500w, /monographs/nizamabad-black-pottery/img/tamsa-river-mau-960.jpg 960w" sizes="(min-width: 1200px) 680px, 100vw" width="960" height="1280" alt="A slow brown river between low, grassy banks under a grey sky, trees on the far bank." loading="lazy" decoding="async"></div>
 <figcaption><p class="cap">The Tamsa, as the Commons file names the Tons, at Mau in the next district east, June 2025.</p><p class="credit" data-credit="tamsa-river-mau"></p></figcaption>
 </figure>
 </div>
@@ -131,55 +134,7 @@
 <path class="mp-river" d="M109.2 -1.1L109.9 5.7L110.7 7.7L121.2 18.5L124.5 20.8L129.1 22.0L142.7 18.5L154.8 19.1L158.9 17.7L165.8 20.8L167.6 23.7L173.0 28.5L188.9 32.8L195.5 38.2L196.8 41.3L203.0 48.8L208.8 49.6L212.2 53.3L215.8 55.0L220.1 55.0L225.5 51.9L228.1 49.0L232.4 49.0L244.5 53.3L247.3 59.0L249.8 61.0L253.9 60.2L256.0 61.3L260.6 57.9L260.6 55.0L262.1 49.0L269.1 45.9L269.1 44.2M269.1 44.2L271.6 44.2L274.7 45.9L284.4 57.0L288.5 57.9L294.9 62.7L296.5 67.0L301.9 67.9L307.5 73.6L309.3 74.4L314.7 73.9L318.5 74.7L319.3 76.1L319.8 85.5L331.3 96.1"/>
 <path class="mp-river minor" d="M21.3 136.6L21.8 139.2L20.5 140.3L20.0 143.1L22.0 144.0L25.4 143.7L26.9 145.4L30.5 145.1L33.3 149.7L34.6 149.1L36.6 149.7L36.6 153.4L37.9 154.6L38.4 157.4L41.5 158.8L43.3 162.3L44.8 162.8L44.8 164.0L48.2 166.8L50.2 167.4L53.6 165.1L54.6 165.4L56.4 164.5L59.2 165.7L59.7 164.5L62.8 164.0L64.1 166.5L66.4 167.4L68.4 166.8L67.6 165.4L68.4 165.1L71.0 166.8L72.5 166.8L73.3 167.7L72.8 169.4L74.1 169.4L75.1 170.8L76.4 170.2L77.1 171.1L76.6 172.8L80.2 175.1L82.3 174.8L86.1 180.5L91.5 181.4L92.8 183.4L93.8 183.1"/>
 <path class="mp-river" d="M38.7 42.2L39.7 43.1L38.7 43.6L39.7 44.2L39.2 45.3L41.5 46.2L39.5 50.2L40.7 50.5L41.3 51.6L42.0 50.8L41.3 49.3L42.5 49.3L44.6 51.3L43.8 52.8L45.1 55.9L47.4 57.3L47.9 56.7L49.7 57.6L48.4 58.7L48.2 61.0L50.5 61.9L52.0 61.0L51.8 62.7L53.0 67.0L54.8 68.2L54.3 71.0L56.1 70.4L56.4 71.6L57.7 71.0L60.0 73.6L60.5 75.3L58.9 76.1L59.2 77.8L60.7 77.6L60.7 76.1L62.3 74.7L61.8 70.4L62.3 70.4L64.6 75.0L67.9 75.3L67.6 75.9L69.2 78.1L71.0 77.6L73.3 79.6L73.3 81.8L71.5 81.8L72.0 83.0L71.0 83.3L71.0 84.7L73.3 84.4L76.1 87.8L78.7 86.1L80.5 86.4L79.7 88.1L78.2 89.0L77.1 88.7L76.6 90.7L75.3 91.0L73.8 93.0L74.8 93.2L77.1 91.8L77.9 93.5L79.2 93.2L79.2 94.7L80.5 95.5L83.3 94.1L84.3 91.8L85.6 92.7L85.8 94.1L83.8 95.0L81.0 98.7L81.5 99.2L86.4 99.2L90.2 98.1L89.7 100.4L88.4 99.8L87.6 100.7L86.9 103.5L87.6 104.7L89.7 104.1L89.9 102.4L93.5 99.5L94.8 101.2L92.2 103.8L96.3 106.4L97.1 104.9L96.1 103.5L97.4 102.9L97.1 101.5L98.4 100.9L100.7 102.1L99.2 104.4L99.2 105.8L103.8 104.4L104.8 105.5L104.6 107.2L105.1 108.4L106.1 108.9L109.4 108.4L112.5 111.2L114.0 114.3L116.8 112.6L119.4 113.5L118.6 114.6L116.8 114.3L117.4 117.5L121.5 118.9L124.8 117.2L125.6 115.5L128.1 116.6L128.9 114.6L130.9 114.3L128.9 109.8L132.2 109.2L134.8 104.4M-4.4 10.8L-2.8 11.1L-1.8 10.8L-1.8 8.8L-0.8 8.8L-1.3 7.4L-3.6 8.3L-3.8 7.1L-2.6 5.7L-1.5 5.1L-1.8 6.6L-1.0 6.8L-1.3 5.7L2.0 4.8L2.0 6.0L2.8 6.6L3.8 4.3L2.8 4.3L3.1 3.1L5.9 3.7L6.7 6.6L8.7 8.6L10.2 8.8L9.2 10.8L10.5 10.8L10.2 12.5L11.8 12.8L12.6 11.4L13.8 12.0L14.3 10.6L14.9 11.7L18.2 12.8L17.2 14.3L21.0 17.4L22.8 17.7L24.9 21.1L25.6 20.2L26.6 20.5L25.9 21.7L27.7 24.0L26.6 24.0L25.9 25.9L24.9 24.8L23.6 26.8L25.6 27.4L26.1 28.8L25.4 31.4L26.1 33.9L27.2 33.6L28.4 35.4L29.2 35.4L29.7 38.2L32.5 37.4L32.5 38.5L34.1 39.1L34.3 37.6L35.4 39.1L37.4 39.6L38.2 39.4L37.7 38.2L39.5 38.2L39.5 39.4L40.0 38.8L40.7 40.5L40.0 41.3L38.7 40.8L38.2 41.9L38.7 42.2M135.6 102.4L137.1 103.5L137.6 106.6L136.3 108.9L136.8 110.1L138.4 110.1L138.1 108.1L140.4 107.2L141.4 109.2L140.2 110.9L141.4 112.1L140.7 113.2L145.3 114.9L146.8 111.8L146.1 108.4L147.6 108.4L150.2 112.1L152.2 110.6L153.7 111.2L156.1 108.9L155.8 106.6L158.4 104.7L158.9 101.5L160.2 101.8L161.2 103.5L163.2 102.1L163.0 100.9L160.7 99.8L158.4 95.8L161.4 96.4L163.7 98.4L163.2 95.2L164.0 92.1L172.5 91.8L174.5 93.5L173.7 96.1L176.6 96.7L177.3 94.1L178.3 94.4L179.4 96.7L181.2 95.5L181.7 96.7L179.9 98.1L190.6 105.8L189.9 107.5L188.1 106.4L186.8 107.2L189.6 108.6L189.6 111.2L191.7 110.4L193.0 111.2L192.7 112.4L189.9 113.5L189.6 114.3L192.7 114.9L195.3 117.2L198.1 114.6L199.4 118.1L201.7 118.1L211.1 120.9L213.2 123.2L211.9 125.2L214.0 126.3L216.3 125.2L220.1 126.6L222.2 125.8L225.5 126.3M228.6 128.3L228.8 128.6L230.9 128.3M236.5 128.3L236.3 128.6M236.3 128.6L236.8 130.6L235.8 131.5L237.0 133.5L238.3 133.2L237.8 134.6L240.4 132.9L241.6 133.5L241.1 134.9L239.6 134.3L239.6 136.0L237.0 135.4L238.6 139.4L241.4 142.0L243.9 143.1L253.4 143.4L252.7 145.1L253.4 146.0L256.0 144.6L255.7 147.1L258.6 148.3L257.3 150.8L259.6 152.3L259.8 154.6L261.6 155.4L259.6 158.5L263.7 162.5L267.8 165.4L273.4 165.7L275.2 167.4L283.4 165.4L284.2 166.8L283.2 170.0L284.4 172.8L286.0 172.8L287.0 171.1L288.5 171.4L288.8 174.8L291.1 175.4L292.1 177.7L294.4 179.1L294.7 180.8L298.0 181.1L298.8 183.1L300.3 182.8L301.1 181.4L302.9 181.1L302.6 184.2L305.2 185.6L306.5 189.1L309.5 189.3L311.3 186.5L312.1 187.9L316.5 189.3L318.5 186.2L319.8 188.8L322.1 188.2L324.9 190.2L325.4 191.6L328.3 192.5L329.5 194.8L332.1 194.5L331.6 197.9L332.1 198.2M225.5 126.3L227.8 125.5L228.6 128.3M230.9 128.3L236.0 127.2L236.8 127.7L236.5 128.3"/>
-<path class="mp-ring" d="<path class="yr-rain" d="M165.2 60.0L165.3 58.0A106.0 106.0 0 0 1 215.9 71.6L214.9 73.3A104 104 0 0 0 165.2 60.0Z"/>
-<path class="yr-rain" d="M217.1 74.6L217.7 73.5A105.2 105.2 0 0 1 254.5 110.3L253.4 110.9A104 104 0 0 0 217.1 74.6Z"/>
-<path class="yr-rain" d="M254.7 113.1L256.1 112.3A105.6 105.6 0 0 1 269.6 162.7L268.0 162.8A104 104 0 0 0 254.7 113.1Z"/>
-<path class="yr-rain" d="M268.0 165.2L268.8 165.3A104.8 104.8 0 0 1 255.4 215.3L254.7 214.9A104 104 0 0 0 268.0 165.2Z"/>
-<path class="yr-rain" d="M253.4 217.1L254.7 217.8A105.5 105.5 0 0 1 217.8 254.7L217.1 253.4A104 104 0 0 0 253.4 217.1Z"/>
-<path class="yr-rain" d="M214.9 254.7L221.3 266.1A117.1 117.1 0 0 1 165.4 281.1L165.2 268.0A104 104 0 0 0 214.9 254.7Z"/>
-<path class="yr-rain" d="M162.8 268.0L162.3 303.5A139.5 139.5 0 0 1 95.7 285.6L113.1 254.7A104 104 0 0 0 162.8 268.0Z"/>
-<path class="yr-rain" d="M110.9 253.4L93.0 283.7A139.2 139.2 0 0 1 44.3 235.0L74.6 217.1A104 104 0 0 0 110.9 253.4Z"/>
-<path class="yr-rain" d="M73.3 214.9L49.7 228.2A131.1 131.1 0 0 1 32.9 165.6L60.0 165.2A104 104 0 0 0 73.3 214.9Z"/>
-<path class="yr-rain" d="M60.0 162.8L53.6 162.7A110.4 110.4 0 0 1 67.7 110.0L73.3 113.1A104 104 0 0 0 60.0 162.8Z"/>
-<path class="yr-rain" d="M74.6 110.9L74.1 110.7A104.5 104.5 0 0 1 110.7 74.1L110.9 74.6A104 104 0 0 0 74.6 110.9Z"/>
-<path class="yr-rain" d="M113.1 73.3L112.7 72.7A104.7 104.7 0 0 1 162.7 59.3L162.8 60.0A104 104 0 0 0 113.1 73.3Z"/>
-<circle class="yr-base" cx="164" cy="164" r="104"/>
-<path class="h1" d="M165.1 74.0L165.2 64.0A100 100 0 0 1 213.0 76.8L208.1 85.5A90 90 0 0 0 165.1 74.0Z"/>
-<path class="h2" d="M209.9 86.6L215.0 78.0A100 100 0 0 1 250.0 113.0L241.4 118.1A90 90 0 0 0 209.9 86.6Z"/>
-<path class="h4" d="M242.5 119.9L251.2 115.0A100 100 0 0 1 264.0 162.8L254.0 162.9A90 90 0 0 0 242.5 119.9Z"/>
-<path class="h6" d="M254.0 165.1L264.0 165.2A100 100 0 0 1 251.2 213.0L242.5 208.1A90 90 0 0 0 254.0 165.1Z"/>
-<path class="h6" d="M241.4 209.9L250.0 215.0A100 100 0 0 1 215.0 250.0L209.9 241.4A90 90 0 0 0 241.4 209.9Z"/>
-<path class="h6" d="M208.1 242.5L213.0 251.2A100 100 0 0 1 165.2 264.0L165.1 254.0A90 90 0 0 0 208.1 242.5Z"/>
-<path class="h5" d="M162.9 254.0L162.8 264.0A100 100 0 0 1 115.0 251.2L119.9 242.5A90 90 0 0 0 162.9 254.0Z"/>
-<path class="h5" d="M118.1 241.4L113.0 250.0A100 100 0 0 1 78.0 215.0L86.6 209.9A90 90 0 0 0 118.1 241.4Z"/>
-<path class="h5" d="M85.5 208.1L76.8 213.0A100 100 0 0 1 64.0 165.2L74.0 165.1A90 90 0 0 0 85.5 208.1Z"/>
-<path class="h4" d="M74.0 162.9L64.0 162.8A100 100 0 0 1 76.8 115.0L85.5 119.9A90 90 0 0 0 74.0 162.9Z"/>
-<path class="h3" d="M86.6 118.1L78.0 113.0A100 100 0 0 1 113.0 78.0L118.1 86.6A90 90 0 0 0 86.6 118.1Z"/>
-<path class="h1" d="M119.9 85.5L115.0 76.8A100 100 0 0 1 162.8 64.0L162.9 74.0A90 90 0 0 0 119.9 85.5Z"/>
-<path class="ss" d="M233.7 124.7L238.9 121.7A86 86 0 0 1 187.1 246.8L185.5 241.1A80 80 0 0 0 233.7 124.7Z"/>
-<path class="ss mon" d="M183.9 241.5L185.4 247.3A86 86 0 0 1 78.0 164.9L84.0 164.8A80 80 0 0 0 183.9 241.5Z"/>
-<path class="ss" d="M84.0 163.2L78.0 163.1A86 86 0 0 1 120.3 90.0L123.3 95.1A80 80 0 0 0 84.0 163.2Z"/>
-<path class="ss" d="M124.7 94.3L121.7 89.1A86 86 0 0 1 238.0 120.3L232.9 123.3A80 80 0 0 0 124.7 94.3Z"/>
-<path class="act-out" data-a="dig" d="M225.6 130.8A70 70 0 0 1 225.6 197.2"/><path class="act dig" data-a="dig" d="M225.6 130.8A70 70 0 0 1 225.6 197.2"/>
-<path class="act-out" data-a="dig" d="M227.0 165.9A63 63 0 0 1 197.1 217.6"/><path class="act dig" data-a="dig" d="M227.0 165.9A63 63 0 0 1 197.1 217.6"/>
-<path class="act-out" data-a="dung" d="M218.5 151.1A56 56 0 0 1 180.1 217.6"/><path class="act dung" data-a="dung" d="M218.5 151.1A56 56 0 0 1 180.1 217.6"/>
-<path class="act-out" data-a="halt" d="M175.3 211.7A49 49 0 0 1 115.0 165.5"/><path class="act halt" data-a="halt" d="M175.3 211.7A49 49 0 0 1 115.0 165.5"/>
-<path class="act-out" data-a="halt" d="M140.8 120.8A49 49 0 0 1 205.7 138.2"/><path class="act halt" data-a="halt" d="M140.8 120.8A49 49 0 0 1 205.7 138.2"/>
-<path class="act-out" data-a="full" d="M173.6 204.9A42 42 0 0 1 122.0 165.3"/><path class="act full" data-a="full" d="M173.6 204.9A42 42 0 0 1 122.0 165.3"/>
-<text class="lab strong" x="202.8" y="23.1" text-anchor="middle">Jan</text>
-<text class="lab strong" x="270.1" y="61.9" text-anchor="middle">Feb</text>
-<text class="lab strong" x="308.9" y="129.2" text-anchor="middle">Mar</text>
-<text class="lab strong" x="308.9" y="206.8" text-anchor="middle">Apr</text>
-<text class="lab strong" x="270.1" y="274.1" text-anchor="middle">May</text>
-<text class="lab strong" x="202.8" y="312.9" text-anchor="middle">Jun</text>
-<text class="lab strong" x="125.2" y="312.9" text-anchor="middle">Jul</text>
-<text class="lab strong" x="57.9" y="274.1" text-anchor="middle">Aug</text>
-<text class="lab strong" x="19.1" y="206.8" text-anchor="middle">Sep</text>
-<text class="lab strong" x="19.1" y="129.2" text-anchor="middle">Oct</text>
-<text class="lab strong" x="57.9" y="61.9" text-anchor="middle">Nov</text>
-<text class="lab strong" x="125.2" y="23.1" text-anchor="middle">Dec</text>
-<text class="lab" x="164" y="160" text-anchor="middle">the</text><text class="lab" x="164" y="174" text-anchor="middle">potters’ year</text>
-<text class="lab strong ld-halo" x="100.5" y="278.0" text-anchor="middle">335 mm</text>"/>
+<path class="mp-ring" d="M81.0 114.1a20.6 20.6 0 1 0 41.3 0a20.6 20.6 0 1 0 -41.3 0ZM88.7 114.1a12.9 12.9 0 1 0 25.8 0a12.9 12.9 0 1 0 -25.8 0Z"/>
 <circle class="mp-cross" cx="61.8" cy="70.8" r="3.5"/>
 <circle class="mp-cross" cx="191.2" cy="110.5" r="3.5"/>
 <circle class="mp-pin" cx="101.6" cy="114.1" r="4.5"/>
@@ -190,7 +145,7 @@
 <text class="lab ld-halo" x="158" y="92">Tons</text>
 <text class="lab ld-halo" x="4" y="56">Tons enters near</text>
 <text class="lab ld-halo" x="4" y="70">Ahiraula</text>
-<text class="lab ld-halo" x="196" y="130">leaves near Chorhar</text>
+<text class="lab ld-halo" x="324" y="130" text-anchor="end">leaves near Chorhar</text>
 <text class="lab strong ld-halo" x="48" y="168">Azamgarh</text>
 <text class="lab strong ld-halo" x="236" y="80">Mau</text>
 <text class="lab ld-halo" data-show="gi" x="324" y="214" text-anchor="end">hatched: the GI’s area</text>
@@ -272,7 +227,7 @@
 <text class="lab" x="116" y="84">dug by hand</text>
 <text class="lab" x="4" y="30">dry bank</text>
 <text class="lab" x="230" y="134" text-anchor="middle">water left in summer</text>
-<path class="leader" d="M200 122L182 108"/>
+<path class="pd-lead" d="M200 122L182 108"/>
 <text class="lab" x="164" y="146" text-anchor="middle">schematic: no source gives a pond’s depth</text>
 </svg>
 <p class="ld-sub" aria-hidden="true">Who could dig, and on what terms</p>
@@ -288,13 +243,13 @@
 <p class="ld-sub" aria-hidden="true">A tractor’s load, then and now</p>
 <svg viewBox="0 0 328 120" data-fit role="img" aria-labelledby="fig-ponds-by-use-st3 fig-ponds-by-use-sd3"><title id="fig-ponds-by-use-st3">A full trailer for Rs 300 to 400, half a trailer for Rs 2,500</title><desc id="fig-ponds-by-use-sd3">Two tractor trailers of clay. Left, once: a full load from nearby for Rs 300 to 400. Right, now: half the quantity, fetched from distant villages, for Rs 2,500 a tractor.</desc>
 <path class="pd-load" d="M14 36Q30 18 52 26Q72 14 92 26Q112 18 130 36V70H14Z"/>
-<path class="pd-cart" d="M10 36H134V72H10ZM134 60H150"/>
+<path class="pd-cart" d="M10 30V74H134V30M134 60H150"/>
 <circle class="pd-wheel" cx="40" cy="80" r="10"/><circle class="pd-wheel" cx="104" cy="80" r="10"/>
-<text class="lab strong" x="72" y="106" text-anchor="middle">once: Rs 300 to 400</text><text class="lab" x="72" y="119" text-anchor="middle">nearby, a full load</text>
+<text class="lab strong" x="80" y="106" text-anchor="middle">once: Rs 300 to 400</text><text class="lab" x="80" y="119" text-anchor="middle">nearby, a full load</text>
 <path class="pd-load" d="M184 54Q210 46 240 52Q270 46 304 54V70H184Z"/>
-<path class="pd-cart" d="M180 36H308V72H180ZM308 60H322"/>
+<path class="pd-cart" d="M180 30V74H308V30M308 60H322"/>
 <circle class="pd-wheel" cx="210" cy="80" r="10"/><circle class="pd-wheel" cx="276" cy="80" r="10"/>
-<text class="lab strong" x="244" y="106" text-anchor="middle">now: Rs 2,500</text><text class="lab" x="244" y="119" text-anchor="middle">half the quantity, far off</text>
+<text class="lab strong" x="244" y="106" text-anchor="middle">now: Rs 2,500</text><text class="lab" x="244" y="119" text-anchor="middle">half as much, far off</text>
 </svg>
 </div>
 <div class="fig-notes">
@@ -341,7 +296,6 @@
 <path class="yr-rain" d="M60.0 162.8L53.6 162.7A110.4 110.4 0 0 1 67.7 110.0L73.3 113.1A104 104 0 0 0 60.0 162.8Z"/>
 <path class="yr-rain" d="M74.6 110.9L74.1 110.7A104.5 104.5 0 0 1 110.7 74.1L110.9 74.6A104 104 0 0 0 74.6 110.9Z"/>
 <path class="yr-rain" d="M113.1 73.3L112.7 72.7A104.7 104.7 0 0 1 162.7 59.3L162.8 60.0A104 104 0 0 0 113.1 73.3Z"/>
-<circle class="yr-base" cx="164" cy="164" r="104"/>
 <path class="h1" d="M165.1 74.0L165.2 64.0A100 100 0 0 1 213.0 76.8L208.1 85.5A90 90 0 0 0 165.1 74.0Z"/>
 <path class="h2" d="M209.9 86.6L215.0 78.0A100 100 0 0 1 250.0 113.0L241.4 118.1A90 90 0 0 0 209.9 86.6Z"/>
 <path class="h4" d="M242.5 119.9L251.2 115.0A100 100 0 0 1 264.0 162.8L254.0 162.9A90 90 0 0 0 242.5 119.9Z"/>
@@ -380,27 +334,31 @@
 <text class="lab strong ld-halo" x="100.5" y="278.0" text-anchor="middle">335 mm</text>
 </svg>
 <ul class="fig-legend" aria-hidden="true">
-<li><svg viewBox="0 0 22 12"><rect class="yr-rain" width="22" height="12" fill="currentColor"/></svg>mean rain each month, 1981 to 2025</li>
+<li><svg viewBox="0 0 22 12"><rect class="yr-rain" width="22" height="12"/></svg>mean rain each month, 1981 to 2025</li>
 <li><svg viewBox="0 0 22 12"><rect class="h1" width="7" height="12"/><rect class="h3" x="7" width="8" height="12"/><rect class="h6" x="15" width="7" height="12"/></svg>mean warmth, 15 to 33 °C</li>
 <li><svg viewBox="0 0 22 12"><rect class="ss" width="22" height="12"/></svg>the 1989 gazetteer’s seasons; darker: the monsoon</li>
+<li><svg viewBox="0 0 22 12"><path class="act dig" d="M3 6H19"/></svg>clay dug: two accounts</li>
+<li><svg viewBox="0 0 22 12"><path class="act dung" d="M3 6H19"/></svg>dung cakes bought</li>
+<li><svg viewBox="0 0 22 12"><path class="act halt" d="M3 6H19"/></svg>work slows</li>
+<li><svg viewBox="0 0 22 12"><path class="act full" d="M3 6H19"/></svg>ponds full</li>
 </ul>
 <div class="fig-key" role="toolbar" aria-label="Light one part of the potters’ year" hidden><button type="button" aria-pressed="false" data-act="dig">Dig clay</button><button type="button" aria-pressed="false" data-act="dung">Buy dung cakes</button><button type="button" aria-pressed="false" data-act="halt">Work slows</button><button type="button" aria-pressed="false" data-act="full">Ponds full</button></div>
 <p class="ld-sub" aria-hidden="true">One year’s rain, four normals</p>
-<svg viewBox="0 0 328 96" data-fit role="img" aria-labelledby="fig-potters-year-st2 fig-potters-year-sd2"><title id="fig-potters-year-st2">Four annual rain normals for the district</title><desc id="fig-potters-year-sd2">A ruler from 1,000 to 1,200 millimetres a year. The 1989 gazetteer gives 1,021.3 mm; the 2012-13 groundwater brochure 1,031 mm; the agriculture contingency plan 1,103.5 mm; and KalaVigyan’s district record, from CHIRPS, a mean of 1,186.1 mm for 1981 to 2025.</desc>
+<svg viewBox="0 0 328 104" data-fit role="img" aria-labelledby="fig-potters-year-st2 fig-potters-year-sd2"><title id="fig-potters-year-st2">Four annual rain normals for the district</title><desc id="fig-potters-year-sd2">A ruler from 1,000 to 1,200 millimetres a year. The 1989 gazetteer gives 1,021.3 mm; the 2012-13 groundwater brochure 1,031 mm; the agriculture contingency plan 1,103.5 mm; and KalaVigyan’s district record, from CHIRPS, a mean of 1,186.1 mm for 1981 to 2025.</desc>
 <path class="axis" d="M20 58H308"/>
 <path class="tick" d="M20 58V64M164 58V64M308 58V64"/>
 <text class="ax" x="20" y="80" text-anchor="middle">1,000</text><text class="ax" x="164" y="80" text-anchor="middle">1,100</text><text class="ax" x="308" y="80" text-anchor="end">1,200 mm</text>
-<path class="leader" d="M50.7 54V24"/><circle class="nm-dot" cx="50.7" cy="58" r="4"/><text class="lab strong" x="50.7" y="20" text-anchor="middle">1,021.3 · 1989</text>
+<path class="leader" d="M50.7 54V24"/><circle class="nm-dot" cx="50.7" cy="58" r="4"/><text class="lab strong" x="8.0" y="20" text-anchor="start">1,021.3 · 1989</text>
 <path class="leader" d="M64.6 54V44"/><circle class="nm-dot" cx="64.6" cy="58" r="4"/><text class="lab strong" x="62.6" y="40" text-anchor="start">1,031 · 2012-13</text>
-<path class="leader" d="M169.0 54V24"/><circle class="nm-dot" cx="169.0" cy="58" r="4"/><text class="lab strong" x="169.0" y="20" text-anchor="middle">1,103.5 · plan</text>
-<path class="leader" d="M287.9 54V44"/><circle class="nm-dot data" cx="287.9" cy="58" r="4"/><text class="lab strong" x="287.9" y="40" text-anchor="end">1,186.1 · 1981-2025</text>
+<path class="leader" d="M169.0 54V24"/><circle class="nm-dot" cx="169.0" cy="58" r="4"/><text class="lab strong" x="167.0" y="20" text-anchor="start">1,103.5 · plan</text>
+<path class="leader" d="M287.9 62V88"/><circle class="nm-dot data" cx="287.9" cy="58" r="4"/><text class="lab strong" x="308.0" y="100" text-anchor="end">1,186.1 · 1981-2025</text>
 </svg>
 </div>
 <div class="fig-notes">
 <div><h4>Digging</h4><p><span class="s" data-src="3bc59afb">A potter at the workshop said pond clay is to be had in summer, in March and April, when the ponds have dried, and 10 or 5 trolleys of it, as much as each requires, are taken out and dumped.</span></p>
 <details class="differs"><summary>Sources differ: March and April, or April and May?</summary><div class="differs-body"><p><span class="s" data-src="84bd0fe3">Other accounts say the potters dig clay from the ponds in summer, during the dry months of April and May, and store it at home for use through the year.</span></p></div></details>
 <p><span class="s" data-src="0b3b8345">Ceramics Technical says the potters keep the mud stored at home for a year, as they do the kanda, or cow dung, used for baking.</span></p></div>
-<div><h4>Dung cakes and the sun</h4><p><span class="s" data-src="cfe83cc5">Cow-dung cakes for the firing are bought from neighbouring villages in summer and stored, a potter said, because in winter and the rains they cannot be dried in the sun.</span> <span class="s" data-src="8f915e0e">Work almost halts in the rains and the winter, another said, because the moisture keeps the pots from smoothing out, and the potters make very little while they wait for the sun.</span></p></div>
+<div><h4>Dung cakes and the sun</h4><p><span class="s" data-src="cfe83cc5">Cow-dung cakes for the firing are bought from neighbouring villages in summer and stored, a potter said, because in winter and the rains they cannot be dried in the sun.</span> <span class="s" data-src="8f915e0e">Work almost halts in the rains and the winter, a potter said, because the moisture keeps the pots from smoothing out, and the potters make very little while they wait for the sun.</span></p></div>
 <div><h4>The seasons</h4><p><span class="s" data-src="33a8f4bc">The 1989 gazetteer gives the district a hot season from March to mid-June, a monsoon to about the end of September, a post-monsoon season to the end of November, and a cold season from December to February.</span> <span class="s" data-src="28a7d3eb">May, it says, is generally the hottest month, its mean daily maximum 41.4 °C, and January the coldest, its mean daily minimum 9.7 °C.</span> <span class="s" data-src="c1a7a2a7">The 1911 gazetteer says jhils at the heads of nalas become dry or nearly so in the hot season, but are full of water in the rainy season.</span></p></div>
 <div><h4>How much rain</h4><p><span class="s" data-src="fffc263f">The 1989 gazetteer gives the district’s average annual rainfall as 1021.3 mm, varying from 979.1 mm at Deogaon to 1060.4 mm at Azamgarh.</span></p>
 <details class="differs"><summary>Sources differ: the year’s normal rain</summary><div class="differs-body"><p><span class="s" data-src="faec9a44">The 2012-13 groundwater brochure gives the average annual rainfall as 1031 mm, and its summer as running from mid-March to mid or late June, May generally the hottest month.</span></p><p><span class="s" data-src="a9e49ca5">Azamgarh’s agriculture contingency plan gives a normal south-west monsoon of 899.7 mm over 42 rainy days, from the third week of June to the first week of October, of an annual 1103.5 mm.</span></p></div></details></div>
@@ -424,7 +382,7 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing ld-drawing">
-<svg viewBox="0 0 328 290" data-fit role="img" aria-labelledby="fig-usar-reh-st fig-usar-reh-sd"><title id="fig-usar-reh-st">The district’s soils as squares of true relative area</title><desc id="fig-usar-reh-sd">Each square’s area is drawn in proportion to the area a source gives. Top row, the agriculture contingency plan: sandy loam 203.2 thousand hectares, sodic soils 158.1 thousand, clay loam 86.5 thousand. Bottom row: the ICAR atlas’s sodic land, 100 thousand hectares, split into 32 thousand exclusively sodic and 68 thousand eroded sodic; the 1989 gazetteer’s 52 thousand hectares affected by erosion; and, a speck beside it, the 452 hectares of usar reclaimed from 1965 to 1967. The sodic squares carry a white crust.</desc>
+<svg viewBox="0 0 328 306" data-fit role="img" aria-labelledby="fig-usar-reh-st fig-usar-reh-sd"><title id="fig-usar-reh-st">The district’s soils as squares of true relative area</title><desc id="fig-usar-reh-sd">Each square’s area is drawn in proportion to the area a source gives. Top row, the agriculture contingency plan: sandy loam 203.2 thousand hectares, sodic soils 158.1 thousand, clay loam 86.5 thousand. Bottom row: the ICAR atlas’s sodic land, 100 thousand hectares, split into 32 thousand exclusively sodic and 68 thousand eroded sodic; the 1989 gazetteer’s 52 thousand hectares affected by erosion; and, a speck beside it, the 452 hectares of usar reclaimed from 1965 to 1967. The sodic squares carry a white crust.</desc>
 <defs><pattern id="fig-usar-reh-crust" width="8" height="8" patternUnits="userSpaceOnUse"><rect class="us-crust-g" width="8" height="8"/><path class="us-crust-d" d="M1 1h2v1H1zM5 4h2v1H5zM2 6h1v1H2z"/></pattern></defs>
 <text class="lab strong" x="8" y="14">Agriculture contingency plan</text>
 <rect class="us-sand" x="8" y="24" width="89.8" height="89.8"/>
@@ -435,15 +393,15 @@
 <text class="lab" x="197" y="130">clay loam</text><text class="lab strong" x="197" y="144">86.5</text>
 <text class="lab" x="320" y="144" text-anchor="end">thousand ha</text>
 <text class="lab strong" x="8" y="178">ICAR atlas, 2010</text>
-<text class="lab strong" x="124" y="178">1989 gazetteer</text>
+<text class="lab strong" x="140" y="178">1989 gazetteer</text>
 <rect class="us-sodic" x="8" y="188" width="63.2" height="63.2"/>
 <path class="us-split" d="M28.2 188V251.2"/>
-<rect class="us-eroded" x="124" y="205.8" width="45.4" height="45.4"/>
-<rect class="us-speck" x="190" y="247" width="4.2" height="4.2"/>
-<path class="leader" d="M196 246L214 222"/>
-<text class="lab" x="8" y="268">32 sodic, 68 eroded</text><text class="lab strong" x="8" y="284">100 in all</text>
-<text class="lab" x="124" y="268">eroded land</text><text class="lab strong" x="124" y="284">52</text>
-<text class="lab strong" x="216" y="214">452 ha of usar</text><text class="lab" x="216" y="228">reclaimed,</text><text class="lab" x="216" y="242">1965 to 1967</text>
+<rect class="us-eroded" x="140" y="205.8" width="45.4" height="45.4"/>
+<rect class="us-speck" x="196" y="247" width="4.2" height="4.2"/>
+<path class="leader" d="M202 246L214 238"/>
+<text class="lab" x="8" y="268">32 sodic,</text><text class="lab" x="8" y="284">68 eroded</text><text class="lab strong" x="8" y="300">100 in all</text>
+<text class="lab" x="140" y="268">eroded land</text><text class="lab strong" x="140" y="284">52</text>
+<text class="lab strong" x="324" y="214" text-anchor="end">452 ha of usar</text><text class="lab" x="324" y="228" text-anchor="end">reclaimed,</text><text class="lab" x="324" y="242" text-anchor="end">1965 to 1967</text>
 </svg>
 <ul class="fig-legend" aria-hidden="true">
 <li><svg viewBox="0 0 22 12"><rect class="us-sodic" width="22" height="12"/></svg>sodic land, with its salt crust</li>
@@ -488,26 +446,25 @@
 <path class="gs-karail" d="M196 66C208 84 244 86 258 66Z"/>
 <path class="gs-water" d="M206 66C216 76 238 76 248 66Z"/>
 <path class="gs-water" d="M0 70H40V78H0Z"/>
-<path class="gs-line" d="M0 70H92C104 70 110 62 120 58H186C198 66 254 66 266 58H328"/>
 <g class="gs-kankar"><circle cx="138" cy="120" r="2.5"/><circle cx="152" cy="140" r="3"/><circle cx="168" cy="112" r="2"/><circle cx="146" cy="166" r="2.5"/><circle cx="172" cy="152" r="3"/><circle cx="286" cy="150" r="2"/><circle cx="300" cy="124" r="2.5"/></g>
 <text class="lab strong ld-halo" x="4" y="62">Ghaghara</text>
 <text class="lab ld-halo" x="4" y="96">newer alluvium:</text><text class="lab ld-halo" x="4" y="110">sandy, silty clay;</text><text class="lab ld-halo" x="4" y="124">floods</text>
-<text class="lab ld-halo" x="128" y="50">older uplands</text>
+<text class="lab ld-halo" x="126" y="80">older</text><text class="lab ld-halo" x="126" y="94">uplands</text>
 <text class="lab ld-halo" x="128" y="190">clay beds, kankar</text>
-<text class="lab ld-halo" x="190" y="50">pond, karail</text>
+<text class="lab ld-halo" x="226" y="44" text-anchor="middle">pond, karail</text>
 <text class="lab ld-halo" x="192" y="134">back-swamp</text><text class="lab ld-halo" x="192" y="148">clays</text>
 <text class="lab ld-halo" x="274" y="190">sands</text>
 <text class="lab" x="0" y="216">north</text><text class="lab" x="328" y="216" text-anchor="end">south</text>
-<text class="lab" x="164" y="230" text-anchor="middle">ground 66 to 98 m above the sea; layers schematic</text>
+<text class="lab" x="164" y="230" text-anchor="middle">ground 66 to 98 m above sea; schematic</text>
 </svg>
 <p class="ld-sub" aria-hidden="true">The top 30 cm, as modelled for the whole district</p>
 <svg viewBox="0 0 328 128" data-fit role="img" aria-labelledby="fig-under-ponds-st2 fig-under-ponds-sd2"><title id="fig-under-ponds-st2">A soil core of the district’s mean topsoil</title><desc id="fig-under-ponds-sd2">A core drawn in three layers, from SoilGrids 2.0 through KalaVigyan’s district record, as the district’s mean. 0 to 5 cm: clay 26.2 per cent, silt 46.5, sand 27.3, pH 7.4. 5 to 15 cm: clay 27.9 per cent, silt 45.8, sand 26.4, pH 7.4. 15 to 30 cm: clay 30.0 per cent, silt 44.9, sand 25.2, pH 7.4.</desc>
 <rect class="gs-c1 gs-core" x="20" y="8" width="44" height="24"/>
 <rect class="gs-c2 gs-core" x="20" y="32" width="44" height="40"/>
 <rect class="gs-c3 gs-core" x="20" y="72" width="44" height="48"/>
-<text class="lab strong" x="76" y="16">0 to 5 cm · pH 7.4</text><text class="lab" x="76" y="30">clay 26.2 · silt 46.5 · sand 27.3 %</text>
-<text class="lab strong" x="76" y="48">5 to 15 cm · pH 7.4</text><text class="lab" x="76" y="62">clay 27.9 · silt 45.8 · sand 26.4 %</text>
-<text class="lab strong" x="76" y="94">15 to 30 cm · pH 7.4</text><text class="lab" x="76" y="108">clay 30.0 · silt 44.9 · sand 25.2 %</text>
+<text class="lab strong" x="76" y="16">0 to 5 cm · pH 7.4</text><text class="lab" x="76" y="30">clay 26.2, silt 46.5, sand 27.3%</text>
+<text class="lab strong" x="76" y="48">5 to 15 cm · pH 7.4</text><text class="lab" x="76" y="62">clay 27.9, silt 45.8, sand 26.4%</text>
+<text class="lab strong" x="76" y="94">15 to 30 cm · pH 7.4</text><text class="lab" x="76" y="108">clay 30.0, silt 44.9, sand 25.2%</text>
 </svg>
 <figure class="plate" id="pic-azamgarh-field">
 <div class="ph"><img src="/monographs/nizamabad-black-pottery/img/azamgarh-wheat-harvest-field-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/azamgarh-wheat-harvest-field-500.jpg 500w, /monographs/nizamabad-black-pottery/img/azamgarh-wheat-harvest-field-960.jpg 700w" sizes="(min-width: 640px) 300px, 100vw" width="700" height="1200" alt="Sheaves of cut wheat standing in a flat, harvested field at dusk, a line of trees on the horizon." loading="lazy" decoding="async"></div>
@@ -538,7 +495,7 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing ld-drawing">
-<svg viewBox="0 0 328 265" data-fit role="img" aria-labelledby="fig-goats-cattle-st fig-goats-cattle-sd"><title id="fig-goats-cattle-st">The district’s animals, one mark for every 5,000</title><desc id="fig-goats-cattle-sd">One drawn animal for every 5,000 counted, the last one cut to its fraction. In the cattle census of 1971-72: 2,00,340 goats, 2,40,404 buffaloes, 1,02,848 cows and 56,730 sheep. In 1909: 208,728 goats and 71,049 sheep; that record gives no count of buffaloes or cows, so their rows are hatched.</desc>
+<svg viewBox="0 0 328 281" data-fit role="img" aria-labelledby="fig-goats-cattle-st fig-goats-cattle-sd"><title id="fig-goats-cattle-st">The district’s animals, one mark for every 5,000</title><desc id="fig-goats-cattle-sd">One drawn animal for every 5,000 counted, the last one cut to its fraction. In the cattle census of 1971-72: 2,00,340 goats, 2,40,404 buffaloes, 1,02,848 cows and 56,730 sheep. In 1909: 208,728 goats and 71,049 sheep; that record gives no count of buffaloes or cows, so their rows are hatched.</desc>
 <defs><pattern id="fig-goats-cattle-none" width="6" height="6" patternUnits="userSpaceOnUse"><path class="an-x" d="M0 0L6 6M6 0L0 6"/></pattern><clipPath id="fig-goats-cattle-c1"><rect x="72" y="51" width="1.09" height="14"/></clipPath><clipPath id="fig-goats-cattle-c2"><rect x="89" y="51" width="11.93" height="14"/></clipPath><clipPath id="fig-goats-cattle-c3"><rect x="208" y="124" width="1.29" height="14"/></clipPath><clipPath id="fig-goats-cattle-c4"><rect x="38" y="182" width="9.11" height="14"/></clipPath><clipPath id="fig-goats-cattle-c5"><rect x="191" y="225" width="5.54" height="14"/></clipPath><clipPath id="fig-goats-cattle-c6"><rect x="242" y="225" width="3.36" height="14"/></clipPath></defs>
 <text class="lab strong" x="4" y="16">Goats</text>
 <text class="lab" data-show="y1971" x="324" y="16" text-anchor="end">2,00,340</text>
@@ -560,7 +517,7 @@
 <text class="lab" data-show="y1909" x="324" y="220" text-anchor="end">71,049</text>
 <g data-show="y1971"><path class="an sheep" transform="translate(4 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(21 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(38 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(55 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(72 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(89 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(106 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(123 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(140 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(157 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(174 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" clip-path="url(#fig-goats-cattle-c5)" transform="translate(191 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/></g>
 <g data-show="y1909"><path class="an sheep" transform="translate(4 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(21 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(38 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(55 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(72 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(89 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(106 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(123 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(140 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(157 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(174 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(191 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(208 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" transform="translate(225 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/><path class="an sheep" clip-path="url(#fig-goats-cattle-c6)" transform="translate(242 226)" d="M2 6Q2 3 5 3Q6 1.8 8 2.4Q10 1.8 11.2 3.2Q13.6 3 13.8 5.2L15.2 5.8L14.2 7.4L12.4 7.4Q12 8.6 10.6 8.6V11.6H9.6V8.6H6.2V11.6H5.2V8.6Q2 8.6 2 6Z"/></g>
-<text class="lab" x="4" y="259">one drawn animal for every 5,000; hatched: no count</text>
+<text class="lab" x="4" y="259">one drawn animal for every 5,000;</text><text class="lab" x="4" y="275">hatched: no count in that record</text>
 </svg>
 <div class="fig-key" role="toolbar" aria-label="Show a year" hidden><button type="button" aria-pressed="false" data-state="y1909">1909</button><button type="button" aria-pressed="true" data-state="y1971">1971-72</button></div>
 </div>
