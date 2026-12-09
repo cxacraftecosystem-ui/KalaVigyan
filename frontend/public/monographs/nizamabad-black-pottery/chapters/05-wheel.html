@@ -18,18 +18,19 @@
 #fig-fourteen-steps .fs-go a { color: var(--indigo); }
 #fig-stone-to-electric .se-panels { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 #fig-stone-to-electric .se-panels > * { min-width: 0; }
+#fig-stone-to-electric .se-panels > div > .se-h { text-align: center; }
 #fig-stone-to-electric .se-h { margin-bottom: var(--space-2); font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
 #fig-stone-to-electric svg { display: block; width: 100%; height: auto; max-width: 420px; margin-inline: auto; }
 #fig-stone-to-electric .plate { max-width: 300px; margin: 0 auto; }
 #fig-stone-to-electric .se-wheel { fill: var(--terracotta); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-stone { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-pin { fill: var(--ink-2); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-stone-to-electric .se-clay { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-clay { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-ground { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-socket { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-lead { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-stone-to-electric .se-turn { fill: none; stroke: var(--chart-emph); stroke-width: 2px; vector-effect: non-scaling-stroke; }
-#fig-toolkit-grids .tk-ruler { max-width: 640px; margin-inline: auto; }
+#fig-toolkit-grids .tk-ruler { max-width: 520px; margin-inline: auto; }
 #fig-toolkit-grids .tk-ruler svg { display: block; width: 100%; height: auto; }
 #fig-toolkit-grids .tk-keys[hidden] { display: none; }
 #fig-toolkit-grids .tk-keys { margin: 0 0 var(--space-4); }
@@ -71,9 +72,8 @@
 #fig-eye-hand-ear .eh-keys { margin-bottom: var(--space-3); }
 #fig-eye-hand-ear svg { display: block; width: 100%; height: auto; }
 #fig-eye-hand-ear .eh-body { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
-#fig-eye-hand-ear .eh-feat { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-eye-hand-ear .eh-pin { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-eye-hand-ear .eh-lead { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-feat { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-pin { fill: var(--raised); stroke: var(--dye-nbp-black); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-eye-hand-ear .eh-strike { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-eye-hand-ear .eh-on .eh-pin { fill: var(--chart-emph); }
 #fig-eye-hand-ear .eh-on .lab { fill: var(--ink-1); font-weight: 600; }
@@ -83,7 +83,6 @@
 #fig-toolkit-grids .tk-cards > li.tk-wide { grid-column: span 5; }
 }
 @media (min-width: 768px) {
-#fig-stone-to-electric .se-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: end; }
 #fig-toolkit-grids .tk-cards > li.tk-wide { grid-column: auto / span 2; }
 #fig-toolkit-grids .tk-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
@@ -163,7 +162,7 @@
 <path class="se-clay" d="M136 104 C134 80 146 66 164 66 C182 66 194 80 192 104 Z"/>
 <path class="se-turn" d="M60 92 Q164 76 268 92"/><path class="se-turn" d="M262 86 L268 92 L260 96"/>
 <path class="se-lead" d="M150 84 L110 40 H24"/><text class="lab" x="24" y="34">a lump of clay</text>
-<path class="se-lead" d="M280 120 L300 64"/><text class="lab" x="196" y="56">block of fired clay</text>
+<path class="se-lead" d="M280 120 L300 64"/><text class="lab" x="196" y="56">fired-clay block</text>
 <path class="se-lead" d="M178 132 L230 160 H244"/><text class="lab" x="248" y="164">socket</text>
 <path class="se-lead" d="M168 160 L230 178 H244"/><text class="lab" x="248" y="182">pivot</text>
 <path class="se-lead" d="M200 204 L230 232 H244"/><text class="lab" x="248" y="236">stone</text>
@@ -271,7 +270,7 @@
 <path class="kh-outer kh-was" d="M230 166 C240 132 236 92 210 64 L204 40"/>
 <g class="kh-tool-g"><path class="kh-tool" d="M228 96 L264 82 L268 90 L234 104 Z"/><path class="kh-curl" d="M222 100 C232 90 246 96 240 106 C234 114 228 106 234 100"/></g>
 <path class="kh-lead" d="M95 120 L44 120"/><text class="lab" x="12" y="114">shaved</text><text class="lab" x="12" y="130">off</text>
-<path class="kh-lead" d="M164 174 L270 214"/><text class="lab" x="196" y="230">clay base</text>
+<path class="kh-lead" d="M190 174 L226 222"/><text class="lab" x="230" y="226">clay base</text>
 <path class="kh-lead" d="M262 82 L292 62"/><text class="lab" x="250" y="54">the tool</text>
 <text class="lab" x="12" y="210">wall cut through, to no scale</text>
 <path class="kh-track" d="M24 286 H304"/>
@@ -280,7 +279,7 @@
 <text class="ax" x="24" y="310" text-anchor="start">10 min</text><text class="ax" x="117" y="310" text-anchor="middle">1 h</text><text class="ax" x="211" y="310" text-anchor="middle">10 h</text><text class="ax" x="304" y="310" text-anchor="end">1 week</text>
 <circle class="kh-mark" cx="61" cy="286" r="5"/><circle class="kh-mark" cx="226" cy="286" r="5"/><circle class="kh-mark" cx="282" cy="286" r="5"/>
 <text class="lab" x="61" y="268" text-anchor="start">25 min</text><text class="lab" x="226" y="252" text-anchor="middle">a day</text><text class="lab" x="304" y="268" text-anchor="end">4 days or more</text>
-<text class="lab strong" x="24" y="326">How long it dries before kharad, by account</text>
+<text class="lab strong" x="24" y="326">Drying before kharad, by account</text>
 </svg>
 </div>
 <div class="fig-notes">
@@ -313,14 +312,14 @@
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
 <div class="fig-key eh-keys" role="toolbar" aria-label="Pick a check" hidden><button type="button" aria-pressed="false" data-check="1">Hand</button><button type="button" aria-pressed="false" data-check="2">Touch</button><button type="button" aria-pressed="false" data-check="3">Eye</button><button type="button" aria-pressed="false" data-check="4">Ear</button><button type="button" aria-pressed="false" data-check="5">Fire</button></div>
-<svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-eye-hand-ear-st fig-eye-hand-ear-sd"><title id="fig-eye-hand-ear-st">The traced vase with five of the potter’s checks</title><desc id="fig-eye-hand-ear-sd">The vase traced from the Centre’s photograph of a finished pot, drawn here in the dried clay’s colour. Five pins mark the checks a potter makes in place of an instrument: the clay weighed in the hand, not on a scale; a small hole filled and rubbed by touch; the dried pot seen turning white, with no machine; the fired pot struck and heard; and the bhatti, whose heat no one measures.</desc>
-<g transform="translate(104 34) scale(1.5)"><path class="eh-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="eh-feat" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="eh-feat" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g>
-<path class="eh-strike" d="M246 92 q8 6 0 12 M254 86 q12 12 0 24 M262 80 q16 18 0 36"/>
-<g class="eh-c" data-check="1"><path class="eh-lead" d="M150 262 L92 280"/><circle class="eh-pin" cx="150" cy="262" r="9"/><text class="lab" x="150" y="266" text-anchor="middle">1</text><text class="lab" x="12" y="284">Hand: no scale</text></g>
-<g class="eh-c" data-check="2"><path class="eh-lead" d="M118 178 L72 178"/><circle class="eh-pin" cx="118" cy="178" r="9"/><text class="lab" x="118" y="182" text-anchor="middle">2</text><text class="lab" x="12" y="172">Touch:</text><text class="lab" x="12" y="188">a hole filled</text></g>
-<g class="eh-c" data-check="3"><path class="eh-lead" d="M118 96 L72 96"/><circle class="eh-pin" cx="118" cy="96" r="9"/><text class="lab" x="118" y="100" text-anchor="middle">3</text><text class="lab" x="12" y="90">Eye: white</text><text class="lab" x="12" y="106">when dry</text></g>
-<g class="eh-c" data-check="4"><path class="eh-lead" d="M212 100 L238 100"/><circle class="eh-pin" cx="212" cy="100" r="9"/><text class="lab" x="212" y="104" text-anchor="middle">4</text><text class="lab" x="250" y="136">Ear: a</text><text class="lab" x="250" y="152">sound pot</text><text class="lab" x="250" y="168">rings true</text></g>
-<g class="eh-c" data-check="5"><path class="eh-lead" d="M200 240 L246 240"/><circle class="eh-pin" cx="200" cy="240" r="9"/><text class="lab" x="200" y="244" text-anchor="middle">5</text><text class="lab" x="252" y="236">Fire: no</text><text class="lab" x="252" y="252">thermo-</text><text class="lab" x="252" y="268">meter</text></g>
+<svg viewBox="0 0 328 280" data-fit role="img" aria-labelledby="fig-eye-hand-ear-st fig-eye-hand-ear-sd"><title id="fig-eye-hand-ear-st">The traced vase with five of the potter’s checks</title><desc id="fig-eye-hand-ear-sd">The vase traced from the Centre’s photograph of a finished pot, drawn here in the dried clay’s colour. Five pins mark the checks a potter makes in place of an instrument: the clay weighed in the hand, not on a scale; a small hole filled and rubbed by touch; the dried pot seen turning white, with no machine; the fired pot struck and heard; and the bhatti, whose heat no one measures.</desc>
+<g transform="translate(164 30) scale(1.5)"><path class="eh-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="eh-feat" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="eh-feat" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g>
+<path class="eh-strike" d="M234 52 q8 6 0 12 M242 46 q12 12 0 24 M250 40 q16 18 0 36"/>
+<g class="eh-c" data-check="1"><circle class="eh-pin" cx="164" cy="246" r="9"/><text class="lab" x="164" y="250" text-anchor="middle">1</text><text class="lab" x="182" y="270">Hand</text></g>
+<g class="eh-c" data-check="2"><circle class="eh-pin" cx="112" cy="170" r="9"/><text class="lab" x="112" y="174" text-anchor="middle">2</text><text class="lab" x="92" y="174" text-anchor="end">Touch</text></g>
+<g class="eh-c" data-check="3"><circle class="eh-pin" cx="114" cy="110" r="9"/><text class="lab" x="114" y="114" text-anchor="middle">3</text><text class="lab" x="92" y="114" text-anchor="end">Eye</text></g>
+<g class="eh-c" data-check="4"><circle class="eh-pin" cx="210" cy="64" r="9"/><text class="lab" x="210" y="68" text-anchor="middle">4</text><text class="lab" x="268" y="64">Ear</text></g>
+<g class="eh-c" data-check="5"><circle class="eh-pin" cx="208" cy="200" r="9"/><text class="lab" x="208" y="204" text-anchor="middle">5</text><text class="lab" x="228" y="204">Fire</text></g>
 </svg>
 </div>
 <div class="fig-notes">
