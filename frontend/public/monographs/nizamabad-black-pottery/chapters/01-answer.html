@@ -39,6 +39,7 @@
 #fig-close-the-lid .seal { fill: var(--ink-3); }
 #fig-close-the-lid .smoke { fill: none; stroke: var(--ink-3); stroke-width: 1.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-close-the-lid .haze { fill: var(--ink-3); opacity: 0.16; }
+#fig-close-the-lid .leader { stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
 #fig-close-the-lid .key-c { fill: var(--ground); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-close-the-lid .now { fill: var(--ink-1); }
 #fig-close-the-lid .rule-div { stroke: var(--rule-strong); stroke-width: 1px; vector-effect: non-scaling-stroke; }
@@ -104,8 +105,8 @@
 <g class="when-sealed"><rect class="lid" x="116" y="221" width="96" height="7"/><ellipse class="seal" cx="120" cy="229" rx="7" ry="3.2"/><ellipse class="seal" cx="208" cy="229" rx="7" ry="3.2"/></g>
 <g class="when-open"><rect class="lid" x="226" y="212" width="80" height="7" transform="rotate(-18 226 219)"/><path class="smoke" d="M150.0 222.0 c6.0 -7.7 -6.0 -15.3 0 -15.3 s6.0 -7.7 0 -15.3 s-6.0 -7.7 0 -15.3"/><path class="smoke" d="M170.0 214.0 c6.0 -9.0 -6.0 -18.0 0 -18.0 s6.0 -9.0 0 -18.0 s-6.0 -9.0 0 -18.0"/><path class="smoke" d="M188.0 224.0 c6.0 -7.0 -6.0 -14.0 0 -14.0 s6.0 -7.0 0 -14.0 s-6.0 -7.0 0 -14.0"/></g>
 <circle class="key-c" cx="118" cy="205" r="9"/><text class="lab strong" x="118" y="209.5" text-anchor="middle">A</text>
-<circle class="key-c" cx="40" cy="300" r="9"/><text class="lab strong" x="40" y="304.5" text-anchor="middle">B</text>
-<circle class="key-c" cx="288" cy="300" r="9"/><text class="lab strong" x="288" y="304.5" text-anchor="middle">C</text>
+<line class="leader" x1="49" y1="300" x2="88" y2="300"/><circle class="key-c" cx="40" cy="300" r="9"/><text class="lab strong" x="40" y="304.5" text-anchor="middle">B</text>
+<line class="leader" x1="280" y1="296" x2="204" y2="316"/><circle class="key-c" cx="288" cy="300" r="9"/><text class="lab strong" x="288" y="304.5" text-anchor="middle">C</text>
 <circle class="key-c" cx="164" cy="396" r="9"/><text class="lab strong" x="164" y="400.5" text-anchor="middle">D</text>
 <circle class="key-c" cx="226" cy="186" r="9"/><text class="lab strong" x="226" y="190.5" text-anchor="middle">E</text>
 </svg>
