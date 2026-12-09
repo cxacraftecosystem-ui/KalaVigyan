@@ -12,7 +12,7 @@
 #dust .du-dust { fill: var(--dye-ksc-khondalite); }
 #dust .du-dust-o { fill: none; stroke: var(--dye-ksc-khondalite); stroke-width: 1.4px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #dust .du-water { fill: none; stroke: var(--series-rain); stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#dust .du-water-f { fill: var(--series-rain); fill-opacity: 0.45; stroke: var(--series-rain); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#dust .du-water-f { fill: var(--series-rain); fill-opacity: 0.6; }
 #dust .du-soil { fill: var(--earth-3); }
 #dust .du-mud { fill: var(--earth-5); }
 #dust .du-hz { fill: none; stroke: var(--madder); stroke-width: 2px; vector-effect: non-scaling-stroke; }
@@ -41,6 +41,7 @@
 #dust .du-dim { opacity: 0.28; }
 #dust .du-ctl { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--space-4); }
 #dust .du-ctl button { min-height: var(--target); padding: 8px 14px; line-height: 1.25; }
+#dust .du-ctl button[aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
 #dust .du-ctl .du-sep { flex-basis: 100%; height: 0; }
 #dust .du-keyl { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
 #dust .du-keyl li { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: var(--space-2); align-items: start; }
