@@ -41,7 +41,11 @@ Lane wheel, 2026-12-10, from about 00:19 IST. Branch `craft-lane/nbp-wheel`, wor
 
 ## Render runs
 
-(filled below as the runs finish)
+Quick renders of `craft-lane/nbp-wheel` (`Craft page`, `quick=true`), read from `gates.json` and the 1440 light and 360 light and dark screens. On this branch only the wheel chapters are stitched; the other lanes' markers wait.
+
+| Run | Page digest | Hard gates | Checks in my chapters | What it cleared, what it showed |
+|---|---|---|---|---|
+| 48385057590 | `70db9f85` | all pass (19 figures, 89 of 89 sentences cited, 31 sources, no console errors, no overflow, accessibility clean at 360 light and dark and 1440, first load 743 KB) | blank columns 2 (Fig. 21's two panels, Fig. 3's board), small labels 0, small targets 0, dark strokes 9 (Figs. 4, 21, 24, 25, 26, 31), told twice 0 | First render. Fixed: Fig. 3's board stacked, its rule across; Fig. 21's panels stacked; leads that crossed a material fill removed (Figs. 4, 24, 26, 25), labels set beside their layers; inks on the clay (the vase's lip, the pins, the burnished surface line) in the fixed black; the slip layer of Fig. 31 unstroked; the air of its groove and Fig. 21's clay lump at 2 px. |
 
 ## For other lanes
 
