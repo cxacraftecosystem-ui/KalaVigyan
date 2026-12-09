@@ -1,0 +1,329 @@
+<section class="kv-ch" id="black" data-label="Why black" data-rail="Black" aria-labelledby="black-h">
+<style>
+#black .bk-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+#black .bk-open > * { min-width: 0; }
+#black .bk-open .plate { max-width: 240px; }
+@media (min-width: 640px) { #black .bk-open { grid-template-columns: minmax(0, 1fr) 200px; } }
+#black .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#black .v-body { stroke-width: 1.2px; stroke: var(--dye-nbp-line); }
+#black .v-black .v-body, #black .v-black .v-mouth { fill: var(--dye-nbp-black); }
+#black .v-black .v-lip, #black .v-black .v-mouth, #black .v-black .v-band { stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#black .v-black .v-lip, #black .v-black .v-band { fill: none; }
+#black .v-clay .v-body { fill: var(--dye-nbp-clay); }
+#black .v-clay .v-lip, #black .v-clay .v-mouth { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; }
+#black .ov { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#black .mk-in { fill: var(--raised); }
+#black .mk-wall { fill: none; stroke: var(--dye-nbp-line); stroke-width: 3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#black .lid { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#black .siai { fill: var(--ink-2); }
+#black .smoke { fill: none; stroke: var(--ink-3); stroke-width: 1.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#black .haze { fill: var(--ink-3); opacity: 0.16; }
+#black .leader, #black .flow { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#black .flow { stroke-dasharray: 5 3; }
+#black .chip { fill: var(--raised); stroke: var(--rule-strong); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#black .body { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#black .slip { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#black .fe { fill: var(--raised); stroke: var(--dye-nbp-black); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#black .reduced .fe { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); }
+#black .c { fill: var(--dye-nbp-black); }
+#black .skin { fill: var(--dye-nbp-black); }
+#black .arrow { fill: none; stroke: var(--ink-1); stroke-width: 1.4px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#black .bar { fill: var(--chart-series); }
+#black .bar-emph { fill: var(--chart-emph); }
+#black .axis { stroke: var(--chart-axis-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#black .sec-slip { fill: var(--ink-1); }
+#black .sec-core { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#black .notch { fill: var(--ground); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#black .cup { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#black .water { fill: var(--chart-series); opacity: 0.45; }
+#black .drop { fill: var(--chart-series); }
+#black .dline { stroke: var(--chart-differ); stroke-width: 1.2px; }
+#black .ov0 { fill-opacity: 0; }
+#black .ov1 { fill-opacity: 0.25; }
+#black .ov2 { fill-opacity: 0.5; }
+#black .ov3 { fill-opacity: 0.75; }
+#black .ov4 { fill-opacity: 1; }
+#black .bk-svg svg { display: block; width: 100%; height: auto; margin-inline: auto; }
+#black .bk-ctl { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; margin-top: var(--space-3); }
+#black .bk-ctl button { min-height: var(--target); padding-inline: var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 500 var(--text-ui)/1.2 var(--font-ui); cursor: pointer; }
+#black .bk-ctl button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--indigo-on); }
+#black .bk-ctl .bk-k { flex: 1 1 100%; text-align: center; font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#black .bk-key { margin-top: var(--space-3); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#black .bk-key b { font-weight: 600; color: var(--ink-1); }
+#black .bk-eq { margin-top: var(--space-3); text-align: center; font: 400 var(--text-body)/1.4 var(--font-reading); color: var(--ink-1); }
+#black .bk-eq small { display: block; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#black .bk-pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+#black .bk-pair > * { min-width: 0; }
+#fig-two-blacks { --fig-drawing-max: 560px; }
+#fig-two-blacks .when-air { display: none; }
+#fig-two-blacks[data-state="air"] .when-air { display: inline; }
+#fig-two-blacks[data-state="air"] .when-sealed { display: none; }
+#fig-two-blacks[data-iron="off"] .iron { display: none; }
+#fig-two-blacks[data-carbon="off"] .carbon { display: none; }
+#fig-carbon-sources .bk-photo { max-width: 260px; margin-inline: auto; }
+#fig-four-explanations .bk-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+#fig-four-explanations .bk-cards > div { min-width: 0; padding: var(--space-3) var(--space-4); border-inline-start: 2px solid var(--madder); background: var(--raised); border-radius: var(--radius-plate); }
+#fig-four-explanations .bk-cards .kicker { display: block; margin-bottom: var(--space-1); }
+#fig-four-explanations .bk-cards p { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-four-explanations .bk-cards .bk-names { margin-top: var(--space-2); font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-black-depth { --fig-drawing-max: 560px; }
+#fig-black-depth .notch { display: none; }
+#fig-black-depth[data-scraped="true"] .notch { display: inline; }
+#fig-light-means-thin { --fig-drawing-max: 640px; }
+#fig-soak-sherd { --fig-drawing-max: 560px; }
+@media (min-width: 640px) { #fig-four-explanations .bk-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 768px) { #black .bk-pair { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } #fig-carbon-sources .bk-photo { max-width: none; } }
+@media (min-width: 1024px) { #fig-four-explanations .bk-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="black-h">Why black: carbon held at the surface, iron robbed of its oxygen</h2>
+<div class="bk-open">
+<div>
+<p class="t-lede"><span class="s" data-src="1e9271d5">A 2018 study in Current Science analysed the kabiz slip of Nizamabad’s black ware by EDX and SEM, beside ancient black wares from four sites in Uttar Pradesh.</span> <span class="s" data-src="c00b6645">It concludes that the organic material Nizamabad’s potters use supplies minerals that shape the finished pot and its finish.</span></p>
+</div>
+<figure class="plate" id="pic-nbp-glowing-matka"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-960.jpg 960w" sizes="(min-width: 640px) 200px, 240px" width="960" height="1707" alt="At night, looking into the opened matka: the pots inside are already black, pale lumps lie among them, and embers glow pink around the rim." loading="lazy" decoding="async"></div><figcaption><p class="cap">At night, the matka opened mid-fire: the pots already black, embers glowing round them.</p><p class="credit" data-credit="workshop-film-black-pots-in-glowing-matka"></p></figcaption></figure>
+</div>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-two-blacks" data-state="sealed" data-iron="on" data-carbon="on" data-script="/monographs/nizamabad-black-pottery/figures/fig-two-blacks.js" data-facts="bdb177bb bc66969e 501ca26a 3a8c9f46" aria-labelledby="fig-two-blacks-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-two-blacks-t">Two blacks in one wall: iron that loses its oxygen, and carbon caught at the surface</h3>
+<p class="chart-dek"><span class="s" data-src="bdb177bb">A conference paper on Nizamabad’s pottery says the iron in its slip and clay is ferric oxide, Fe₂O₃, red at the surface when fired with air, but in a reducing fire it changes to ferroso-ferric oxide, Fe₃O₄.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="bk-svg">
+<svg viewBox="0 0 328 262" data-fit role="img" aria-labelledby="fig-two-blacks-st fig-two-blacks-sd">
+<title id="fig-two-blacks-st">A section through the pot's wall, fired with air or sealed</title>
+<desc id="fig-two-blacks-sd">A slab of the wall in section: the slip on the outer face at the left, the clay body behind it, the inside of the pot at the right. Iron grains are scattered through slip and body. Fired with air, they are ferric oxide, drawn hollow, and the smoke leaves. Fired sealed, the smoke stays, carbon monoxide and soot form, the iron grains become ferroso-ferric oxide, drawn filled black, and carbon gathers at and just under the outer surface, drawn as black dots, thinning inward.</desc>
+<text class="lab strong" x="30" y="22" text-anchor="middle">outside</text>
+<text class="lab strong" x="72" y="40" text-anchor="middle">slip</text>
+<text class="lab strong" x="190" y="40" text-anchor="middle">clay body</text>
+<text class="lab strong" x="298" y="22" text-anchor="middle">inside</text>
+<rect class="body" x="84" y="50" width="184" height="154"/>
+<rect class="slip" x="60" y="50" width="24" height="154"/>
+<g class="carbon when-sealed"><rect class="skin" x="58" y="50" width="4" height="154"/><circle class="c" cx="62.5" cy="133.3" r="1.2"/><circle class="c" cx="79.1" cy="144.9" r="1.0"/><circle class="c" cx="60.0" cy="174.9" r="1.1"/><circle class="c" cx="62.4" cy="197.4" r="1.3"/><circle class="c" cx="99.2" cy="123.6" r="1.5"/><circle class="c" cx="60.9" cy="146.2" r="1.7"/><circle class="c" cx="73.9" cy="161.3" r="1.5"/><circle class="c" cx="60.1" cy="163.7" r="1.4"/><circle class="c" cx="64.1" cy="60.4" r="1.7"/><circle class="c" cx="71.2" cy="158.1" r="1.7"/><circle class="c" cx="87.7" cy="186.8" r="1.3"/><circle class="c" cx="95.6" cy="119.1" r="1.7"/><circle class="c" cx="103.7" cy="69.8" r="1.0"/><circle class="c" cx="62.0" cy="193.1" r="1.3"/><circle class="c" cx="80.7" cy="98.7" r="1.4"/><circle class="c" cx="67.1" cy="105.8" r="1.4"/><circle class="c" cx="77.8" cy="184.4" r="1.5"/><circle class="c" cx="109.3" cy="177.6" r="1.8"/><circle class="c" cx="84.1" cy="79.2" r="1.7"/><circle class="c" cx="113.6" cy="184.5" r="1.4"/><circle class="c" cx="87.6" cy="86.0" r="1.6"/><circle class="c" cx="77.1" cy="96.5" r="1.0"/><circle class="c" cx="101.0" cy="196.6" r="1.0"/><circle class="c" cx="95.6" cy="114.3" r="1.0"/><circle class="c" cx="63.9" cy="165.2" r="1.7"/><circle class="c" cx="60.1" cy="143.3" r="0.9"/><circle class="c" cx="88.0" cy="103.0" r="1.7"/><circle class="c" cx="115.6" cy="127.8" r="1.8"/><circle class="c" cx="64.4" cy="66.9" r="1.4"/><circle class="c" cx="60.0" cy="84.0" r="1.3"/><circle class="c" cx="79.6" cy="78.2" r="0.9"/><circle class="c" cx="102.5" cy="100.6" r="1.8"/><circle class="c" cx="105.6" cy="109.6" r="1.3"/><circle class="c" cx="73.8" cy="147.4" r="1.4"/><circle class="c" cx="76.2" cy="144.1" r="1.7"/><circle class="c" cx="73.0" cy="117.2" r="1.5"/><circle class="c" cx="62.5" cy="98.8" r="1.8"/><circle class="c" cx="73.8" cy="133.9" r="0.9"/><circle class="c" cx="68.4" cy="138.4" r="0.9"/><circle class="c" cx="80.0" cy="145.8" r="1.0"/><circle class="c" cx="80.8" cy="122.2" r="1.5"/><circle class="c" cx="65.9" cy="156.4" r="1.6"/><circle class="c" cx="60.0" cy="64.6" r="1.5"/><circle class="c" cx="113.4" cy="91.7" r="1.3"/><circle class="c" cx="78.3" cy="101.4" r="1.2"/><circle class="c" cx="64.5" cy="108.4" r="1.4"/><circle class="c" cx="64.1" cy="109.6" r="1.6"/><circle class="c" cx="60.0" cy="136.8" r="1.6"/><circle class="c" cx="64.4" cy="87.6" r="1.6"/><circle class="c" cx="62.5" cy="82.6" r="1.3"/><circle class="c" cx="86.3" cy="70.5" r="1.2"/><circle class="c" cx="65.2" cy="174.4" r="1.3"/><circle class="c" cx="101.1" cy="80.0" r="1.2"/><circle class="c" cx="82.5" cy="181.7" r="1.3"/><circle class="c" cx="62.2" cy="73.2" r="1.4"/><circle class="c" cx="61.5" cy="170.6" r="1.7"/><circle class="c" cx="61.4" cy="95.6" r="1.6"/><circle class="c" cx="81.9" cy="170.5" r="1.2"/><circle class="c" cx="60.6" cy="97.5" r="1.6"/><circle class="c" cx="63.3" cy="105.2" r="1.3"/><circle class="c" cx="68.6" cy="114.2" r="1.7"/><circle class="c" cx="61.0" cy="56.7" r="1.7"/><circle class="c" cx="103.8" cy="196.1" r="1.3"/><circle class="c" cx="111.8" cy="187.7" r="1.1"/><circle class="c" cx="90.4" cy="174.8" r="1.5"/><circle class="c" cx="73.7" cy="97.0" r="1.2"/><circle class="c" cx="62.2" cy="65.7" r="1.4"/><circle class="c" cx="63.7" cy="171.0" r="0.9"/><circle class="c" cx="106.4" cy="154.5" r="1.7"/><circle class="c" cx="105.6" cy="183.8" r="1.4"/><circle class="c" cx="60.0" cy="161.8" r="1.1"/><circle class="c" cx="64.1" cy="150.1" r="1.4"/><circle class="c" cx="68.3" cy="189.3" r="1.5"/><circle class="c" cx="65.5" cy="91.9" r="1.7"/><circle class="c" cx="71.4" cy="167.1" r="1.2"/><circle class="c" cx="61.6" cy="131.9" r="1.6"/><circle class="c" cx="61.2" cy="168.4" r="1.7"/><circle class="c" cx="96.1" cy="172.9" r="0.9"/><circle class="c" cx="80.9" cy="178.5" r="0.9"/><circle class="c" cx="63.3" cy="94.1" r="1.4"/><circle class="c" cx="68.7" cy="123.2" r="1.6"/><circle class="c" cx="60.0" cy="63.8" r="1.0"/><circle class="c" cx="60.6" cy="65.7" r="1.8"/><circle class="c" cx="101.0" cy="68.2" r="1.4"/><circle class="c" cx="64.6" cy="100.7" r="1.2"/><circle class="c" cx="82.2" cy="139.3" r="1.2"/><circle class="c" cx="61.5" cy="102.7" r="1.0"/><circle class="c" cx="75.9" cy="157.7" r="1.2"/><circle class="c" cx="60.2" cy="81.4" r="1.2"/><circle class="c" cx="79.2" cy="167.1" r="1.2"/><circle class="c" cx="95.6" cy="144.5" r="1.3"/><circle class="c" cx="66.6" cy="126.5" r="1.5"/><circle class="c" cx="68.6" cy="154.6" r="1.3"/><circle class="c" cx="62.6" cy="132.1" r="1.5"/><circle class="c" cx="60.2" cy="116.3" r="1.3"/><circle class="c" cx="103.7" cy="189.0" r="1.2"/><circle class="c" cx="105.8" cy="168.3" r="1.1"/><circle class="c" cx="70.7" cy="73.5" r="1.6"/><circle class="c" cx="83.4" cy="182.0" r="1.6"/><circle class="c" cx="83.8" cy="160.2" r="1.4"/><circle class="c" cx="60.4" cy="139.5" r="0.9"/><circle class="c" cx="60.8" cy="166.0" r="0.9"/><circle class="c" cx="60.3" cy="70.1" r="1.7"/><circle class="c" cx="61.3" cy="59.3" r="1.7"/><circle class="c" cx="60.6" cy="175.8" r="1.5"/><circle class="c" cx="99.1" cy="191.2" r="1.4"/><circle class="c" cx="95.4" cy="61.2" r="1.6"/><circle class="c" cx="73.3" cy="157.6" r="1.0"/><circle class="c" cx="90.7" cy="188.7" r="1.0"/><circle class="c" cx="64.9" cy="136.1" r="1.6"/><circle class="c" cx="62.6" cy="81.5" r="1.1"/><circle class="c" cx="80.0" cy="163.0" r="1.3"/><circle class="c" cx="66.4" cy="112.3" r="1.2"/><circle class="c" cx="68.5" cy="67.8" r="1.4"/><circle class="c" cx="114.6" cy="114.6" r="1.6"/><circle class="c" cx="61.0" cy="154.1" r="1.6"/><circle class="c" cx="84.3" cy="129.4" r="1.3"/><circle class="c" cx="81.9" cy="183.4" r="1.0"/><circle class="c" cx="60.3" cy="162.2" r="1.7"/><circle class="c" cx="73.6" cy="118.9" r="1.5"/></g>
+<g class="iron when-air"><path class="fe" d="M128.1 74.6 l4.2 4.2 l-4.2 4.2 l-4.2 -4.2 z"/><path class="fe" d="M76.8 128.2 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M73.8 124.8 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M150.5 64.3 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M148.6 168.7 l3.4 3.4 l-3.4 3.4 l-3.4 -3.4 z"/><path class="fe" d="M107.5 139.9 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M179.7 108.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M71.5 172.8 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M91.4 70.6 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M228.5 78.8 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M192.3 105.3 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M74.8 62.7 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M200.8 113.3 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M181.5 116.9 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M224.1 150.9 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/><path class="fe" d="M179.2 125.9 l4.6 4.6 l-4.6 4.6 l-4.6 -4.6 z"/><path class="fe" d="M210.8 93.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M86.1 111.3 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M93.0 122.2 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M198.3 159.4 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M240.6 97.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M183.3 134.1 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M233.4 184.4 l4.0 4.0 l-4.0 4.0 l-4.0 -4.0 z"/><path class="fe" d="M197.5 62.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M194.0 190.5 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M120.1 107.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M66.6 118.2 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M85.9 61.7 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M88.4 88.3 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M239.8 65.2 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M174.1 175.4 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M238.3 92.6 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M135.2 175.3 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M92.8 78.7 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/></g>
+<g class="iron reduced when-sealed"><path class="fe" d="M128.1 74.6 l4.2 4.2 l-4.2 4.2 l-4.2 -4.2 z"/><path class="fe" d="M76.8 128.2 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M73.8 124.8 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M150.5 64.3 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M148.6 168.7 l3.4 3.4 l-3.4 3.4 l-3.4 -3.4 z"/><path class="fe" d="M107.5 139.9 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M179.7 108.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M71.5 172.8 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M91.4 70.6 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M228.5 78.8 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M192.3 105.3 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M74.8 62.7 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M200.8 113.3 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M181.5 116.9 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M224.1 150.9 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/><path class="fe" d="M179.2 125.9 l4.6 4.6 l-4.6 4.6 l-4.6 -4.6 z"/><path class="fe" d="M210.8 93.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M86.1 111.3 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M93.0 122.2 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M198.3 159.4 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M240.6 97.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M183.3 134.1 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M233.4 184.4 l4.0 4.0 l-4.0 4.0 l-4.0 -4.0 z"/><path class="fe" d="M197.5 62.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M194.0 190.5 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M120.1 107.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M66.6 118.2 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M85.9 61.7 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M88.4 88.3 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M239.8 65.2 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M174.1 175.4 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M238.3 92.6 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M135.2 175.3 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M92.8 78.7 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/></g>
+<g class="when-air"><path class="arrow" d="M44 96 h-30 m8 -6 l-8 6 l8 6"/><path class="arrow" d="M14 150 h30 m-8 -6 l8 6 l-8 6"/><text class="lab" x="8" y="232">air in, smoke out</text></g>
+<g class="when-sealed"><path class="smoke" d="M18.0 170.0 c6.0 -10.0 -6.0 -20.0 0 -20.0 s6.0 -10.0 0 -20.0 s-6.0 -10.0 0 -20.0"/><path class="smoke" d="M40.0 176.0 c6.0 -10.7 -6.0 -21.3 0 -21.3 s6.0 -10.7 0 -21.3 s-6.0 -10.7 0 -21.3"/><text class="lab" x="8" y="232">smoke kept in: CO and soot</text></g>
+<text class="lab" x="320" y="252" text-anchor="end">grains not to scale</text>
+</svg>
+</div>
+<p class="bk-key"><b>Hollow grains:</b> iron as Fe₂O₃, red in the paper’s words. <b>Black grains:</b> iron as Fe₃O₄. <b>Black dots and edge:</b> carbon.</p>
+<p class="bk-eq">3Fe<sub>2</sub>O<sub>3</sub> + CO → 2Fe<sub>3</sub>O<sub>4</sub> + CO<sub>2</sub><small>as the paper writes the reduction</small></p>
+<div class="bk-ctl" role="toolbar" aria-label="How it is fired">
+<button type="button" aria-pressed="false" data-state="air">Fired with air</button>
+<button type="button" aria-pressed="true" data-state="sealed">Fired sealed</button>
+</div>
+<div class="bk-ctl" role="toolbar" aria-label="Which black to show">
+<span class="bk-k">Show each black alone</span>
+<button type="button" aria-pressed="true" data-layer="iron">Iron</button>
+<button type="button" aria-pressed="true" data-layer="carbon">Carbon</button>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>Iron, reduced</h4><p><span class="s" data-src="bc66969e">The paper says this reduced iron makes the pots’ black lustre, calling it the reduction of Fe₂O₃ by carbon monoxide.</span> <span class="s" data-src="3a8c9f46">In the Current Science analysis, Nizamabad’s kabiz before firing held 5.24% iron, beside a high 17.06% silicon and traces of aluminium, magnesium, potassium and calcium.</span></p></div>
+<div><h4>Where the CO comes from</h4><p><span class="s" data-src="501ca26a">In NIT Rourkela’s method, which an IANS report sets beside Nizamabad’s, wares heated in an air-starved chamber turn black because oil breaks down into carbon monoxide and soot.</span></p></div>
+<div><h4>The same iron, elsewhere</h4><p><span class="s" data-src="6222c268">Oaxaca’s barro negro takes its black from its own clay: under thick valley vegetation the alluvial sediment is starved of oxygen, and its red iron oxides turn black.</span></p></div>
+<div><h4>An old ware, three readings</h4><p><span class="s" data-src="06382062 bb574deb">For northern black polished ware, one study found about 13% Fe₂O₃ behind the black shade, and another put it down to magnetic Fe₃O₄.</span> <span class="s" data-src="39539d5c">A third held ferrous silicate chiefly responsible, perhaps helped by carbon and tarry matter in its pores.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-carbon-sources" data-facts="f7b1a324 882b97a4 64c9b010 26593d09 4107053e" aria-labelledby="fig-carbon-sources-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-carbon-sources-t">Six feeders of carbon, all into one sealed pot</h3>
+<p class="chart-dek"><span class="s" data-src="f7b1a324">Handmade in India, quoted in Ceramics Technical, says the mango bark, bamboo leaves and adusath leaves of the slip all carbonise in the firing.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="bk-pair">
+<div class="bk-svg">
+<svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-carbon-sources-st fig-carbon-sources-sd">
+<title id="fig-carbon-sources-st">The carbon the record names, flowing into the sealed matka</title>
+<desc id="fig-carbon-sources-sd">Six inputs drawn as labels around a sealed matka, each joined to it by a dashed line: goat dung, siai; the slip's mango bark, bamboo and adusath leaves, on the pots themselves; mustard or linseed oil smeared on the vessels; wood, cow dung and sawdust packed in the pot; rice husks; and paddy husk, sawdust and dried leaves. The lines are not scaled: no source gives the shares.</desc>
+<rect class="chip" x="4" y="20" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="44">goat dung, siai</text>
+<rect class="chip" x="4" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="12" y="104">wood, cow dung,</text><text class="lab strong" x="12" y="120">sawdust</text>
+<rect class="chip" x="4" y="156" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="180">rice husks</text>
+<rect class="chip" x="214" y="20" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="38">slip’s bark,</text><text class="lab strong" x="222" y="54">bamboo, adusath</text>
+<rect class="chip" x="214" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="104">mustard or</text><text class="lab strong" x="222" y="120">linseed oil</text>
+<rect class="chip" x="214" y="156" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="174">paddy husk,</text><text class="lab strong" x="222" y="190">dried leaves</text>
+<path class="flow" d="M114 40 C150 40 150 196 150 214 M114 108 C140 108 156 180 158 214 M114 176 C130 176 160 200 162 214 M214 42 C176 42 172 196 170 214 M214 108 C186 108 172 186 168 214 M214 178 C196 178 170 200 166 214"/>
+<g transform="translate(164 214) scale(0.8)"><path class="mk-in" d="M-26 8 C-40 14 -53 30 -53 50 C-53 76 -36 98 -16 100 L16 100 C36 98 53 76 53 50 C53 30 40 14 26 8 Z"/><path class="mk-wall" d="M-30 0 C-30 3 -27.5 5.5 -26 8 C-40 14 -53 30 -53 50 C-53 76 -36 98 -16 100 L16 100 C36 98 53 76 53 50 C53 30 40 14 26 8 C27.5 5.5 30 3 30 0"/></g>
+<ellipse class="haze" cx="164" cy="236" rx="34" ry="14"/>
+<ellipse class="siai" cx="134.7" cy="250.4" rx="1.9" ry="1.5"/><ellipse class="siai" cx="142.3" cy="250.4" rx="1.7" ry="1.6"/><ellipse class="siai" cx="142.8" cy="269.2" rx="2.1" ry="1.2"/><ellipse class="siai" cx="166.1" cy="260.4" rx="1.9" ry="1.7"/><ellipse class="siai" cx="139.6" cy="247.6" rx="2.4" ry="1.4"/><ellipse class="siai" cx="145.9" cy="256.9" rx="1.9" ry="1.7"/><ellipse class="siai" cx="146.6" cy="253.5" rx="2.1" ry="1.5"/><ellipse class="siai" cx="191.2" cy="272.2" rx="1.9" ry="1.3"/><ellipse class="siai" cx="184.2" cy="276.7" rx="1.5" ry="1.6"/><ellipse class="siai" cx="186.1" cy="266.5" rx="1.7" ry="1.6"/><ellipse class="siai" cx="177.8" cy="252.8" rx="2.1" ry="1.3"/><ellipse class="siai" cx="136.5" cy="257.1" rx="1.8" ry="1.4"/><ellipse class="siai" cx="172.8" cy="272.1" rx="2.4" ry="1.7"/><ellipse class="siai" cx="193.6" cy="270.7" rx="1.8" ry="1.2"/><ellipse class="siai" cx="171.4" cy="263.4" rx="2.2" ry="1.2"/><ellipse class="siai" cx="145.6" cy="274.6" rx="2.1" ry="1.5"/>
+<g class="nbp-vase v-black" transform="translate(150.0 253.4) scale(0.240)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g><g class="nbp-vase v-black" transform="translate(178.0 253.4) scale(0.240)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g>
+<rect class="lid" x="136" y="209" width="56" height="5"/>
+</svg>
+</div>
+<div class="bk-photo"><figure class="plate" id="pic-nbp-smoke-furnace"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-960.jpg 960w" sizes="(min-width: 768px) 300px, 260px" width="960" height="1707" alt="Smoke rises at the foot of the sealed matka in its pit while a hand works clay into its plaster; a bucket of slurry stands in front." loading="lazy" decoding="async"></div><figcaption><p class="cap">Smoke at the foot of the sealed furnace, its plaster patched with clay.</p><p class="credit" data-credit="workshop-film-smoke-at-sealed-furnace"></p></figcaption></figure></div>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>Packed in the pot</h4><p><span class="s" data-src="882b97a4">Ceramics Technical describes the pieces stacked in an earthen pot, its spaces filled with wood, cow dung and sawdust, its mouth sealed, and the pot lowered into a wood-fired kiln.</span> <span class="s" data-src="64c9b010">Another report fires them with rice husks in an enclosed kiln.</span></p></div>
+<div><h4>Husk, sawdust, leaves</h4><p><span class="s" data-src="26593d09">AIACA’s craft note on Nizamabad’s pottery lists paddy husk, sawdust and dried leaves for the smoke-firing, beside a red ochre slip and mustard or til oil for sheen.</span></p></div>
+<div><h4>The oil</h4><p><span class="s" data-src="4107053e">Dobbs, in 1895, says the vessels are commonly smeared with mustard or linseed oil so that an oily substance permeates the clay.</span></p></div>
+<div><h4>Smudging</h4><p><span class="s" data-src="94330581">In the Pueblo way called smudging, pots are ringed with sheets of metal to cut the oxygen and smothered with damp manure, whose smoke fills the clay with carbon.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-four-explanations" data-facts="db3b6553 3d543291 b88239b9 9c26d50e 4a922ee0 075e81c4 71285429" aria-labelledby="fig-four-explanations-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-four-explanations-t">Smoke, slip, “black oxide” or black pebbles: the record explains the black seven ways</h3>
+<p class="chart-dek"><span class="s" data-src="db3b6553">Most accounts put it down to smoke: given off by the fuel and trapped in the pot during the firing, it imparts the black.</span></p>
+</figcaption>
+<div class="fig-body">
+<div class="bk-cards">
+<div><span class="kicker">Handmade in India, 2014</span><p><span class="s" data-src="3d543291">Handmade in India, quoted in Ceramics Technical, puts the black down to a clay slip and reduction firing.</span></p><p class="bk-names">Names both: <a href="#fig-two-blacks">carbon and iron</a></p></div>
+<div><span class="kicker">GI journal, 2015</span><p><span class="s" data-src="b88239b9">The GI journal says the dried pottery, polished with vegetable matter, creates a black oxide when fired, which gives its glowing black surface.</span></p><p class="bk-names">Names an oxide: <a href="#fig-two-blacks">the iron</a></p></div>
+<div><span class="kicker">The district’s page</span><p><span class="s" data-src="9c26d50e">The Azamgarh district page says that talented artisans later found how to add the black through ash and smoke.</span></p><p class="bk-names">Names smoke: <a href="#fig-two-blacks">the carbon</a></p></div>
+<div><span class="kicker">Birdwood, 1884</span><p><span class="s" data-src="4a922ee0">Birdwood’s Industrial Arts of India says the fine black of the Azimghar pottery was had by baking it with mustard oilseed cake.</span></p><p class="bk-names">Names a fuel: <a href="#fig-two-blacks">the carbon</a></p></div>
+<div><span class="kicker">Dobbs, 1895</span><p><span class="s" data-src="075e81c4">Dobbs calls Azamgarh’s black a burnt colour: an oily substance is made to permeate the clay, and the kiln sealed so that the smoke must leave its carbon in the oily cells.</span></p><p class="bk-names">Names carbon in the pores: <a href="#fig-two-blacks">the carbon</a></p></div>
+<div><span class="kicker">District gazetteer, 1911</span><p><span class="s" data-src="71285429">The 1911 gazetteer says the black was made by grinding black pebbles, mixing the powder with gum or paste and brushing it on the unbaked vessel, dark brown before the baking and black after.</span></p><p class="bk-names">Names a pigment, brushed on</p></div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-black-depth" data-scraped="false" data-script="/monographs/nizamabad-black-pottery/figures/fig-black-depth.js" data-facts="9b0359ca bb9a5e96 24bd9793" aria-labelledby="fig-black-depth-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-black-depth-t">In a black-slipped sherd of the same plain, the carbon is all in the slip and the iron in the core</h3>
+<p class="chart-dek"><span class="s" data-src="9b0359ca">In Early Iron Age black-slipped ware from Latif Shah, Chandauli district, the slip held 30.65% carbon while the core held none at all.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="bk-svg">
+<svg viewBox="0 0 328 250" data-fit role="img" aria-labelledby="fig-black-depth-st fig-black-depth-sd">
+<title id="fig-black-depth-st">A section of a Latif Shah black-slipped sherd, with the carbon and iron measured in its slip and core</title>
+<desc id="fig-black-depth-sd">Left, a section: a thin black slip over a thick grey core, not to scale. Right, the measured shares. Carbon: 30.65 per cent in the slip, none in the core. Iron: 0.38 to 1.42 per cent in the slip, 8.42 per cent in the core.</desc>
+<text class="lab strong" x="60" y="20" text-anchor="middle">the sherd</text>
+<rect class="sec-core" x="14" y="50" width="92" height="150"/>
+<rect class="sec-slip" x="14" y="38" width="92" height="12"/>
+<path class="notch" d="M40 36 L54 64 L68 36 Z"/>
+<text class="lab" x="60" y="218" text-anchor="middle">not to scale</text>
+<text class="lab strong" x="124" y="20">carbon, %</text>
+<text class="lab" x="124" y="48">slip</text><rect class="bar-emph" x="160" y="36" width="122.6" height="16"/><text class="lab strong" x="288.6" y="48">30.65</text>
+<text class="lab" x="124" y="76">core</text><line class="axis" x1="160" y1="62" x2="160" y2="82"/><text class="lab" x="166" y="76">none</text>
+<text class="lab strong" x="124" y="124">iron, %</text>
+<text class="lab" x="124" y="152">slip</text><rect class="bar" x="165.32" y="140" width="14.56" height="16"/><line class="axis" x1="160" y1="148" x2="165.32" y2="148"/><text class="lab" x="185.88" y="152">0.38–1.42</text>
+<text class="lab" x="124" y="180">core</text><rect class="bar-emph" x="160" y="168" width="117.88" height="16"/><text class="lab" x="283.88" y="180">8.42</text>
+<line class="axis" x1="160" y1="30" x2="160" y2="190"/>
+<text class="ax" x="124" y="214">carbon on a 0–35% scale;</text><text class="ax" x="124" y="230">iron on a 0–10% scale</text>
+</svg>
+</div>
+<div class="bk-ctl" role="toolbar" aria-label="The section">
+<button type="button" aria-pressed="false" data-scrape>Scrape through the slip</button>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>Iron sits deeper</h4><p><span class="s" data-src="bb9a5e96">In the same sherd iron was high in the core, 8.42%, while the slip held only 0.38 to 1.42%.</span> <span class="s" data-src="699ba35e">Across the samples, the study found more iron in northern black polished ware than in black-slipped ware, and less iron in the core than at the surface.</span></p></div>
+<div><h4>Black skin, grey heart</h4><p><span class="s" data-src="b7f6e8a4">Black-slipped ware, the study says, was turned on a fast wheel and given a smooth black slip on both faces, perhaps burnished to a gloss, over a grey or blackish-grey core.</span> <span class="s" data-src="24bd9793">Set beside Nizamabad’s slip, the ancient black-slipped wares held carbon in fair quantity, a mean of 32 to 53%, where northern black polished ware held none.</span></p></div>
+<div><h4>Fused, or layered</h4><p><span class="s" data-src="db9dab17">Under the microscope, northern black polished ware’s glossy surface was fused with its core, read as a fine slip applied before firing that broke down and fused.</span> <span class="s" data-src="506de0c7">Another pair of researchers saw two distinct layers there, as if two slips were applied.</span></p></div>
+<div class="keep"><h4>Nizamabad’s own section</h4><p>How deep the black runs in a Nizamabad pot is among <a href="#not-measured">what nobody has measured</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 4 values</summary><div class="fig-scroll" role="region" aria-label="The values, as a table" tabindex="0"><table><caption>Latif Shah black-slipped ware, Early Iron Age</caption><thead><tr><th scope="col">Layer</th><th scope="col">Carbon, %</th><th scope="col">Iron, %</th></tr></thead><tbody><tr><td>Slip</td><td>30.65</td><td>0.38–1.42</td></tr><tr><td>Core</td><td>none</td><td>8.42</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-light-means-thin" data-facts="46b26eed" aria-labelledby="fig-light-means-thin-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-light-means-thin-t">A pot that comes out light was given too thin a kavish</h3>
+<p class="chart-dek"><span class="s" data-src="46b26eed">A mistake is mostly read from a fired pot’s colour, a potter told the Centre, and a pot that comes out light means the kavish must be made thicker.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="bk-svg">
+<svg viewBox="0 0 328 176" data-fit role="img" aria-labelledby="fig-light-means-thin-st fig-light-means-thin-sd">
+<title id="fig-light-means-thin-st">The traced vase in five steps from light to black</title>
+<desc id="fig-light-means-thin-sd">Five copies of the traced vase on one baseline, drawn in even steps from the buff of the dried clay to full black. The steps are drawn, not sampled from photographs. The lightest is marked: make the kavish thicker. The blackest is marked: right.</desc>
+<g class="nbp-vase v-clay" transform="translate(36.0 43.5) scale(0.620)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(36.0 43.5) scale(0.62)"><path class="ov ov0" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g><g class="nbp-vase v-clay" transform="translate(100.0 43.5) scale(0.620)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(100.0 43.5) scale(0.62)"><path class="ov ov1" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g><g class="nbp-vase v-clay" transform="translate(164.0 43.5) scale(0.620)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(164.0 43.5) scale(0.62)"><path class="ov ov2" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g><g class="nbp-vase v-clay" transform="translate(228.0 43.5) scale(0.620)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(228.0 43.5) scale(0.62)"><path class="ov ov3" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g><g class="nbp-vase v-clay" transform="translate(292.0 43.5) scale(0.620)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><g transform="translate(292.0 43.5) scale(0.62)"><path class="ov ov4" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g>
+<text class="lab strong" x="36" y="158" text-anchor="middle">light</text><text class="lab" x="36" y="172" text-anchor="middle">thicken it</text>
+<text class="lab strong" x="292" y="158" text-anchor="middle">black</text><text class="lab" x="292" y="172" text-anchor="middle">right</text>
+<path class="leader" d="M70 160 H256"/><path class="leader" d="M250 156 l6 4 l-6 4"/>
+</svg>
+</div>
+<p class="bk-key">Steps drawn in even shares of black over the dried clay’s buff, not sampled from fired pots.</p>
+</div>
+<div class="fig-notes">
+<div><h4>Orders lost</h4><p><span class="s" data-src="166cb45b">A coating done wrong lowers the quality of the firing, he said, and such faults bring trouble in selling and cancelled orders.</span></p></div>
+<div class="keep"><h4>How the kavish goes on</h4><p>Thick or thin, wet or dry: <a href="#fig-slip-faults">the slip’s faults</a>, and <a href="#fig-sack-recipe">what goes into a sack of it</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-soak-sherd" data-facts="35dae65d e96ab13e" aria-labelledby="fig-soak-sherd-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-soak-sherd-t">Does it hold water? The potters and one writer disagree</h3>
+<p class="chart-dek"><span class="s" data-src="35dae65d">A well-fired pot stays stable and durable, a potter said, while a low-fired tumbler used for drinking water develops a problem after some time.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="bk-svg">
+<svg viewBox="0 0 328 196" data-fit role="img" aria-labelledby="fig-soak-sherd-st fig-soak-sherd-sd">
+<title id="fig-soak-sherd-st">Three tumblers of water by three accounts</title>
+<desc id="fig-soak-sherd-sd">Left, a well-fired tumbler holding water, stable, in a potter's words. Middle, a low-fired tumbler holding water, which in his words develops a problem after some time. Right, a tumbler fired low, which in Kamaladevi Chattopadhyay's words is brittle and cannot hold any liquid, water drops falling beneath it.</desc>
+<defs><pattern id="fig-soak-sherd-differ" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><line class="dline" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
+<path class="water" d="M29.0 70 H83.0 L77.0 132 H35.0 Z"/><path class="cup" d="M26.0 40 L34.0 134 H78.0 L86.0 40"/><path class="water" d="M137.0 70 H191.0 L185.0 132 H143.0 Z"/><path class="cup" d="M134.0 40 L142.0 134 H186.0 L194.0 40"/><path class="water" d="M245.0 70 H299.0 L293.0 132 H251.0 Z"/><path class="cup" d="M242.0 40 L250.0 134 H294.0 L302.0 40"/>
+<circle class="drop" cx="264" cy="150" r="3"/><circle class="drop" cx="278" cy="158" r="3"/><circle class="drop" cx="270" cy="170" r="3"/>
+<rect x="110" y="22" width="216" height="6" fill="url(#fig-soak-sherd-differ)"/>
+<text class="lab strong" x="56" y="16" text-anchor="middle">well fired</text>
+<text class="lab strong" x="164" y="16" text-anchor="middle">low fired</text>
+<text class="lab strong" x="272" y="16" text-anchor="middle">fired low</text>
+<text class="lab" x="56" y="154" text-anchor="middle">stable,</text><text class="lab" x="56" y="170" text-anchor="middle">durable</text>
+<text class="lab" x="164" y="154" text-anchor="middle">a problem,</text><text class="lab" x="164" y="170" text-anchor="middle">in time</text>
+<text class="lab" x="272" y="188" text-anchor="middle">holds no liquid</text>
+</svg>
+</div>
+<p class="bk-key"><b>Left and middle:</b> a potter at the Centre’s workshop. <b>Right:</b> Kamaladevi Chattopadhyay. The hatched rule marks where the accounts differ.</p>
+</div>
+<div class="fig-notes">
+<div><h4>Brittle, she wrote</h4><p><span class="s" data-src="e96ab13e">Kamaladevi Chattopadhyay wrote that because the clay is fired at a low temperature, the ware becomes brittle and cannot hold any liquid.</span></p></div>
+<div><h4>Porous, at Keeladi</h4><p><span class="s" data-src="432d9cd8">In a thermal study of Keeladi’s pottery in Tamil Nadu, a red ware and the black-and-red ware lost the most weight early, 3.3 to 3.9%, read as greater porosity and water held.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+</div>
+</section>
