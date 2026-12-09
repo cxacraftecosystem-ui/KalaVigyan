@@ -5,11 +5,12 @@ BP.figure('fig-lang', function (fig, kit) {
   var panels = Array.prototype.slice.call(fig.querySelectorAll('.tl-panel[data-tl]'));
   if (!bar || !buttons.length || !panels.length) return;
 
-  var FAMILY = { hi: 'Noto+Serif+Devanagari:wght@400;600' };
-  var SCRIPT = { hi: /[ऀ-ॿ]/ };
+  var FAMILY = { hi: 'Noto+Serif+Devanagari:wght@400;600', ur: 'Noto+Naskh+Arabic:wght@400;600' };
+  var SCRIPT = { hi: /[ऀ-ॿ]/, ur: /[؀-ۿ]/ };
   var SAID = {
     en: 'English, as the page is written.',
-    hi: 'Hindi, machine-translated and not yet checked by a reader of Hindi; the numerals and quotes stay as they are.'
+    hi: 'Hindi, machine-translated and not yet checked by a reader of Hindi; the numerals and quotes stay as they are.',
+    ur: 'Urdu, machine-translated and not yet checked by a reader of Urdu; the numerals and quotes stay as they are.'
   };
   var asked = {};
 
