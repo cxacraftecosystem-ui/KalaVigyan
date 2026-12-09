@@ -1,0 +1,264 @@
+<section class="kv-ch" id="quarry" data-label="Out of the hill" data-rail="Quarry" aria-labelledby="quarry-h">
+<style>
+#quarry svg .qy-bl { font-style: italic; }
+#quarry .qy-br { fill: none; stroke: var(--ink-1); stroke-width: 1.4; }
+#quarry .qy-b2 { stroke: var(--ink-2); stroke-dasharray: 5 3; }
+#quarry .qy-b3 { stroke: var(--chart-series); }
+#quarry .qy-b4 { stroke: var(--ink-3); }
+#quarry .qy-glass { fill: var(--raised); stroke: var(--rule-strong); stroke-width: 1; }
+#quarry .qy-rain { fill: var(--series-rain); }
+#quarry .qy-mark { stroke: var(--ink-1); stroke-width: 3; }
+#quarry .qy-fani { fill: var(--madder); }
+#quarry .qy-hill { fill: var(--earth-2); }
+#quarry .qy-soil { fill: var(--earth-1); }
+#quarry .qy-pitcut { fill: var(--earth-4); }
+#quarry .qy-pitwall { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.6; }
+#quarry .qy-deposit { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 1; }
+#quarry .qy-water { fill: var(--series-rain); }
+#quarry .qy-hatch { stroke: var(--chart-differ); stroke-width: 1.6; }
+#quarry .qy-sw { fill: none; stroke: var(--chart-differ); stroke-width: 1; }
+#quarry .qy-lead { stroke: var(--dye-ksc-line); stroke-width: 1; }
+#quarry svg .qy-on { paint-order: stroke; stroke: var(--ground); stroke-width: calc(5px * var(--k, 1)); stroke-linejoin: round; }
+#quarry .qy-differ, #quarry .qy-s-differ, #quarry .qy-s-dry { display: none; }
+#fig-quarry-year[data-state="m1"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m1"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m1"] .qy-w.qy-dry, #fig-quarry-year[data-state="m1"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m1"] .qy-g[data-m="1"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m1"] .qy-mark { transform: translateX(-183.4px); }
+#fig-quarry-year[data-state="m2"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m2"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m2"] .qy-w.qy-dry, #fig-quarry-year[data-state="m2"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m2"] .qy-g[data-m="2"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m2"] .qy-mark { transform: translateX(-157.2px); }
+#fig-quarry-year[data-state="m3"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m3"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m3"] .qy-w.qy-dry, #fig-quarry-year[data-state="m3"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m3"] .qy-g[data-m="3"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m3"] .qy-mark { transform: translateX(-131px); }
+#fig-quarry-year[data-state="m4"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m4"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m4"] .qy-w.qy-dry, #fig-quarry-year[data-state="m4"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m4"] .qy-g[data-m="4"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m4"] .qy-mark { transform: translateX(-104.8px); }
+#fig-quarry-year[data-state="m5"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m5"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m5"] .qy-w.qy-dry, #fig-quarry-year[data-state="m5"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m5"] .qy-g[data-m="5"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m5"] .qy-mark { transform: translateX(-78.6px); }
+#fig-quarry-year[data-state="m6"] .qy-w:not(.qy-differ), #fig-quarry-year[data-state="m6"] .qy-state:not(.qy-s-differ) { display: none; }
+#fig-quarry-year[data-state="m6"] .qy-w.qy-differ, #fig-quarry-year[data-state="m6"] .qy-s-differ { display: inline; }
+#fig-quarry-year[data-state="m6"] .qy-g[data-m="6"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m6"] .qy-mark { transform: translateX(-52.4px); }
+#fig-quarry-year[data-state="m7"] .qy-w:not(.qy-full), #fig-quarry-year[data-state="m7"] .qy-state:not(.qy-s-full) { display: none; }
+#fig-quarry-year[data-state="m7"] .qy-w.qy-full, #fig-quarry-year[data-state="m7"] .qy-s-full { display: inline; }
+#fig-quarry-year[data-state="m7"] .qy-g[data-m="7"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m7"] .qy-mark { transform: translateX(-26.2px); }
+#fig-quarry-year[data-state="m8"] .qy-w:not(.qy-full), #fig-quarry-year[data-state="m8"] .qy-state:not(.qy-s-full) { display: none; }
+#fig-quarry-year[data-state="m8"] .qy-w.qy-full, #fig-quarry-year[data-state="m8"] .qy-s-full { display: inline; }
+#fig-quarry-year[data-state="m8"] .qy-g[data-m="8"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m8"] .qy-mark { transform: translateX(0px); }
+#fig-quarry-year[data-state="m9"] .qy-w:not(.qy-full), #fig-quarry-year[data-state="m9"] .qy-state:not(.qy-s-full) { display: none; }
+#fig-quarry-year[data-state="m9"] .qy-w.qy-full, #fig-quarry-year[data-state="m9"] .qy-s-full { display: inline; }
+#fig-quarry-year[data-state="m9"] .qy-g[data-m="9"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m9"] .qy-mark { transform: translateX(26.2px); }
+#fig-quarry-year[data-state="m10"] .qy-w:not(.qy-differ), #fig-quarry-year[data-state="m10"] .qy-state:not(.qy-s-differ) { display: none; }
+#fig-quarry-year[data-state="m10"] .qy-w.qy-differ, #fig-quarry-year[data-state="m10"] .qy-s-differ { display: inline; }
+#fig-quarry-year[data-state="m10"] .qy-g[data-m="10"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m10"] .qy-mark { transform: translateX(52.4px); }
+#fig-quarry-year[data-state="m11"] .qy-w:not(.qy-differ), #fig-quarry-year[data-state="m11"] .qy-state:not(.qy-s-differ) { display: none; }
+#fig-quarry-year[data-state="m11"] .qy-w.qy-differ, #fig-quarry-year[data-state="m11"] .qy-s-differ { display: inline; }
+#fig-quarry-year[data-state="m11"] .qy-g[data-m="11"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m11"] .qy-mark { transform: translateX(78.6px); }
+#fig-quarry-year[data-state="m12"] .qy-w:not(.qy-dry), #fig-quarry-year[data-state="m12"] .qy-state:not(.qy-s-dry) { display: none; }
+#fig-quarry-year[data-state="m12"] .qy-w.qy-dry, #fig-quarry-year[data-state="m12"] .qy-s-dry { display: inline; }
+#fig-quarry-year[data-state="m12"] .qy-g[data-m="12"] .qy-glass { stroke: var(--ink-1); stroke-width: 2; }
+#fig-quarry-year[data-state="m12"] .qy-mark { transform: translateX(104.8px); }
+#fig-quarry-year { --fig-drawing-max: 560px; }
+#fig-stone-road { --fig-drawing-max: 480px; }
+#quarry .sr-road { stroke: var(--earth-3); stroke-width: 9; stroke-linecap: round; }
+#quarry .sr-road-c { stroke: var(--ground); stroke-width: 1.2; stroke-dasharray: 6 6; }
+#quarry .sr-stop { fill: var(--map-marker); stroke: var(--map-marker-ring); stroke-width: 1.4; }
+#quarry .sr-gate { stroke: var(--ink-1); stroke-width: 2.4; }
+#quarry .sr-gate-d { stroke-dasharray: 3 2; }
+#quarry .sr-km { stroke: var(--ink-3); stroke-width: 1; }
+#quarry .sr-blk, #quarry .sr-blk2 { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 1.2; }
+#quarry .sr-blk2 { fill: var(--dye-ksc-sahana); }
+#quarry .sr-ten { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2; stroke-dasharray: 3 2; }
+#quarry .sr-differ { stroke: var(--chart-differ); stroke-width: 2; }
+#quarry svg .sr-dl { fill: var(--chart-differ); }
+#fig-stone-road[data-state="a1"] .sr-a2, #fig-stone-road[data-state="a2"] .sr-a1 { opacity: 0.2; }
+#fig-moving-block { --fig-drawing-max: 520px; }
+#quarry .mb-panel { fill: var(--raised); stroke: var(--rule); stroke-width: 1; }
+#quarry .mb-ground { stroke: var(--earth-3); stroke-width: 3; }
+#quarry .mb-block { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 1.4; }
+#quarry .mb-pethia { fill: var(--dye-ksc-sahana); stroke: var(--dye-ksc-line); stroke-width: 1; }
+#quarry .mb-lever { stroke: var(--ink-1); stroke-width: 3; stroke-linecap: round; }
+#quarry .mb-fulcrum { fill: var(--dye-ksc-muguni); stroke: var(--dye-ksc-line); stroke-width: 1; }
+#quarry .mb-kila, #quarry .mb-log { fill: var(--earth-2); stroke: var(--dye-ksc-line); stroke-width: 1.2; }
+#quarry .mb-chain, #quarry .mb-scale { fill: none; stroke: var(--ink-1); stroke-width: 1.6; }
+#quarry .mb-chain { stroke-dasharray: 4 2; }
+#fig-quarry-rules { --fig-drawing-max: 560px; }
+#quarry .qr-hill { fill: var(--earth-2); }
+#quarry .qr-quarry { fill: var(--earth-4); stroke: var(--dye-ksc-line); stroke-width: 1.4; }
+#quarry .qr-path { fill: none; stroke: var(--earth-5); stroke-width: 4; stroke-linecap: round; }
+#quarry .qr-wide { stroke-width: 9; }
+#quarry .qr-narrow { stroke-width: 1.6; stroke-dasharray: 3 3; }
+#quarry .qr-post { stroke: var(--ink-1); stroke-width: 3; }
+#quarry .qr-bar { stroke: var(--ink-1); stroke-width: 2.4; }
+#quarry .qr-shut .qr-bar { stroke: var(--madder); }
+#quarry svg .mp-h { paint-order: stroke; stroke: var(--ground); stroke-width: calc(6px * var(--k, 1)); stroke-linejoin: round; }
+#quarry .qr-res { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-dasharray: 4 3; }
+#fig-quarry-rules[data-state] .qr-gate { opacity: 0.3; }
+#fig-quarry-rules[data-state="auction"] .qr-gate[data-g="auction"], #fig-quarry-rules[data-state="industry"] .qr-gate[data-g="industry"], #fig-quarry-rules[data-state="projects"] .qr-gate[data-g="projects"] { opacity: 1; }
+#fig-carver-stock { --fig-drawing-max: 520px; }
+#quarry .cs-grid { stroke: var(--chart-grid); stroke-width: 1; }
+#quarry .cs-piece { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 1.2; }
+#quarry .cs-four { fill: var(--dye-ksc-sahana); stroke: var(--dye-ksc-line); stroke-width: 1.4; }
+#quarry .cs-try { fill: none; stroke: var(--madder); stroke-width: 1.6; stroke-dasharray: 5 3; }
+#quarry svg .cs-no { fill: var(--madder); }
+#quarry .cs-ft { stroke: var(--ink-1); stroke-width: 1.6; }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="quarry-h">Out of the hill: stone that floods, travels far and is fenced off</h2>
+<p class="t-lede"><span class="s" data-src="20c8a098">An Odisha stone carver at the Centre's workshop said the soft stone he carves is found in Keonjhar district, 300 to 350 kilometres beyond Puri, and is extracted at Dhaukota from mountain quarries.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread"><figure class="kv-fig wide" id="fig-quarry-year" data-script="/monographs/konark-stone-carving/figures/fig-quarry-year.js" data-facts="5a043b77 eb43df0e c78c768e 10b194d7" aria-labelledby="fig-quarry-year-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-quarry-year-t">For four months or more a year, the quarries are under water</h3>
+<p class="chart-dek">Keonjhar's rain, month by month from the site's district record, set against the months the carvers say the quarries fill; press a month to see the pit.</p>
+</figcaption>
+<div class="fig-body"><div class="fig-key qy-months" role="toolbar" aria-label="Choose a month" hidden><button type="button" aria-pressed="false" data-c="m1">Jan</button><button type="button" aria-pressed="false" data-c="m2">Feb</button><button type="button" aria-pressed="false" data-c="m3">Mar</button><button type="button" aria-pressed="false" data-c="m4">Apr</button><button type="button" aria-pressed="false" data-c="m5">May</button><button type="button" aria-pressed="false" data-c="m6">Jun</button><button type="button" aria-pressed="false" data-c="m7">Jul</button><button type="button" aria-pressed="false" data-c="m8">Aug</button><button type="button" aria-pressed="false" data-c="m9">Sep</button><button type="button" aria-pressed="false" data-c="m10">Oct</button><button type="button" aria-pressed="false" data-c="m11">Nov</button><button type="button" aria-pressed="false" data-c="m12">Dec</button></div><div class="fig-dn"><div class="fig-drawing"><svg viewBox="0 0 328 424" data-fit role="img" aria-labelledby="fig-quarry-year-st fig-quarry-year-sd"><title id="fig-quarry-year-st">A year at a Keonjhar quarry: the months it is under water, the rain of each month, and the quarry pit in section</title><desc id="fig-quarry-year-sd">Brackets above the months: under water from June to September by one carver's account and from July to about November by another's; the monsoon from July to the end of October by the district survey reports; the stock laid in from January to March. Below, twelve rain gauges hold Keonjhar's normal rain for each month, 1981 to 2025: January 15 mm, February 32 mm, March 24 mm, April 40 mm, May 100 mm, June 241 mm, July 370 mm, August 364 mm, September 255 mm, October 114 mm, November 25 mm, December 8 mm. A flash at May marks cyclone Fani. Below that, a hill in section: the topsoil dug away, a pit cut down to the heavy deposit in the middle of the slope, filled with water in August, the month marked.</desc><defs><pattern id="fig-quarry-year-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><path class="qy-hatch" d="M0 0V6"/></pattern></defs><text class="lab qy-bl" x="46.8" y="17">under water: June to September, one carver</text><path class="qy-br qy-b1" d="M143 28v-5H243.6v5"/>
+<text class="lab qy-bl" x="119.4" y="47">July to about November, another</text><path class="qy-br qy-b2" d="M169.2 58v-5H296v5"/>
+<text class="lab qy-bl" x="93" y="77">monsoon: July to the end of October</text><path class="qy-br qy-b3" d="M169.2 88v-5H269.8v5"/>
+<text class="lab qy-bl" x="12" y="107">stock laid in: January to March</text><path class="qy-br qy-b4" d="M12 118v-5H86.4v5"/>
+<g class="qy-g" data-m="1"><rect class="qy-glass" x="14" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="15.5" y="211.2" width="15" height="2.8"/><text class="lab qy-mi" x="23" y="229" text-anchor="middle">J</text><text class="ax qy-mv" x="23" y="207.2" text-anchor="middle">15</text></g>
+<g class="qy-g" data-m="2"><rect class="qy-glass" x="40.2" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="41.7" y="208.1" width="15" height="5.9"/><text class="lab qy-mi" x="49.2" y="229" text-anchor="middle">F</text><text class="ax qy-mv" x="49.2" y="204.1" text-anchor="middle">32</text></g>
+<g class="qy-g" data-m="3"><rect class="qy-glass" x="66.4" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="67.9" y="209.6" width="15" height="4.4"/><text class="lab qy-mi" x="75.4" y="229" text-anchor="middle">M</text><text class="ax qy-mv" x="75.4" y="205.6" text-anchor="middle">24</text></g>
+<g class="qy-g" data-m="4"><rect class="qy-glass" x="92.6" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="94.1" y="206.7" width="15" height="7.3"/><text class="lab qy-mi" x="101.6" y="229" text-anchor="middle">A</text><text class="ax qy-mv" x="101.6" y="202.7" text-anchor="middle">40</text></g>
+<g class="qy-g" data-m="5"><rect class="qy-glass" x="118.8" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="120.3" y="195.4" width="15" height="18.6"/><text class="lab qy-mi" x="127.8" y="229" text-anchor="middle">M</text><text class="ax qy-mv" x="127.8" y="191.4" text-anchor="middle">100</text></g>
+<g class="qy-g" data-m="6"><rect class="qy-glass" x="145" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="146.5" y="169.5" width="15" height="44.5"/><text class="lab qy-mi" x="154" y="229" text-anchor="middle">J</text><text class="ax qy-mv" x="154" y="165.5" text-anchor="middle">241</text></g>
+<g class="qy-g" data-m="7"><rect class="qy-glass" x="171.2" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="172.7" y="145.6" width="15" height="68.4"/><text class="lab qy-mi" x="180.2" y="229" text-anchor="middle">J</text><text class="ax qy-mv" x="180.2" y="141.6" text-anchor="middle">370</text></g>
+<g class="qy-g" data-m="8"><rect class="qy-glass" x="197.4" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="198.9" y="146.7" width="15" height="67.3"/><text class="lab qy-mi" x="206.4" y="229" text-anchor="middle">A</text><text class="ax qy-mv" x="206.4" y="142.7" text-anchor="middle">364</text></g>
+<g class="qy-g" data-m="9"><rect class="qy-glass" x="223.6" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="225.1" y="166.9" width="15" height="47.1"/><text class="lab qy-mi" x="232.6" y="229" text-anchor="middle">S</text><text class="ax qy-mv" x="232.6" y="162.9" text-anchor="middle">255</text></g>
+<g class="qy-g" data-m="10"><rect class="qy-glass" x="249.8" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="251.3" y="192.9" width="15" height="21.1"/><text class="lab qy-mi" x="258.8" y="229" text-anchor="middle">O</text><text class="ax qy-mv" x="258.8" y="188.9" text-anchor="middle">114</text></g>
+<g class="qy-g" data-m="11"><rect class="qy-glass" x="276" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="277.5" y="209.4" width="15" height="4.6"/><text class="lab qy-mi" x="285" y="229" text-anchor="middle">N</text><text class="ax qy-mv" x="285" y="205.4" text-anchor="middle">25</text></g>
+<g class="qy-g" data-m="12"><rect class="qy-glass" x="302.2" y="140" width="18" height="74" rx="2"/><rect class="qy-rain" x="303.7" y="212.6" width="15" height="1.4"/><text class="lab qy-mi" x="311.2" y="229" text-anchor="middle">D</text><text class="ax qy-mv" x="311.2" y="208.6" text-anchor="middle">8</text></g>
+<path class="qy-mark" d="M194.4 234h24"/>
+<path class="qy-fani" d="M129.8 146l-6 11h5l-3 9l9 -13h-5l3 -7z"/>
+<text class="lab" x="4" y="250">Keonjhar's rain, mm a month, 1981 to 2025</text><text class="lab" x="4" y="264">the flash at May: cyclone Fani, 3 May 2019</text>
+<path class="qy-hill" d="M0 424L0 314C60 304 110 288 160 280C200 274 240 278 328 296V424Z"/><path class="qy-soil" d="M0 314C60 304 110 288 160 280C200 274 240 278 328 296V308C240 290 200 286 160 292C110 300 60 316 0 326Z"/>
+<path class="qy-pitcut" d="M118 290L130 372H206L218 284Z"/>
+<path class="qy-deposit" d="M138 338h58v30h-58z"/>
+<g class="qy-w qy-full"><path class="qy-water" d="M121 304H215L206 372H130Z"/></g>
+<g class="qy-w qy-differ"><path d="M124 304H215L206 372H130Z" fill="url(#fig-quarry-year-hatch)"/></g>
+<path class="qy-pitwall" d="M118 290L130 372H206L218 284"/>
+<text class="lab qy-on" x="324" y="324" text-anchor="end">the deposit,</text><text class="lab qy-on" x="324" y="338" text-anchor="end">mid-slope,</text><text class="lab qy-on" x="324" y="352" text-anchor="end">against the</text><text class="lab qy-on" x="324" y="366" text-anchor="end">rock face</text><path class="qy-lead" d="M252 346L198 352"/>
+<text class="lab qy-on" x="6" y="346">topsoil dug</text><text class="lab qy-on" x="6" y="360">away first</text><path class="qy-lead" d="M72 340L100 314"/>
+<g class="qy-state qy-s-full"><text class="lab strong qy-on" x="168" y="398" text-anchor="middle">August: under water</text><text class="lab strong qy-on" x="168" y="412" text-anchor="middle">by both carvers' accounts</text></g>
+<g class="qy-state qy-s-differ"><text class="lab strong qy-on" x="168" y="398" text-anchor="middle">under water by</text><text class="lab strong qy-on" x="168" y="412" text-anchor="middle">one account only</text></g>
+<g class="qy-state qy-s-dry"><text class="lab strong qy-on" x="168" y="398" text-anchor="middle">open: stone can</text><text class="lab strong qy-on" x="168" y="412" text-anchor="middle">be brought out</text></g></svg><ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect class="qy-water" x="1" y="1" width="20" height="10"/></svg>water, by both accounts</li><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect x="1" y="1" width="20" height="10" fill="url(#fig-quarry-year-hatch)"/><rect class="qy-sw" x="1" y="1" width="20" height="10"/></svg>sources differ: water by one account only</li></ul></div><div class="fig-notes">
+<div><h4>When the quarries fill</h4><p><span class="s" data-src="5a043b77">An Odisha stone carver at the Centre's workshop said that for at least 4 months, between June and September, stone is not available because the quarries fill with rainwater, so carvers keep stone in stock at home.</span> <span class="s" data-src="eb43df0e">In the Centre's field meeting another said the quarries are filled with water in the rains from July to about November, so carvers keep 5 to 10 quintals of stone in stock from January to March.</span></p><p><span class="s" data-src="c78c768e">The district survey reports on khondalite in Khordha and Jajpur both say the monsoon generally breaks in July and continues till the end of October.</span></p></div>
+<div><h4>Where the stone lies</h4><p><span class="s" data-src="10b194d7">An Odisha stone carver at the Centre's workshop said in the quarry hills the heavy deposit lies in the middle of the hill slope against the rock face, and stone emerges from deep inside once the topsoil is dug away.</span></p></div>
+<div><h4>The rest of the year</h4><p><span class="s" data-src="66111083">An Odisha stone carver at the Centre's workshop said peak demand comes in the winter months, while in the month of Chaitra the weather is harsh and the extreme heat makes carvers suffer greatly.</span></p><p><span class="s" data-src="28394f56">Cyclone Fani, which hit Odisha on May 3, completely destroyed the houses and raw materials of stone idol makers in Sukhuapada, Kampagarh and Chhatia in Jajpur's Dharmasala block, OrissaPOST reported.</span> <span class="s" data-src="833a62ae">A stone sculptor from Lalitgiri village said they suffered huge losses due to cyclone Fani in 2019.</span></p></div>
+<div class="keep"><h4>What a stock holds</h4><p>How much a small carver can keep, and what it cannot make, is drawn in <a class="kv-figref inline" href="#fig-carver-stock" data-fig-ref></a>.</p></div>
+</div></div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 12 months</summary><div class="fig-scroll" role="region" aria-label="Keonjhar's normal rain each month, 1981 to 2025, from the site's district record, and the carvers' accounts" tabindex="0"><table><caption>Keonjhar's normal rain each month, 1981 to 2025, from the site's district record, and the carvers' accounts</caption><thead><tr><th scope="col">Month</th><th scope="col">Rain, mm</th><th scope="col">One carver</th><th scope="col">Another</th></tr></thead><tbody><tr><th scope="row">January</th><td>15</td><td></td><td>stock laid in</td></tr><tr><th scope="row">February</th><td>32</td><td></td><td>stock laid in</td></tr><tr><th scope="row">March</th><td>24</td><td></td><td>stock laid in</td></tr><tr><th scope="row">April</th><td>40</td><td></td><td></td></tr><tr><th scope="row">May</th><td>100</td><td></td><td></td></tr><tr><th scope="row">June</th><td>241</td><td>under water</td><td></td></tr><tr><th scope="row">July</th><td>370</td><td>under water</td><td>under water</td></tr><tr><th scope="row">August</th><td>364</td><td>under water</td><td>under water</td></tr><tr><th scope="row">September</th><td>255</td><td>under water</td><td>under water</td></tr><tr><th scope="row">October</th><td>114</td><td></td><td>under water</td></tr><tr><th scope="row">November</th><td>25</td><td></td><td>under water</td></tr><tr><th scope="row">December</th><td>8</td><td></td><td></td></tr></tbody></table></div></details>
+</div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-stone-road" data-script="/monographs/konark-stone-carving/figures/fig-stone-road.js" data-facts="571bdc8d cd9246c8 20c8a098" aria-labelledby="fig-stone-road-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stone-road-t">On the road from the quarry, one rupee of stone becomes eight to ten</h3>
+<p class="chart-dek"><span class="s" data-src="571bdc8d">An Odisha stone carver at the Centre's workshop said stone that costs 1 rupee near the quarry costs at least 8 to 10 rupees per kg by the time it reaches the carver, after 3 or 4 checkpoints, loading, unloading, the truck and a trolley.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" aria-label="Light one account" hidden><button type="button" aria-pressed="false" data-c="a1">One carver's</button><button type="button" aria-pressed="false" data-c="a2">Another's</button></div><div class="fig-dn"><div class="fig-drawing"><svg viewBox="0 0 328 378" data-fit role="img" aria-labelledby="fig-stone-road-st fig-stone-road-sd"><title id="fig-stone-road-st">One block's road from the quarry to the bench, and what its price becomes</title><desc id="fig-stone-road-sd">A road runs down from the quarry at Dhaukota in Keonjhar, 300 to 350 km, through loading, three or four checkpoints, the truck, unloading and a trolley to the carver's bench. Beside it the block's price is drawn as a square whose area is the price: 1 at the quarry and 8 to 10 rupees a kilogram at the bench by one carver's account; by another's, 1,000 rupees a quintal at the quarry and 3,500 to 4,000 at the bench, 3.5 to 4 times, computed.</desc><path class="sr-road" d="M24 30V316"/><path class="sr-road-c" d="M24 30V316"/>
+<circle class="sr-stop" cx="24" cy="30" r="5"/><text class="lab strong" x="38" y="34">Dhaukota, Keonjhar: the quarry</text>
+<circle class="sr-stop" cx="24" cy="78" r="5"/><text class="lab strong" x="38" y="82">loading</text>
+<circle class="sr-stop" cx="24" cy="118" r="5"/><text class="lab strong" x="38" y="122">3 or 4 checkpoints</text>
+<path class="sr-gate" d="M12 132h24"/>
+<path class="sr-gate" d="M12 144h24"/>
+<path class="sr-gate" d="M12 156h24"/>
+<path class="sr-gate sr-gate-d" d="M12 168h24"/>
+<circle class="sr-stop" cx="24" cy="196" r="5"/><text class="lab strong" x="38" y="200">the truck</text>
+<circle class="sr-stop" cx="24" cy="236" r="5"/><text class="lab strong" x="38" y="240">unloading</text>
+<circle class="sr-stop" cx="24" cy="276" r="5"/><text class="lab strong" x="38" y="280">the trolley</text>
+<circle class="sr-stop" cx="24" cy="316" r="5"/><text class="lab strong" x="38" y="320">the carver's bench</text>
+<text class="lab" x="44" y="150">three gates, or four</text>
+<path class="sr-km" d="M4 30V316"/><text class="lab sr-kml" transform="translate(13 262) rotate(-90)">300 to 350 km</text>
+<text class="lab" x="236" y="62" text-anchor="middle">one</text><text class="lab" x="236" y="76" text-anchor="middle">account</text><text class="lab" x="298" y="62" text-anchor="middle">another</text><text class="lab" x="298" y="76" text-anchor="middle">account</text>
+<g class="sr-acc sr-a1"><rect class="sr-blk" x="230.5" y="93" width="11" height="11"/><text class="lab strong" x="246" y="100">1</text><rect class="sr-blk sr-ten" x="218.6" y="295.2" width="34.8" height="34.8"/><rect class="sr-blk" x="220.4" y="298.9" width="31.1" height="31.1"/><text class="lab strong" x="236" y="346" text-anchor="middle">8 to 10</text></g>
+<g class="sr-acc sr-a2"><rect class="sr-blk2" x="292.5" y="93" width="11" height="11"/><text class="lab strong" x="308" y="100">1</text><rect class="sr-blk2 sr-ten" x="287" y="308" width="22" height="22"/><rect class="sr-blk2" x="287.7" y="309.4" width="20.6" height="20.6"/><text class="lab strong" x="298" y="346" text-anchor="middle">3.5 to 4</text></g>
+<path class="sr-differ" d="M210 354h114"/><text class="lab sr-dl" x="267" y="370" text-anchor="middle">sources differ</text></svg><ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect class="sr-blk" x="6" y="1" width="10" height="10"/></svg>a price, as a square's area; the quarry's price is the small square</li><li><svg viewBox="0 0 22 12" aria-hidden="true" focusable="false"><rect class="sr-ten" x="6" y="1" width="10" height="10"/></svg>the top of a range</li></ul></div><div class="fig-notes">
+<div><h4>Two accounts of the price</h4><p><span class="s" data-src="cd9246c8">In the Centre's field meeting an Odisha stone carver said stone priced at ₹1,000 per quintal at the bottom of the quarry has become ₹3,500 to 4,000 by the time it reaches the carvers.</span></p><p>That is 3.5 to 4 times, against the 8 to 10 times of the account in the title; both are drawn.</p></div>
+<div class="keep"><h4>At the end of the road</h4><p>At Bhubaneswar or Puri the stone is bought from an agent, and why is in <a class="kv-figref inline" href="#fig-carver-stock" data-fig-ref></a>; what happens at the checkpoints is drawn with <a href="#fig-block-not-god">the law that stops raw stone</a>.</p></div>
+<div><h4>Other roads</h4><p><span class="s" data-src="1f10a9cc">OrissaPOST reported that the red stone for Konark's hand-sculpted souvenirs is sourced from Agra, which with the labour makes the local products dear.</span> <span class="s" data-src="70ec96b4">To meet clients' specific requirements, Dhakotha's craftsmen procure other stones from other parts of the country, such as soft granite from Chennai in Tamil Nadu.</span> <span class="s" data-src="152cbd24">With a shortage of black granite, Nilagiri's artisans said they depend on substandard stones, while some get granite from distant places at more cost.</span></p><p><span class="s" data-src="819a75ee">Khondalite mined by machine at Gobindapur in Cuttack is brought to the foot of Parabhadi hill, where the stones are cut and processed, OrissaPOST reported.</span></p></div>
+</div></div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 2 accounts</summary><div class="fig-scroll" role="region" aria-label="The price of stone at the quarry and at the bench, by two carvers' accounts" tabindex="0"><table><caption>The price of stone at the quarry and at the bench, by two carvers' accounts</caption><thead><tr><th scope="col">Account</th><th scope="col">At the quarry</th><th scope="col">At the bench</th><th scope="col">Times</th></tr></thead><tbody><tr><th scope="row">The workshop</th><td>1 rupee</td><td>8 to 10 rupees a kg</td><td>8 to 10</td></tr><tr><th scope="row">The field meeting</th><td>₹1,000 a quintal</td><td>₹3,500 to 4,000 a quintal</td><td>3.5 to 4, computed</td></tr></tbody></table></div></details>
+</div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-moving-block" data-facts="7e28ac80 3891b805 7494acb6" aria-labelledby="fig-moving-block-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-moving-block-t">A five-foot stone moves on a lever, packing stones and logs</h3>
+<p class="chart-dek"><span class="s" data-src="7e28ac80">An Odisha stone carver at the Centre's workshop said 5 to 7 carvers lift a 4- or 5-foot stone by propping it with a sabal, a lever, and placing pethia stones beneath, since a crane costs a lot.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn"><div class="fig-drawing"><svg viewBox="0 0 328 404" data-fit role="img" aria-labelledby="fig-moving-block-st fig-moving-block-sd"><title id="fig-moving-block-st">Moving a stone of four or five feet without a crane, in five steps</title><desc id="fig-moving-block-sd">Five panels of one block of stone. One: a sabal, a lever, under one edge on a stone fulcrum. Two: the edge raised and a pethia, a packing stone, slid under it. Three: pethia under both ends. Four: the block rolled on three kila, wooden logs. Five: thick logs tied round the block on all sides and a chain pull lifting it. A sixth panel gives the block's size, 4 or 5 feet, and that 5 to 7 carvers lift it because a crane costs a lot.</desc><g transform="translate(4 4)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><text class="lab strong" x="8" y="18">1. Lever</text><path class="mb-ground" d="M6 112H152"/><rect class="mb-block" x="40" y="72" width="80" height="40"/><path class="mb-lever" d="M12 104L56 99"/><path class="mb-fulcrum" d="M22 112l6 -8l6 8z"/><text class="lab" x="8" y="36">the sabal, a lever,</text><text class="lab" x="8" y="50">under one edge</text></g><g transform="translate(166 4)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><text class="lab strong" x="8" y="18">2. Pack</text><path class="mb-ground" d="M6 112H152"/><rect class="mb-block" x="40" y="66" width="80" height="40" transform="rotate(-5 120 106)"/><path class="mb-lever" d="M12 110L52 96"/><rect class="mb-pethia" x="44" y="105" width="16" height="7" rx="2"/><text class="lab" x="8" y="36">a pethia, a packing</text><text class="lab" x="8" y="50">stone, slid in</text></g><g transform="translate(4 138)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><text class="lab strong" x="8" y="18">3. Raise</text><path class="mb-ground" d="M6 112H152"/><rect class="mb-block" x="40" y="58" width="80" height="40"/><rect class="mb-pethia" x="42" y="98" width="16" height="7" rx="2"/><rect class="mb-pethia" x="42" y="105" width="16" height="7" rx="2"/><rect class="mb-pethia" x="102" y="98" width="16" height="7" rx="2"/><rect class="mb-pethia" x="102" y="105" width="16" height="7" rx="2"/><text class="lab" x="8" y="36">pethia under</text><text class="lab" x="8" y="50">both ends</text></g><g transform="translate(166 138)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><text class="lab strong" x="8" y="18">4. Roll</text><path class="mb-ground" d="M6 112H152"/><rect class="mb-block" x="40" y="58" width="80" height="40"/><circle class="mb-kila" cx="52" cy="105" r="7"/><circle class="mb-kila" cx="80" cy="105" r="7"/><circle class="mb-kila" cx="108" cy="105" r="7"/><text class="lab" x="8" y="36">rolled on kila,</text><text class="lab" x="8" y="50">wooden logs</text></g><g transform="translate(4 272)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><text class="lab strong" x="8" y="18">5. Lift</text><path class="mb-ground" d="M6 112H152"/><rect class="mb-log" x="34" y="70" width="92" height="8" rx="3"/><rect class="mb-log" x="34" y="100" width="92" height="8" rx="3"/><rect class="mb-log" x="34" y="70" width="8" height="38" rx="3"/><rect class="mb-log" x="118" y="70" width="8" height="38" rx="3"/><rect class="mb-block" x="42" y="78" width="76" height="22"/><path class="mb-chain" d="M80 70V30M80 70L50 70M80 70L110 70"/><text class="lab" x="88" y="36">chain</text><text class="lab" x="88" y="50">pull</text><text class="lab" x="8" y="36">logs tied</text><text class="lab" x="8" y="50">all round</text></g><g transform="translate(166 272)"><rect class="mb-panel" x="0" y="0" width="158" height="128" rx="2"/><path class="mb-scale" d="M20 66h118M20 60v12M138 60v12"/><text class="lab strong" x="79" y="52" text-anchor="middle">4 or 5 ft</text><text class="lab" x="79" y="92" text-anchor="middle">5 to 7 carvers</text><text class="lab" x="79" y="106" text-anchor="middle">lift it; a crane</text><text class="lab" x="79" y="120" text-anchor="middle">costs a lot</text></g></svg></div><div class="fig-notes">
+<div><h4>Logs and a chain</h4><p><span class="s" data-src="3891b805">An Odisha stone carver at the Centre's workshop said big stones are rolled on kila, wooden logs, and that 7 to 8, 5 or 4 people together flip a stone over to work it.</span> <span class="s" data-src="7494acb6">Another said rather than pay repeatedly for a Hydra crane, carvers tie big, thick tree logs securely on all sides of a stone and lift it with a chain pull.</span></p></div>
+<div class="keep"><h4>No carver drawn</h4><p>No still of the Centre's film shows a block being moved, so the drawing holds only the stone and its timber. What rolling a stone does to hands is drawn with <a href="#fig-where-it-hurts">where the work hurts</a>.</p></div>
+</div></div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-quarry-rules" data-script="/monographs/konark-stone-carving/figures/fig-quarry-rules.js" data-facts="c4682820 846fc6cd 3fd38ef9" aria-labelledby="fig-quarry-rules-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-quarry-rules-t">The gates out of the hill: auction shut, industry and the temples open</h3>
+<p class="chart-dek"><span class="s" data-src="c4682820">An Odisha stone carver at the Centre's workshop said the government stopped stone mining by not opening the quarries for auction, so those who supply the stone smuggle out a little now and then.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-key" role="toolbar" aria-label="Light one gate" hidden><button type="button" aria-pressed="false" data-c="auction">Auction</button><button type="button" aria-pressed="false" data-c="industry">Industry</button><button type="button" aria-pressed="false" data-c="projects">Temple projects</button></div><div class="fig-dn"><div class="fig-drawing"><svg viewBox="0 0 328 312" data-fit role="img" aria-labelledby="fig-quarry-rules-st fig-quarry-rules-sd"><title id="fig-quarry-rules-st">Who may take stone from the hill: the ways out of the quarry and their gates</title><desc id="fig-quarry-rules-sd">A hill in section with its quarry. Four paths lead out. The path to auction has a shut gate. The path to industry, iron ore and chromite, has an open gate. A wide path to the temple projects has an open gate. A narrow dashed path to the carvers has no gate, labelled a little, now and then. Above, the state's 2019 policy reserves the artisans' quarries for its agencies.</desc><path class="qr-hill" d="M0 300L0 236C40 214 70 150 120 112C150 90 170 84 196 92C240 108 290 170 328 214V300Z"/>
+<path class="qr-quarry" d="M148 96L156 128H196L204 102"/><text class="lab strong mp-h" x="176" y="80" text-anchor="middle">the quarry</text>
+<path class="qr-path" d="M160 128C130 170 80 196 40 218"/><path class="qr-path" d="M170 128C168 170 150 210 118 244"/><path class="qr-path qr-wide" d="M186 128C200 170 230 196 250 222"/><path class="qr-path qr-narrow" d="M198 126C240 146 276 156 300 158"/>
+<g class="qr-gate qr-shut" data-g="auction"><path class="qr-post" d="M22 240v-22M44 240v-22"/><path class="qr-bar" d="M20 222h26M20 230h26"/><text class="lab strong mp-h" x="33" y="256" text-anchor="middle">Auction</text><text class="lab mp-h" x="33" y="270" text-anchor="middle">shut</text></g>
+<g class="qr-gate qr-open" data-g="industry"><path class="qr-post" d="M106 268v-22M128 268v-22"/><path class="qr-bar" d="M106 250l-14 -8"/><text class="lab strong mp-h" x="117" y="284" text-anchor="middle">Industry</text><text class="lab mp-h" x="117" y="298" text-anchor="middle">open</text></g>
+<g class="qr-gate qr-open" data-g="projects"><path class="qr-post" d="M240 246v-22M262 246v-22"/><path class="qr-bar" d="M240 228l-14 -8"/><text class="lab strong mp-h" x="251" y="262" text-anchor="middle">Temple</text><text class="lab mp-h" x="251" y="276" text-anchor="middle">projects</text><text class="lab mp-h" x="251" y="290" text-anchor="middle">open</text></g>
+<text class="lab strong mp-h" x="326" y="146" text-anchor="end">the carvers</text><text class="lab mp-h" x="326" y="176" text-anchor="end">a little,</text><text class="lab mp-h" x="326" y="190" text-anchor="end">now and then</text>
+<text class="lab strong" x="4" y="20">Reserved for the state's agencies:</text><text class="lab" x="4" y="35">the 2019 policy's gate</text><path class="qr-res" d="M150 42C160 60 166 74 170 86"/><path class="qr-res" d="M164 80l6 8l2 -10"/></svg></div><div class="fig-notes">
+<div><h4>The auction, shut</h4><p><span class="s" data-src="6dedf85a">An Odisha stone carver at the Centre's workshop said the mines of Kendujhri stone in Odisha's Kendujhri District closed down, as did those of kochila, a soft stone, and of green stone, traders saying the forest would be destroyed.</span> <span class="s" data-src="3973a7f0">Konark's handicraft market was further hit when the state government banned the mining of rocks, so stone has to be brought from Agra or other states at around Rs 3 lakh a consignment, OrissaPOST reported.</span> <span class="s" data-src="f153f47f">OrissaPOST reported fewer people taking up sculpting in Dhakotha village of Keonjhar, primarily because raw materials were unavailable after the state government enforced restrictions on the extraction of stones.</span></p></div>
+<div><h4>Industry, open</h4><p><span class="s" data-src="02892e69">OrissaPOST reported that while the government leased iron ore, chromite and other mines to industry and converted forest land, it allegedly gave short shrift to Jajpur's sculptors, many of whom stopped working for lack of stones.</span> <span class="s" data-src="abdb5661">It reported that Jajpur's district administration was not leasing stone mines to sculptors or arranging cheaper stone for them, despite the district's stone mines, so most sculptors were migrating out of the state.</span></p></div>
+<div><h4>The policy's gate</h4><p><span class="s" data-src="846fc6cd">Odisha's Handicrafts Policy-2019 says quarries used by artisans for making sculptures and statues shall be reserved for government agencies, which will facilitate the supply of stones to the artisans.</span> <span class="s" data-src="30eb1591">It says reserving them would also prevent the over-exploitation of such quarries by industrial use.</span> <span class="s" data-src="a36e1805">It says OMC, OSCHC Ltd or another Government of Odisha organisation shall be granted mining leases for stones suitable for handicrafts, to supply artisans, cooperatives and raw material banks.</span> <span class="s" data-src="bc96a85d">It calls the shortage of raw materials a major problem for the state's artisans and provides financial assistance to set up raw material banks in clusters or at strategic locations.</span></p></div>
+<div><h4>Reserved, but for whom</h4><p><span class="s" data-src="7bcd4dac 580ac2aa">Jajpur's khondalite survey report says six khondalite blocks were reserved for the Odisha Mining Corporation to support stone carving artisans, while Sambad English reported them reserved for a project under the ABADHA scheme to develop Puri as a World Heritage City, with OMC free to sell the stone its agencies do not need.</span></p><details class="differs"><summary>Sources differ</summary><p>The survey report names the artisans first; the notification, as Sambad English reported it, names the heritage project.</p></details><p><span class="s" data-src="3fd38ef9">A Steel and Mines Department notification reserved khondalite blocks for OMC at Chandia (4 acre), Sukhuapada (78.3 acre) and Teligarh (27.5 acre) in Jajpur, Gobindpur (20.3 acre) in Cuttack, and Kurumpada (1.67 acre) and Narangarh (4.67 acre) in Khordha.</span> <span class="s" data-src="469b8467">Khordha's survey report lists the Narangarh khondalite lease, held by OMC Ltd over 4.672 hectares, as working, with a 30-year lease period commencing 01.12.2020.</span> <span class="s" data-src="28eb4d93">It lists blocks under prospecting licence at Malipada (4.641 hectares), Deuli in Begunia (14.152 hectares) and Narangarh (2.215 hectares), and proposes artisan grade khondalite at Routpada and Kurumapada.</span></p></div>
+<div><h4>The temple projects, open</h4><p><span class="s" data-src="d8bb2d94">A Chief Badagrahi of Lord Jagannath alleged that khondalite is excavated from the temple's quarry only when the 12th-century shrine needs repair, but that 70 per cent of the quarry was excavated for the heritage corridor project.</span> <span class="s" data-src="d1c89865">OMC obtained environment clearance to mine khondalite at Parabhadi hill, at Bandareswar and Kesaraipur in Jajpur district, for the beautification of Puri town, and hundreds of locals opposed the decision.</span></p><p>Where that stone went is mapped in <a class="kv-figref inline" href="#fig-parikrama-flow" data-fig-ref></a>.</p></div>
+<div><h4>What is left for the carvers</h4><p><span class="s" data-src="bab42ee3">Jajpur's khondalite survey report says the availability of artisan grade stone for the state's craftsmen is dwindling day by day.</span> <span class="s" data-src="1b4180ad">For a sustainable supply of carving stone, the Shree Jagannath Temple Administration identified khondalite hills around Bandareswar and Kesharaipur in the Sukuapada area, and the Teligarh block at Chandital, to preserve for craftsmen.</span></p></div>
+</div></div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure></div>
+<div class="spread"><figure class="kv-fig wide" id="fig-carver-stock" data-facts="978f7fba 7de9e028" aria-labelledby="fig-carver-stock-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-carver-stock-t">A stock of one-foot pieces cannot make a four-foot god in the rains</h3>
+<p class="chart-dek"><span class="s" data-src="978f7fba">An Odisha stone carver at the Centre's workshop said small artisans can stock at most 5 or 10 quintals of stone, pieces within 1 foot, so a 4-foot sculpture cannot be made in the rains.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn"><div class="fig-drawing"><svg viewBox="0 0 328 172" data-fit role="img" aria-labelledby="fig-carver-stock-st fig-carver-stock-sd"><title id="fig-carver-stock-st">A small carver's stock at one scale beside the block a 4-foot sculpture needs</title><desc id="fig-carver-stock-sd">On a grid of one-foot squares, a row of stone pieces each within one foot, the stock a small carver can keep, 5 to 10 quintals at most. Beside them, a block 4 feet tall for a 4-foot sculpture. Its outline laid over one of the pieces reaches far above it: it will not fit.</desc><path class="cs-grid" d="M20 22v110"/><path class="cs-grid" d="M42 22v110"/><path class="cs-grid" d="M64 22v110"/><path class="cs-grid" d="M86 22v110"/><path class="cs-grid" d="M108 22v110"/><path class="cs-grid" d="M130 22v110"/><path class="cs-grid" d="M152 22v110"/><path class="cs-grid" d="M174 22v110"/><path class="cs-grid" d="M196 22v110"/><path class="cs-grid" d="M218 22v110"/><path class="cs-grid" d="M240 22v110"/><path class="cs-grid" d="M262 22v110"/><path class="cs-grid" d="M284 22v110"/><path class="cs-grid" d="M306 22v110"/><path class="cs-grid" d="M20 22h286"/><path class="cs-grid" d="M20 44h286"/><path class="cs-grid" d="M20 66h286"/><path class="cs-grid" d="M20 88h286"/><path class="cs-grid" d="M20 110h286"/><path class="cs-grid" d="M20 132h286"/><rect class="cs-piece" x="24" y="110" width="22" height="22"/><rect class="cs-piece" x="52" y="110" width="22" height="22"/><rect class="cs-piece" x="80" y="110" width="22" height="22"/><rect class="cs-piece" x="108" y="110" width="22" height="22"/><rect class="cs-piece" x="136" y="110" width="22" height="22"/><rect class="cs-piece" x="164" y="110" width="22" height="22"/><text class="lab strong" x="20" y="150">the stock: pieces within 1 foot,</text><text class="lab" x="20" y="165">5 to 10 quintals of them at most</text><rect class="cs-four" x="240" y="44" width="44" height="88"/><text class="lab strong" x="262" y="38" text-anchor="middle">4 ft</text><rect class="cs-try" x="24" y="44" width="44" height="88"/><text class="lab strong cs-no" x="76" y="70">will not fit</text><path class="cs-ft" d="M20 12h22"/><text class="ax" x="48" y="16">1 ft</text></svg></div><div class="fig-notes"><div><h4>Why buy from an agent</h4><p><span class="s" data-src="7de9e028">An Odisha stone carver at the Centre's workshop said stone comes by truck to Bhubaneswar or Puri, where carvers buy from an agent, because a truckload bought directly needs at least 5 to 7 lakh rupees.</span></p></div><div class="keep"><h4>Drawn to one scale</h4><p>Each square is a foot. How many pieces make a quintal is not stated, so the row shows pieces, not a count.</p></div></div></div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+
+</div>
+</figure></div>
+</div>
+</section>
