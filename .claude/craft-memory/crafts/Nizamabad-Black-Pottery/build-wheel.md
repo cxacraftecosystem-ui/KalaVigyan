@@ -54,6 +54,11 @@ Quick renders of `craft-lane/nbp-wheel` (`Craft page`, `quick=true`), read from 
 | Run | Page digest | Hard gates | Checks in my chapters | What it cleared, what it showed |
 |---|---|---|---|---|
 | 48385057590 | `70db9f85` | all pass (19 figures, 89 of 89 sentences cited, 31 sources, no console errors, no overflow, accessibility clean at 360 light and dark and 1440, first load 743 KB) | blank columns 2 (Fig. 21's two panels, Fig. 3's board), small labels 0, small targets 0, dark strokes 9 (Figs. 4, 21, 24, 25, 26, 31), told twice 0 | First render. Fixed: Fig. 3's board stacked, its rule across; Fig. 21's panels stacked; leads that crossed a material fill removed (Figs. 4, 24, 26, 25), labels set beside their layers; inks on the clay (the vase's lip, the pins, the burnished surface line) in the fixed black; the slip layer of Fig. 31 unstroked; the air of its groove and Fig. 21's clay lump at 2 px. |
+| 48386839692 | `8885ea65` | all pass | blank columns 0, small labels 0, small targets 0, dark strokes 2 (Fig. 24's ear pin on the panel's edge, Fig. 25's surface line), told twice 0 | Fixed: the ear pin moved inside the vase; Fig. 25's surface left to the body's own outline. |
+| 48387427052 | `dc27c263` | all pass | **all clear** | |
+| 48388005153 | `df8c5760` | all pass | **all clear** | After adding Fig. 27's track slider, Fig. 29's tool picker, Fig. 32's traced band lit on its photograph, and Fig. 3's larger shelf vase. |
+| 48389279957 | `a8461327` | all pass | dark strokes 1 (Fig. 22's new inch guides in the rule colour) | After tracing Fig. 22's tools onto the ruler, one credit line for Figs. 20 and 22, and Fig. 31's sentence on the GI's two orders. Fixed: the guides in the line token, dotted. |
+| 48389867257 | `498a6d33` | all pass (91 of 91 sentences cited, 31 sources, first load 756 KB) | **all clear**: blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 0 | The last render. Told twice is 0 on this branch only: six facts are shared with smoke's chapters (For other lanes). |
 
 ## For other lanes
 
@@ -81,4 +86,7 @@ Quick renders of `craft-lane/nbp-wheel` (`Craft page`, `quick=true`), read from 
 
 ## Tokens and minutes
 
-(filled at the end)
+- **Minutes:** about 60 of wall time, 00:19 to 01:19 IST on 2026-12-10, six quick renders of about 5 minutes each among them.
+- **Tokens:** about 150 turns; the context peaked at about 240,000 tokens; about 75,000 output tokens (four chapters, 13 scripts, the tracers, these notes); cumulative input roughly 15 to 20 million tokens, almost all cached re-reads.
+- **Calls:** no research reads and no proposals; 3 `get_proposal` reads (the three queued second-wave facts, all refused).
+- **Tools made** (in `.../scratchpad/nbp/wheel/`): `trace.cjs` (a marching-squares tracer over sharp's pixels), `pieces2.cjs`, `band2.cjs`, `band3.cjs`, `tools.cjs` (the tracings), `build.mjs` (fills each chapter's tracings and picture tags from `src/`), `gates.mjs` and `count.mjs`.
