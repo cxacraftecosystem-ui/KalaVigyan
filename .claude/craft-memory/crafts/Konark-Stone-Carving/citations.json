@@ -3239,6 +3239,33 @@
         }
       ]
     },
+    "906820dc-9028-4fd5-bda2-699e4b792941": {
+      "text": "In Dhakotha's Patthar Kundo craft the shaped soapstone is fixed to the lathe's turning bar with melted Kulsum glue from the Kusum tree, Schleichera oleosa, heated before turning for a stronger bond and heated again after turning to unglue the turned form.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "This tool is used to fix raw stone block over its head component, using melted Kulsum glue.",
+          "locator": "lines 217-219"
+        },
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "Post-turning heating process, to un-glue the turned form.",
+          "locator": "line 299"
+        },
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "Pre-turning heating, to achieve stronger glue bounding, between soapstone and turning-bar's head end.",
+          "locator": "lines 294-295"
+        },
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "Botanical name of this tree is- Schleichera Oleosa, and belongs to the family of Sapindaceae.",
+          "locator": "lines 291-292"
+        }
+      ]
+    },
     "b22cb620-1fec-44b3-81f9-312813d5fa65": {
       "text": "In the Centre's expert-artisan session an Odisha stone carver said diamond tools for hard stone work are ordered from outside and worked slowly, taking four to five days, and the hair, face and ears about seven to eight days.",
       "field": "PROCESS",
@@ -3345,6 +3372,28 @@
           "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
           "quote": "One side of it is indented, one side has an edge and one side is like this. Holding a wooden or iron hammer to this, we hit it quite softly.",
           "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        }
+      ]
+    },
+    "02ea570a-a1a3-4ff2-9338-833dc3751a8f": {
+      "text": "In the Dhakotha soapstone cluster of Kendujhar, Patthar Kundo turning is done on a handmade wooden lathe the craft community built itself, by two craftsmen: one rolls its axis one way and back with a pulling rope while the other cuts the stone with carving tools.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "The first craftsman holds the pulling rope in his both hands and perform axis rolling in clockwise and in anticlockwise direction; while the another craftsman preforms stone carving process, with the help of different carving tools.",
+          "locator": "lines 191-194"
+        },
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "This turning process requires a set of two craftsmen to perform craftsmanship.",
+          "locator": "line 191"
+        },
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "The wooden, handmade wooden lathe system is developed by the craft community members themselves and being used for craftsmanship purposes.",
+          "locator": "lines 187-189"
         }
       ]
     },
@@ -7968,6 +8017,23 @@
         }
       ]
     },
+    "81ed1f46-1cf3-433a-ac9b-15b2c266cd95": {
+      "text": "Raghunath Mohapatra announced a plan to build an Aditya Narayan temple near Puri, billed as another Konark, bought 100 acres for it, and said it would take 600 sculptors eight years where Konark had taken 1,200 sculptors twelve.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "While 1,200 sculptors took 12 years to complete the Konark temple, my project will be complete in eight years and involve 600 sculptors",
+          "locator": "paragraph 13"
+        },
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "Mohapatra announced his long-cherished dream of building the Aditya Narayan (another name for the Sun god) temple near Puri eight years ago. It was billed to be another Konark. He bought 100 acres of land and started working on his mega project.",
+          "locator": "paragraph 12"
+        }
+      ]
+    },
     "dd6e7921-8248-43cd-86cd-c4dc3f54c54b": {
       "text": "Raghunath Mohapatra, versed in the Shilpa Sastra, never used machines in his stone sculpting; his only tools were a chisel and a hammer.",
       "field": "HISTORY",
@@ -8332,6 +8398,23 @@
         }
       ]
     },
+    "4b9eeb70-a6c1-4473-8701-17c1b8482cfe": {
+      "text": "The Hindu wrote that Raghunath Mohapatra was 16 when officials of the State Handicrafts Department spotted his talent and offered him a trainer's job at the Handicraft Training and Designing Centre, Bhubaneswar, where he rose to become the Centre's superintendent.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "He rose to finally become the Centre superintendent.",
+          "locator": "paragraph 11"
+        },
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "He was 16 when his talent was spotted by some officials of the State Handicrafts Department and he was offered the job of a trainer at the Handicraft Training and Designing Centre, Bhubaneswar.",
+          "locator": "paragraph 11"
+        }
+      ]
+    },
     "3af58fec-5ec8-4379-ac22-551e1f9156f8": {
       "text": "The Hindu wrote that Raghunath Mohapatra won the National Award for sculpture at the young age of 21.",
       "field": "HISTORY",
@@ -8341,6 +8424,18 @@
           "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
           "quote": "Winning the National Award for sculpture at the young age of 21 helped him give shape to his imagination early on.",
           "locator": "paragraph 4"
+        }
+      ]
+    },
+    "56c63957-c8ab-46e8-bbf1-37ebe47e0193": {
+      "text": "The Hindu wrote that Raghunath Mohapatra, a primary school dropout, sold stone idols to pilgrims in the streets of Puri.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "A primary school dropout, who sold stone idols to pilgrims in the streets of Puri, Raghunath was born into a traditional family of sculptors of the Pathuria Sahi (colony of stone-carvers).",
+          "locator": "paragraph 9"
         }
       ]
     },
@@ -9844,6 +9939,23 @@
           "sourceId": "2b86a4b3-3a78-568e-8f36-dbbda01e9755",
           "quote": "The figures genrally carved depict odissi dance poses (mudras) .Sculptures are dressed and ornamented with traditional Orissan graments and jewellery.",
           "locator": "G.I. Application Number 87, (K) Uniqueness, p. 62"
+        }
+      ]
+    },
+    "1fff84ef-cb99-4f2a-b288-47080dacd884": {
+      "text": "The Hindu names among Raghunath Mohapatra's works the Mukteswar Gate in red sandstone at Surajkund, three 20-feet-tall white sandstone Buddhas at a monastery in Ladakh, the white sandstone Buddhas atop the Dhauli hills and the replica Konark horse at Bhubaneswar's Master Canteen square.",
+      "field": "DESIGN",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "The majestic Mukteswar Gate in red sandstone at the popular Surajkund crafts-fair complex, near the national capital, and the three 20-feet-tall statues of Buddha in white sandstone at the monastery in Ladakh are the other signature pieces by the sculptor",
+          "locator": "paragraph 6"
+        },
+        {
+          "sourceId": "60093d75-6a48-5078-833b-ebc3bcd6c654",
+          "quote": "Odisha boasts numerous creations of the legend, like the white sandstone Buddha statues atop the historic Dhauli hills near Bhubaneswar and the replica of the Konark horse at the Master Canteen square in the heart of the city",
+          "locator": "paragraph 7"
         }
       ]
     },
