@@ -557,3 +557,11 @@ PHML named two pairs that passed the DUPLICATE gate together. Both stay held; no
 - Watt's kabis: cite `17511ed0` (PHML), not `a5bef19b` (SMK).
 
 Six works are also cited at more than one address (Watt, Dobbs, Saraswati, Birdwood, Ceramics Technical, the TOI 2015 report): the stitch numbers each once (the storyboard names the record for each).
+
+### 10.5 Lane S2's named gaps (2026-12-09)
+
+S2 sent 65 proposals (`research-s2.md`, with every key, outcome, chapter and home figure); at its one read, 29 had published and 28 were still queued. Where its chapters fall short, the gap and the searches made are in `research-s2.md`, "Chapters against target, and the named gaps". In short:
+- **Chapter 3, Pond clay:** 7 to 9 short (1 published, 2 queued). The clays' tables (G01) need the owner's copy of Prasad and Maiti 1998; the mica (G03) is P2's surveys; the makers' words are the Centre's transcripts (M2). No other study names the district's clays.
+- **Chapter 10, Silver without silver:** 9 to 14 short (1 published, 5 queued). No measured composition of the inlay exists (G19); the Deepak film (G34) and Fig. 50's stills are the Centre's; general metal chemistry is refused as "too general" (s2-032).
+- **Chapter 11, Mercury, lead and the hand:** 3 to 9 short (3 published, 6 queued: the WHO and kiln-smoke facts). No study of mercury exposure in Indian amalgam work was found (G59; WHO's Bhutan study is the nearest); refractory ceramic fibre guidance in India (G62) needs Morgan Thermal Ceramics' Indian SDS, which only the owner can supply (Cloudflare).
+- **Chapters 4, 8 and 9** reach their targets if the queued facts publish: 4 is at target now.
