@@ -14,6 +14,8 @@ The chapter files were written by a generator kept in the session scratchpad (`s
 | 15 | The carvers | 43 (50) | 19 (19) | 4 |
 | | **Lane** | **194 (178)** | **57 distinct** | **18** |
 
+Counts after the last commit (`e5be597e`).
+
 Ch. 13 and 15 are short of their sentence targets because their published facts are used up: every fact homed in Figs. 62 to 66 and 72 to 75 by the research logs is cited, except where another lane holds the home (`3973a7f0` Fig. 25, `12bf3b1d` Fig. 57). Ch. 15 was already named 6 facts short by lane G; the four queued lane-G facts that have since landed (`f55a1dbd`, `fffd6867`, `778f178a`, `d33f76ce`) are all used. No sentence was padded to reach a number.
 
 ## The traced wheel (pushed first, commit `6bbebeb9`)
@@ -45,11 +47,22 @@ Traced from `img/konark-wheel-frontal` (P10) in Fig. 6, `<g class="ksc-wheel">`,
 
 **Openers.** Ch. 2: the grey relief panel in its box (`workshop-film-grey-relief-panel-in-box`, the EPCH's "story bases in frames"). Ch. 12: the Dhauli elephant (P51); the 1848 Fergusson lithograph beside the colonial-neglect sentence. Ch. 13: the workshop's display of carved pieces (P53). Ch. 15: the small pale seated figure (`workshop-film-white-seated-figure`), **not** a carver at work: the lead's decision says the page shows no one whose age is not recorded, and no carver's age is recorded in the transcripts or the dossier, so no photograph of a person is used in these four chapters (P58 is left for the lead to decide).
 
+## Where these chapters fall short (said plainly)
+
+- **Interactions.** Of the storyboard's reader actions only two are built: the records/claims toggle (Fig. 58) and the days and day-rate buttons (Fig. 64). Not built: press-to-light in Fig. 2, the wall/bench toggle (Fig. 3), the pose stepper (Fig. 4), press-a-step (Fig. 5), press-the-hub (Fig. 6), step-through (Fig. 59), carve-the-block (Fig. 63), press-a-road and press-a-room (Figs. 65, 66), listen (Fig. 72), the two-count toggle (Fig. 73). Each figure is complete at rest without them.
+- **Tracing.** Only the wheel is a true tracing. The shelf pieces (Fig. 2), the two dance bodies (Fig. 4), the temple elevation (Fig. 3), the rooms (Fig. 66) and the bench (Fig. 75) are drawn after the photographs, simpler than Bamboo's traced heads; a reviewer may call the shelf pieces plain.
+- **Maps.** Figs. 61 and 65 were designed on the land lane's base map (D4); neither uses it (Fig. 65 is bands of reach; Fig. 61 lists its places).
+- **Prose density.** Some notes run long at 360 (Fig. 74's "One cluster, counted", seven sentences; Fig. 60's Raghunath Mohapatra note); they are the figure's own facts, not side research, but they read as walls on a phone.
+- **Targets.** Ch. 13 is 3 sentences and ch. 15 is 7 short of target (above); both have used every fact the research homed there.
+- **Voices.** English only (Fig. 72): no held quote is in Odia or Hindi.
+
 ## Renders
 
 | Run | What it showed | What was fixed |
 |---|---|---|
-| `48376292554` | (see below) | |
+| `48376292554` (commit `a1ac3887`) | Every hard gate passed (23 figure elements on the four chapters, 192 citations all resolving, no console error, no overflow, no accessibility violation). Checks: smallLabels 0, smallTargets 0, toldTwice 0; **blankColumns 2** (the voices' three-column grid, Fig. 72); **darkStrokes 19** in my figures: lamp-black open lines on the dark panel (Figs. 2, 3, 6, 63, 66), the khadi line token over stone fills (leaders, plan wheels, the pink band, Fig. 2's inner lines), the claim marks' differ stroke on the record's courses, faint grid lines and band edges (Figs. 60, 65), the tablet's cut lines and the price stele's margin edge. | Voices set as balanced columns (`columns: 2 20rem`, each voice unbroken); every line split into "on the panel" (line token) and "inside the stone" (lamp-black); the wheel's knots kept inside the thin spokes; leaders start outside the bodies and columns; plan wheels filled sahana, unstroked; band and margin strokes dropped; the masters' grid became axis ticks; claim marks edged in lamp-black. Fig. 3's horse now the shelf's horse silhouette. |
+| `48377219805` (commit `55026853`) | Every hard gate passed (weight too). Checks: blankColumns 0, smallLabels 0, smallTargets 0, toldTwice 0; **darkStrokes 2**: two lamp-black inner lines that ran off the stone onto the dark ground (the seated god's base curve, in Figs. 2 and 66; the arched figure's arms and the elephant's ear in Fig. 2). | Those three inner lines removed. Fig. 62's note sentence that retold the tablet's four 2007-08 dates (`dbec8b8f`) dropped; the fact stays in the tablet's `data-facts` (lesson 57). |
+| `48377879140` (commit `e5be597e`) | **Clear.** Every hard gate passed (figures, citations, console, overflow, accessibility, weight); page digest `8d27710820d054f5`. Checks in these chapters: blankColumns 0, smallLabels 0, smallTargets 0, darkStrokes 0, toldTwice 0. | nothing left open by a check; the screens were looked at for runs 1 and 2 (1440 light, 360 light and dark) and the layout fixes above came from them |
 
 ## For other lanes
 
@@ -66,4 +79,4 @@ Traced from `img/konark-wheel-frontal` (P10) in Fig. 6, `<g class="ksc-wheel">`,
 
 ## Tokens and minutes
 
-About 3 hours (23:45 to about 02:45 IST). Tokens: about 330,000 read and 90,000 written, estimated from the conversation's length; the session's meter is the authority.
+About 3 hours 30 minutes (23:45 to about 03:15 IST), three quick renders. Tokens: about 350,000 read and 95,000 written, estimated from the conversation's length; the session's meter is the authority.
