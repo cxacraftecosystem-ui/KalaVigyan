@@ -266,3 +266,294 @@ The storyboard's targets total 746 cited sentences and 125 works of the page's o
 - **Order.** MM first (the C-facts and stills cost no reads and unlock chapters 1, 2, 5, 7 and 8); SMK and PHML in parallel; KHR last, since kin pictures and the glossary read the rest. The account's 480 reads an hour are shared with Konark's lanes (lesson 35); size each wave to it.
 - **Waves.** At most 20 facts a call, 100 a lane a wave; log keys and proposal ids; never poll (lesson 10).
 - **The build starts only when every chapter is at target** or its shortfall is listed here as a named gap with what was searched (lesson 48).
+
+## 10. Second wave
+
+Written 2026-12-09 by the settle pass, from the count in `storyboard.md` ("Published against target (settle, 2026-12-09)").
+
+**Where the first wave stands.**
+- **Facts.** The page holds 497 facts against 746 sentences: 426 about the craft, its place or its kin, and 71 general clay-family science.
+- **Works.** 84 works (53 of them new) in 92 cited source records, against 135 works (125 its own).
+- **Outcomes.** All are final. The five KHR re-sends published, and no QUOTES refusal is left to fix.
+- **At target.** Chapters 1, 14 and 17. Chapter 8 only with its 20 general facts.
+- **Met at the build** from held facts: chapters 0, 16, 18 and 19.
+- **Short:** below, chapter by chapter. Each lists what is still needed, candidate sources not yet tried (named in this file's sections 2 to 5 or in a lane's log, and absent from every lane's record of what it read), and the searches already made.
+
+### 10.1 What each chapter still needs
+
+**Chapter 2, The work** (9 short; 14 by craft facts; works at target).
+- **Still needed:**
+  - the pieces' sizes (G32);
+  - when paint entered the work (G38);
+  - a Nizamabad surahi (P13), and whether a surahi holds water (G20);
+  - the red and stone-burnished wares the area also makes.
+- **Not yet tried:**
+  - Ceramics Technical's line that the area also makes red and stone-burnished pottery, and Outlook's that it makes the usual red terracotta (both read, neither proposed);
+  - IGNCA, the Crafts Council of India, and NID or NIFT design interventions in Nizamabad (G38);
+  - the British Museum's collection (P13).
+- **Searched:**
+  - the ODOP gifting catalogue (Ottawa, December 2022; its Nizamabad entry, p. 59, gives no size or price);
+  - the DC Handicrafts page (unreachable);
+  - `list_field_photos` (grid captions only).
+
+**Chapter 3, Pond clay** (4 short; 27 once its 23 general facts are set aside).
+- **Still needed:**
+  - the 1998 study's tables: composition, plasticity, shrinkage and strength of the Dhuripur, Bhairopur and Nasirpur clays (G01);
+  - the mica: which, how large, how abundant (G03);
+  - the makers' further words on judging a pond.
+- **Not yet tried:**
+  - a soil survey of Azamgarh (NBSS&LUP);
+  - the GSI district resource map;
+  - CGWB's district report at a current address;
+  - Current Science 106(3), 2014, p. 428: its iron-rich biotite mica is NBPW's, not Nizamabad's, so at most a kin line for Fig. 8.
+- **Searched:**
+  - OpenAlex, Crossref, CORE, DOAJ, Zenodo and the web for Nizamabad, Azamgarh, kabiz and black clay (SMK): only Tripathi and Singh 2018, and Das 1942, unread;
+  - CGWB's brochure (TLS failure; old address 404).
+
+**Chapter 4, Kabiz** (2 short; 3 works short).
+- **Still needed:**
+  - a second published recipe for Fig. 14, read against sb-007 and sb-008 as sources differ;
+  - mango-bark and adhatoda chemistry named for the craft (G07);
+  - what soda does in the slip (G05) and the settling (G06);
+  - why the kabiz soil "shines in the dark" (G04).
+- **Not yet tried:**
+  - Ovla's lines 64 and 65, a slip of 30 kg yellow clay, 5 kg mango bark, 1 kg each of bamboo and Aarush leaves and 350 g of Khar soda (read by KHR, not proposed);
+  - CSIR's *Wealth of India* and ENVIS plant pages (G07);
+  - Hindi press reports that name Avantika Dham's soil (Amar Ujala, Dainik Jagran; G04).
+- **Searched:** SMK's searches above. Kabiz is held as a yellow ochre, a yellow earth and fuller's earth, and a red lustrous soil.
+
+**Chapter 5, Wheel and kharad** (17 short; 18 by craft facts).
+- **Still needed:**
+  - each tool's name, use and step (G26, G27);
+  - the film's steps and stills (G23);
+  - the trimming and drying in other sources.
+- **Not yet tried:**
+  - Saraswati 1966's Azamgarh tool names (pir, thapi, china) and its patterns cut on leather-hard green ware (read by SMK, not proposed);
+  - the steps of the 14-step film not in the local copy (1, 2, 8 and 13);
+  - meenakshi's six recordings, which look untranscribed (G25).
+- **Searched:**
+  - the Field Repository's grid captions;
+  - the transcripts (C-facts all sent);
+  - no published source names sutuwa, ghont or chholni (MM).
+
+**Chapter 6, Ghont and oil** (10 short; 14 by craft facts; 3 works short).
+- **Still needed:**
+  - who oils and how;
+  - lacquer now (G36);
+  - gloss against temperature for a named ware (G11);
+  - the five surfaces' stills (Fig. 28).
+- **Not yet tried:**
+  - Ovla lines 69 and 70: women apply mustard oil before polishing with a dry cloth;
+  - IGNCA or Crafts Council documentation on why the oil is used (G10).
+- **Searched:**
+  - the oil's strength was refused twice (smk-015, 015b), and the oil-and-cloth sheen once (smk-050);
+  - the ODOP portal's Hindi lacquer line is published (`371e56a4`).
+
+**Chapter 7, Nakkashi** (12 short).
+- **Still needed:**
+  - the named motifs identified on pieces (G28);
+  - Fig. 31's order from a further source;
+  - who carves and how long a band takes.
+- **Not yet tried:**
+  - Saraswati 1966: Nizamabad and Patan "famous for their skill" in engraving furrowed designs, and the needle;
+  - the Times of India of 24 April 2024: the carving before the clay coat and the oil;
+  - Kalita and Devi 2026 (*History of Science and Technology*, CC BY), which names Nizamabad (twigs);
+  - GI Journal 68's plates (held) read for motifs;
+  - the Crafts Council of India and IGNCA.
+- **Searched:**
+  - jhoomar, bel and laung (nothing);
+  - the Ceramics Technical "Designs galore" section (only `ed45396f`);
+  - the DC Handicrafts page (unreachable);
+  - Birdwood's etching after baking was refused as a duplicate of `b7524b0d`.
+
+**Chapter 8, The sealed fire** (at target; 19 short by craft facts).
+- **Still needed:**
+  - a measured firing temperature (G12);
+  - the ceramic blanket's use by Indian potters (G14);
+  - overfiring (G16) and the ring (G17) beyond the makers' words;
+  - the furnace films (G24).
+- **Not yet tried:**
+  - IICD paragraphs 20 and 22: ceramic wool replaced sand and sacks; at 700 to 800 °C the wool is removed, the lid opened and dried goat dung put in;
+  - Ovla line 142: their LPG kiln reached 770 °C in 5 hours;
+  - Kalita and Devi 2026's rice husks (M2 reads that source);
+  - the Khurja common facility centre's and TERI's kiln documents (G14).
+- **Searched:**
+  - NIT Rourkela's patent (names no craft, not sent);
+  - Dobbs's sealed jar (refused as a duplicate of `032106bc`);
+  - Watt's closed jar (phml-019, refused).
+
+**Chapter 9, Why black** (3 short; 17 by craft facts; 4 works short).
+- **Still needed:**
+  - the carbon and the iron of Nizamabad ware itself (G08, G09);
+  - its section (G22);
+  - kin geochemistry that names its place.
+- **Not yet tried:**
+  - Current Science 106(3), 2014, p. 428 (NBPW geochemistry: ferrous silicate, carbon deposition, iron-rich biotite mica, cooling in a reducing atmosphere), robots-blocked, its PDF in `.../scratchpad/nbp/smk/dl-cs2014/`: `supply_source`, then quote;
+  - Ovla line 88's reaction ("3Fe2O3 + CO → 2Fe3O4+CO2"), kept as the source writes it.
+- **Searched:**
+  - Tripathi and Singh 2018 mined (smk-001 to 010, 042, 043);
+  - Kanungo 2024 (MUSE, one line; ScholarSpace and BHU bot-checked);
+  - Bhardwaj 1979 (borrow only).
+
+**Chapter 10, Silver without silver** (15 short; 2 works short).
+- **Still needed:**
+  - a measured composition of the inlay (G19);
+  - how mercury takes up the metals, from a source naming a craft (G18);
+  - the Deepak film's proportions (G34);
+  - Fig. 50's stills;
+  - metal prices now (G52, cond.).
+- **Not yet tried:**
+  - CAMEO's Mercury, paragraph 3: "Mercury forms alloys, called amalgams, with most metals except iron and platinum". This may be refused as general (lesson 46); try once.
+  - The V&A's and the British Museum's conservation records for inlaid pieces.
+  - Bidriware's 152 facts reach the page by `--with` and need no proposal.
+- **Searched:** the colonial and survey accounts of the inlay are all sent (smk-024, 027, 046; phml-010, 015).
+
+**Chapter 11, Mercury, lead and the hand** (12 short; 4 works short).
+- **Still needed:**
+  - mercury exposure in Indian amalgam work (G59);
+  - lead release from Indian ceramic ware (G60);
+  - wheel potters' musculoskeletal disorders in India (G61);
+  - refractory ceramic fibre guidance (G62).
+- **Not yet tried:**
+  - Toxics Link, NIOH and CPCB (G59); FSSAI (G60); DGFASLI (G62);
+  - PubChem's GHS lines for mercury through `lookup` (H330, H372; its page is drawn by script);
+  - Blue Pottery's held lead facts by `--with` (`2854d270`, `be5ebab9`, `cfbadfcd`, `f700b2d7`).
+- **Searched:**
+  - "Nizamabad mercury health", "mercury exposure artisans India amalgam", "mercury gilding India craftsmen", "निजामाबाद पारा जस्ता" (KHR);
+  - BIS IS 9806 found but not read (a general standard).
+
+**Chapter 12, Azamgarh's ponds** (27 short; 29 by craft facts; 8 works short).
+- **Still needed:**
+  - the water bodies by ownership and use (D3, G43);
+  - livestock now (D4, G44);
+  - sodic land as a map (D2);
+  - the town's Census 2011 figures and the places of Avantika Dham, Kotila and the three ponds (G40);
+  - the district's geology in section (G41);
+  - drought years (G45);
+  - potters' right to pond clay now (G56).
+- **Not yet tried:**
+  - the Census 2011 District Census Handbook for Azamgarh, in the catalog (`censusindia.gov.in/nada`) that gave the 1961 monograph;
+  - IMD's district rainfall reports (G45);
+  - the UP Minor Minerals (Concession) Rules and the Mati Kala Board's scheme documents (G56);
+  - CSSRI papers on the usar of eastern Uttar Pradesh (G42);
+  - the UP fisheries department's pond-lease rules (G43);
+  - the Water Bodies Census volume 2's Uttar Pradesh pages by `supply_source`.
+- **Searched:**
+  - PHML's 19 searches and 3 lookups (Wikidata: the town `Q2424539`; no item for the ponds' villages or Avantika Dham);
+  - data.gov.in (form-gated) and DAHD's all-India PDF;
+  - the ICAR atlas (Table 25 used);
+  - NRSC's atlas and UPBSN (not reached).
+
+**Chapter 13, History** (13 short; 14 by craft facts; 3 works short).
+- **Still needed:**
+  - the origin stories beyond Kutch;
+  - the 20th century between 1911 and 1989;
+  - dated pieces in open collections (P28);
+  - the GI's date as other sources give it.
+- **Not yet tried:**
+  - Ovla lines 22 to 28 (the Nawab of Azamgarh and the King of Kutch) and line 33 (the GI granted in 2013, against the registry's 2015: a differ);
+  - News18 Hindi on the Prime Minister's gift list;
+  - the Times of India of 24 April 2024 on the G7 gift of 2022;
+  - the British Museum's collection.
+- **Searched:**
+  - the V&A (one piece, `c3cfaafb`, supplied; its API finds no Nizamabad pottery);
+  - the Met's API (410);
+  - Birdwood's India Museum jug (refused, not traced);
+  - the Imperial Gazetteer (refused as "adding nothing").
+
+**Chapter 15, The potters** (26 short; 1 work short).
+- **Still needed:**
+  - the makers' own account of their families' division of work;
+  - learning by stage;
+  - who has left and why;
+  - women's work now.
+- **Not yet tried:**
+  - meenakshi's six recordings (about 64 minutes; G25);
+  - Live Hindustan's report on Nizamabad's women in black pottery (Hindi);
+  - Ovla lines 94 to 96 (only five potters had visiting cards, in Hindi; packing in newspaper and wood shavings);
+  - the Times of India of 24 April 2024 (the local facilitation centre);
+  - an EPCH or DC Handicrafts diagnostic study of the cluster, a SIDBI cluster profile, the UP Mati Kala Board (G58).
+- **Searched:**
+  - Fisher, Chatterjee, the 1911 and 1989 gazetteers, the 1961 Census, PIB and the TOI 2026 counts (all sent);
+  - TOI 2026's youth returning (refused, "a general trend").
+
+**Works only** (no new facts needed):
+- **Chapter 17, Kin** (22 works short) through `--with` (Bidriware, Blue Pottery of Jaipur, Khurja Pottery). The Gorakhpur-Terracotta page holds no facts.
+- **Chapter 18, Reading** (20 works short) through dictionary entries for the remaining glossary words (upla, kanda, musar, reh, usar, tasla, phawda, kudal) once a quotable dictionary is found.
+- **Chapter 19, Where the sources differ** (17 works short) through further disputes: the GI's year (Ovla), the inlay before or after the kiln (Chatterjee against Dobbs and the 1911 gazetteer), the five distances, the age.
+
+### 10.2 The lanes
+
+Three lanes; no chapter sits in two.
+- **One source, one lane.** Each source named here is read by one lane only. That lane sends every line of the source, whatever its chapter, and logs each fact's chapter. In the first wave, two lanes mined Dobbs, Watt and Birdwood in the same hour, and two facts went in twice.
+- **The rest of the method** is `research-brief.md`'s: batches of 20, at most 100 a lane, keys `nbp-<lane>2-NNN`. The account's 480 reads an hour are shared with Konark.
+
+| Lane | Chapters (facts to bring) | Sends, about | New works | Gaps | Sources it alone reads |
+|---|---|---|---|---|---|
+| **P2, place and people** | 12 (29), 13 (14), 15 (26): **about 70** | 90 | 12 | G03 and G41 (the surveys), G04 (the Hindi press), G29, G40, G43 to G45, G56, G58; D2 to D4 | the Census 2011 handbook; CGWB, GSI and NBSS&LUP; the Water Bodies and Livestock censuses; IMD; the UP minor-mineral rules and the Mati Kala Board; CSSRI; UP fisheries; Hindi press (Live Hindustan, News18 Hindi, Amar Ujala, Dainik Jagran); the Times of India of 24 April 2024, all but its carving line; Ovla lines 22 to 28, 33 and 94 to 96; the colonial texts' unused lines (Fisher, Dobbs, Chatterjee, the 1911 and 1989 gazetteers); EPCH, SIDBI and NABARD cluster studies; the British Museum (P28) |
+| **M2, making** | 2 (10), 5 (18), 6 (12), 7 (12): **about 50** | 65 | 3 | G23, G24, G26 to G28, G32, G34, G36 to G38; Fig. 31's order | Saraswati 1966's unused lines; Kalita and Devi 2026; Ovla lines 69 and 70; the Times of India 2024's carving line; Ceramics Technical's and Outlook's red-ware lines; IGNCA, the Crafts Council of India, NID and NIFT; GI Journal 68's plates; the Centre's films and the Field Repository's records, with meenakshi's recordings once transcribed (their chapter 15 lines count for P2's chapter) |
+| **S2, science, silver and health** | 3 (10), 4 (3), 8 (10), 9 (15), 10 (15), 11 (12): **about 65** | 85 | 13 | G01, G02, G05 to G22, G59 to G62 | Current Science 2014 (supply first); IICD paragraphs 20 and 22; Ovla lines 64, 65, 88 and 142; CAMEO's Mercury; Tripathi and Singh 2018's unused lines; *Wealth of India* and ENVIS; Toxics Link, NIOH, CPCB, FSSAI, BIS and DGFASLI; PubChem by `lookup`; the Khurja and TERI kiln documents; museum conservation records of inlay; Prasad and Maiti 1998 and Das 1942 once the owner supplies them |
+
+- **The total.** About 185 accepted facts and 28 works. The rest is named below, or is chapter 3's and chapter 8's general science, which the gate will not take more of.
+- **Kin, reading and the differ board** need no lane. Their works come at the build.
+- **Chapters at target** (1, 14 and 17) take no more facts this wave.
+
+### 10.3 Named gaps: what cannot be had this wave
+
+Each names what was searched (above or in the lanes' logs) and who can close it.
+
+1. **Prasad and Maiti 1998**, *Transactions of the Indian Ceramic Society* 57, DOI 10.1080/0371750X.1998.10804855. The CGCRI repository's PDF is "Restricted to Registered users only" and Taylor & Francis answers 403. **The owner's library copy**, given by `supply_source`. It closes G01, and G03 and G20 if its tables give mica and porosity; Figs. 7, 8, 12 and 35.
+2. **S. S. Das, "Nizamabad Pottery"**, *Transactions of the Indian Ceramic Society*, 1942, DOI 10.1080/0371750x.1942.11011944. Taylor & Francis answers 403 and no open copy exists. **The owner's library copy.** G02, G12, G20.
+3. **Books and theses no fetcher can read:**
+   - Bhardwaj, *Aspects of Ancient Indian Technology* (1979): archive.org lends it only;
+   - Kanungo and others, *Asian Perspectives* 2024: bot checks;
+   - Geedh 2015, a Deccan College thesis: Shodhganga is bot-blocked, and its coverage of Nizamabad is unknown.
+   The owner's library, if wanted.
+4. **Data behind a form:**
+   - the Water Bodies Census's Azamgarh table (D3);
+   - the 20th Livestock Census's Uttar Pradesh district CSV (D4).
+   **The lead,** by hand, then `propose_dataset`. No open map of Azamgarh's sodic patches exists (D2).
+5. **The Centre's,** for the owner to ask:
+   - the field kit (G33): a sherd's section, a groove close-up, a pot fired open, the kabiz soil, the cake, the okhli, a thumb with consent;
+   - the pieces' sizes (G32);
+   - each tool's name and use (G26);
+   - the groove's size (G21);
+   - lacquer now (G36);
+   - when paint came (G38);
+   - transcription of meenakshi's six recordings (G25);
+   - the furnace films (G24), the Deepak film (G34), and steps 1, 2, 8 and 13 of the process film (G23), none in the local copy or watched;
+   - leave to play the 8eabe17c clip (Fig. 37).
+6. **Measurements no source holds:** the carbon and iron of Nizamabad ware (G08, G09), its firing curve (G12), porosity (G20), the inlay's composition (G19) and the black's depth (G22). Only the field kit or a laboratory can supply these.
+7. **No source found:**
+   - Azamgarh's drought years (G45);
+   - Indian potters' use of ceramic blankets and guidance on their fibre (G14, G62);
+   - overfiring and the ring beyond the makers (G16, G17);
+   - wheel potters' musculoskeletal disorders in India (G61);
+   - mercury exposure in Indian amalgam work (G59);
+   - why the kabiz soil shines in the dark (G04);
+   - deflocculation and levigation of an Indian slip (G05, G06);
+   - gloss against temperature (G11);
+   - named motifs on pieces (G28);
+   - an official open Census 2011 town figure (G40);
+   - the places of Avantika Dham, Kotila, Bhairopur, Dhuripur and Nasirpur;
+   - open pictures of Nizamabad pottery (G72) and of NBPW;
+   - a GI for Longpi.
+8. **Pages that do not answer:**
+   - DC Handicrafts' Nizamabad page;
+   - the Azamgarh District Export Action Plan;
+   - CGWB's brochure (an old address answers 404; TLS fails);
+   - NABARD's GI page;
+   - the ODOP common facility centre's PDF (a scan with no text);
+   - the ODOP scheme's own order for training and toolkits (the portal draws by script).
+9. **Reading:**
+   - a reader of Hindi and Urdu (G71, the owner's);
+   - Platts (DSAL refuses by robots.txt; archive.org's OCR garbles it).
+10. **Left by rule:** awards (G53: lists name people), the Yuva Udyami order (G54: refused as general), metal prices now (G52, conditional, not searched).
+
+### 10.4 Two facts told twice
+
+PHML named two pairs that passed the DUPLICATE gate together. Both stay held; nothing is retracted. The page cites one of each, as `storyboard.md` records with the reasons:
+- Birdwood's black from mustard oilseed cake: cite `4a922ee0` (PHML), not `7a39a318` (SMK).
+- Watt's kabis: cite `17511ed0` (PHML), not `a5bef19b` (SMK).
+
+Six works are also cited at more than one address (Watt, Dobbs, Saraswati, Birdwood, Ceramics Technical, the TOI 2015 report): the stitch numbers each once (the storyboard names the record for each).

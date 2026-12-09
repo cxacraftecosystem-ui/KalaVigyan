@@ -1138,6 +1138,92 @@ Each chapter's target of cited sentences and of works, set at or above its count
 
 **Said plainly:** the page holds 252 facts (56 of them this lane's) from an estimated 30 to 40 works of its own (counted exactly at the first stitch) (13 of them the Centre's interviews and written process). To reach 746 cited sentences the lanes must bring about 440 more accepted facts (the reading chapter's translations and the what-if's links count toward sentences without new facts, about 60 of them) and about 90 more works of its own. Chapters 10, 11, 12 and 17 start furthest behind.
 
+## Published against target (settle, 2026-12-09)
+
+Counted by the settle pass on 2026-12-09, after the first wave (lanes MM, SMK, PHML and KHR) and the storyboard lane, from the page as published: `get_page` (parts `["brief"]`, 497 facts) and the same page read whole from `/api/crafts/Nizamabad-Black-Pottery/page` (497 claims, 98 source records).
+
+**The settle.**
+- **All outcomes are final.** The five KHR re-sends the lane left unsettled were read through `get_proposal`, and all five published: 035b `a28c3fb9`, 036b `05731ab3`, 070b `52ccf957`, 074b `4cb3f61e` and 078b `f3ac76fe`.
+- **The record matches the logs.** Every fact the lanes' logs mark as published is on the page:
+  - 56 from the storyboard lane, 61 from MM, 35 from SMK, 79 from PHML and 70 from KHR, 301 in all;
+  - the 196 held before them make 497.
+  - The lanes' 359 payloads on this machine were also matched against the page's statements: no refused proposal's statement is on the page, except originals whose fixed re-sends published.
+- **No QUOTES refusal is left** to fix, so no `nbp-settle-NNN` key was sent. Every QUOTES refusal of the wave was re-sent once by its lane, and each re-send published or met NOVELTY: sb-011b, sb-061b, mm-071b to 073b, phml-086b to 090b and khr-028b to 078b published; mm-074b, smk-031b and smk-032b met NOVELTY. The NOVELTY refusals stay refused (MM's rule: never reworded and re-sent), smk-015b and smk-044 among them, whose reasons contradict themselves.
+
+**How each fact was placed.**
+- **Lane facts.** Each of the 301 lane facts goes in the chapter and home figure its lane logged; a fact logged under two (KHR's glossary words) counts in the first.
+- **Held facts.** 152 of the 196 held facts go in the first figure whose Research line holds them, or else the first figure that names them.
+- **The other 44** were placed by hand: 31 general facts and 13 craft facts the storyboard names only in its lists. `98c4bb03`, the GI of 2015, is written `98bc4bb0` in the masthead and goes to Fig. 67.
+- **General facts.** "General" counts the clay family's science: facts citing only its library references (Rice, Rye, Shepard, the "general physics" notes and the like). There are 71 such facts, the page's SEED facts, and lesson 46 keeps them as labels inside figures. "Short" counts all facts; the figure in brackets counts only facts about the craft, its place or its kin.
+- **Works.** A work is one publication, however many source records it has (below). "New" works are those no held fact cited before the storyboard lane.
+- **Scripts.** `.../scratchpad/nbp/settle/map.py` and `count.py` make the count; `counts.json` gives every fact's chapter and figure.
+
+| # | Chapter | Target sentences | Facts published (general) | Sentences short (craft facts only) | Target works | Works cited (new) | Works short |
+|---|---|---|---|---|---|---|---|
+| 0 | Opening | 6 | none homed: the masthead's 5 sentences re-use 17 facts homed elsewhere | 1 | 8 | 13 through the masthead's facts | 0 |
+| 1 | The answer | 6 | 7 (1) | 0 | 8 | 8 (1) | 0 |
+| 2 | The work | 30 | 21 (5) | 9 (14) | 10 | 15 (5) | 0 |
+| 3 | Pond clay | 56 | 52 (23) | 4 (27) | 20 | 24 (8) | 0 |
+| 4 | Kabiz | 34 | 32 (0) | 2 | 14 | 11 (6) | 3 |
+| 5 | Wheel and kharad | 30 | 13 (1) | 17 (18) | 10 | 10 (5) | 0 |
+| 6 | Ghont and oil | 24 | 14 (4) | 10 (14) | 12 | 9 (4) | 3 |
+| 7 | Nakkashi | 28 | 16 (0) | 12 | 10 | 10 (5) | 0 |
+| 8 | The sealed fire | 45 | 46 (20) | 0 (19) | 17 | 27 (9) | 0 |
+| 9 | Why black | 36 | 33 (14) | 3 (17) | 19 | 15 (9) | 4 |
+| 10 | Silver without silver | 34 | 19 (0) | 15 | 18 | 16 (10) | 2 |
+| 11 | Mercury, lead and the hand | 34 | 22 (0) | 12 | 18 | 14 (14) | 4 |
+| 12 | Azamgarh's ponds | 61 | 34 (2) | 27 (29) | 27 | 19 (10) | 8 |
+| 13 | History | 48 | 35 (1) | 13 (14) | 20 | 17 (9) | 3 |
+| 14 | Market and law | 50 | 69 (0) | 0 | 20 | 28 (18) | 0 |
+| 15 | The potters | 50 | 24 (0) | 26 | 18 | 17 (13) | 1 |
+| 16 | What if | 14 | none homed: its figures link held facts | 0 at the build | 17 | through the facts it links | none counted |
+| 17 | Kin | 36 | 53 (0) | 0 | 31 | 9 (9) | 22 |
+| 18 | Reading | 80 | 5 glossary facts (KHR) | 75 by new facts; most are met at the build by the glossary, the translations and the tools' cited captions | 25 | 5 (5) | 20 |
+| 19 | Where the sources differ | 44 | 2 homed; the site's 13 differ groups hold 44 facts, and 66 facts carry the flag | 0 at the build | 44 | 27 among the 66 flagged facts | 17 |
+| | **The page** | **746** | **497 (71)** | **150 (219) in chapters 2 to 15; 249 against 746** | **135, 125 its own** | **84 works (53 new) in 92 cited records** | **51 (41 against 125)** |
+
+**Said plainly.**
+- **Facts.** The page holds 497 facts against 746 sentences: 426 about the craft, its place or its kin, and 71 general.
+- **At target.** Chapters 1, 14 and 17 are at target. Chapter 8 reaches it only with its 20 general facts.
+- **Most short.** By the craft's own facts: 12, Azamgarh's ponds (29); 3, Pond clay (27, once its 23 general facts are set aside); 15, The potters (26); 8, The sealed fire (19); 5, Wheel and kharad (18); 9, Why black (17); and 10, Silver without silver (15).
+- **Met at the build.** Chapters 0, 16, 18 and 19 reach their sentences with held facts: the masthead, the what-if's links, the glossary and translations, and the differ board's 44 facts.
+
+**Works.**
+- **Records.** The page lists 98 source records: 92 cited by its own facts and 6 kin records cited by none.
+- **One work, several records.** The 92 cited records are 84 works, because six works were cited at more than one address:
+  - Watt's *Indian Art at Delhi, 1903*: `c96752b8`, `387d8770`, `8a76dfdc`;
+  - Dobbs 1895: `16547d67`, `d244dfcb`, `5cf90960`;
+  - Saraswati 1966: `6228f9dd`, `e3d2b655`;
+  - Birdwood 1884: `f9feba41`, `5ab21b93`;
+  - Ceramics Technical 2014: `caa6c22b`, `f0ed4971`;
+  - the Times of India's GI report of 2015: `ce83e4bd`, `89ccb1ca`.
+- **What the 84 are.** 18 are the clay family's general references, so 66 works are about the craft or its kin. Counting each CAMEO page and each Wiktionary entry once, it is 81 works.
+- **For Fig. 98 and the stitch.** Number each of these works once. Several SMK records sit at an archive.org server's own address (`ia600505.us.archive.org`, `dn790006.ca.archive.org` and the like), which changes over time, so show the work under:
+  - Watt, Dobbs and Birdwood: their `archive.org/stream/...` records `c96752b8`, `16547d67` and `f9feba41`. SMK's Watt records are of another scan, the Getty copy `indianartatdelhi00indi_0`, but it is the same work.
+  - Saraswati: either record. Both are server addresses of the item `tribal.potterytechnique0000baid`.
+  - Ceramics Technical: the held publisher's page `caa6c22b`, with its Wayback copy `f0ed4971`. The live page now answers 403.
+  - The TOI 2015 report: one record. `ce83e4bd` and `89ccb1ca` are one article's address in two letter cases.
+- **Kin's 22 short.** These come at the build through `--with` kin pages (Bidriware, Blue Pottery of Jaipur, Khurja Pottery) and need no new facts.
+- **Figures with no fact homed yet:**
+  - 22 (the tool grids, G26) and 28 (stills);
+  - 50 (its facts are homed at 47 and 54);
+  - 76 (cards of facts homed elsewhere);
+  - 86 (Bidriware's facts by `--with`).
+
+**Two facts told twice** (PHML's pairs). Cite one of each pair on the page and retract nothing; the other stays held.
+- **Birdwood's black from mustard oilseed cake: cite PHML's `4a922ee0`,** not SMK's `7a39a318`.
+  - It quotes the same lines with a page and line locator (Part II, Pottery, p. 388, lines 5180 to 5193) and the title page.
+  - It is cited at the stable address `archive.org/stream/industrialartsof00birduoft/...`, whose record `f9feba41` also carries `c9d9765d`.
+  - SMK's copy is cited at a server's own address (`dn790006.ca.archive.org`, record `5ab21b93`), with no page number.
+  - Its home stays Fig. 43.
+- **Watt's kabis of yellow earth and crude carbonate of soda: cite PHML's `17511ed0`,** not SMK's `a5bef19b`.
+  - Its statement holds the whole kabis (yellow fuller's earth, powdered mango bark and crude carbonate of soda), where SMK's leaves out the mango bark.
+  - It is cited at `archive.org/stream/cu31924010093056/...`, with page and paragraph locators and the title page. Its record `c96752b8` also carries `7ee1fdbf` and `9b5b8d5e`.
+  - The one thing SMK's copy adds, that the confined smoke of cow-dung imparts the black, is held in `db3b6553` and `032106bc`.
+  - Its home stays Fig. 14 (and Fig. 16 names it).
+
+PHML proposed keeping SMK's copies where SMK's figure is the home. The settle pass chose the copy at the stable address, with the fuller locator and statement, because the page numbers each source once.
+
 ## Pictures, slot by slot
 
 Licences under ground rule 7. Every picture recompressed before review (lesson 30). **No picture in two slots** (the stitch refuses a second placing). The pictures lane extracts the film's stills (S1 to S14) and the furnace films' stills first (lesson 11), leaving out any frame that shows a child, cropping the burned-in captions, crediting the Centre's film and naming no maker the film does not name (lesson 42).
