@@ -1798,7 +1798,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-one-blow [data-stone="kochila"] .ob-groove { stroke: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.6px; stroke-linecap: round; stroke-dasharray: 0.5 3.5; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-flake, #fig-one-blow .ob-chip, #fig-one-blow .ob-chunk { stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-notch, #fig-one-blow .ob-crater { fill: var(--dye-lime); opacity: 0.55; stroke: var(--dye-lamp-black); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-notch, #fig-one-blow .ob-crater { fill: var(--dye-lime); opacity: 0.6; stroke: none; }
 #fig-one-blow .ob-crack { fill: none; stroke: var(--dye-lime); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-trail { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-pick { fill: none; stroke: none; }
@@ -1857,15 +1857,15 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-khondalite .kh-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-khondalite .kh-svg { margin-top: var(--space-5); }
 #fig-temple-stones { --fig-drawing-max: 460px; }
-#fig-temple-stones .ts-khond { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-temple-stones .ts-lat { fill: var(--dye-red-ochre); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-temple-stones .ts-chl { fill: var(--dye-ksc-kochila); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-khond { fill: var(--dye-ksc-khondalite); stroke: none; }
+#fig-temple-stones .ts-lat { fill: var(--dye-red-ochre); stroke: none; }
+#fig-temple-stones .ts-chl { fill: var(--dye-ksc-kochila); stroke: none; }
 #fig-temple-stones .ts-ground { stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-around { fill: var(--dye-ksc-khondalite); fill-opacity: 0.5; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-sand { fill: url(#fig-temple-stones-sand); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-grain { fill: var(--ink-2); }
 #fig-temple-stones .ts-load { fill: none; stroke: var(--chart-reference); stroke-width: 1.6px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
-#fig-temple-stones .ts-tick, #fig-temple-stones .ts-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-tick, #fig-temple-stones .ts-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-temple-stones svg[data-fit] text.ts-on { fill: var(--dye-lamp-black); font-weight: 600; paint-order: stroke; stroke: var(--dye-lime); stroke-width: 3px; stroke-linejoin: round; }
 #fig-temple-stones[data-on] .ts-k, #fig-temple-stones[data-on] .ts-layer { opacity: 0.25; }
 #fig-temple-stones[data-on="khondalite"] [data-stone="khondalite"], #fig-temple-stones[data-on="laterite"] [data-stone="laterite"], #fig-temple-stones[data-on="chlorite"] [data-stone="chlorite"] { opacity: 1; }
@@ -1900,7 +1900,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-micrographs .mg-lens { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
 #fig-micrographs .mg-soft { fill: none; stroke: var(--chart-emph); stroke-width: 3px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-edge { --fig-drawing-max: 480px; }
-#fig-edge .ed-grain { fill: var(--dye-ksc-muguni); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-edge .ed-grain { fill: var(--dye-ksc-muguni); stroke: none; }
 #fig-edge .ed-crack { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
 #fig-edge .ed-chip { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-edge .ed-tool { fill: none; stroke: var(--ink-2); stroke-width: 7px; stroke-linecap: butt; }
@@ -1908,7 +1908,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-water-vein { --fig-drawing-max: 480px; }
 #fig-water-vein .wv-vein { fill: none; stroke: var(--dye-ksc-muguni); stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-water-vein .wv-thick { stroke-width: 7px; }
-#fig-water-vein .wv-thin { stroke-width: 1.6px; }
+#fig-water-vein .wv-thin { stroke: var(--dye-ksc-line); stroke-width: 2px; }
 #fig-water-vein .wv-hill { fill: var(--sunk); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-water-vein .wv-water { fill: none; stroke: var(--series-rain); stroke-width: 2.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-wet-test { --fig-drawing-max: 480px; }
@@ -1921,11 +1921,11 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-wet-test .wt-ctl label { font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-1); }
 #fig-wet-test .wt-ctl input { width: 100%; min-height: var(--target); accent-color: var(--indigo); }
 #fig-grain { --fig-drawing-max: 480px; }
-#fig-grain .gr-band { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1px; stroke-opacity: 0.55; vector-effect: non-scaling-stroke; }
+#fig-grain .gr-band { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-grain .gr-dial { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-grain .gr-trend { fill: none; stroke: var(--chart-emph); stroke-width: 3px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-grain .gr-chunk { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-grain .gr-notch { fill: var(--dye-lime); opacity: 0.6; stroke: var(--dye-lamp-black); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#fig-grain .gr-notch { fill: var(--dye-lime); opacity: 0.7; stroke: none; }
 #tools .tl-svg { display: block; width: 100%; height: auto; }
 #tools .tl-steel { fill: var(--ink-2); }
 #tools .tl-steel-o { fill: var(--ink-2); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
@@ -1941,14 +1941,14 @@ body.kv-has-player #toasts { bottom: 112px; }
 @media (min-width: 768px) { #fig-two-kits { --u: 28px; } }
 @media (min-width: 1200px) { #fig-two-kits { --u: 32px; } }
 #fig-two-kits .tk-band { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-3); padding: var(--space-3); border: 1px solid var(--rule-strong); background-color: var(--raised); background-image: linear-gradient(var(--rule) 1px, transparent 1px), linear-gradient(90deg, var(--rule) 1px, transparent 1px); background-size: var(--u) var(--u); }
-#fig-two-kits .tk-t { display: grid; justify-items: center; align-content: end; gap: 6px; min-width: 44px; max-width: 10rem; min-height: var(--target); padding: 4px; border: 1px solid transparent; border-radius: var(--radius-control); background: transparent; cursor: pointer; }
+#fig-two-kits .tk-t { display: grid; justify-items: center; align-content: end; gap: 6px; min-width: 44px; min-height: var(--target); padding: 4px; border: 1px solid transparent; border-radius: var(--radius-control); background: transparent; cursor: pointer; }
 #fig-two-kits .tk-t:hover { border-color: var(--rule-strong); }
-#fig-two-kits .tk-t[aria-pressed="true"] { border-color: var(--indigo); max-width: none; }
+#fig-two-kits .tk-t[aria-pressed="true"] { border-color: var(--indigo); }
 #fig-two-kits .tk-ph { position: relative; display: block; overflow: hidden; width: calc(var(--w) * var(--u)); height: calc(var(--h) * var(--u)); border-radius: 2px; }
 #fig-two-kits .tk-t[aria-pressed="true"] .tk-ph { width: calc(var(--pw) * var(--u)); height: calc(var(--ph) * var(--u)); }
 #fig-two-kits .tk-ph img { position: absolute; max-width: none; width: calc(var(--pw) * var(--u)); height: auto; inset-inline-start: calc(var(--x) * var(--u) * -1); top: calc(var(--y) * var(--u) * -1); }
 #fig-two-kits .tk-t[aria-pressed="true"] .tk-ph img { inset-inline-start: 0; top: 0; }
-#fig-two-kits .tk-l { display: block; text-align: center; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-two-kits .tk-l { display: block; max-width: 9rem; text-align: center; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
 #fig-two-kits .tk-note { margin-top: var(--space-3); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-two-kits .tk-l b { display: block; color: var(--ink-1); font-weight: 600; }
 #fig-tagi-gunati { --fig-drawing-max: 480px; }
@@ -2074,8 +2074,8 @@ body.kv-has-player #toasts { bottom: 112px; }
 <text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
 </g>
 </svg>
-<svg class="ob-svg ob-wide" viewBox="0 0 928 218" data-fit role="img" aria-labelledby="fig-one-blow-wide-t fig-one-blow-sd"><title id="fig-one-blow-wide-t">One blow on four stones</title>
-<g class="ob-cell" data-stone="khadi" transform="translate(34 0)">
+<svg class="ob-svg ob-wide" viewBox="0 0 740 218" data-fit role="img" aria-labelledby="fig-one-blow-wide-t fig-one-blow-sd"><title id="fig-one-blow-wide-t">One blow on four stones</title>
+<g class="ob-cell" data-stone="khadi" transform="translate(0 0)">
 <rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
 <text class="lab strong" x="82" y="15" text-anchor="middle">Khadi</text>
 <g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
@@ -2088,7 +2088,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <text class="lab" x="82" y="196" text-anchor="middle">soft</text>
 <text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
 </g>
-<g class="ob-cell" data-stone="kochila" transform="translate(266 0)">
+<g class="ob-cell" data-stone="kochila" transform="translate(192 0)">
 <rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
 <text class="lab strong" x="82" y="15" text-anchor="middle">Kochila</text>
 <g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
@@ -2101,7 +2101,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <text class="lab" x="82" y="196" text-anchor="middle">soft</text>
 <text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
 </g>
-<g class="ob-cell" data-stone="sahana" transform="translate(498 0)">
+<g class="ob-cell" data-stone="sahana" transform="translate(384 0)">
 <rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
 <text class="lab strong" x="82" y="15" text-anchor="middle">Sahana</text>
 <g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
@@ -2114,7 +2114,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <text class="lab" x="82" y="196" text-anchor="middle">semi-hard</text>
 <text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
 </g>
-<g class="ob-cell" data-stone="muguni" transform="translate(730 0)">
+<g class="ob-cell" data-stone="muguni" transform="translate(576 0)">
 <rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
 <text class="lab strong" x="82" y="15" text-anchor="middle">Muguni</text>
 <g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
@@ -2353,7 +2353,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <path class="ls-bed ls-koch" d="M16 240 L166 240 L166 302 L16 302 Z"/><path class="ls-seal" d="M12 240 L170 240"/><text class="lab strong ls-ink" x="26" y="266">kochila</text><text class="lab ls-ink" x="26" y="284">1st</text><text class="lab" x="180" y="268">Then that</text><text class="lab" x="180" y="284">disappeared.</text>
 
 <path class="ls-ground" d="M8 308 L320 308"/>
-<path class="ls-step" d="M36 328 L36 296"/><circle class="ls-dot" cx="36" cy="292" r="4"/><text class="lab" x="36" y="344" text-anchor="middle">grandfather</text><path class="ls-step" d="M91 328 L91 296"/><circle class="ls-dot" cx="91" cy="292" r="4"/><text class="lab" x="91" y="344" text-anchor="middle">his father</text><path class="ls-step" d="M146 328 L146 296"/><circle class="ls-dot" cx="146" cy="292" r="4"/><text class="lab" x="146" y="344" text-anchor="middle">my father</text>
+<path class="ls-step" d="M46 328 L46 296"/><circle class="ls-dot" cx="46" cy="292" r="4"/><text class="lab" x="46" y="344" text-anchor="middle">grandfather</text><path class="ls-step" d="M116 328 L116 296"/><circle class="ls-dot" cx="116" cy="292" r="4"/><text class="lab" x="116" y="344" text-anchor="middle">his father</text><path class="ls-step" d="M186 328 L186 296"/><circle class="ls-dot" cx="186" cy="292" r="4"/><text class="lab" x="186" y="344" text-anchor="middle">my father</text>
 <text class="lab" x="16" y="364">“all of them worked — it was kochila stone”</text>
 </svg></div>
 <div class="fig-notes">
@@ -2473,12 +2473,12 @@ body.kv-has-player #toasts { bottom: 112px; }
 <path class="ed-chip" d="M176 58 L186 54 L190 63 L180 66 Z M118 62 L126 57 L130 65 L121 68 Z M196 74 L202 71 L204 78 L198 80 Z"/>
 <circle class="ed-grain" cx="66" cy="128" r="10"/><text class="lab in-ink" x="66" y="158" text-anchor="middle">garnet 6.5–7.5</text>
 <circle class="ed-grain" cx="262" cy="126" r="9"/><text class="lab in-ink" x="262" y="156" text-anchor="middle">quartz 7.0</text>
-<text class="lab" x="200" y="80">each pass lowers it</text>
+<text class="lab" x="212" y="80">each pass lowers it</text>
 <text class="lab strong" x="8" y="214">Lettering stroke, about 30°</text>
 <path class="in-khond" d="M14 274 L150 274 L150 280 L314 280 L314 354 L14 354 Z"/>
 <path class="in-thin" d="M150 274 L314 274"/>
 <path class="ed-tool" d="M280 206 L152 279"/>
-<path class="ed-arc" d="M192 274 A40 40 0 0 0 186 259"/><text class="lab" x="196" y="262">30°</text>
+<path class="ed-arc" d="M192 274 A40 40 0 0 0 186 259"/><text class="lab" x="214" y="270">30°</text>
 <path class="ed-chip" d="M150 276 Q132 262 118 266 Q110 270 116 276 Q128 270 146 279 Z"/>
 <text class="lab" x="20" y="250">cuts beneath the surface</text>
 <text class="lab" x="8" y="370">Mohs hardness from the Orissa Review’s gem table</text>
@@ -2716,12 +2716,12 @@ body.kv-has-player #toasts { bottom: 112px; }
 <p class="chart-dek"><span class="s" data-src="6de2355b">An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard <span class="nw">stone.<button class="kcite" type="button" data-c="f:6de2355b-fd4d-41fe-83f0-729986076ce5" data-g="g9" aria-haspopup="dialog" aria-expanded="false" aria-label="Source 9" aria-description="Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone…">9</button></span></span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer at one scale</title><desc id="fig-mallet-hammer-sd">Drawn from the two grid photographs at one scale, 20 units to the inch. The wooden mallet, about 11.3 inches long, its block head about 5 inches across. The iron hammer, about 10.9 inches long, its head about 3.5 inches across. The mallet for soft stone, the hammer for hard.</desc>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer at one scale</title><desc id="fig-mallet-hammer-sd">Drawn from the two grid photographs at one scale, 20 units to the inch. The wooden mallet, about 11.5 inches long, its block head about 5 inches across. The iron hammer, about 11.0 inches long, its head about 3.5 inches across. The mallet for soft stone, the hammer for hard.</desc>
 <rect class="tl-wood" x="20" y="30" width="98" height="48" rx="3"/><rect class="tl-wood" x="59" y="78" width="20" height="178" rx="4"/>
 <rect class="tl-iron" x="196" y="44" width="70" height="35" rx="2"/><rect class="tl-wood" x="220" y="79" width="22" height="177" rx="4"/>
 <path class="tl-dim" d="M134 30 L134 256 M129 30 L139 30 M129 256 L139 256 M282 44 L282 256 M277 44 L287 44 M277 256 L287 256 M20 20 L118 20 M20 15 L20 25 M118 15 L118 25 M196 34 L266 34 M196 29 L196 39 M266 29 L266 39"/>
 <text class="lab" x="69" y="12" text-anchor="middle">about 5 in</text><text class="lab" x="231" y="26" text-anchor="middle">about 3.5 in</text>
-<text class="lab" x="140" y="146">11.3 in</text><text class="lab" x="288" y="160">10.9</text><text class="lab" x="288" y="174">in</text>
+<text class="lab" x="140" y="146">11.5 in</text><text class="lab" x="288" y="160">11.0</text><text class="lab" x="288" y="174">in</text>
 <text class="lab strong" x="69" y="276" text-anchor="middle">wooden mallet</text><text class="lab" x="69" y="292" text-anchor="middle">soft stone</text>
 <text class="lab strong" x="231" y="276" text-anchor="middle">iron hammer</text><text class="lab" x="231" y="292" text-anchor="middle">hard stone</text>
 </svg></div>
@@ -2733,7 +2733,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line>Sources: <b>9</b> Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone…; <b>22</b> Stone Carving, Bhubaneshwar - Craft Documentation | Research Archive…</p>
-<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, measured from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>about 11.3 in</td><td>about 5 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>about 10.9 in</td><td>about 3.5 in</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, measured from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>about 11.5 in</td><td>about 5 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>about 11.0 in</td><td>about 3.5 in</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>

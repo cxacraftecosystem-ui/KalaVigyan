@@ -15,14 +15,14 @@
 @media (min-width: 768px) { #fig-two-kits { --u: 28px; } }
 @media (min-width: 1200px) { #fig-two-kits { --u: 32px; } }
 #fig-two-kits .tk-band { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-4) var(--space-3); padding: var(--space-3); border: 1px solid var(--rule-strong); background-color: var(--raised); background-image: linear-gradient(var(--rule) 1px, transparent 1px), linear-gradient(90deg, var(--rule) 1px, transparent 1px); background-size: var(--u) var(--u); }
-#fig-two-kits .tk-t { display: grid; justify-items: center; align-content: end; gap: 6px; min-width: 44px; max-width: 10rem; min-height: var(--target); padding: 4px; border: 1px solid transparent; border-radius: var(--radius-control); background: transparent; cursor: pointer; }
+#fig-two-kits .tk-t { display: grid; justify-items: center; align-content: end; gap: 6px; min-width: 44px; min-height: var(--target); padding: 4px; border: 1px solid transparent; border-radius: var(--radius-control); background: transparent; cursor: pointer; }
 #fig-two-kits .tk-t:hover { border-color: var(--rule-strong); }
-#fig-two-kits .tk-t[aria-pressed="true"] { border-color: var(--indigo); max-width: none; }
+#fig-two-kits .tk-t[aria-pressed="true"] { border-color: var(--indigo); }
 #fig-two-kits .tk-ph { position: relative; display: block; overflow: hidden; width: calc(var(--w) * var(--u)); height: calc(var(--h) * var(--u)); border-radius: 2px; }
 #fig-two-kits .tk-t[aria-pressed="true"] .tk-ph { width: calc(var(--pw) * var(--u)); height: calc(var(--ph) * var(--u)); }
 #fig-two-kits .tk-ph img { position: absolute; max-width: none; width: calc(var(--pw) * var(--u)); height: auto; inset-inline-start: calc(var(--x) * var(--u) * -1); top: calc(var(--y) * var(--u) * -1); }
 #fig-two-kits .tk-t[aria-pressed="true"] .tk-ph img { inset-inline-start: 0; top: 0; }
-#fig-two-kits .tk-l { display: block; text-align: center; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
+#fig-two-kits .tk-l { display: block; max-width: 9rem; text-align: center; font: 400 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
 #fig-two-kits .tk-note { margin-top: var(--space-3); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-two-kits .tk-l b { display: block; color: var(--ink-1); font-weight: 600; }
 #fig-tagi-gunati { --fig-drawing-max: 480px; }
@@ -144,12 +144,12 @@
 <p class="chart-dek"><span class="s" data-src="6de2355b">An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard stone.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer at one scale</title><desc id="fig-mallet-hammer-sd">Drawn from the two grid photographs at one scale, 20 units to the inch. The wooden mallet, about 11.3 inches long, its block head about 5 inches across. The iron hammer, about 10.9 inches long, its head about 3.5 inches across. The mallet for soft stone, the hammer for hard.</desc>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer at one scale</title><desc id="fig-mallet-hammer-sd">Drawn from the two grid photographs at one scale, 20 units to the inch. The wooden mallet, about 11.5 inches long, its block head about 5 inches across. The iron hammer, about 11.0 inches long, its head about 3.5 inches across. The mallet for soft stone, the hammer for hard.</desc>
 <rect class="tl-wood" x="20" y="30" width="98" height="48" rx="3"/><rect class="tl-wood" x="59" y="78" width="20" height="178" rx="4"/>
 <rect class="tl-iron" x="196" y="44" width="70" height="35" rx="2"/><rect class="tl-wood" x="220" y="79" width="22" height="177" rx="4"/>
 <path class="tl-dim" d="M134 30 L134 256 M129 30 L139 30 M129 256 L139 256 M282 44 L282 256 M277 44 L287 44 M277 256 L287 256 M20 20 L118 20 M20 15 L20 25 M118 15 L118 25 M196 34 L266 34 M196 29 L196 39 M266 29 L266 39"/>
 <text class="lab" x="69" y="12" text-anchor="middle">about 5 in</text><text class="lab" x="231" y="26" text-anchor="middle">about 3.5 in</text>
-<text class="lab" x="140" y="146">11.3 in</text><text class="lab" x="288" y="160">10.9</text><text class="lab" x="288" y="174">in</text>
+<text class="lab" x="140" y="146">11.5 in</text><text class="lab" x="288" y="160">11.0</text><text class="lab" x="288" y="174">in</text>
 <text class="lab strong" x="69" y="276" text-anchor="middle">wooden mallet</text><text class="lab" x="69" y="292" text-anchor="middle">soft stone</text>
 <text class="lab strong" x="231" y="276" text-anchor="middle">iron hammer</text><text class="lab" x="231" y="292" text-anchor="middle">hard stone</text>
 </svg></div>
@@ -161,7 +161,7 @@
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, measured from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>about 11.3 in</td><td>about 5 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>about 10.9 in</td><td>about 3.5 in</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, measured from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>about 11.5 in</td><td>about 5 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>about 11.0 in</td><td>about 3.5 in</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
