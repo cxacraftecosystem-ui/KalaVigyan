@@ -1,9 +1,10 @@
 <section class="kv-ch" id="fire" data-label="The sealed fire" data-rail="Fire" aria-labelledby="fire-h">
 <style>
-#fire .fr-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+#fire .fr-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 #fire .fr-open > * { min-width: 0; }
-#fire .fr-open .plate { max-width: 240px; }
-@media (min-width: 640px) { #fire .fr-open { grid-template-columns: minmax(0, 1fr) 200px; } }
+#fire .fr-open .plate { margin: 0; }
+#fire .fr-open .plate .ph { aspect-ratio: 3 / 2; }
+#fire .fr-open .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 #fire .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fire .v-body { stroke-width: 1.2px; stroke: var(--dye-nbp-line); }
 #fire .v-black .v-body, #fire .v-black .v-mouth { fill: var(--dye-nbp-black); }
@@ -48,7 +49,7 @@
 #fire .fr-svg svg { display: block; width: 100%; height: auto; margin-inline: auto; }
 #fire .fr-ctl { display: flex; flex-wrap: wrap; gap: var(--space-2); justify-content: center; margin-top: var(--space-3); }
 #fire .fr-ctl button { min-height: var(--target); padding-inline: var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 500 var(--text-ui)/1.2 var(--font-ui); cursor: pointer; }
-#fire .fr-ctl button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--indigo-on); }
+#fire .fr-ctl button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--on-indigo); }
 #fire .fr-ctl .fr-ctl-k { flex: 1 1 100%; text-align: center; font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-2); }
 #fire .fr-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-5); }
 #fire .fr-strip > * { min-width: 0; margin: 0; }
@@ -67,7 +68,7 @@
 #fig-build-matka { --fig-drawing-max: 920px; }
 #fig-build-matka .fr-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); margin-top: var(--space-3); }
 #fig-build-matka .fr-steps button { min-height: var(--target); text-align: start; padding-inline: var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 500 var(--text-ui)/1.2 var(--font-ui); cursor: pointer; }
-#fig-build-matka .fr-steps button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--indigo-on); }
+#fig-build-matka .fr-steps button[aria-pressed="true"] { background: var(--indigo); border-color: var(--indigo); color: var(--on-indigo); }
 #fig-build-matka .ly.is-off { display: none; }
 #fig-build-matka .pk-kanda { display: none; }
 #fig-build-matka[data-pack="kanda"] .pk-kanda { display: inline; }
@@ -82,6 +83,7 @@
 #fig-fire-faults .fr-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 #fig-ring { --fig-drawing-max: 520px; }
 #fig-grass-to-blanket .fr-photo { max-width: 260px; margin-inline: auto; }
+#fig-grass-to-blanket .fr-photo .plate { margin: 0; }
 #fig-electric-black .gk-svg { max-width: 520px; margin-inline: auto; }
 #fig-five-fires .fr-panels > div:last-child p a { font-weight: 600; }
 @media (min-width: 768px) {
@@ -89,7 +91,11 @@
 #fig-electric-black .fr-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 #fig-build-matka .fr-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 #fire .fr-pair { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
-#fig-grass-to-blanket .fr-photo { max-width: none; }
+#fig-grass-to-blanket .fr-photo { max-width: none; align-self: stretch; }
+#fig-grass-to-blanket .fr-pair { align-items: stretch; }
+#fig-grass-to-blanket .fr-photo .plate { display: flex; flex-direction: column; height: 100%; }
+#fig-grass-to-blanket .fr-photo .ph { flex: 1 1 auto; min-height: 240px; position: relative; }
+#fig-grass-to-blanket .fr-photo .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
 #fire .fr-panels { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 </style>
@@ -103,7 +109,7 @@
 <div>
 <p class="t-lede"><span class="s" data-src="d9159deb">The potters have no way to measure the bhatti’s temperature, a potter told the Centre, so they open it again and again to see whether more cow-dung cakes are needed.</span> <span class="s" data-src="b709ee72">Goat droppings for the firing are not easily had, he said, so a stock of them must be kept.</span></p>
 </div>
-<figure class="plate" id="pic-nbp-sealing-lid"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-960.jpg 960w" sizes="(min-width: 640px) 200px, 240px" width="960" height="1707" alt="Seen from above, hands smear wet clay over the edges of a square tile laid on the mouth of the matka, while another hand reaches into a bucket of grey clay slurry." loading="lazy" decoding="async"></div><figcaption><p class="cap">The lid sealed: hands smear wet clay over the tile on the matka’s mouth.</p><p class="credit" data-credit="workshop-film-sealing-lid-with-clay"></p></figcaption></figure>
+<figure class="plate" id="pic-nbp-sealing-lid"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-sealing-lid-with-clay-960.jpg 960w" sizes="(min-width: 1200px) 680px, 100vw" width="960" height="1707" alt="Seen from above, hands smear wet clay over the edges of a square tile laid on the mouth of the matka, while another hand reaches into a bucket of grey clay slurry." loading="lazy" decoding="async"></div><figcaption><p class="cap">The lid sealed: hands smear wet clay over the tile on the matka’s mouth.</p><p class="credit" data-credit="workshop-film-sealing-lid-with-clay"></p></figcaption></figure>
 </div>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
@@ -189,7 +195,7 @@
 <title id="fig-four-clocks-st">Four accounts of how long the black firing takes, on one axis of hours</title>
 <desc id="fig-four-clocks-sd">Hours from the start of the firing, 0 to 16. The Centre's written process: noon to about 8 pm, 8 hours, cooling over the last 6 to about 100 to 200 degrees Celsius. Ceramics Technical: baked at 750 degrees for 6 to 8 hours, the span between 6 and 8 hatched where the account gives a range. A potter's account: the oven cools down after 10 to 12 hours, then the pottery is taken out, 10 to 12 hatched. The aawan: about 15 days for about 300 pieces in one account, and 15 to 16 days for 250 to 300 pieces in another; its bar runs off the axis, broken.</desc>
 <defs><pattern id="fig-four-clocks-differ" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><line class="differ-line" x1="0" y1="0" x2="0" y2="6"/></pattern></defs>
-<line class="grid" x1="16.0" y1="20" x2="16.0" y2="252"/><line class="grid" x1="53.5" y1="20" x2="53.5" y2="252"/><line class="grid" x1="91.0" y1="20" x2="91.0" y2="252"/><line class="grid" x1="128.5" y1="20" x2="128.5" y2="252"/><line class="grid" x1="166.0" y1="20" x2="166.0" y2="252"/><line class="grid" x1="203.5" y1="20" x2="203.5" y2="252"/><line class="grid" x1="241.0" y1="20" x2="241.0" y2="252"/><line class="grid" x1="278.5" y1="20" x2="278.5" y2="252"/><line class="grid" x1="316.0" y1="20" x2="316.0" y2="252"/>
+<line class="axis" x1="16.0" y1="256" x2="16.0" y2="262"/><line class="axis" x1="53.5" y1="256" x2="53.5" y2="262"/><line class="axis" x1="91.0" y1="256" x2="91.0" y2="262"/><line class="axis" x1="128.5" y1="256" x2="128.5" y2="262"/><line class="axis" x1="166.0" y1="256" x2="166.0" y2="262"/><line class="axis" x1="203.5" y1="256" x2="203.5" y2="262"/><line class="axis" x1="241.0" y1="256" x2="241.0" y2="262"/><line class="axis" x1="278.5" y1="256" x2="278.5" y2="262"/><line class="axis" x1="316.0" y1="256" x2="316.0" y2="262"/>
 <g class="row row-centre"><text class="lab strong" x="16" y="30">The Centre’s written process</text><rect class="bar-emph" x="16" y="38" width="150" height="16"/><text class="lab" x="16" y="72">noon to 8 pm, cools 6 h to 100–200 °C</text></g>
 <g class="row row-ct"><text class="lab strong" x="16" y="100">Ceramics Technical</text><rect class="bar" x="16" y="108" width="112.5" height="16"/><rect class="differ-bar" x="128.5" y="108" width="37.5" height="16"/><text class="lab" x="172" y="121">6–8 h at 750 °C</text></g>
 <g class="row row-potter"><text class="lab strong" x="16" y="146">A potter’s account</text><rect class="bar" x="16" y="154" width="187.5" height="16"/><rect class="differ-bar" x="203.5" y="154" width="37.5" height="16"/><text class="lab" x="247" y="167">cools in</text><text class="lab" x="247" y="183">10–12 h</text></g>
@@ -313,7 +319,7 @@
 </div>
 </div>
 <div class="fig-notes">
-<div><h4>Struck like a bell</h4><p><span class="s" data-src="dcad45c3">In Oaxaca, the unpolished barro negro jars of San Bartolo Coyotepec, used to age and store mezcal, keep a grey matte that resists liquid and can be struck like a bell with a crystalline sound.</span></p></div>
+<div class="keep"><h4>Struck like a bell</h4><p><span class="s" data-src="dcad45c3">In Oaxaca, the unpolished barro negro jars of San Bartolo Coyotepec, used to age and store mezcal, keep a grey matte that resists liquid and can be struck like a bell with a crystalline sound.</span></p></div>
 <div class="keep"><h4>The potter’s own test</h4><p>The test and the rest of the craft, <a href="#fig-in-their-words">in the potters’ own words</a>.</p></div>
 </div>
 </div></div>
