@@ -47,3 +47,10 @@ The expert–artisan interaction dossiers (.doc) are supplied once the Drive cop
 ## The Drive material
 
 Copied privately to `s3://kalavigyan-media-626159998512/research/konark-stone-carving/iit-drive-2026-12-09/` and locally to `C:/dev/IIT/ksc-drive/files/`. `C:/dev/IIT/ksc-drive/manifest.jsonl` lists every file.
+
+## The expert–artisan interaction dossiers (supplied 2026-12-09)
+
+| Document | Cite as (url) | Text on this machine |
+|---|---|---|
+| Expert–artisan interaction with Ashok Kumar Mohapatra, 59 minutes: verbatim transcription and English rendering | https://drive.google.com/file/d/1rhHJlq3U5QDCfMbuEbw8XRe2MEOD0tLb/view | `C:/Users/anujk/AppData/Local/Temp/claude/0b349d0e1b22b378/b27331b6-af38-43bf-af58-b1e7d19004b2/scratchpad/docs-text/expert-interaction-mohapatra.txt` |
+| Expert–artisan interaction, the whole 261-minute session: verbatim transcription and English rendering | https://drive.google.com/file/d/1ExbwlH9BnxI636CuoY-zFxL3TacQlvre/view | `C:/Users/anujk/AppData/Local/Temp/claude/0b349d0e1b22b378/b27331b6-af38-43bf-af58-b1e7d19004b2/scratchpad/docs-text/expert-interaction.txt` |
