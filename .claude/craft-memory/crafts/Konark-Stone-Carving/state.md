@@ -1,6 +1,6 @@
 # Konark Stone Carving (Odisha): state
 
-**Phase:** setup (2026-12-09). **Branch:** `craft/Konark-Stone-Carving`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-ksc`.
+**Phase:** built and integrated (2026-12-10); next, review round 1. Set up 2026-12-09. **Branch:** `craft/Konark-Stone-Carving`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-ksc`.
 
 ## Held at start
 
@@ -40,3 +40,10 @@ The frame, the chapter contract and the lanes' brief are ready; the five build l
   - The stitch wrote a frame-only `index.html` and the six-page `citations.json`; commit both, or leave `index.html` for the first stitch with chapters.
   - **For the skill** (lesson 60): the check loop's step 1 says to stitch with `--strict`, which a lane branch cannot pass while other lanes' chapters have no file. The brief tells lanes to drop `--strict` and check that only other lanes' markers wait; the skill should say the same.
   - No token for serpentine, laterite, naali or Barbil's pink stone: no photograph in `img/` shows a stone named as any of them (the brief, "No token yet").
+
+## Integrated (2026-12-10)
+
+The five build lanes are merged and the integration lane made them one page (`build-integrate.md`): 723 cited sentences, 137 sources, 90 numbered figures. Next: the first review round.
+
+**Checks left, with the reason** (the skill's review step: a check left is named here):
+- **Facts told in two chapters: 9, all the masthead's.** `a3d4627c`, `17301c64`, `7687427a`, `662d1930`, `5183470f`, `bfb7d580`, `571bdc8d`, `81a14b29` and `bf67e5a1` are told in the masthead's six sentences and in their home figures (Figs. 7, 1, 34, 69, 11, 23, 62, 46). The build brief makes the masthead the one sanctioned retelling of its homes' facts, and the check counts the masthead (`#opening`) as a chapter. Every body chapter's fact has one home.
