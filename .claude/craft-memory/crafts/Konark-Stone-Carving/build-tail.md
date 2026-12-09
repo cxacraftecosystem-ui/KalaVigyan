@@ -43,7 +43,8 @@ Branch `craft-lane/ksc-tail`, from `deploy/craft/Konark-Stone-Carving` at 47068c
 |---|---|---|
 | 48378948052 | ch. 14 only. Gates green. Checks: one blank column (the opener's side text, 229 px), the hurt buttons 34 px wide, five dark-mode strokes (lines on stone in the line token, the bracket, particle outlines) | opener made one column; buttons 44×44; strokes on stone in fixed muguni ink; particles unstroked; Figs. 68, 69, 71 retraced from grid-overlaid stills |
 | 48380724751 | ch. 14, 17, 19. Gates green; blank columns 0, small labels 0, small targets 0, told twice 0; dark strokes 3 (the syringe drop's outline, the Odisha block's clipped murti outline twice) | drop unstroked; the murti drawn as a khadi figure with muguni outline |
-| 48382465038 | all five of this lane's parts | see below |
+| 48382465038 | cancelled by the next dispatch on the branch | — |
+| 48383028916 | all five of this lane's parts, with the source files. **Gates all green** (21 figures, 186 of 186 sentences cited, 75 sources, no console error, no overflow, no accessibility violation, 1.10 MB after scrolling). Checks: blank columns 0, labels under 12 px 0, targets under 44 px 0, told twice 0; dark strokes 2 (the what-if patch's outline on the muguni murti, hidden at rest; the Odisha block's murti outline on sahana, 2.35:1 in both themes) | patch unstroked; that outline drawn at 2.4 px, out of the thin-stroke test; restitched with `--fetch` |
 
 ## For other lanes
 
