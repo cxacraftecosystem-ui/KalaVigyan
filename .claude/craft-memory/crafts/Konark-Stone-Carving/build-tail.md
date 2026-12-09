@@ -45,6 +45,14 @@ Branch `craft-lane/ksc-tail`, from `deploy/craft/Konark-Stone-Carving` at 47068c
 | 48380724751 | ch. 14, 17, 19. Gates green; blank columns 0, small labels 0, small targets 0, told twice 0; dark strokes 3 (the syringe drop's outline, the Odisha block's clipped murti outline twice) | drop unstroked; the murti drawn as a khadi figure with muguni outline |
 | 48382465038 | cancelled by the next dispatch on the branch | — |
 | 48383028916 | all five of this lane's parts, with the source files. **Gates all green** (21 figures, 186 of 186 sentences cited, 75 sources, no console error, no overflow, no accessibility violation, 1.10 MB after scrolling). Checks: blank columns 0, labels under 12 px 0, targets under 44 px 0, told twice 0; dark strokes 2 (the what-if patch's outline on the muguni murti, hidden at rest; the Odisha block's murti outline on sahana, 2.35:1 in both themes) | patch unstroked; that outline drawn at 2.4 px, out of the thin-stroke test; restitched with `--fetch` |
+| 48383724496 | the lane's final state. **Every gate green; every measured check clear in this lane's chapters:** blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 0 | — |
+
+## Open
+
+- The Odia is a machine translation, labelled as unchecked; the owner arranges a reader of Odia.
+- Ch. 14 is 7 works short of 18 and ch. 18 is 12 sentences and 7 works short, as the research left them; ch. 17's kin works are 4 short of 31.
+- The seated carver (Fig. 71) and the bench (Fig. 69) are traced by hand from grid-overlaid stills: true to the stills' outlines, but simple; no machine still exists for the machine bench.
+- No reviewer has seen these chapters beside Bamboo's; the checks are clear, which is not the bar (ground rule 10).
 
 ## For other lanes
 
