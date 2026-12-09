@@ -3,11 +3,10 @@
 #people .fig-body svg { display: block; width: 100%; height: auto; margin-inline: auto; }
 #people .hx-d { stroke: var(--chart-differ); stroke-width: 1.4; }
 #people svg[data-fit] .lab.on-stone { fill: var(--dye-lamp-black); }
-#fig-in-their-words .vc-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
-#fig-in-their-words .vc-cols > * { min-width: 0; }
-#fig-in-their-words .vc-group { padding: var(--space-4); background: var(--sunk); border: 1px solid var(--rule-strong); border-radius: 2px; }
-#fig-in-their-words .vc-gh { margin-bottom: var(--space-3); padding-bottom: 6px; border-bottom: 1px solid var(--rule-strong); font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
-#fig-in-their-words .vc-v + .vc-v { margin-top: var(--space-4); }
+#fig-in-their-words .vc-cols { columns: 2 20rem; column-gap: var(--space-6); }
+#fig-in-their-words .vc-group { display: contents; }
+#fig-in-their-words .vc-v { break-inside: avoid; margin-bottom: var(--space-4); padding: var(--space-4); background: var(--sunk); border-inline-start: 4px solid var(--dye-ksc-khondalite); }
+#fig-in-their-words .vc-gh { break-after: avoid; margin-bottom: var(--space-3); padding-bottom: 6px; border-bottom: 1px solid var(--rule-strong); font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
 #fig-in-their-words .vc-q { margin: 0; font: 400 var(--text-body)/1.5 var(--font-headline); color: var(--ink-1); }
 #fig-in-their-words .vc-by { margin-top: 6px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
 #fig-forty-five-families { --fig-drawing-max: 560px; }
@@ -29,9 +28,6 @@
 #fig-young-leave .bn-to { fill: none; stroke: var(--chart-emph); stroke-width: 1.6; }
 #fig-young-leave .bn-tip { fill: var(--madder); }
 #fig-young-leave .bn-tip.to { fill: var(--chart-emph); }
-@media (min-width: 768px) {
-  #fig-in-their-words .vc-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
 </style>
 <div class="kv-wrap kv-chapter">
 
