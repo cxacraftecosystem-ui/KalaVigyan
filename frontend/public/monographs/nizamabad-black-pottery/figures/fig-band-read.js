@@ -4,9 +4,9 @@ BP.figure('fig-band-read', function (fig, kit) {
   var keys = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
   if (!keys.length) return;
   var words = {
-    border: 'Border lines: a zigzag above the band and one below it, following the pot’s curve.',
+    border: 'Border lines: the traced zigzag above the band and the one below it, lit on the photograph.',
     flower: 'The flower: a rosette of petals around rings, at the front of the band.',
-    leaf: 'Leaves: large leaves drawn in lines, either side of the flower.',
+    leaf: 'Leaves and the flower: the traced foliage lit on the photograph.',
     black: 'Bare black: the fired body below the band, with no inlay.'
   };
   var current = '';
