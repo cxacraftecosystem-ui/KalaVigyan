@@ -1,0 +1,334 @@
+<section class="kv-ch" id="stones" data-label="Khadi to muguni: the carvers’ stones" data-rail="Stones" aria-labelledby="stones-h">
+<style>
+#stones .st-svg { display: block; width: 100%; height: auto; }
+#fig-stone-names .sn-bridge { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-stone-names .sn-pick { margin-bottom: var(--space-4); }
+#fig-stone-names .sn-head { display: none; }
+#fig-stone-names .sn-rows { display: grid; grid-template-columns: minmax(0, 1fr); }
+#fig-stone-names .sn-row { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: var(--space-3); row-gap: 4px; padding: 10px 0 10px 14px; border-top: 1px solid var(--rule); }
+#fig-stone-names .sn-row > * { min-width: 0; }
+#fig-stone-names .sn-name { grid-column: 2; grid-row: 1; }
+#fig-stone-names .sn-name b { display: block; font: 600 var(--text-ui)/1.3 var(--font-ui); }
+#fig-stone-names .sn-name span { font: 400 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-stone-names .sn-row > .sn-sw { grid-column: 1; grid-row: 1 / span 2; align-self: start; }
+#fig-stone-names .sn-sw { display: inline-block; width: 40px; height: 40px; border: 1px solid var(--dye-ksc-line); border-radius: 3px; vertical-align: middle; }
+#fig-stone-names .sn-key .sn-sw { width: 16px; height: 16px; }
+#fig-stone-names .sn-khadi { background: var(--dye-ksc-khadi); }
+#fig-stone-names .sn-kochila { background: var(--dye-ksc-kochila); }
+#fig-stone-names .sn-sahana { background: var(--dye-ksc-sahana); }
+#fig-stone-names .sn-muguni { background: var(--dye-ksc-muguni); }
+#fig-stone-names .sn-none { background: repeating-linear-gradient(45deg, var(--rule-strong) 0 1px, transparent 1px 6px), repeating-linear-gradient(135deg, var(--rule-strong) 0 1px, transparent 1px 6px); }
+#fig-stone-names .sn-hatch { background: repeating-linear-gradient(135deg, var(--chart-differ) 0 2px, transparent 2px 5px); }
+#fig-stone-names .sn-reads { grid-column: 2; display: grid; gap: 4px; }
+#fig-stone-names .sn-reads li { position: relative; padding-inline-start: 18px; }
+#fig-stone-names .sn-reads li::before { content: ""; position: absolute; inset-inline-start: 0; top: 0.75em; width: 12px; border-top: 1px solid var(--dye-ksc-line); }
+#fig-stone-names .sn-reads b { font-weight: 600; }
+#fig-stone-names .sn-by { font: 400 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-stone-names .sn-fork::before { content: ""; position: absolute; inset-block: 6px; inset-inline-start: 0; width: 6px; background: repeating-linear-gradient(135deg, var(--chart-differ) 0 2px, transparent 2px 5px); }
+#fig-stone-names .sn-differ { grid-column: 2; font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--chart-differ); }
+#fig-stone-names .sn-key { margin-top: var(--space-3); font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
+#fig-stone-names[data-show="fork"] .sn-row:not(.sn-fork) { display: none; }
+@media (min-width: 768px) {
+#fig-stone-names .sn-head { display: grid; grid-template-columns: 13rem 56px minmax(0, 1fr); column-gap: var(--space-4); padding-inline-start: 14px; font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-stone-names .sn-row { grid-template-columns: 13rem 56px minmax(0, 1fr); column-gap: var(--space-4); }
+#fig-stone-names .sn-name { grid-column: 1; }
+#fig-stone-names .sn-row > .sn-sw { grid-column: 2; grid-row: 1 / span 2; }
+#fig-stone-names .sn-reads, #fig-stone-names .sn-differ { grid-column: 3; }
+#fig-stone-names .sn-reads { grid-row: 1; }
+}
+#fig-serpentine-sheets { --fig-drawing-max: 420px; }
+#fig-serpentine-sheets .fm-mg { fill: var(--earth-3); }
+#fig-serpentine-sheets .fm-fe { fill: var(--earth-5); }
+#fig-serpentine-sheets .fm-ring { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-serpentine-sheets .fm-si { fill: var(--chart-series); }
+#fig-serpentine-sheets .fm-o { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-serpentine-sheets .fm-h { fill: var(--earth-1); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-khondalite { --fig-drawing-max: 640px; }
+#fig-khondalite .kh-plate .ph img { display: block; width: 100%; height: auto; }
+#fig-khondalite .kh-part { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-khondalite .kh-min { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-khondalite svg[data-fit] .kh-ink { fill: var(--dye-lamp-black); }
+#fig-khondalite .kh-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-khondalite .kh-svg { margin-top: var(--space-5); }
+#fig-temple-stones { --fig-drawing-max: 460px; }
+#fig-temple-stones .ts-khond { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-lat { fill: var(--dye-red-ochre); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-chl { fill: var(--dye-ksc-kochila); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-ground { stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-around { fill: var(--dye-ksc-khondalite); fill-opacity: 0.5; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-sand { fill: url(#fig-temple-stones-sand); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-grain { fill: var(--ink-2); }
+#fig-temple-stones .ts-load { fill: none; stroke: var(--chart-reference); stroke-width: 1.6px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-tick, #fig-temple-stones .ts-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones svg[data-fit] text.ts-on { fill: var(--dye-lamp-black); font-weight: 600; paint-order: stroke; stroke: var(--dye-lime); stroke-width: 3px; stroke-linejoin: round; }
+#fig-temple-stones[data-on] .ts-k, #fig-temple-stones[data-on] .ts-layer { opacity: 0.25; }
+#fig-temple-stones[data-on="khondalite"] [data-stone="khondalite"], #fig-temple-stones[data-on="laterite"] [data-stone="laterite"], #fig-temple-stones[data-on="chlorite"] [data-stone="chlorite"] { opacity: 1; }
+#fig-temple-stones .ts-bar { margin-top: var(--space-4); }
+#fig-lost-stones { --fig-drawing-max: 440px; }
+#fig-lost-stones .ls-bed { stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-lost-stones .ls-koch { fill: var(--dye-ksc-kochila); }
+#fig-lost-stones .ls-b2 { fill: var(--dye-ksc-muguni); }
+#fig-lost-stones .ls-b3 { fill: var(--dye-ksc-muguni); }
+#fig-lost-stones .ls-b4 { fill: var(--dye-ksc-muguni); }
+#fig-lost-stones svg[data-fit] .ls-ink { fill: var(--dye-lime); }
+#fig-lost-stones .ls-seal { stroke: var(--chart-emph); stroke-width: 4px; vector-effect: non-scaling-stroke; }
+#fig-lost-stones .ls-step, #fig-lost-stones .ls-ground { stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-lost-stones .ls-dot { fill: var(--ink-1); }
+#fig-stone-uses .su-rack { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); }
+#fig-stone-uses .su-rack > li { min-width: 0; display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: var(--space-3); padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#fig-stone-uses .su-rack > li > * { min-width: 0; }
+#fig-stone-uses .su-rack h4 { font: 600 var(--text-ui)/1.3 var(--font-ui); margin-bottom: 4px; }
+#fig-stone-uses .su-block { display: block; width: 44px; height: 30px; margin-top: 4px; border: 1px solid var(--dye-ksc-line); border-radius: 2px; background: repeating-linear-gradient(45deg, var(--rule-strong) 0 1px, transparent 1px 6px), repeating-linear-gradient(135deg, var(--rule-strong) 0 1px, transparent 1px 6px); }
+#fig-stone-uses .su-size { display: inline-block; margin-top: 6px; padding: 2px 8px; border: 1px solid var(--rule-strong); border-radius: var(--radius-pill); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+@media (min-width: 768px) { #fig-stone-uses .su-rack { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); } }
+@media (min-width: 1200px) { #fig-stone-uses .su-rack { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="stones-h">Khadi to muguni: the carvers’ stones, and the names the sources cannot agree on</h2>
+<p class="t-lede"><span class="s" data-src="ed847308">The GI application names its raw material, serpentine stone, which it says other craftsmen do not employ, as the most important feature of Konark stone carving.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-stone-names" data-script="/monographs/konark-stone-carving/figures/fig-stone-names.js" data-facts="a3d4627c 29aff0d5 cedf2a86 252096ab 0a5dc98c 9a95bad2 19ea9e56 4202c465 3a4089ab c2dbf258 a60cfa41" aria-labelledby="fig-stone-names-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stone-names-t">Four names on one ladder, and three of them fork between rocks</h3>
+<p class="chart-dek"><span class="s" data-src="a3d4627c">Odisha’s carvers handle ultra soft white soapstone (khadipathara), slightly harder greenish chlorite (kochilapathara), still harder pinkish khondalite (sahanapathara or baulapathara) and, hardest of all, black granite (mugunipathara).</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="fig-key sn-pick" role="toolbar" aria-label="Which names to show"><button type="button" data-show="all" aria-pressed="true">All names</button><button type="button" data-show="fork" aria-pressed="false">Only where sources differ</button></div>
+<div class="sn-bridge">
+<p class="sn-head" aria-hidden="true"><span>The carvers’ name</span><span>Sample</span><span>What the sources call it</span></p>
+<ul class="sn-rows">
+<li class="sn-row sn-fork" data-row="khadi"><p class="sn-name"><b>Khadi</b><span>khadipathara, khadi pathar</span></p><span class="sn-sw sn-khadi" aria-hidden="true"></span><ul class="sn-reads"><li><b>soapstone</b> <span class="sn-by">Odisha Tourism, the EPCH and DI studies; the gazetteer</span></li><li><b>serpentine</b> <span class="sn-by">the Millennium Post</span></li><li><b>sandstone</b> <span class="sn-by">the Sukhuapada study, names now</span></li></ul><p class="sn-differ">sources differ</p></li>
+<li class="sn-row" data-row="kochila"><p class="sn-name"><b>Kochila</b><span>kochilapathara, kochila pathar</span></p><span class="sn-sw sn-kochila" aria-hidden="true"></span><ul class="sn-reads"><li><b>chlorite</b> <span class="sn-by">Odisha Tourism, the EPCH and DI studies</span></li><li><b>greenschist, rich in chlorite</b> <span class="sn-by">the Millennium Post</span></li></ul></li>
+<li class="sn-row sn-fork" data-row="sahana"><p class="sn-name"><b>Sahana or baula</b><span>sahanapathara, baulapathara</span></p><span class="sn-sw sn-sahana" aria-hidden="true"></span><ul class="sn-reads"><li><b>khondalite</b> <span class="sn-by">Odisha Tourism, the EPCH and DI studies; the Millennium Post; the stone policy</span></li><li><b>sandstone</b> <span class="sn-by">the Silparatnakosa</span></li></ul><p class="sn-differ">sources differ</p></li>
+<li class="sn-row sn-fork" data-row="muguni"><p class="sn-name"><b>Muguni</b><span>mugunipathara</span></p><span class="sn-sw sn-muguni" aria-hidden="true"></span><ul class="sn-reads"><li><b>black granite</b> <span class="sn-by">Odisha Tourism, the EPCH and DI studies; the Millennium Post; the Silparatnakosa; the stone policy</span></li><li><b>black chlorite</b> <span class="sn-by">a carver’s words, as translated</span></li></ul><p class="sn-differ">sources differ</p></li>
+<li class="sn-row" data-row="kunda"><p class="sn-name"><b>Kuṇḍa, kaṇḍa, kuṇḍika</b></p><span class="sn-sw sn-none" aria-hidden="true"></span><ul class="sn-reads"><li><b>khondolite</b> <span class="sn-by">the Silparatnakosa; the Sukhuapada study</span></li></ul></li>
+<li class="sn-row" data-row="baulamalia"><p class="sn-name"><b>Baulamalia</b></p><span class="sn-sw sn-none" aria-hidden="true"></span><ul class="sn-reads"><li><b>coloured soft stone</b> <span class="sn-by">the Sukhuapada study</span></li></ul></li>
+<li class="sn-row" data-row="mankada"><p class="sn-name"><b>Maṅkada pathara</b></p><span class="sn-sw sn-none" aria-hidden="true"></span><ul class="sn-reads"><li><b>laterite</b> <span class="sn-by">the Sukhuapada study</span></li></ul></li>
+<li class="sn-row" data-row="kendumundi"><p class="sn-name"><b>Kendumundi</b></p><span class="sn-sw sn-none" aria-hidden="true"></span><ul class="sn-reads"><li><b>a soft stone for interior work</b> <span class="sn-by">Jajpur’s ODOP sheet</span></li></ul></li>
+<li class="sn-row" data-row="pink"><p class="sn-name"><b>Pink stone</b></p><span class="sn-sw sn-none" aria-hidden="true"></span><ul class="sn-reads"><li><b>a soft stone from Barbil</b> <span class="sn-by">the EPCH report; the DI study</span></li></ul></li>
+</ul>
+<p class="sn-key"><span class="sn-sw sn-none" aria-hidden="true"></span> no sample held · <span class="sn-sw sn-hatch" aria-hidden="true"></span> sources differ. Swatches are the page’s colour samples, not stones a record names.</p>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>The Millennium Post</h4><p><span class="s" data-src="29aff0d5">A Millennium Post feature calls serpentine the most preferred stone of Konark carving and says it is locally called khadi pathara, or soft stone.</span> <span class="s" data-src="cedf2a86">It lists as also used red sandstone, Makrana marble, khondalite (sahana pathara), black granite (muguni pathara) and kochila pathara, a greenstone rich in chlorite.</span></p></div>
+<div><h4>A text, and the names now</h4><p><span class="s" data-src="252096ab">A study of Sukhuapada’s sculptors says the Silparatnakosa names three major stones: muguni (black granite), sahana (sandstone) and kuṇḍika (khondolite).</span> <span class="s" data-src="0a5dc98c">The same study gives their local names now as muguni (granite), kuṇḍa or kaṇḍa (khondolite), khadi pathar (sandstone), baulamalia (coloured soft stone) and maṅkada pathara (laterite).</span></p></div>
+<div><h4>A carver’s word, and the gazetteer’s</h4><p><span class="s" data-src="9a95bad2">An Odisha stone carver at the Centre’s workshop said muguni, rendered in translation as black chlorite, comes from Keonjhar and from Khiching in Mayurbhanj, and soft stone from Keonjhar.</span> <span class="s" data-src="19ea9e56">The Kendujhar district gazetteer calls khadi a piece of soapstone, the caste symbol of the Khitibamsa or Matibamsa community, whose abadhans used to teach children in village schools.</span></p></div>
+<div><h4>Soapstone, defined</h4><p><span class="s" data-src="69f32b52">India’s Minerals Yearbook defines soapstone as a massive talcose rock of variable talc, usually 50%, soft and soapy, and counts Odisha among the states holding India’s talc, steatite and soapstone.</span> <span class="s" data-src="1ac5f421">In the Dhakotha clusters of Kendujhar, blackish grey, pink, orange, light green and dark green soapstone is carved, while a soft granite, harder than soapstone, is not suitable for carving.</span></p></div>
+<div><h4>Pink stone and Kendumundi</h4><p><span class="s" data-src="c2dbf258">The EPCH report says that instead of hard marble, Odisha’s carvers work a soft pink stone brought from the Barbil areas, which polishes to a mottled bright pink, green to black.</span> <span class="s" data-src="a60cfa41">A diagnostic study of the Bhubaneswar cluster finds its soft stone at Barbil in Keonjhar (pink) and Kaptipada in Mayurbhanj (white), and its hard stone at Tapanga near Khurda.</span> <span class="s" data-src="3a4089ab">Jajpur district’s ODOP sheet names Kendumundi and green stone as soft stones for carving interior decorative works.</span></p></div>
+<div><h4>Where the stones are dug</h4><p><span class="s" data-src="1f66491d">Keonjhar’s district survey report records soapstone near Dholkata, Dalangpur, Suramundi, Kuladhamkuni, Sapghosara, Pithagola and Alanga, used locally for stoneware and statues, with an MgO content of 11.397 to 22%.</span> <span class="s" data-src="9515d458">Gaatha finds khondolite, or sahana pathar, abundant at Tapangagarh and Ghatikia in Khurda and at Lalitgiri in Cuttack, and soft khadi pathar in Balasore, Keonjhar and Mayurbhanj.</span> <span class="s" data-src="e95da041">At Sukhuapada most stone works are made from the white spotted khondalite of the Parabhadi hills, with more khondalite bought from Tapang in Khurda and from Balasore and Mayurbhanj.</span> <span class="s" data-src="3179217e">Sukhuapada’s carvers get green limestone and pyrophyllite, a soft stone, from Keonjhar district, and bring red sandstone from the Bansipal area in Rajasthan.</span></p></div>
+<div><h4>The stones the carvers work</h4><p><span class="s" data-src="a9a74bda">The EPCH report says the carvers of Puri, Bhubaneswar, Lalitagiri and Khiching work sandstone, kochila, kendumundi, nilagiri stone, granite, serpentine and pink stone with sharp-edged chisels.</span> <span class="s" data-src="604fd151">The Orissa Reference Annual says the stones used for detailed delicate carvings are generally khondalites and granites.</span></p></div>
+<div class="keep"><h4>Read further</h4><p>How each stone takes a blow: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>. Naali and saan patar, by what they are for: <a class="kv-figref inline" href="#fig-stone-uses" data-fig-ref></a>. Serpentine, wetted: <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a>. Every disagreement on the page: <a href="#fig-differ">where the sources differ</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 9 names</summary><div class="fig-scroll" role="region" aria-label="The names, as a table" tabindex="0"><table><caption>The carvers’ names and the rocks the sources give</caption><thead><tr><th scope="col">Name</th><th scope="col">Rock, as each source gives it</th><th scope="col">Sources differ</th></tr></thead><tbody>
+<tr><th scope="row">Khadi</th><td>soapstone (Odisha Tourism, the EPCH and DI studies; the gazetteer); serpentine (the Millennium Post); sandstone (the Sukhuapada study, names now)</td><td>yes</td></tr>
+<tr><th scope="row">Kochila</th><td>chlorite (Odisha Tourism, the EPCH and DI studies); greenschist, rich in chlorite (the Millennium Post)</td><td>no</td></tr>
+<tr><th scope="row">Sahana or baula</th><td>khondalite (Odisha Tourism, the EPCH and DI studies; the Millennium Post; the stone policy); sandstone (the Silparatnakosa)</td><td>yes</td></tr>
+<tr><th scope="row">Muguni</th><td>black granite (Odisha Tourism, the EPCH and DI studies; the Millennium Post; the Silparatnakosa; the stone policy); black chlorite (a carver’s words, as translated)</td><td>yes</td></tr>
+<tr><th scope="row">Kuṇḍa, kaṇḍa, kuṇḍika</th><td>khondolite (the Silparatnakosa; the Sukhuapada study)</td><td>no</td></tr>
+<tr><th scope="row">Baulamalia</th><td>coloured soft stone (the Sukhuapada study)</td><td>no</td></tr>
+<tr><th scope="row">Maṅkada pathara</th><td>laterite (the Sukhuapada study)</td><td>no</td></tr>
+<tr><th scope="row">Kendumundi</th><td>a soft stone for interior work (Jajpur’s ODOP sheet)</td><td>no</td></tr>
+<tr><th scope="row">Pink stone</th><td>a soft stone from Barbil (the EPCH report; the DI study)</td><td>no</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-serpentine-sheets" data-facts="cec4de57 f43b653f" aria-labelledby="fig-serpentine-sheets-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-serpentine-sheets-t">Serpentine and soapstone, counted atom by atom from their formulas</h3>
+<p class="chart-dek"><span class="s" data-src="cec4de57">The GI journal gives serpentine’s formula as (Mg, Fe)3 Si2O5(OH)4 and says it is also often rich in other metal ores, including chromium, manganese, cobalt and nickel.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing"><svg class="st-svg" viewBox="0 0 328 360" data-fit role="img" aria-labelledby="fig-serpentine-sheets-st fig-serpentine-sheets-sd"><title id="fig-serpentine-sheets-st">Two formulas, counted atom by atom</title><desc id="fig-serpentine-sheets-sd">Serpentine, (Mg, Fe)3 Si2 O5 (OH)4: 3 magnesium or iron, 2 silicon, 9 oxygen and 4 hydrogen, 18 atoms in all. Soapstone, steatite and talc, 3MgO 4SiO2 H2O: 3 magnesium, 4 silicon, 12 oxygen and 2 hydrogen, 21 atoms in all. Magnesium to silicon is 3 to 2 in serpentine and 3 to 4 in soapstone.</desc>
+<text class="lab strong" x="8" y="16">Serpentine</text><text class="lab" x="8" y="32">(Mg, Fe)3 Si2 O5 (OH)4</text><text class="lab" x="8" y="60">Mg or Fe</text><path class="fm-mg" d="M72 49 A7 7 0 0 0 72 63 Z"/><path class="fm-fe" d="M72 49 A7 7 0 0 1 72 63 Z"/><circle class="fm-ring" cx="72" cy="56" r="7"/><path class="fm-mg" d="M91 49 A7 7 0 0 0 91 63 Z"/><path class="fm-fe" d="M91 49 A7 7 0 0 1 91 63 Z"/><circle class="fm-ring" cx="91" cy="56" r="7"/><path class="fm-mg" d="M110 49 A7 7 0 0 0 110 63 Z"/><path class="fm-fe" d="M110 49 A7 7 0 0 1 110 63 Z"/><circle class="fm-ring" cx="110" cy="56" r="7"/><text class="lab strong" x="129" y="60">3</text><text class="lab" x="8" y="84">Si</text><circle class="fm-si" cx="72" cy="80" r="7"/><circle class="fm-si" cx="91" cy="80" r="7"/><text class="lab strong" x="110" y="84">2</text><text class="lab" x="8" y="108">O</text><circle class="fm-o" cx="72" cy="104" r="7"/><circle class="fm-o" cx="91" cy="104" r="7"/><circle class="fm-o" cx="110" cy="104" r="7"/><circle class="fm-o" cx="129" cy="104" r="7"/><circle class="fm-o" cx="148" cy="104" r="7"/><circle class="fm-o" cx="167" cy="104" r="7"/><circle class="fm-o" cx="186" cy="104" r="7"/><circle class="fm-o" cx="205" cy="104" r="7"/><circle class="fm-o" cx="224" cy="104" r="7"/><text class="lab strong" x="243" y="108">9</text><text class="lab" x="8" y="132">H</text><circle class="fm-h" cx="72" cy="128" r="7"/><circle class="fm-h" cx="91" cy="128" r="7"/><circle class="fm-h" cx="110" cy="128" r="7"/><circle class="fm-h" cx="129" cy="128" r="7"/><text class="lab strong" x="148" y="132">4</text><text class="lab" x="8" y="158">18 atoms; Mg to Si, 3 to 2 (counted)</text>
+<text class="lab strong" x="8" y="196">Soapstone, steatite, talc</text><text class="lab" x="8" y="212">3MgO 4SiO2 H2O</text><text class="lab" x="8" y="240">Mg</text><circle class="fm-mg" cx="72" cy="236" r="7"/><circle class="fm-mg" cx="91" cy="236" r="7"/><circle class="fm-mg" cx="110" cy="236" r="7"/><text class="lab strong" x="129" y="240">3</text><text class="lab" x="8" y="264">Si</text><circle class="fm-si" cx="72" cy="260" r="7"/><circle class="fm-si" cx="91" cy="260" r="7"/><circle class="fm-si" cx="110" cy="260" r="7"/><circle class="fm-si" cx="129" cy="260" r="7"/><text class="lab strong" x="148" y="264">4</text><text class="lab" x="8" y="288">O</text><circle class="fm-o" cx="72" cy="284" r="7"/><circle class="fm-o" cx="91" cy="284" r="7"/><circle class="fm-o" cx="110" cy="284" r="7"/><circle class="fm-o" cx="129" cy="284" r="7"/><circle class="fm-o" cx="148" cy="284" r="7"/><circle class="fm-o" cx="167" cy="284" r="7"/><circle class="fm-o" cx="186" cy="284" r="7"/><circle class="fm-o" cx="205" cy="284" r="7"/><circle class="fm-o" cx="224" cy="284" r="7"/><circle class="fm-o" cx="243" cy="284" r="7"/><circle class="fm-o" cx="262" cy="284" r="7"/><circle class="fm-o" cx="281" cy="284" r="7"/><text class="lab strong" x="300" y="288">12</text><text class="lab" x="8" y="312">H</text><circle class="fm-h" cx="72" cy="308" r="7"/><circle class="fm-h" cx="91" cy="308" r="7"/><text class="lab strong" x="110" y="312">2</text><text class="lab" x="8" y="338">21 atoms; Mg to Si, 3 to 4 (counted)</text>
+</svg></div>
+<div class="fig-notes">
+<div><h4>Soapstone’s formula</h4><p><span class="s" data-src="f43b653f">The Orissa Review’s mineral survey calls soapstone, steatite and talc soft hydrous magnesium silicate, 3MgO4 SiO2 H2O, found in Mayurbhanj, Sambalpur, Sundargarh, Ganjam and Dhenkanal, Mayurbhanj giving about 95% of the production.</span></p></div>
+<div><h4>Twenty minerals</h4><p><span class="s" data-src="dc6ab7e7">In mineralogy serpentine may mean any of 20 minerals of the serpentine group, which are not always easy to tell apart because of admixture.</span></p></div>
+<div><h4>Soft, greasy, snake-like</h4><p><span class="s" data-src="4723be51">Compared with other dark rocks, serpentine is a soft stone, the GI journal notes.</span> <span class="s" data-src="8432eea7">It comes in multicoloured green, pink, grey and black, with a distinctive dull to greasy lustre and a greasy feel.</span> <span class="s" data-src="092f685f">It is called serpentine because its colour and markings resemble the skin of snakes.</span></p></div>
+<div class="keep"><h4>Not drawn</h4><p>No source the page holds gives these minerals’ structure in Odisha’s stones, so the figure counts the atoms each formula names and draws no lattice. Serpentine’s magnesium or iron is drawn half and half, as the formula’s comma allows either.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 8 counts</summary><div class="fig-scroll" role="region" aria-label="The counts, as a table" tabindex="0"><table><caption>Atoms in one formula unit, counted</caption><thead><tr><th scope="col">Element</th><th scope="col">Serpentine</th><th scope="col">Soapstone, steatite, talc</th></tr></thead><tbody><tr><th scope="row">Mg (or Fe)</th><td>3</td><td>3</td></tr><tr><th scope="row">Si</th><td>2</td><td>4</td></tr><tr><th scope="row">O</th><td>9</td><td>12</td></tr><tr><th scope="row">H</th><td>4</td><td>2</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-khondalite" data-facts="d840ea52 c82b8bc2" aria-labelledby="fig-khondalite-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-khondalite-t">Khondalite, read part by part from its long name</h3>
+<p class="chart-dek"><span class="s" data-src="d840ea52">The Orissa Review’s survey of the state’s minerals calls khondalite a quartz-feldspathic garnetiferous sillimanite schist or gneiss of the Eastern Ghats, used for temples and now for exterior tiles and sculpture.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<figure class="plate kh-plate" id="pic-ksc-khondalite-outcrop">
+<div class="ph"><img src="/monographs/konark-stone-carving/img/khondalite-rushikonda-outcrop-960.jpg" srcset="/monographs/konark-stone-carving/img/khondalite-rushikonda-outcrop-500.jpg 500w, /monographs/konark-stone-carving/img/khondalite-rushikonda-outcrop-960.jpg 960w" sizes="(min-width: 1024px) 640px, 100vw" width="960" height="720" alt="A weathered outcrop of khondalite, its rock pale buff to rusty brown, banded and broken into blocks along its layers." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Khondalite at Rushikonda, Visakhapatnam, in Andhra Pradesh: the same rock of the Eastern Ghats, not a Konark specimen, since no open photograph of one was found.</p><p class="credit" data-credit="khondalite-rushikonda-outcrop"></p></figcaption>
+</figure>
+<svg class="st-svg kh-svg" viewBox="0 0 328 210" data-fit role="img" aria-labelledby="fig-khondalite-st fig-khondalite-sd"><title id="fig-khondalite-st">The name khondalite, read into its minerals</title><desc id="fig-khondalite-sd">The name quartz-feldspathic garnetiferous sillimanite schist or gneiss is split into its parts. Quartz-feldspathic leads to quartz, plagioclase and orthoclase; garnetiferous to garnet; sillimanite to sillimanite; schist or gneiss to the rock's layered texture. Jajpur's survey report lists quartz, plagioclase, orthoclase, garnet and sillimanite with accessory opaques.</desc>
+<rect class="kh-part" x="4" y="6" width="152" height="26" rx="3"/><text class="lab strong" x="80" y="23" text-anchor="middle">quartz-feldspathic</text>
+<rect class="kh-part" x="172" y="6" width="152" height="26" rx="3"/><text class="lab strong" x="248" y="23" text-anchor="middle">garnetiferous</text>
+<rect class="kh-part" x="4" y="42" width="152" height="26" rx="3"/><text class="lab strong" x="80" y="59" text-anchor="middle">sillimanite</text>
+<rect class="kh-part" x="172" y="42" width="152" height="26" rx="3"/><text class="lab strong" x="248" y="59" text-anchor="middle">schist or gneiss</text>
+<path class="kh-lead" d="M40 32 L28 118 M80 32 L82 118 M120 32 L136 118 M248 32 L190 118 M80 68 L244 118 M248 68 L299 118"/>
+<rect class="kh-min" x="4" y="118" width="48" height="56" rx="2"/><text class="lab kh-ink" x="28" y="150" text-anchor="middle">quartz</text>
+<rect class="kh-min" x="58" y="118" width="48" height="56" rx="2"/><text class="lab kh-ink" x="82" y="144" text-anchor="middle">plagio-</text><text class="lab kh-ink" x="82" y="158" text-anchor="middle">clase</text>
+<rect class="kh-min" x="112" y="118" width="48" height="56" rx="2"/><text class="lab kh-ink" x="136" y="144" text-anchor="middle">ortho-</text><text class="lab kh-ink" x="136" y="158" text-anchor="middle">clase</text>
+<rect class="kh-min" x="166" y="118" width="48" height="56" rx="2"/><text class="lab kh-ink" x="190" y="150" text-anchor="middle">garnet</text>
+<rect class="kh-min" x="220" y="118" width="48" height="56" rx="2"/><text class="lab kh-ink" x="244" y="144" text-anchor="middle">silli-</text><text class="lab kh-ink" x="244" y="158" text-anchor="middle">manite</text>
+<rect class="kh-part" x="274" y="118" width="50" height="56" rx="2"/><text class="lab" x="299" y="144" text-anchor="middle">layered</text><text class="lab" x="299" y="158" text-anchor="middle">texture</text>
+<text class="lab" x="4" y="196">feldspar: plagioclase and orthoclase; with accessory opaques</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>What the rock holds</h4><p><span class="s" data-src="c82b8bc2">Jajpur district’s survey report says its khondalite is essentially quartz, plagioclase, orthoclase, garnet and sillimanite, with accessory opaques.</span></p></div>
+<div><h4>Once a soil</h4><p><span class="s" data-src="06071b11">Dash and colleagues read Orissa’s khondalite, a quartz-sillimanite-garnet assemblage, as a metamorphosed, deeply weathered soil profile, resting on 59 new major and trace element and 9 new major element rock analyses.</span></p></div>
+<div><h4>A heritage stone</h4><p><span class="s" data-src="79416438">Jajpur’s survey report terms khondalite a heritage stone because most of Odisha’s ancient temples, the Lingaraj and Shree Jagannath temples among them, were built of it.</span> <span class="s" data-src="b514715c">Lalmohan Patnaik writes in the Odisha Review that superior quality khandolite was used to build the Shree Jagannath temple at Puri.</span></p></div>
+<div class="keep"><h4>Read further</h4><p>Khondalite’s layers and the grain they give a block: <a class="kv-figref inline" href="#fig-grain" data-fig-ref></a>. Quartz and garnet against the edge: <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 5 parts</summary><div class="fig-scroll" role="region" aria-label="The parts, as a table" tabindex="0"><table><caption>Khondalite’s name and its minerals</caption><thead><tr><th scope="col">Part of the name</th><th scope="col">In Jajpur’s list</th></tr></thead><tbody><tr><th scope="row">quartz-feldspathic</th><td>quartz; plagioclase; orthoclase</td></tr><tr><th scope="row">garnetiferous</th><td>garnet</td></tr><tr><th scope="row">sillimanite</th><td>sillimanite</td></tr><tr><th scope="row">schist or gneiss</th><td>the rock’s layered texture</td></tr><tr><th scope="row">not in the name</th><td>accessory opaques</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-temple-stones" data-script="/monographs/konark-stone-carving/figures/fig-temple-stones.js" data-facts="e89b1b6f 53987351 f90ec199 6aa54c96" aria-labelledby="fig-temple-stones-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-temple-stones-t">One temple, three stones: khondalite outside, laterite hidden, chlorite at the door</h3>
+<p class="chart-dek"><span class="s" data-src="e89b1b6f">The Sun Temple was built of chlorite, laterite and khondalite: poor-quality khondalite throughout, chlorite for the doorframes and a few sculptures, and laterite in the foundation, the platform’s core and the staircases.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing"><svg class="st-svg" viewBox="0 0 328 400" data-fit role="img" aria-labelledby="fig-temple-stones-st fig-temple-stones-sd"><title id="fig-temple-stones-st">The temple cut through, by its three stones</title><desc id="fig-temple-stones-sd">A schematic section. Above ground, not to scale: the jagamohana's walls and tiers faced in khondalite, its doorframe in chlorite, the platform's hidden core in laterite under a khondalite face. Below ground, to scale: a block foundation 10.82 metres deep of layered khondalite and laterite, then a dense sand stratum a further 11.5 metres, 22.32 metres in all, with stone layers of 5.5 metres around the main foundation and the load spread at an angle close to 60 degrees.</desc>
+<defs><pattern id="fig-temple-stones-sand" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="0.8" class="ts-grain"/><circle cx="4.5" cy="4.2" r="0.8" class="ts-grain"/></pattern></defs>
+<g class="ts-k" data-stone="khondalite"><path class="ts-khond" d="M84 120 L84 76 L96 76 L96 64 L110 64 L110 52 L124 52 L124 40 L140 40 L140 30 L188 30 L188 40 L204 40 L204 52 L218 52 L218 64 L232 64 L232 76 L244 76 L244 120 Z"/><path class="ts-khond" d="M44 176 L44 120 L284 120 L284 176 Z"/></g>
+<g class="ts-k" data-stone="laterite"><path class="ts-lat" d="M58 170 L58 130 L270 130 L270 170 Z"/></g>
+<g class="ts-k" data-stone="chlorite"><path class="ts-chl" d="M150 120 L150 84 L178 84 L178 120 L170 120 L170 92 L158 92 L158 120 Z"/></g>
+<path class="ts-ground" d="M8 176 L320 176"/>
+<path class="ts-khond ts-layer" data-stone="khondalite" d="M64 176.0 L264 176.0 L264 189.0 L64 189.0 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 189.0 L264 189.0 L264 202.0 L64 202.0 Z"/><path class="ts-khond ts-layer" data-stone="khondalite" d="M64 202.0 L264 202.0 L264 215.0 L64 215.0 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 215.0 L264 215.0 L264 227.9 L64 227.9 Z"/><path class="ts-khond ts-layer" data-stone="khondalite" d="M64 227.9 L264 227.9 L264 240.9 L64 240.9 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 240.9 L264 240.9 L264 253.9 L64 253.9 Z"/>
+<path class="ts-around" d="M24 176 L64 176 L64 253.9 L24 253.9 Z M264 176 L304 176 L304 253.9 L264 253.9 Z"/>
+<path class="ts-sand" d="M24 253.9 L304 253.9 L304 336.7 L24 336.7 Z"/>
+<path class="ts-load" d="M64 176 L19.0 253.9 M264 176 L309.0 253.9"/>
+<path class="ts-tick" d="M316 176 L316 336.7 M311 176 L321 176 M311 253.9 L321 253.9 M311 336.7 L321 336.7"/>
+<text class="lab strong" x="8" y="14">Above ground: not to scale</text>
+<text class="lab" x="250" y="64">khondalite</text><text class="lab" x="250" y="78">faces</text>
+<text class="lab" x="8" y="100">chlorite</text><text class="lab" x="8" y="114">doorframe</text><path class="ts-lead" d="M66 106 L150 100"/>
+<text class="ts-on lab" x="164" y="154" text-anchor="middle">laterite core</text>
+<text class="lab strong" x="8" y="190">Below: to scale</text>
+<text class="ts-on lab" x="164" y="219.0" text-anchor="middle">khondalite and laterite, 10.82 m</text>
+<text class="ts-on lab" x="164" y="299.3" text-anchor="middle">dense sand, 11.5 m more</text>
+<text class="lab" x="8" y="354.7">22.32 m in all · side bands: 5.5 m stone layers</text>
+<text class="lab" x="8" y="370.7">dashes: the load spread, near 60°</text>
+</svg>
+<div class="fig-key ts-bar" role="toolbar" aria-label="Show one stone"><button type="button" data-on="" aria-pressed="true">All three</button><button type="button" data-on="khondalite" aria-pressed="false">Khondalite</button><button type="button" data-on="laterite" aria-pressed="false">Laterite</button><button type="button" data-on="chlorite" aria-pressed="false">Chlorite</button></div>
+</div>
+<div class="fig-notes">
+<div><h4>Below ground</h4><p><span class="s" data-src="53987351">A CBRI investigation found the temple’s block-type foundation 10.82 m deep, of layered khandalite and laterite over a dense sand stratum a further 11.5 m deep, 22.32 m in all.</span> <span class="s" data-src="f90ec199">Against shear failure and soil heaving under the heavy stone platforms, the builders laid 5.5 m stone layers around the main stone foundations, a review of the construction says.</span> <span class="s" data-src="6aa54c96">The khondalite and laterite layers below the platform were sized to give a load dispersion angle close to 60 degrees.</span></p></div>
+<div><h4>Laterite</h4><p><span class="s" data-src="acf7d7ef">Behera writes that in Orissan temples laterite was used for foundations and mostly for enclosure walls, its use limited because it does not admit of any fine carving.</span> <span class="s" data-src="07301244">The Orissa Review’s mineral survey describes laterite as a porous, pitted, clay-like rock with a hard limonitic crust rich in iron as red and yellow ochre, used for building in place of bricks in Cuttack, Nayagarh, Khurda, Puri and Ganjam.</span></p></div>
+<div><h4>Chlorite, for the finest work</h4><p><span class="s" data-src="2ecc11e4">Chlorite was used for the temple’s ornamental features: the Sun God’s statues, the simghasana pedestal, the puja image, the Nabagraha statues over the lintels, the Aruna Stamba, the mundi-niche sculptures and the doorframes.</span> <span class="s" data-src="7c60a67f">Frontline asks why the builders chose porous khondolite for the temple and its sculptures when they carved three Surya sculptures and the main entrance’s door jamb in hardy chlorite schist.</span> <span class="s" data-src="a75c92a1">The V&amp;A records the stone of a relief fragment probably from the Konarak temple as potstone with talc, chloride and carbonate, analysed by the Keeper of Minerals at the Museum of Natural History.</span></p></div>
+<div><h4>Brought from afar, carved in place</h4><p><span class="s" data-src="33df83ed">None of the temple’s stones was found near the site, so the material was brought long distances.</span> <span class="s" data-src="1d287748">A review of the construction names Naraj, Narasinghapur, Siddha Durga, Jagadalpur, Tapang, Ghantasila, Neelagiri and Khiching among the places the stones came from, 40 to 290 kilometres away.</span> <span class="s" data-src="c39d774d">The ASI’s guide says the stones were probably rafted along rivers, the now-dry Chandrabhaga possibly the last artery of transport.</span> <span class="s" data-src="2948d986">The sculptured designs were carved after the stones had been set into place.</span></p></div>
+<div class="keep"><h4>The drawing</h4><p>Above ground the temple is drawn in outline only; below ground the depths are to scale. Laterite is drawn in red ochre, as its crust is described; chlorite in the page’s chlorite sample.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 7 values</summary><div class="fig-scroll" role="region" aria-label="The values, as a table" tabindex="0"><table><caption>The temple’s stones and its foundation</caption><thead><tr><th scope="col">Part</th><th scope="col">Stone or value</th></tr></thead><tbody><tr><th scope="row">Throughout</th><td>khondalite, poor quality</td></tr><tr><th scope="row">Doorframes, a few sculptures</th><td>chlorite</td></tr><tr><th scope="row">Foundation, platform core, staircases</th><td>laterite</td></tr><tr><th scope="row">Block foundation</th><td>10.82 m, khondalite and laterite in layers</td></tr><tr><th scope="row">Sand stratum below</th><td>11.5 m</td></tr><tr><th scope="row">Foundation in all</th><td>22.32 m</td></tr><tr><th scope="row">Stone layers around</th><td>5.5 m; load dispersion near 60°</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-lost-stones" data-facts="bfb7d580" aria-labelledby="fig-lost-stones-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-lost-stones-t">Four stones in three generations, each sealed in turn</h3>
+<p class="chart-dek"><span class="s" data-src="bfb7d580">An Odisha stone carver at the Centre’s workshop said his family worked kochila stone, then kenduadi stone, then green stone and then red stone, each in turn stopped.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing"><svg class="st-svg" viewBox="0 0 328 420" data-fit role="img" aria-labelledby="fig-lost-stones-st fig-lost-stones-sd"><title id="fig-lost-stones-st">Four beds of stone, each sealed in turn</title><desc id="fig-lost-stones-sd">A column of four beds, the oldest at the bottom: kochila, worked by the carver's grandfather, his father and his father, then disappeared; then kenduadi, which disappeared too; then green stone, now closed as well; then red stone, now stopped. Each bed is sealed at its top.</desc>
+<text class="lab strong" x="16" y="16">The latest at the top; each line a seal</text>
+<path class="ls-bed ls-b4" d="M16 30 L166 30 L166 92 L16 92 Z"/><path class="ls-seal" d="M12 30 L170 30"/><text class="lab strong ls-ink" x="26" y="56">red stone</text><text class="lab ls-ink" x="26" y="74">4th</text><text class="lab" x="180" y="58">Now that too</text><text class="lab" x="180" y="74">is stopped.</text>
+<path class="ls-bed ls-b2" d="M16 100 L166 100 L166 162 L16 162 Z"/><path class="ls-seal" d="M12 100 L170 100"/><text class="lab strong ls-ink" x="26" y="126">green stone</text><text class="lab ls-ink" x="26" y="144">3rd</text><text class="lab" x="180" y="128">Now that is</text><text class="lab" x="180" y="144">closed as well.</text>
+<path class="ls-bed ls-b3" d="M16 170 L166 170 L166 232 L16 232 Z"/><path class="ls-seal" d="M12 170 L170 170"/><text class="lab strong ls-ink" x="26" y="196">kenduadi</text><text class="lab ls-ink" x="26" y="214">2nd</text><text class="lab" x="180" y="198">Then that</text><text class="lab" x="180" y="214">disappeared too.</text>
+<path class="ls-bed ls-koch" d="M16 240 L166 240 L166 302 L16 302 Z"/><path class="ls-seal" d="M12 240 L170 240"/><text class="lab strong ls-ink" x="26" y="266">kochila</text><text class="lab ls-ink" x="26" y="284">1st</text><text class="lab" x="180" y="268">Then that</text><text class="lab" x="180" y="284">disappeared.</text>
+
+<path class="ls-ground" d="M8 308 L320 308"/>
+<path class="ls-step" d="M36 328 L36 296"/><circle class="ls-dot" cx="36" cy="292" r="4"/><text class="lab" x="36" y="344" text-anchor="middle">grandfather</text><path class="ls-step" d="M91 328 L91 296"/><circle class="ls-dot" cx="91" cy="292" r="4"/><text class="lab" x="91" y="344" text-anchor="middle">his father</text><path class="ls-step" d="M146 328 L146 296"/><circle class="ls-dot" cx="146" cy="292" r="4"/><text class="lab" x="146" y="344" text-anchor="middle">my father</text>
+<text class="lab" x="16" y="364">“all of them worked — it was kochila stone”</text>
+</svg></div>
+<div class="fig-notes">
+<div><h4>Fifteen to twenty years</h4><p><span class="s" data-src="058d00fe">Another carver said the kind of stone carvers got 15 to 20 years ago is no longer available.</span></p></div>
+<div><h4>Why, they were told</h4><p><span class="s" data-src="8049e38f">Stone is no longer extracted, a third carver said, because he was told the forest land would be destroyed.</span> The rules that close a quarry: <a href="#fig-quarry-rules">who may take stone from the hill</a>.</p></div>
+<div><h4>A place called Kendumundi</h4><p><span class="s" data-src="80525496">A study of Mayurbhanj’s geology names Tiring, Kendumundi and Kharidamak as important localities of the district’s talc, steatite and soapstone.</span> No source the page holds says whether the carvers’ kenduadi is this place’s stone.</p></div>
+<div class="keep"><h4>The drawing</h4><p>Kochila is drawn in the page’s chlorite sample and the later beds in one dark shade, since no sample of them is held. The words beside each bed are the carver’s.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 4 stones</summary><div class="fig-scroll" role="region" aria-label="The stones, as a table" tabindex="0"><table><caption>The stones one family worked, in order</caption><thead><tr><th scope="col">Order</th><th scope="col">Stone</th><th scope="col">The carver’s words</th></tr></thead><tbody><tr><th scope="row">1</th><td>kochila</td><td>my father, his father, grandfather, all of them worked it; then that disappeared</td></tr><tr><th scope="row">2</th><td>kenduadi</td><td>then that disappeared too</td></tr><tr><th scope="row">3</th><td>green stone</td><td>now that is closed as well</td></tr><tr><th scope="row">4</th><td>red stone</td><td>now that too is stopped</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-stone-uses" data-facts="d22666e2 b8e656ba 39b7f93e 80415a43 4975cf5c 9ab4ff99" aria-labelledby="fig-stone-uses-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stone-uses-t">What each stone is for, and how big a piece it allows</h3>
+<p class="chart-dek"><span class="s" data-src="80415a43">The GI journal says soft stone, red sandstone and granite are used for carving, household products being made of sandstone while granite goes into images modelled on temple figures.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<ul class="su-rack">
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Sandstone, saan patar</h4><p><span class="s" data-src="d22666e2">The GI journal says sandstone, called saan patar, is used for rough, big and cheap sculpture, and is got from kunda Tapang district.</span></p><span class="su-size">big, rough, cheap</span></div></li>
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Granite</h4><p><span class="s" data-src="b8e656ba">Granite, a dark and heavy stone used for heavy work, is got from Mayurbhanj, the GI journal says.</span></p><span class="su-size">heavy work</span></div></li>
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Naali, the soft red stone</h4><p><span class="s" data-src="39b7f93e">Soft red stone, called naali stone, is very good to work, with fine lines and no translucency.</span></p><span class="su-size">fine lines</span></div></li>
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Soft stone</h4><p><span class="s" data-src="9ab4ff99">Gaatha says most household carving units work soft stone, easier to carve and well suited to intricate fine work, but statues beyond 3 feet are hard to achieve in it.</span></p><span class="su-size">beyond 3 feet, hard</span></div></li>
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Pink stone</h4><p><span class="s" data-src="4975cf5c">Because pink stone is soft, only small pieces of it are available, which limits the size of its products, such as the popular pen stands and candle stands.</span></p><span class="su-size">small pieces only</span></div></li>
+<li><span class="su-block" aria-hidden="true"></span><div><h4>Who works which</h4><p><span class="s" data-src="9e3f62e3">The Bhubaneswar cluster study says carvings there are of soft stone and sand stone, every household enterprise working soft stone, while more than 70% of Bhubaneswar’s production units specialise in sand stone.</span></p><span class="su-size">households: soft stone</span></div></li>
+</ul>
+</div>
+<div class="fig-notes">
+<div><h4>In the markets</h4><p><span class="s" data-src="090fdce6">Balasore’s One District One Product sheet says containers of kochila, sandstone, nilgiri stone, soap stone, kendumundi, serpentine and soft stone are sold in Odisha’s local markets.</span></p></div>
+<div class="keep"><h4>The blocks</h4><p>No sample of these stones is held, so their blocks are hatched for no reading. How big a carving can go, from a lentil to a wall: <a href="#fig-scale-stair">the scale stair</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 6 stones</summary><div class="fig-scroll" role="region" aria-label="The uses, as a table" tabindex="0"><table><caption>What each stone is for</caption><thead><tr><th scope="col">Stone</th><th scope="col">For</th><th scope="col">Size</th></tr></thead><tbody><tr><th scope="row">Sandstone</th><td>rough, cheap sculpture; household products</td><td>big</td></tr><tr><th scope="row">Granite</th><td>heavy work; images modelled on temple figures</td><td>heavy</td></tr><tr><th scope="row">Naali</th><td>fine lines</td><td>not stated</td></tr><tr><th scope="row">Soft stone</th><td>intricate fine work; household units</td><td>beyond 3 feet, hard</td></tr><tr><th scope="row">Pink stone</th><td>pen stands, candle stands</td><td>small pieces only</td></tr><tr><th scope="row">Sand stone, Bhubaneswar</th><td>more than 70% of production units</td><td>not stated</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+</div>
+</section>
