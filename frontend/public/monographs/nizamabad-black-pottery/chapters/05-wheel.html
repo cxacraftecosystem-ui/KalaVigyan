@@ -1,0 +1,339 @@
+<section class="kv-ch" id="wheel" data-label="Wheel and kharad" data-rail="Wheel" aria-labelledby="wheel-h">
+<style>
+#fig-fourteen-steps .fs-track { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--space-3); padding: 0; list-style: none; }
+#fig-fourteen-steps .fs-track a { display: grid; place-items: center; min-width: var(--target); min-height: var(--target); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 600 var(--text-label)/1 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; text-decoration: none; }
+#fig-fourteen-steps .fs-track a:hover { background: var(--sunk); }
+#fig-fourteen-steps .fs-track a[aria-current="step"] { border-color: var(--indigo); background: var(--indigo); color: var(--on-indigo); }
+#fig-fourteen-steps .fs-nav { display: flex; gap: var(--space-2); margin-bottom: var(--space-3); }
+#fig-fourteen-steps .fs-nav[hidden] { display: none; }
+#fig-fourteen-steps .fs-strip { display: grid; grid-auto-flow: column; grid-auto-columns: 74%; gap: var(--space-3); margin: 0; padding: 0 0 var(--space-2); list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; }
+#fig-fourteen-steps .fs-strip > li { min-width: 0; scroll-snap-align: start; scroll-margin-inline-start: 0; display: grid; align-content: start; gap: var(--space-2); padding: var(--space-2); border: 1px solid var(--rule); border-radius: var(--radius-control); background: var(--raised); }
+#fig-fourteen-steps .fs-strip > li.fs-on { border-color: var(--indigo); box-shadow: 0 0 0 1px var(--indigo); }
+#fig-fourteen-steps .plate { margin: 0; }
+#fig-fourteen-steps .plate .ph { aspect-ratio: 3 / 4; overflow: hidden; }
+#fig-fourteen-steps .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
+#fig-fourteen-steps .fs-n { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-fourteen-steps .fs-t { font: 600 var(--text-ui)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-fourteen-steps .fs-go { font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-fourteen-steps .fs-go a { color: var(--indigo); }
+#fig-stone-to-electric .se-panels { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-stone-to-electric .se-panels > * { min-width: 0; }
+#fig-stone-to-electric .se-h { margin-bottom: var(--space-2); font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+#fig-stone-to-electric svg { display: block; width: 100%; height: auto; max-width: 420px; margin-inline: auto; }
+#fig-stone-to-electric .plate { max-width: 300px; margin: 0 auto; }
+#fig-stone-to-electric .se-wheel { fill: var(--terracotta); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-stone { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-pin { fill: var(--ink-2); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-clay { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-ground { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-socket { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-lead { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-stone-to-electric .se-turn { fill: none; stroke: var(--chart-emph); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-toolkit-grids .tk-ruler { max-width: 640px; margin-inline: auto; }
+#fig-toolkit-grids .tk-ruler svg { display: block; width: 100%; height: auto; }
+#fig-toolkit-grids .tk-keys[hidden] { display: none; }
+#fig-toolkit-grids .tk-keys { margin: 0 0 var(--space-4); }
+#fig-toolkit-grids .tk-tick { stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-toolkit-grids .tk-base { stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-toolkit-grids .tk-len { stroke: var(--chart-series); stroke-width: 6px; stroke-linecap: butt; }
+#fig-toolkit-grids .tk-thread { stroke: var(--chart-series); stroke-width: 1.5px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#fig-toolkit-grids .tk-row.tk-on .tk-len, #fig-toolkit-grids .tk-row.tk-on .tk-thread { stroke: var(--chart-emph); }
+#fig-toolkit-grids .tk-row.tk-on .lab { fill: var(--ink-1); font-weight: 600; }
+#fig-toolkit-grids .tk-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); margin: var(--space-5) 0 0; padding: 0; list-style: none; align-items: end; }
+#fig-toolkit-grids .tk-cards > li { min-width: 0; }
+#fig-toolkit-grids .tk-cards > li.tk-wide { grid-column: 1 / -1; }
+#fig-toolkit-grids .tk-cards > li.tk-on .ph { outline: 3px solid var(--indigo); outline-offset: 2px; }
+#fig-toolkit-grids .plate { margin: 0; }
+#fig-toolkit-grids .tk-tall .ph { aspect-ratio: 290 / 1060; overflow: hidden; }
+#fig-toolkit-grids .tk-tall .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 8% 30%; }
+#fig-kharad { --fig-drawing-max: 600px; }
+#fig-kharad .kh-ctl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-bottom: var(--space-3); }
+#fig-kharad .kh-ctl[hidden] { display: none; }
+#fig-kharad .kh-ctl label { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-kharad .kh-ctl input { width: 100%; min-height: var(--target); accent-color: var(--indigo); }
+#fig-kharad svg { display: block; width: 100%; height: auto; }
+#fig-kharad .kh-head { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-base { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-wall { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-outer { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-gone { fill: url(#fig-kharad-none); stroke: none; }
+#fig-kharad .kh-none-line { stroke: var(--rule-strong); stroke-width: 1px; }
+#fig-kharad .kh-tool { fill: var(--ink-2); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-curl { fill: none; stroke: var(--dye-nbp-clay); stroke-width: 4px; stroke-linecap: round; }
+#fig-kharad .kh-axis { stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-track { stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-differ { fill: url(#fig-kharad-differ); }
+#fig-kharad .kh-differ-line { stroke: var(--chart-differ); stroke-width: 1.5px; }
+#fig-kharad .kh-mark { fill: var(--chart-series); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-kharad .kh-lead { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear { --fig-drawing-max: 560px; }
+#fig-eye-hand-ear .eh-keys[hidden] { display: none; }
+#fig-eye-hand-ear .eh-keys { margin-bottom: var(--space-3); }
+#fig-eye-hand-ear svg { display: block; width: 100%; height: auto; }
+#fig-eye-hand-ear .eh-body { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-feat { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-pin { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-lead { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-strike { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-eye-hand-ear .eh-on .eh-pin { fill: var(--chart-emph); }
+#fig-eye-hand-ear .eh-on .lab { fill: var(--ink-1); font-weight: 600; }
+@media (min-width: 640px) {
+#fig-fourteen-steps .fs-strip { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: visible; scroll-snap-type: none; }
+#fig-toolkit-grids .tk-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+#fig-toolkit-grids .tk-cards > li.tk-wide { grid-column: span 5; }
+}
+@media (min-width: 768px) {
+#fig-stone-to-electric .se-panels { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: end; }
+#fig-toolkit-grids .tk-cards > li.tk-wide { grid-column: auto / span 2; }
+#fig-toolkit-grids .tk-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (min-width: 1200px) {
+#fig-fourteen-steps .fs-strip { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+#fig-fourteen-steps .fs-t { font-size: var(--text-label); }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="wheel-h">Thrown, left to firm, then shaved on the wheel a second time</h2>
+<p class="t-lede"><span class="s" data-src="b6014980">The GI journal’s method of production lists the first steps in order: clay procured from local ponds, beaten to a fine powder and wedged, then formed into objects.</span> <span class="s" data-src="c4f9cdf4">The statement of case for the GI describes a potter’s home workshop: the roof terrace for storing pots, the throwing area and wheel in the courtyard, and the clay prepared outside the front door.</span></p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-fourteen-steps" data-script="/monographs/nizamabad-black-pottery/figures/fig-fourteen-steps.js" aria-labelledby="fig-fourteen-steps-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-fourteen-steps-t">Fourteen steps in the Centre’s own film, from the wheel to the silver</h3>
+<p class="chart-dek"><span class="s" data-src="8b542c5e">Ceramics Technical states that making an object takes three to five days, whatever the number of pieces being made.</span> <span class="s" data-src="cf4ab571">In a craft documentation report, a Nizamabad potter said the pots are made in batches, approximately 15 to 20 of them ready in 7 to 8 days.</span></p>
+</figcaption>
+<div class="fig-body">
+<ol class="fs-track" aria-label="Go to a step">
+<li><a href="#fig-fourteen-steps-s1" aria-current="step">1</a></li><li><a href="#fig-fourteen-steps-s2">2</a></li><li><a href="#fig-fourteen-steps-s3">3</a></li><li><a href="#fig-fourteen-steps-s4">4</a></li><li><a href="#fig-fourteen-steps-s5">5</a></li><li><a href="#fig-fourteen-steps-s6">6</a></li><li><a href="#fig-fourteen-steps-s7">7</a></li><li><a href="#fig-fourteen-steps-s8">8</a></li><li><a href="#fig-fourteen-steps-s9">9</a></li><li><a href="#fig-fourteen-steps-s10">10</a></li><li><a href="#fig-fourteen-steps-s11">11</a></li><li><a href="#fig-fourteen-steps-s12">12</a></li><li><a href="#fig-fourteen-steps-s13">13</a></li><li><a href="#fig-fourteen-steps-s14">14</a></li>
+</ol>
+<div class="fs-nav" hidden><button type="button" class="kv-btn sm" data-go="-1">Previous step</button><button type="button" class="kv-btn sm" data-go="1">Next step</button></div>
+<div class="fig-scroll" role="region" aria-label="The fourteen stills, in the film’s order" tabindex="0">
+<ol class="fs-strip">
+<li id="fig-fourteen-steps-s1" class="fs-on"><p class="fs-n">Step 1</p><figure class="plate" id="pic-nbp-step-1"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-thrown-pots-on-stand-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-thrown-pots-on-stand-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-thrown-pots-on-stand-960.jpg 756w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="756" height="998" alt="Freshly thrown grey pots, bottles and cups on a small wooden stand beside the wheel." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Soil refining, filtering and shaping: thrown pots on a stand.</p><p class="credit" data-credit="workshop-film-thrown-pots-on-stand"></p></figcaption></figure><p class="fs-go">The wheel: <a class="kv-figref inline" href="#fig-stone-to-electric" data-fig-ref></a></p></li>
+<li id="fig-fourteen-steps-s2"><p class="fs-n">Step 2</p><figure class="plate" id="pic-nbp-step-2"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-turned-pot-in-hands-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-turned-pot-in-hands-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-turned-pot-in-hands-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="A man holds a turned, unfired grey pot on its side, its surface smooth." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Trimming and surface smoothing: a turned pot.</p><p class="credit" data-credit="workshop-film-turned-pot-in-hands"></p></figcaption></figure><p class="fs-go">Kharad: <a class="kv-figref inline" href="#fig-kharad" data-fig-ref></a></p></li>
+<li id="fig-fourteen-steps-s3"><p class="fs-n">Step 3</p><figure class="plate" id="pic-nbp-step-3"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-clay-coated-matka-on-grass-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-clay-coated-matka-on-grass-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-clay-coated-matka-on-grass-768.jpg 768w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="768" height="1002" alt="A large round pot coated all over in wet clay lies on the grass." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Kabiz and matka preparation: the big pot coated in clay.</p><p class="credit" data-credit="workshop-film-clay-coated-matka-on-grass"></p></figcaption></figure><p class="fs-go">The slip: <a class="kv-figref inline" href="#fig-settling-bucket">seven hours in a bucket</a></p></li>
+<li id="fig-fourteen-steps-s4"><p class="fs-n">Step 4</p><figure class="plate" id="pic-nbp-step-4"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-dipping-pot-in-slip-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-dipping-pot-in-slip-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-dipping-pot-in-slip-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="A potter dips a dried grey pot into a bucket of brown slip." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Kabiz coating: a pot dipped in brown slip.</p><p class="credit" data-credit="workshop-film-dipping-pot-in-slip"></p></figcaption></figure><p class="fs-go">The dip: <a class="kv-figref inline" href="#fig-cake-to-dip">from cake to dip</a></p></li>
+<li id="fig-fourteen-steps-s5"><p class="fs-n">Step 5</p><figure class="plate" id="pic-nbp-step-5"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-slipped-pots-set-out-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-slipped-pots-set-out-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-slipped-pots-set-out-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="540" alt="Brown slipped pots, bottles and a dish set out on a cloth beside the seated potter." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Oil coating and polishing: slipped pots set out.</p><p class="credit" data-credit="workshop-film-slipped-pots-set-out"></p></figcaption></figure><p class="fs-go">The oil: <a class="kv-figref inline" href="#fig-mustard-oil" data-fig-ref></a></p></li>
+<li id="fig-fourteen-steps-s6"><p class="fs-n">Step 6</p><figure class="plate" id="pic-nbp-step-6"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-incising-diamond-outline-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-incising-diamond-outline-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-incising-diamond-outline-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="A fine metal point incises a diamond outline in the brown slip of a bottle." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Carving and engraving, nakkashi: a line cut through the slip.</p><p class="credit" data-credit="workshop-film-incising-diamond-outline"></p></figcaption></figure><p class="fs-go">The cut: <a class="kv-figref inline" href="#fig-four-tools" data-fig-ref></a></p></li>
+<li id="fig-fourteen-steps-s7"><p class="fs-n">Step 7</p><figure class="plate" id="pic-nbp-step-7"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-loading-pots-into-matka-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-loading-pots-into-matka-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-loading-pots-into-matka-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="540" alt="A hand sets slipped pots inside the big pot, amid dung cakes." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Getting ready for the firing: pots set in among dung.</p><p class="credit" data-credit="workshop-film-loading-pots-into-matka"></p></figcaption></figure><p class="fs-go">The matka: <a class="kv-figref inline" href="#fig-build-matka">build the matka</a></p></li>
+<li id="fig-fourteen-steps-s8"><p class="fs-n">Step 8</p><figure class="plate" id="pic-nbp-step-8"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-dung-cake-on-lid-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-dung-cake-on-lid-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-dung-cake-on-lid-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1365" alt="A dung cake laid on the tile lid of the sealed pot." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Sealing the matka lid for smoke trapping.</p><p class="credit" data-credit="workshop-film-dung-cake-on-lid"></p></figcaption></figure><p class="fs-go">The seal: <a class="kv-figref inline" href="#fig-build-matka">build the matka</a></p></li>
+<li id="fig-fourteen-steps-s9"><p class="fs-n">Step 9</p><figure class="plate" id="pic-nbp-step-9"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-smouldering-fuel-on-tile-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-smouldering-fuel-on-tile-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-smouldering-fuel-on-tile-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1280" alt="Fuel smoulders on a tile, smoke drifting over the ground." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Starting the fire and covering with ceramic cloth.</p><p class="credit" data-credit="workshop-film-smouldering-fuel-on-tile"></p></figcaption></figure><p class="fs-go">The cover: <a class="kv-figref inline" href="#fig-grass-to-blanket">grass to blanket</a></p></li>
+<li id="fig-fourteen-steps-s10"><p class="fs-n">Step 10</p><figure class="plate" id="pic-nbp-step-10"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-iron-sheet-over-matka-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-iron-sheet-over-matka-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-iron-sheet-over-matka-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="An iron sheet laid over the pot, embers glowing beneath its edge, smoke above." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Applying more siai for blackening: an iron sheet over the embers.</p><p class="credit" data-credit="workshop-film-iron-sheet-over-matka"></p></figcaption></figure><p class="fs-go">The clock: <a class="kv-figref inline" href="#fig-four-clocks">four accounts of one firing</a></p></li>
+<li id="fig-fourteen-steps-s11"><p class="fs-n">Step 11</p><figure class="plate" id="pic-nbp-step-11"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-beside-matka-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-beside-matka-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-black-pots-beside-matka-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1195" alt="Black pots set on the earth beside the big pot, more inside it." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">The finished pieces taken out: black.</p><p class="credit" data-credit="workshop-film-black-pots-beside-matka"></p></figcaption></figure><p class="fs-go">Why black: <a class="kv-figref inline" href="#fig-close-the-lid">close the lid</a></p></li>
+<li id="fig-fourteen-steps-s12"><p class="fs-n">Step 12</p><figure class="plate" id="pic-nbp-step-12"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-wiping-black-vase-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-wiping-black-vase-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-wiping-black-vase-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="A man seated on a carpet wipes a black vase with a cloth." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">Cleaning the surfaces for the inlay.</p><p class="credit" data-credit="workshop-film-wiping-black-vase"></p></figcaption></figure><p class="fs-go">The sheen: <a class="kv-figref inline" href="#fig-sheen-survives" data-fig-ref></a></p></li>
+<li id="fig-fourteen-steps-s13"><p class="fs-n">Step 13</p><figure class="plate" id="pic-nbp-step-13"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-dropper-bottle-and-metal-on-plate-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-dropper-bottle-and-metal-on-plate-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-dropper-bottle-and-metal-on-plate-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="Fingers work silvery metal on a black plate beside a small dropper bottle." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">The inlay with zinc, lead and mercury, in the film’s title.</p><p class="credit" data-credit="workshop-film-dropper-bottle-and-metal-on-plate"></p></figcaption></figure><p class="fs-go">The fill: <a class="kv-figref inline" href="#fig-groove-filled">the groove filled</a></p></li>
+<li id="fig-fourteen-steps-s14"><p class="fs-n">Step 14</p><figure class="plate" id="pic-nbp-step-14"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-finished-pieces-on-sheet-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-finished-pieces-on-sheet-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-finished-pieces-on-sheet-960.jpg 960w" sizes="(min-width: 1200px) 140px, (min-width: 640px) 25vw, 74vw" width="960" height="1707" alt="Finished black pieces, vases, bottles, plates and figures, laid out on a green sheet." loading="lazy" decoding="async"></div><figcaption><p class="cap fs-t">The final cleaning: the finished pieces.</p><p class="credit" data-credit="workshop-film-finished-pieces-on-sheet"></p></figcaption></figure><p class="fs-go">The band: <a class="kv-figref inline" href="#fig-band-read" data-fig-ref></a></p></li>
+</ol>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-stone-to-electric" aria-labelledby="fig-stone-to-electric-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-stone-to-electric-t">A block of fired clay on a stone pivot, then a wheel with a motor</h3>
+<p class="chart-dek"><span class="s" data-src="e79b1e0a">A Nizamabad black potter at the Centre’s 2026 workshop said the potters’ wheel, the chakka, was once a stone wheel.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="se-panels">
+<div>
+<p class="se-h">Then: turned by hand</p>
+<svg viewBox="0 0 328 250" data-fit role="img" aria-labelledby="fig-stone-to-electric-st fig-stone-to-electric-sd"><title id="fig-stone-to-electric-st">The block wheel cut through, on its pivot</title><desc id="fig-stone-to-electric-sd">A solid block wheel of fired clay, with a socket carved underneath, rests on a pivot fixed to the floor on a stone. A lump of clay sits on top. The statement of case gives no sizes, so none are drawn to scale.</desc>
+<path class="se-ground" d="M10 214 H318"/>
+<path class="se-stone" d="M120 214 C118 196 130 188 164 188 C198 188 210 196 208 214 Z"/>
+<path class="se-pin" d="M160 188 V136 L164 126 L168 136 V188 Z"/>
+<path class="se-wheel" d="M40 104 H288 V132 C288 136 284 138 280 138 H48 C44 138 40 136 40 132 Z"/>
+<path class="se-socket" d="M150 138 V128 Q164 118 178 128 V138"/>
+<path class="se-clay" d="M136 104 C134 80 146 66 164 66 C182 66 194 80 192 104 Z"/>
+<path class="se-turn" d="M60 92 Q164 76 268 92"/><path class="se-turn" d="M262 86 L268 92 L260 96"/>
+<path class="se-lead" d="M150 84 L110 40 H24"/><text class="lab" x="24" y="34">a lump of clay</text>
+<path class="se-lead" d="M280 120 L300 64"/><text class="lab" x="196" y="56">block of fired clay</text>
+<path class="se-lead" d="M178 132 L230 160 H244"/><text class="lab" x="248" y="164">socket</text>
+<path class="se-lead" d="M168 160 L230 178 H244"/><text class="lab" x="248" y="182">pivot</text>
+<path class="se-lead" d="M200 204 L230 232 H244"/><text class="lab" x="248" y="236">stone</text>
+<text class="lab" x="24" y="244">drawn to no scale</text>
+</svg>
+</div>
+<div>
+<p class="se-h">Now: an electric wheel</p>
+<figure class="plate" id="pic-nbp-electric-wheel"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-960.jpg 960w" sizes="(min-width: 768px) 300px, 100vw" width="960" height="1587" alt="A potter seated at an electric wheel shapes a pot; small thrown pots stand on a board beside him." loading="lazy" decoding="async"></div><figcaption><p class="cap">At the Centre’s workshop, every wheel in the film is electric.</p><p class="credit" data-credit="workshop-film-potter-at-electric-wheel"></p></figcaption></figure>
+</div>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>The block wheel</h4><p><span class="s" data-src="9c653824">The statement of case for the GI says a solid block wheel of fired clay is used here, with a socket carved underneath to rest on a detached pivot fixed to the floor on a stone.</span> <span class="s" data-src="ee5c4a30">Pottery Techniques in Peasant India says the potter’s wheel made of a clay disk with a stone socket at its centre is found extensively in Uttar Pradesh.</span> <span class="s" data-src="504fb464">In one account most wheels are turned by hand, though electric wheels are also used.</span></p></div>
+<div><h4>Machines of their own</h4><p><span class="s" data-src="d8f0ba42">Hint of Tradition reports that a Nizamabad potter built his own blunger, electrical furnace and potter’s wheel with a speed controller from available tools and parts.</span> <span class="s" data-src="844317f5">He set up a jigger jolly machine in his workshop to make one-time-use clay utensils faster, even by an untrained person, to increase revenue.</span> The pug mill that replaced the potters’ feet is in <a class="kv-figref inline" href="#fig-lump-to-pinda">from pond lump to pinda</a>, and the wheels the government gave out in <a class="kv-figref inline" href="#fig-schemes">the schemes</a>.</p></div>
+<div><h4>The wheel in belief</h4><p><span class="s" data-src="423c5957">The statement of case records the belief in Uttar Pradesh that Brahma created the Prajapatis, the potters, to make pots, Vishnu gave his disc as their wheel, Shiva his lance to turn it, and Brahma a thread to detach the pot.</span> <span class="s" data-src="c5a4ba72">It says that, apart from certain rituals, it is taboo for women to work on the wheel or even touch it.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-toolkit-grids" data-script="/monographs/nizamabad-black-pottery/figures/fig-toolkit-grids.js" aria-labelledby="fig-toolkit-grids-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-toolkit-grids-t">The toolkit on its own inch grid, laid on one ruler</h3>
+<p class="chart-dek"><span class="s" data-src="e5e38a66">Pottery Techniques in Peasant India’s list of potters’ terms records Azamgarh’s own words for the beating tools: pir for the anvil, thapi for the beater and china for the earthen beating base.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="fig-key tk-keys" role="toolbar" aria-label="Pick a tool" hidden><button type="button" aria-pressed="false" data-tool="whetstone">Whetstone</button><button type="button" aria-pressed="false" data-tool="kalaam">Kalaam</button><button type="button" aria-pressed="false" data-tool="blades">Blades</button><button type="button" aria-pressed="false" data-tool="cutting">Cutting tool</button><button type="button" aria-pressed="false" data-tool="stone">Soft stone</button><button type="button" aria-pressed="false" data-tool="sutuha">Sutuha</button><button type="button" aria-pressed="false" data-tool="hooked">Hooked scraper</button><button type="button" aria-pressed="false" data-tool="triangle">Triangular blade</button></div>
+<div class="tk-ruler">
+<svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-toolkit-grids-st fig-toolkit-grids-sd"><title id="fig-toolkit-grids-st">Eight tools’ lengths on one inch ruler</title><desc id="fig-toolkit-grids-sd">Each length is measured from the Centre’s grid photograph of the tool: blades about 7.9 inches from blade to wooden end; the cutting tool’s strip about 7.8 inches, its thread trailing to about 15; the triangular blade about 6.6; the hooked scraper about 6.5; the whetstone about 6.0 long and 2.1 wide; the kalaam about 4.9; one sutuha ring about 2.0 across; the soft stone about 1.2 long and 0.9 wide.</desc>
+<g class="tk-axis">
+<path class="tk-base" d="M24 28 H312"/>
+<path class="tk-tick" d="M24 20 V28 M60 22 V28 M96 20 V28 M132 22 V28 M168 20 V28 M204 22 V28 M240 20 V28 M276 22 V28 M312 20 V28"/>
+<text class="ax" x="24" y="14" text-anchor="middle">0</text><text class="ax" x="96" y="14" text-anchor="middle">2</text><text class="ax" x="168" y="14" text-anchor="middle">4</text><text class="ax" x="240" y="14" text-anchor="middle">6</text><text class="ax" x="312" y="14" text-anchor="end">8 in</text>
+</g>
+<g class="tk-row" data-tool="blades"><text class="lab" x="24" y="50">Blades, about 7.9 in</text><path class="tk-len" d="M24 58 H308.4"/></g>
+<g class="tk-row" data-tool="cutting"><text class="lab" x="24" y="82">Cutting tool, about 7.8 in; thread to 15</text><path class="tk-len" d="M24 90 H304.8"/><path class="tk-thread" d="M304.8 90 H320"/></g>
+<g class="tk-row" data-tool="triangle"><text class="lab" x="24" y="114">Triangular blade, about 6.6 in</text><path class="tk-len" d="M24 122 H261.6"/></g>
+<g class="tk-row" data-tool="hooked"><text class="lab" x="24" y="146">Hooked scraper, about 6.5 in</text><path class="tk-len" d="M24 154 H258"/></g>
+<g class="tk-row" data-tool="whetstone"><text class="lab" x="24" y="178">Whetstone, about 6.0 by 2.1 in</text><path class="tk-len" d="M24 186 H240"/></g>
+<g class="tk-row" data-tool="kalaam"><text class="lab" x="24" y="210">Kalaam, about 4.9 in</text><path class="tk-len" d="M24 218 H200.4"/></g>
+<g class="tk-row" data-tool="sutuha"><text class="lab" x="24" y="242">One sutuha ring, about 2.0 in across</text><path class="tk-len" d="M24 250 H96"/></g>
+<g class="tk-row" data-tool="stone"><text class="lab" x="24" y="274">Soft stone, about 1.2 by 0.9 in</text><path class="tk-len" d="M24 282 H67.2"/></g>
+</svg>
+</div>
+<ul class="tk-cards">
+<li class="tk-tall" data-tool="blades"><figure class="plate" id="pic-nbp-tool-blades"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-blades-grid-5ba4d5a0f64b-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-blades-grid-5ba4d5a0f64b-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-blades-grid-5ba4d5a0f64b-960.jpg 960w" sizes="(min-width: 1200px) 180px, (min-width: 640px) 20vw, 50vw" width="960" height="2133" alt="A small hooked blade set in a handle bound with black tape, its wooden end bare, on a grid of one-inch squares." loading="lazy" decoding="async"></div><figcaption><p class="cap">Blades.</p><p class="credit" data-credit="field-blades-grid-5ba4d5a0f64b"></p></figcaption></figure></li>
+<li class="tk-tall" data-tool="cutting"><figure class="plate" id="pic-nbp-tool-cutting"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-cutting-tool-grid-8b3f81f136e7-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-cutting-tool-grid-8b3f81f136e7-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-cutting-tool-grid-8b3f81f136e7-960.jpg 960w" sizes="(min-width: 1200px) 180px, (min-width: 640px) 20vw, 50vw" width="960" height="2133" alt="A clay-smeared wooden strip with a thread wound at one end and trailing from it, on a grid of one-inch squares." loading="lazy" decoding="async"></div><figcaption><p class="cap">The cutting tool, its thread trailing.</p><p class="credit" data-credit="field-cutting-tool-grid-8b3f81f136e7"></p></figcaption></figure></li>
+<li class="tk-tall" data-tool="triangle"><figure class="plate" id="pic-nbp-tool-triangle"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-scraper-triangular-grid-0c4ad2dfb3f5-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-scraper-triangular-grid-0c4ad2dfb3f5-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-scraper-triangular-grid-0c4ad2dfb3f5-960.jpg 960w" sizes="(min-width: 1200px) 180px, (min-width: 640px) 20vw, 50vw" width="960" height="2133" alt="A triangular rusted metal blade on a grid of one-inch squares." loading="lazy" decoding="async"></div><figcaption><p class="cap">A triangular blade, filed as a scraper.</p><p class="credit" data-credit="field-scraper-triangular-grid-0c4ad2dfb3f5"></p></figcaption></figure></li>
+<li class="tk-tall" data-tool="hooked"><figure class="plate" id="pic-nbp-tool-hooked"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-scraper-hooked-grid-b78cf2e53cf5-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-scraper-hooked-grid-b78cf2e53cf5-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-scraper-hooked-grid-b78cf2e53cf5-960.jpg 960w" sizes="(min-width: 1200px) 180px, (min-width: 640px) 20vw, 50vw" width="960" height="2133" alt="A rusted metal scraper with an upturned end, lying on a grid of one-inch squares." loading="lazy" decoding="async"></div><figcaption><p class="cap">The hooked scraper.</p><p class="credit" data-credit="field-scraper-hooked-grid-b78cf2e53cf5"></p></figcaption></figure></li>
+<li class="tk-tall" data-tool="sutuha"><figure class="plate" id="pic-nbp-tool-sutuha-ring"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-sutuha-ring-grid-7305e59776a1-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-sutuha-ring-grid-7305e59776a1-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-sutuha-ring-grid-7305e59776a1-960.jpg 960w" sizes="(min-width: 1200px) 180px, (min-width: 640px) 20vw, 50vw" width="960" height="2133" alt="One metal ring of the sutuha seen from above on a grid of one-inch squares." loading="lazy" decoding="async"></div><figcaption><p class="cap">One sutuha ring.</p><p class="credit" data-credit="field-sutuha-ring-grid-7305e59776a1"></p></figcaption></figure></li>
+<li class="tk-wide" data-tool="whetstone"><figure class="plate" id="pic-nbp-tool-whetstone"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-whetstone-top-grid-f67bd6f75f34-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-whetstone-top-grid-f67bd6f75f34-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-whetstone-top-grid-f67bd6f75f34-960.jpg 960w" sizes="(min-width: 1200px) 380px, (min-width: 640px) 40vw, 100vw" width="960" height="432" alt="A grey rectangular whetstone from above, a worn groove along its face, beside an inch ruler." loading="lazy" decoding="async"></div><figcaption><p class="cap">The whetstone, a worn groove along its face.</p><p class="credit" data-credit="field-whetstone-top-grid-f67bd6f75f34"></p></figcaption></figure></li>
+<li class="tk-wide" data-tool="sutuha"><figure class="plate" id="pic-nbp-tool-sutuha-pair"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/field-sutuha-rings-318eb6bc6863-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/field-sutuha-rings-318eb6bc6863-500.jpg 500w, /monographs/nizamabad-black-pottery/img/field-sutuha-rings-318eb6bc6863-960.jpg 960w" sizes="(min-width: 1200px) 380px, (min-width: 640px) 40vw, 100vw" width="960" height="432" alt="Two metal rings, one a thin band and one wider and dished, beside an inch ruler." loading="lazy" decoding="async"></div><figcaption><p class="cap">The sutuha’s two rings.</p><p class="credit" data-credit="field-sutuha-rings-318eb6bc6863"></p></figcaption></figure></li>
+</ul>
+</div>
+<div class="fig-notes">
+<div><h4>Measured from the grid</h4><p>Each length is read from the inch marks printed on the Centre’s own A3 sheet, to about a tenth of an inch where the tool lies square to the ruler. The kalaam is photographed in <a class="kv-figref inline" href="#fig-four-tools">four tools named for one cut</a>, and the soft stone in <a class="kv-figref inline" href="#fig-ghont-particles" data-fig-ref></a>.</p></div>
+<div><h4>Names, and too few uses</h4><p>The record names each tool but says what only a few of them do: the sutuha scrapes and turns the pot in <a class="kv-figref inline" href="#fig-kharad" data-fig-ref></a>, and the kalaam cuts the nakkashi. No source in the record gives the use of the whetstone, the blades or the two scrapers.</p></div>
+<div class="keep"><h4>A grid of their own</h4><p>The potters, too, have tried photographing their pieces on an inch grid, for buyers who ask for sizes: <a class="kv-figref inline" href="#fig-price-ruler">what a piece fetches</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 8 tools</summary><div class="fig-scroll" role="region" aria-label="The tools, as a table" tabindex="0"><table><caption>Each tool’s size, measured from the Centre’s grid photograph of it, September 2026</caption><thead><tr><th scope="col">Tool, as the record names it</th><th scope="col">Size, about</th><th scope="col">Its use in the record</th></tr></thead><tbody>
+<tr><td>Blades</td><td>7.9 in, blade to wooden end</td><td>not given</td></tr>
+<tr><td>Cutting tool</td><td>strip 7.8 by 0.5 in; thread to 15 in</td><td>not given</td></tr>
+<tr><td>Triangular blade (filed under Scrapper)</td><td>6.6 in long, 1.0 in at its broad end</td><td>not given</td></tr>
+<tr><td>Hooked scraper (filed under Scrapper)</td><td>6.5 in</td><td>not given</td></tr>
+<tr><td>Whetstone</td><td>6.0 by 2.1 in</td><td>not given</td></tr>
+<tr><td>Kalaam</td><td>4.9 in</td><td>the nakkashi’s needle</td></tr>
+<tr><td>Sutuha, one ring</td><td>2.0 in across</td><td>scraping and turning</td></tr>
+<tr><td>Soft stone</td><td>1.2 by 0.9 in</td><td>not given</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-kharad" data-script="/monographs/nizamabad-black-pottery/figures/fig-kharad.js" data-facts="e3a4862f 26cb093f a030f8a2 100e057e" aria-labelledby="fig-kharad-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-kharad-t">Kharad: a firm pot back on the wheel, its wall shaved thinner</h3>
+<p class="chart-dek"><span class="s" data-src="26cb093f">A Nizamabad black potter at the Centre’s 2026 workshop said a thrown vessel dries for a day at room temperature, then is set on a clay base and scraped and turned with tools called sutuwa, ghont and chholni.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="kh-ctl" hidden><label for="fig-kharad-turn">Turn the wheel: how much is shaved</label><input type="range" id="fig-kharad-turn" min="0" max="10" step="1" value="10"></div>
+<svg viewBox="0 0 328 330" data-fit role="img" aria-labelledby="fig-kharad-st fig-kharad-sd"><title id="fig-kharad-st">A pot cut in half on its clay base, the wall shaved, and the waits before the shaving</title><desc id="fig-kharad-sd">Above, a pot stands on a clay base on the wheel head, cut through on its left side; a tool at the right shaves a curl from the outer wall, and the clay taken off is hatched. No source gives the wall’s thickness, so the layer is drawn to no scale. Below, a time line from ten minutes to a week marks how long the pot dries before kharad in each account: 25 minutes in the Centre’s written process, a day in a potter’s account and in Folkartopedia, and at least 4 days in a 2023 report. The three accounts are hatched as differing.</desc>
+<defs><pattern id="fig-kharad-none" width="6" height="6" patternUnits="userSpaceOnUse"><path class="kh-none-line" d="M0 0 L6 6 M6 0 L0 6"/></pattern><pattern id="fig-kharad-differ" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><line class="kh-differ-line" x1="0" y1="0" x2="0" y2="8"/></pattern></defs>
+<path class="kh-axis" d="M164 20 V196"/>
+<path class="kh-head" d="M64 182 H264 V196 H64 Z"/>
+<path class="kh-base" d="M112 182 C112 170 124 166 164 166 C204 166 216 170 216 182 Z"/>
+<path class="kh-gone" d="M98 166 C88 132 92 92 118 64 L124 40 L134 40 L128 64 C104 92 100 132 110 166 Z"/>
+<path class="kh-wall kh-left" d="M110 166 C100 132 104 92 128 64 L134 40 L144 40 L138 64 C116 92 112 132 122 166 Z"/>
+<path class="kh-wall" d="M122 158 H164 V166 H122 Z"/>
+<path class="kh-wall kh-right" d="M164 166 H218 C228 132 224 92 200 64 L194 40 H164 Z"/>
+<path class="kh-outer kh-was" d="M230 166 C240 132 236 92 210 64 L204 40"/>
+<g class="kh-tool-g"><path class="kh-tool" d="M228 96 L264 82 L268 90 L234 104 Z"/><path class="kh-curl" d="M222 100 C232 90 246 96 240 106 C234 114 228 106 234 100"/></g>
+<path class="kh-lead" d="M95 120 L44 120"/><text class="lab" x="12" y="114">shaved</text><text class="lab" x="12" y="130">off</text>
+<path class="kh-lead" d="M164 174 L270 214"/><text class="lab" x="196" y="230">clay base</text>
+<path class="kh-lead" d="M262 82 L292 62"/><text class="lab" x="250" y="54">the tool</text>
+<text class="lab" x="12" y="210">wall cut through, to no scale</text>
+<path class="kh-track" d="M24 286 H304"/>
+<rect class="kh-differ" x="61" y="278" width="221" height="16"/>
+<path class="kh-track" d="M24 280 V292 M117 280 V292 M211 280 V292 M304 280 V292"/>
+<text class="ax" x="24" y="310" text-anchor="start">10 min</text><text class="ax" x="117" y="310" text-anchor="middle">1 h</text><text class="ax" x="211" y="310" text-anchor="middle">10 h</text><text class="ax" x="304" y="310" text-anchor="end">1 week</text>
+<circle class="kh-mark" cx="61" cy="286" r="5"/><circle class="kh-mark" cx="226" cy="286" r="5"/><circle class="kh-mark" cx="282" cy="286" r="5"/>
+<text class="lab" x="61" y="268" text-anchor="start">25 min</text><text class="lab" x="226" y="252" text-anchor="middle">a day</text><text class="lab" x="304" y="268" text-anchor="end">4 days or more</text>
+<text class="lab strong" x="24" y="326">How long it dries before kharad, by account</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>Twenty-five minutes</h4><p><span class="s" data-src="e3a4862f">The Centre’s written process for its 2026 workshop puts the shaped pot in a room for 25 minutes, to allow initial moisture loss, before kharad, the turning and scraping that smooths its uneven surfaces.</span></p></div>
+<div><h4>A day, or four</h4><p><span class="s" data-src="a030f8a2">Folkartopedia writes that after the final shape is given on the wheel, the pot is left for a day to dry and gain a firm shape.</span> <span class="s" data-src="100e057e">A craft documentation report on Nizamabad says the pots dry in the sun for at least 4 days before the potter’s wheel is used again to scrape off any uneven or unwanted layer.</span> <span class="s" data-src="1026a363">Another account says the pottery is partly dried in the sun to keep some moisture, then goes back on the wheel for kharat, peeling off uneven surfaces.</span> Two travel accounts oil the piece before its second round: <a class="kv-figref inline" href="#fig-mustard-oil" data-fig-ref></a>.</p></div>
+<div><h4>Off the wheel, and back</h4><p><span class="s" data-src="7d84e4f5">The shaped object is removed from the wheel with a piece of thread and dried in the sun.</span> <span class="s" data-src="5cbeb3c4">A potter at the Centre’s workshop said raw pieces that break and the shavings from finishing are recycled, but what breaks in the firing is of no use.</span></p></div>
+<div><h4>A skill of the region</h4><p><span class="s" data-src="987f9c42">Pottery Techniques in Peasant India says shaving a wheel-thrown pot on the wheel, called kharad, is very popular in Rajasthan, the Punjab and Uttar Pradesh, and that Muslim potters are said to be highly skilled in it.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 4 waits</summary><div class="fig-scroll" role="region" aria-label="The waits, as a table" tabindex="0"><table><caption>How long the thrown pot dries before kharad, in each account</caption><thead><tr><th scope="col">Account</th><th scope="col">Wait</th></tr></thead><tbody>
+<tr><td>The Centre’s written process, 2026</td><td>25 minutes in a room</td></tr>
+<tr><td>A potter at the Centre’s workshop, 2026</td><td>a day at room temperature</td></tr>
+<tr><td>Folkartopedia</td><td>a day</td></tr>
+<tr><td>A craft documentation report, 2023</td><td>at least 4 days in the sun</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-eye-hand-ear" data-script="/monographs/nizamabad-black-pottery/figures/fig-eye-hand-ear.js" aria-labelledby="fig-eye-hand-ear-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-eye-hand-ear-t">No scale, no meter, no thermometer: the potter’s hand, eye and ear</h3>
+<p class="chart-dek"><span class="s" data-src="ba2e17d3">A Nizamabad black potter at the Centre’s 2026 workshop said the potters judge the clay a piece needs by taking it in the hand, while in many places potters first weigh the clay and only then make the pot.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="fig-key eh-keys" role="toolbar" aria-label="Pick a check" hidden><button type="button" aria-pressed="false" data-check="1">Hand</button><button type="button" aria-pressed="false" data-check="2">Touch</button><button type="button" aria-pressed="false" data-check="3">Eye</button><button type="button" aria-pressed="false" data-check="4">Ear</button><button type="button" aria-pressed="false" data-check="5">Fire</button></div>
+<svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-eye-hand-ear-st fig-eye-hand-ear-sd"><title id="fig-eye-hand-ear-st">The traced vase with five of the potter’s checks</title><desc id="fig-eye-hand-ear-sd">The vase traced from the Centre’s photograph of a finished pot, drawn here in the dried clay’s colour. Five pins mark the checks a potter makes in place of an instrument: the clay weighed in the hand, not on a scale; a small hole filled and rubbed by touch; the dried pot seen turning white, with no machine; the fired pot struck and heard; and the bhatti, whose heat no one measures.</desc>
+<g transform="translate(104 34) scale(1.5)"><path class="eh-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="eh-feat" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="eh-feat" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g>
+<path class="eh-strike" d="M246 92 q8 6 0 12 M254 86 q12 12 0 24 M262 80 q16 18 0 36"/>
+<g class="eh-c" data-check="1"><path class="eh-lead" d="M150 262 L92 280"/><circle class="eh-pin" cx="150" cy="262" r="9"/><text class="lab" x="150" y="266" text-anchor="middle">1</text><text class="lab" x="12" y="284">Hand: no scale</text></g>
+<g class="eh-c" data-check="2"><path class="eh-lead" d="M118 178 L72 178"/><circle class="eh-pin" cx="118" cy="178" r="9"/><text class="lab" x="118" y="182" text-anchor="middle">2</text><text class="lab" x="12" y="172">Touch:</text><text class="lab" x="12" y="188">a hole filled</text></g>
+<g class="eh-c" data-check="3"><path class="eh-lead" d="M118 96 L72 96"/><circle class="eh-pin" cx="118" cy="96" r="9"/><text class="lab" x="118" y="100" text-anchor="middle">3</text><text class="lab" x="12" y="90">Eye: white</text><text class="lab" x="12" y="106">when dry</text></g>
+<g class="eh-c" data-check="4"><path class="eh-lead" d="M212 100 L238 100"/><circle class="eh-pin" cx="212" cy="100" r="9"/><text class="lab" x="212" y="104" text-anchor="middle">4</text><text class="lab" x="250" y="136">Ear: a</text><text class="lab" x="250" y="152">sound pot</text><text class="lab" x="250" y="168">rings true</text></g>
+<g class="eh-c" data-check="5"><path class="eh-lead" d="M200 240 L246 240"/><circle class="eh-pin" cx="200" cy="240" r="9"/><text class="lab" x="200" y="244" text-anchor="middle">5</text><text class="lab" x="252" y="236">Fire: no</text><text class="lab" x="252" y="252">thermo-</text><text class="lab" x="252" y="268">meter</text></g>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>2 · Touch</h4><p><span class="s" data-src="638e8422">A Nizamabad black potter at the Centre’s 2026 workshop said a small hole left in a pot’s surface is filled with clay and rubbed with a cloth until it is cleared.</span></p></div>
+<div class="keep"><h4>3, 4 and 5 · Eye, ear and fire</h4><p>The pot turns white when it is dry, with no machine: <a class="kv-figref inline" href="#fig-water-ladder">plastic, leather-hard, white</a>. A fired pot is struck and listened to for cracks: <a class="kv-figref inline" href="#fig-ring">hear it ring</a>. Nobody measures the bhatti’s heat: <a class="kv-figref inline" href="#fig-four-clocks">four accounts of one firing</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+</div>
+</section>
