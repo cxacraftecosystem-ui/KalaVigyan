@@ -1,0 +1,900 @@
+{
+ "https://www.ipindia.gov.in/storage/uploads/docs-operator/aa9ef4c8-ae0e-4717-9181-52b6a9479b82.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "IP India's register of geographical indications",
+  "apart": false,
+  "byline": "IP India"
+ },
+ "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/87": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The GI Registry's record of application 87",
+  "apart": false,
+  "byline": "Geographical Indications Registry"
+ },
+ "https://whc.unesco.org/en/list/246/": {
+  "kind": "intergovernmental record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "UNESCO World Heritage Centre",
+  "apart": false,
+  "byline": "UNESCO World Heritage Centre"
+ },
+ "https://www.worldhistory.org/Konarak_Sun_Temple/": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "World History Encyclopedia, a reference work by a named publisher",
+  "apart": false,
+  "byline": "World History Encyclopedia"
+ },
+ "https://ipindia.nic.in/girindia/journal/Supplementary_Journal_1.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Geographical Indications Journal, the GI Registry's publication",
+  "apart": false,
+  "byline": "Geographical Indications Registry"
+ },
+ "https://odishatourism.gov.in/Attractions/Handicrafts/Stone.aspx": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Odisha Tourism, Government of Odisha",
+  "apart": false,
+  "byline": "Odisha Tourism, Government of Odisha"
+ },
+ "https://magazines.odisha.gov.in/orissaannualreference/ORA-2005/pdf/orissan_handicrafts.pdf": {
+  "kind": "government reference",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Orissa Reference Annual, Government of Odisha",
+  "apart": false
+ },
+ "https://epch.in/sites/default/files/project/proj009.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A project report of the Export Promotion Council for Handicrafts",
+  "apart": false,
+  "byline": "Export Promotion Council for Handicrafts"
+ },
+ "https://web.archive.org/web/20240617151301id_/https://diodisha.nic.in/Doc/Cluster/cluster_stone.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Directorate of Industries' diagnostic study of the Bhubaneswar stone carving cluster",
+  "apart": false,
+  "byline": "Directorate of Industries, Odisha"
+ },
+ "https://www.origin-gi.com/wp-content/uploads/2017/01/61-konark-stone-carving.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Form GI-1 as filed by the Orissa State Cooperative Handicrafts Corporation, a scanned copy",
+  "apart": false,
+  "byline": "Orissa State Cooperative Handicrafts Corporation"
+ },
+ "https://www.dodho.com/stone-carvings-orissa-abhishek-nandy/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.millenniumpost.in/sundaypost/insight/exquisite-carvings-of-konark-514500": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://en.wikipedia.org/wiki/Stone_carving_in_Odisha": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised; shown only where no stronger source states the fact",
+  "apart": false,
+  "byline": "Wikipedia contributors",
+  "hide": true
+ },
+ "https://collections.vam.ac.uk/item/O25164/king-narasimha-and-his-spiritual-relief-panel/": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "V&A collection record",
+  "apart": false,
+  "byline": "Victoria and Albert Museum"
+ },
+ "https://puri.odisha.gov.in/en/about-district/administrative-setup/blocks": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district administration's web page",
+  "apart": false,
+  "byline": "District administration, Government of Odisha"
+ },
+ "https://www.orissapost.com/i-owe-my-success-to-1200-konark-artisans-maharana/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://kalavigyan.vercel.app/voices/200aea7a-419c-5947-bc70-91666e1befde": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/97c531be-8900-5dd0-a950-9a1fff9018e6": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://www.orissapost.com/fani-hit-artisans-facing-distress/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://drive.google.com/file/d/12euhkmniXIFb9uSxZDWIK76273RG8xeK/view": {
+  "kind": "institution record",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "The Centre's own record of its 2026 workshop and field meeting, an institution record",
+  "apart": false,
+  "byline": "Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform, IIT Kharagpur"
+ },
+ "https://archive.org/stream/dli.ministry.08541/GR271_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://jajpur.odisha.gov.in/sites/default/files/2024-05/Draft_DSR_Jajpur_Khondalite--.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district survey report of the Government of Odisha",
+  "apart": false
+ },
+ "https://khordha.odisha.gov.in/sites/default/files/2024-11/DRAFT_DSR%20DECORATIVE%20STONE%20KHORDHA_compressed%20%281%29.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district survey report of the Government of Odisha",
+  "apart": false
+ },
+ "https://spentamultimedia.com/flipbooks/Paramparik-Crafts/files/assets/basic-html/page22.html": {
+  "kind": "craft book",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "Paramparik Karigar's book of crafts, an artisans' association publication",
+  "apart": false,
+  "byline": "Paramparik Karigar"
+ },
+ "https://indianexpress.com/article/lifestyle/art-and-culture/veteran-sculptor-sudarshan-sahoo-padma-vibhushan-odisha-legacy-7614588/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/padma-vibhushan-for-sculptor-sudarshan-sahoo-and-padma-shri-for-five-others-in-odisha/articleshow/80454443.cms": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/indiana-jones-moment-at-konark-asi-drills-into-chamber-sealed-in-1903/articleshow/125860862.cms": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://chitrolekha.com/ns/v1n1/v1n103.pdf": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Chitrolekha Journal on Art and Design, peer-reviewed",
+  "apart": false,
+  "byline": "The Chitrolekha Journal on Art and Design"
+ },
+ "https://www.orissapost.com/keonjhar-sculpture-art-dying-a-slow-death-amid-lockdown/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.orissapost.com/iconic-konark-wheel-replicas-lose-sheen/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://web.archive.org/web/20250517054010id_/https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7151706/p1581-1587.pdf": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Evergreen 10(3), peer-reviewed; read at its archived copy",
+  "apart": false,
+  "href": "https://doi.org/10.5109/7151706",
+  "byline": "Mishra and others, Evergreen 10(3)"
+ },
+ "https://www.ovid.com/jnls/ijoe/fulltext/10.4103/ijoem.ijoem_222_23~sculpting-a-modern-menace": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Indian Journal of Occupational and Environmental Medicine, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.4103/ijoem.ijoem_222_23",
+  "byline": "Ojha and others, Indian Journal of Occupational and Environmental Medicine"
+ },
+ "https://link.springer.com/content/pdf/10.1186/s12995-026-00496-7.pdf?error=cookies_not_supported&code=8afb976d-986d-4854-b5e3-bb5751c2cab5": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal of Occupational Medicine and Toxicology, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.1186/s12995-026-00496-7",
+  "byline": "Ketsakorn and Chaiyadej, Journal of Occupational Medicine and Toxicology 21"
+ },
+ "https://www.ijrc.in/doi/pdf/10.4103/ijrc.ijrc_73_22": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Indian Journal of Respiratory Care, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.4103/ijrc.ijrc_73_22",
+  "byline": "Priya and others, Indian Journal of Respiratory Care"
+ },
+ "https://villagesquare.in/temple-carvers-unite-against-scourge-of-silicosis/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://kalavigyan.vercel.app/voices/9319431d-8441-5fa5-aa6c-8d65f2289066": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/8a8cdf7e-0fbb-5726-ba07-9a16a8511c76": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/d22479e3-49cf-5cac-ac2a-d3b154ace39d": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/5219fcc7-78b7-5720-a8ea-ca2b119c67ab": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/664d8f9e-95a6-51d9-9f61-16d06bf29897": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/203575ab-4262-5d40-aae7-e7059ff0114f": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/fb99d4b8-e110-5302-bd6f-2bd3d7be2c96": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://drive.google.com/file/d/1ExbwlH9BnxI636CuoY-zFxL3TacQlvre/view": {
+  "kind": "institution record",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "The Centre's own record of its 2026 workshop and field meeting, an institution record",
+  "apart": false,
+  "byline": "Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform, IIT Kharagpur"
+ },
+ "https://www.theweek.in/leisure/society/2021/05/26/Carved-in-stone.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.orissapost.com/stone-shortage-pushes-sculptors-to-flee-state/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://sambadenglish.com/latest-news/iitf-2026-odisha-pavilion-showcases-cultural-heritage-traditional-craftsmanship-12809744": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://sambadenglish.com/stone-sculptures-by-odia-craftsmen-to-attract-tourists-in-australia/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.downtoearth.org.in/economy/covid-19-sales-hit-odisha-sculptors-struggle-to-stay-afloat-72184": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://gaatha.org/Craft-of-India/stone-carving-bhubaneshwar/": {
+  "kind": "craft documentation",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "Gaatha's research archive of Indian crafts",
+  "apart": false,
+  "byline": "Gaatha"
+ },
+ "https://web.archive.org/web/20230519172658id_/https://crafts.odisha.gov.in/wp-content/uploads/2019/12/Activity-report-of-2018-19.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Directorate of Handicrafts & Cottage Industries' activity report",
+  "apart": false,
+  "byline": "Directorate of Handicrafts & Cottage Industries, Odisha"
+ },
+ "https://web.archive.org/web/20230519171544id_/https://crafts.odisha.gov.in/wp-content/uploads/2022/01/Activity-report-of-2019-20.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Directorate of Handicrafts & Cottage Industries' activity report",
+  "apart": false,
+  "byline": "Directorate of Handicrafts & Cottage Industries, Odisha"
+ },
+ "https://eodbodisha.odisha.gov.in/Upload/ODOP/Prod_Desc/Jajpur.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A One District One Product sheet, Government of Odisha",
+  "apart": false,
+  "byline": "Government of Odisha, EoDB"
+ },
+ "https://egazette.odisha.gov.in/Archival_ControllerEW/download_gazette/9359": {
+  "kind": "regulation",
+  "grade": "A",
+  "group": "Courts and law",
+  "reason": "Odisha's Artisan Grade Stone Policy, 2021, a notification in the Odisha Gazette",
+  "apart": false,
+  "byline": "Steel & Mines Department, Government of Odisha"
+ },
+ "https://www.epch.in/sites/default/files/policies/Odisha-handicrafts-Policy.pdf": {
+  "kind": "regulation",
+  "grade": "A",
+  "group": "Courts and law",
+  "reason": "Odisha Handicrafts Policy-2019, an Odisha Gazette notification",
+  "apart": false,
+  "byline": "Government of Odisha"
+ },
+ "https://en.wikipedia.org/wiki/Raghunath_Mohapatra": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised; shown only where no stronger source states the fact",
+  "apart": false,
+  "byline": "Wikipedia contributors",
+  "hide": true
+ },
+ "https://www.thehindu.com/entertainment/art/raghunath-mohapatra-the-sculptor-who-dared-to-dream-big/article34551593.ece": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.newindianexpress.com/magazine/2013/Mar/17/passion-for-the-stone-459222.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.orissapost.com/raw-material-shortage-hits-stone-carving-industry/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://zenodo.org/records/14435363": {
+  "kind": "case study",
+  "grade": "C",
+  "group": "Scholarship",
+  "reason": "A case study deposited at Zenodo, not peer-reviewed",
+  "apart": false
+ },
+ "https://archive.org/stream/dli.ministry.08549/ODG-GANJAM_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://archive.org/stream/dli.ministry.08546/ODG-CUTTACK_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://archive.org/stream/dli.ministry.08558/ODG-MAYURBHANJ_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://archive.org/stream/dli.ministry.08560/ODG-PURI_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://doi.org/10.5281/zenodo.14435749": {
+  "kind": "journal article",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Journal of Indian Museums, a museums association journal, deposited at Zenodo",
+  "apart": false
+ },
+ "https://kalavigyan.vercel.app/voices/2ef09cf3-3ae6-5980-a543-db73c172dc0e": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/b5950f62-e2c2-5224-98ce-35c7e3188196": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/9e09fc40-4938-5881-8fd7-1df7768cdeb8": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://doi.org/10.1144/gsl.qjeg.1993.026.02.07": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Quarterly Journal of Engineering Geology, peer-reviewed",
+  "apart": false
+ },
+ "https://f1000research.com/articles/13-1540/v2": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "F1000Research, peer-reviewed after publication (version 2)",
+  "apart": false
+ },
+ "https://frontline.thehindu.com/arts-and-culture/heritage/article28259106.ece": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://archive.org/stream/konarkblackpagod00behe/konarkblackpagod00behe_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Karuna Sagar Behera's book, Publications Division, Government of India",
+  "apart": false,
+  "byline": "Karuna Sagar Behera, Publications Division"
+ },
+ "https://whc.unesco.org/document/216402": {
+  "kind": "intergovernmental record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "UNESCO World Heritage Centre",
+  "apart": false,
+  "byline": "UNESCO World Heritage Centre"
+ },
+ "https://web.archive.org/web/20250506061834id_/https://magazines.odisha.gov.in/Orissareview/2012/June/engpdf/48-51.pdf": {
+  "kind": "government periodical",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Odisha Review, the Government of Odisha's monthly",
+  "apart": false,
+  "byline": "Odisha Review, Government of Odisha"
+ },
+ "https://web.archive.org/web/20251231151036id_/https://magazines.odisha.gov.in/orissareview/may2006/engpdf/or-may-06.pdf": {
+  "kind": "government periodical",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Odisha Review, the Government of Odisha's monthly",
+  "apart": false,
+  "byline": "Odisha Review, Government of Odisha"
+ },
+ "https://www.orissapost.com/stone-mining-elsewhere-hits-parabhadi-hill-hard/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://eodbodisha.odisha.gov.in/Upload/ODOP/Prod_Desc/Balasore.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A One District One Product sheet, Government of Odisha",
+  "apart": false,
+  "byline": "Government of Odisha, EoDB"
+ },
+ "https://www.hindustantimes.com/india-news/asi-resumes-operation-to-remove-sand-from-13th-13th-century-sun-temple-in-konark-101765213945500.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/core-drilling-of-konark-temple-wall-begins-ahead-of-sand-removal/articleshow/125820780.cms": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://archive.org/stream/konarak00mitr/konarak00mitr_djvu.txt": {
+  "kind": "government guide",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Debala Mitra's guide for the Archaeological Survey of India",
+  "apart": false,
+  "byline": "Debala Mitra, Archaeological Survey of India"
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/asi-drills-another-hole-in-sun-temples-jagamohan-to-ascertain-sand-settlement/articleshow/125876505.cms": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://archive.org/stream/dli.ministry.08555/ODG-KEONJHAR_djvu.txt": {
+  "kind": "district gazetteer",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "An Orissa district gazetteer, a government record, read at the Digital Library of India's copy",
+  "apart": false
+ },
+ "https://web.archive.org/web/20251231121957id_/https://magazines.odisha.gov.in/Orissareview/2019/Nov/engpdf/58-65.pdf": {
+  "kind": "government periodical",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Odisha Review, the Government of Odisha's monthly",
+  "apart": false,
+  "byline": "Odisha Review, Government of Odisha"
+ },
+ "https://collections.vam.ac.uk/item/O64464/fragment-of-a-relief-panel-relief-unknown/": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "V&A collection record",
+  "apart": false,
+  "byline": "Victoria and Albert Museum"
+ },
+ "https://www.orissapost.com/lack-of-quality-khondalite-stones-a-roadblock-for-abadha-projects/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://link.springer.com/article/10.1007/s12040-021-01708-w?error=cookies_not_supported&code=d879cdd3-66eb-4dbb-9208-d0048844aa5c": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal of Earth System Science, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.1007/s12040-021-01708-w"
+ },
+ "https://link.springer.com/article/10.1007/s12040-021-01708-w?error=cookies_not_supported&code=5f5e179f-c5a6-48da-9735-b462da92cd05": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal of Earth System Science, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.1007/s12040-021-01708-w"
+ },
+ "https://doi.org/10.18520/cs/v111/i8/1387-1393": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Current Science, peer-reviewed",
+  "apart": false
+ },
+ "https://ijsart.com/public/storage/paper/pdf/IJSARTV4I119535.pdf": {
+  "kind": "journal article",
+  "grade": "C",
+  "group": "Scholarship",
+  "reason": "IJSART, an open journal whose peer review is not shown",
+  "apart": false
+ },
+ "https://doi.org/10.21756/cab.v2i02.11119": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Cryptogam Biodiversity and Assessment, peer-reviewed",
+  "apart": false
+ },
+ "https://www.samacharjustclick.com/kandagarh-the-hidden-village-where-stones-come-alive/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.downtoearth.org.in/natural-disasters/cyclone-fani-artisans-to-fishermen-trail-of-devastation-has-left-none-64495": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://doi.org/10.1017/s0263593300007549": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Transactions of the Royal Society of Edinburgh: Earth Sciences, peer-reviewed",
+  "apart": false
+ },
+ "https://ibm.gov.in/writereaddata/files/12182015103408IMYB-2014_Talc(Adv).pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Indian Bureau of Mines, Indian Minerals Yearbook",
+  "apart": false,
+  "byline": "Indian Bureau of Mines"
+ },
+ "https://kendujhar.odisha.gov.in/sites/default/files/2023-07/2020021844.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district survey report of the Government of Odisha",
+  "apart": false
+ },
+ "https://khordha.odisha.gov.in/en/about-district/economy": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district administration's web page",
+  "apart": false,
+  "byline": "District administration, Government of Odisha"
+ },
+ "https://odishatv.in/news/odisha/massive-corruption-alleged-in-khondalite-stones-used-for-puri-srimandir-parikrama-prakalpa-240538": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://sambadenglish.com/odisha-reserves-6-khondalite-blocks-for-puri-heritage-project/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://openaccess.city.ac.uk/id/eprint/14148/1/433676.pdf": {
+  "kind": "doctoral thesis",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A doctoral thesis, City University London",
+  "apart": false,
+  "byline": "David McTaggart, City University London"
+ },
+ "https://ignca.gov.in/asi_reports/orkhurda283.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "IGNCA's documentation of Khordha's monuments",
+  "apart": false,
+  "byline": "Indira Gandhi National Centre for the Arts"
+ },
+ "https://ignca.gov.in/asi_reports/orkhurda280.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "IGNCA's documentation of Khordha's monuments",
+  "apart": false,
+  "byline": "Indira Gandhi National Centre for the Arts"
+ },
+ "https://www.newindianexpress.com/states/odisha/2024/Jan/14/puri-basks-in-parikrama-glory-2650905.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://eodbodisha.odisha.gov.in/Upload/ODOP/Prod_Desc/Khurda.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A One District One Product sheet, Government of Odisha",
+  "apart": false,
+  "byline": "Government of Odisha, EoDB"
+ },
+ "https://www.orissapost.com/locals-protest-against-mining-at-parabhadi-hill-in-jajpur-district/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://odishatv.in/news/offbeat/renowned-sculptor-padma-vibhushan-raghunath-mohapatra-no-more-46323": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.mdpi.com/2076-0752/13/6/166": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Arts (MDPI), peer-reviewed",
+  "apart": false
+ },
+ "https://web.archive.org/web/20220331204556/https://www.dailypioneer.com/2022/state-editions/sculptors----expertise-could-have-added-value.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://collections.vam.ac.uk/item/O403894/elevation-of-the-east-gateway-drawing-unknown/": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "V&A collection record",
+  "apart": false,
+  "byline": "Victoria and Albert Museum"
+ },
+ "https://whc.unesco.org/en/list/246/documents/": {
+  "kind": "intergovernmental record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "UNESCO World Heritage Centre",
+  "apart": false,
+  "byline": "UNESCO World Heritage Centre"
+ },
+ "https://web.archive.org/web/20250423042153/https://whc.unesco.org/en/soc/2343": {
+  "kind": "intergovernmental record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "UNESCO World Heritage Centre",
+  "apart": false,
+  "byline": "UNESCO World Heritage Centre"
+ },
+ "https://kalavigyan.vercel.app/voices/4481d695-fa2a-5149-b6a6-86155de739eb": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://kalavigyan.vercel.app/voices/8670d82b-368c-5ae4-97f2-cae686c39ed3": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://www.orissapost.com/7-wonders-of-konark-sun-temples-magnificent-engineering/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://kalavigyan.vercel.app/voices/a6a326aa-3cd0-5954-b392-926c24feccc7": {
+  "kind": "interview transcript",
+  "grade": "B",
+  "group": "Community and press",
+  "reason": "A recorded interview with an Odisha carver at the Centre's 2026 workshop, transcribed by the Centre",
+  "apart": false,
+  "byline": "Centre of Excellence, IIT Kharagpur (Field Repository)"
+ },
+ "https://web.archive.org/web/20250121142733/https://www.metmuseum.org/art/collection/search/38422": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Met collection record, archived",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
+ },
+ "https://web.archive.org/web/20260616095410/https://www.metmuseum.org/art/collection/search/38140": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Met collection record, archived",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
+ },
+ "https://web.archive.org/web/20260618182314/https://www.metmuseum.org/art/collection/search/38139": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Met collection record, archived",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
+ },
+ "https://web.archive.org/web/20260217142832/https://www.metmuseum.org/art/collection/search/38141": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Met collection record, archived",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
+ },
+ "https://collections.vam.ac.uk/item/O64362/mithuna-couple-sculpture-unknown/": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "V&A collection record",
+  "apart": false,
+  "byline": "Victoria and Albert Museum"
+ }
+}

@@ -1,0 +1,492 @@
+<section class="kv-part kv-ch-part" id="differ" data-label="Where the sources differ" data-rail="Differ" aria-labelledby="differ-h">
+<style>
+#fig-differ .fig-key { margin-bottom: var(--space-5); }
+#fig-differ .fig-key button { min-height: var(--target); padding: 8px 14px; line-height: 1.25; text-align: start; }
+#fig-differ .dr-board { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-differ .dr-board > * { min-width: 0; }
+#fig-differ .dr-card { min-width: 0; padding: var(--space-5) var(--space-4) var(--space-4); border: 1px solid var(--rule); border-inline-start: 2px solid var(--madder); border-radius: var(--radius-card); background: var(--raised); }
+#fig-differ .dr-card[hidden] { display: none; }
+#fig-differ .dr-card:first-child { border-top: 2px solid var(--madder); }
+#fig-differ .dr-k { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-differ .dr-q { margin-top: 4px; font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-differ .dr-s { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-differ .dr-reads { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#fig-differ .dr-read { min-width: 0; }
+#fig-differ .dr-read + .dr-read::before, #fig-differ .dr-rest .dr-read:first-child::before { content: ""; display: block; height: 8px; margin-block: var(--space-3); background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); }
+#fig-differ .dr-v { font: 400 1.125rem/1.3 var(--font-headline); color: var(--ink-1); }
+#fig-differ .dr-quote { margin: 4px 0 0; font: italic 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-differ .dr-quote p + p { margin-top: 4px; }
+#fig-differ .dr-quote p::before { content: "\201C"; }
+#fig-differ .dr-quote p::after { content: "\201D"; }
+#fig-differ .dr-by { margin-top: 4px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); overflow-wrap: anywhere; }
+#fig-differ .dr-more { margin-top: var(--space-3); }
+#fig-differ .dr-more > summary { display: inline-flex; align-items: center; min-height: var(--target); padding: 8px 0; color: var(--indigo); font: 500 var(--text-label)/1.3 var(--font-ui); cursor: pointer; }
+#fig-differ .dr-fig { margin-top: var(--space-3); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-differ .dr-fig a { color: var(--indigo); text-underline-offset: 3px; }
+#differ .df-h { font: 400 var(--text-h3)/var(--lh-h3) var(--font-headline); color: var(--ink-1); }
+#differ .df-lead { margin-top: var(--space-2); max-width: 62ch; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+@media (min-width: 1024px) { #fig-differ .dr-board { display: block; column-count: 2; column-gap: var(--space-5); } #fig-differ .dr-card { break-inside: avoid; margin-bottom: var(--space-5); } }
+@supports selector(::details-content) { @media (min-width: 1024px) { #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } } }
+@media print { #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: block; column-count: auto; } }
+</style>
+<div class="spread">
+<div class="main">
+<h3 class="df-h" id="differ-h">Where the sources differ</h3>
+<p class="df-lead">35 times on this page, two or more published sources give different readings of one thing: a stone’s name, a date, a count, a price or an order of work. Each card sets the readings out in their sources’ own words and settles none, and links the figure that draws the question.</p>
+</div>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-differ" data-script="/monographs/konark-stone-carving/figures/fig-differ.js" data-facts="a3d4627c 29aff0d5 ed669009 0a5dc98c cedf2a86 4202c465 252096ab ed847308 604fd151 70ff37bd 4745f57e 8a849942 70817ed8 2bdf9f2d bf67e5a1 0b3b7baf 75b8abae 6fade628 1f0a3e31 190e652c d5f5ea51 79fa64b9 79bd2049 e32e133e ae46e3bb a6ca6c26 427711a7 a4e2849a 3bfa0079 3913a661 ce5a110b 3f01054d 6a63cf51 84a09b19 6de2355b 17301c64 9c40e134 1807fae6 b0ef0f47 5a043b77 eb43df0e 72236881 f5198f21 571bdc8d cd9246c8 7bcd4dac 580ac2aa a90e3188 f153f47f cb5fffb0 df00fe96 1f556426 c65e8f75 2e106e62 82e50afd 8b8bde1c ba8a691b e5af9bbd 0b616538 02cd90b1 c352c81c 5392f3c1 e47cc71b 4e3d8b67 c8726d8f f4547a59 3f48e8c0 16e54fe0 3a8c554a 93bd4e83 0a182cc1 be2a68c1 992f50d5 4da9fe74 932a7d40 3af58fec 44c1cdd3 fc8066be 3d985234 148c3085" aria-labelledby="fig-differ-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-differ-t">35 questions on which the sources disagree, in four groups</h3>
+<p class="chart-dek">Choose a part of the page to see only its disagreements. The board opens on the carvers’ own word for their softest stone, which three kinds of source read as three different rocks.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-key" role="toolbar" aria-label="Show the disagreements of one part of the page" aria-controls="fig-differ-board"><button type="button" aria-pressed="true" data-group="all">All <b>35</b></button><button type="button" aria-pressed="false" data-group="stone">The stones <b>6</b></button><button type="button" aria-pressed="false" data-group="temple">Konark’s temple <b>9</b></button><button type="button" aria-pressed="false" data-group="work">Quarry, price and making <b>7</b></button><button type="button" aria-pressed="false" data-group="record">People and record <b>13</b></button></div>
+<div class="dr-board" id="fig-differ-board">
+<article class="dr-card" data-group="stone" id="fig-differ-khadi" aria-labelledby="fig-differ-khadi-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-khadi-h">Which stone is khadi?</h4>
+<p class="dr-s"><span class="s" data-src="a3d4627c 29aff0d5 ed669009 0a5dc98c">Odisha Tourism and the Odisha Review call khadi pathar soapstone, a Millennium Post feature calls serpentine khadi pathara, and a study of Sukhuapada’s sculptors glosses khadi pathar as sandstone.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Soapstone</p><blockquote class="dr-quote"><p>harder greenish chlorite or Kochilapathara and pinkish Khandolite or Sahanapathara or Baulapathara and the hardest of all black granite or Mugunipathara.</p><p>They handle with equal facility the ultra soft white soap stone, or Khadipathara, as the slightly harder greenish chlorite or Kochilapathara and the still harder pinkish Khandolite or Sahanapathara or Baulapathara and the hardest of all black granite or mugunipathara.</p><p>They handle with equal facility the ultra soft white soapstone, or "Khadipathara", as the slightly harder greenish chlorite or "Kochilapathara" and the still harder pinkish Khandolite or "Sahanapathara".</p></blockquote><p class="dr-by">Integrated Design &amp; Technical Development Project in Stone…, lines 242-244 · Stone carving (Handicrafts), paragraph 2 · Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, lines 348-351</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Serpentine</p><blockquote class="dr-quote"><p>Compared to other dark rocks, serpentine is soft. Locally, it is called 'Khadi Pathara', or soft stone.</p><p>Though this is the most preferred stone, red sandstone, Makrana marble, Khondalite (called 'Sahana Pathara'), black granite (called 'Muguni Pathara'), and 'Kochila Pathara' (Greenschist or greenstone deriving its name from the abundance of green chlorite) are also used.</p></blockquote><p class="dr-by">Exquisite carvings of Konark, 2023, paragraph 9</p></li>
+<li class="dr-read"><p class="dr-v">Soap stone, again</p><blockquote class="dr-quote"><p>The Muguni (granite stone), Kunda (sand stone), Khadi Pathar (soap stone), Baulamalia (a type of coloured soft stone) are the best varieties of stone available in Jagannath Prasad and other parts of Odisha which give a thrill to this handicraft.</p></blockquote><p class="dr-by">Handicrafts : The Cultural Heritage of Odisha (Odisha Review,…, 2019, p. 61, Stone Carving, lines 155-160</p></li>
+<li class="dr-read"><p class="dr-v">Sandstone</p><blockquote class="dr-quote"><p>These stones are locally now termed as muguni (granite), kuṇḍa/kaṇḍa (khondolite), khadi pathar (sandstone), baulamalia (coloured soft stone), maṅkada pathara (laterite) etc.</p></blockquote><p class="dr-by">Preserving Heritage: Traditional Sculpting Techniques of…, 2024, p. 33, Traditional Sculpting Techniques</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-stone-names">the carvers’ names forked against the rocks</a></p></details>
+</article>
+<article class="dr-card" data-group="stone" id="fig-differ-sahana" aria-labelledby="fig-differ-sahana-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-sahana-h">Is sahana khondalite or sandstone?</h4>
+<p class="dr-s"><span class="s" data-src="cedf2a86 4202c465 252096ab">The Millennium Post and Odisha’s 2021 stone policy give sahana pathar as khondalite, while the Sukhuapada study reads the Silparatnakosa’s sahana as sandstone and its kuṇḍika as khondalite.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Khondalite</p><blockquote class="dr-quote"><p>Though this is the most preferred stone, red sandstone, Makrana marble, Khondalite (called 'Sahana Pathara'), black granite (called 'Muguni Pathara'), and 'Kochila Pathara' (Greenschist or greenstone deriving its name from the abundance of green chlorite) are also used.</p></blockquote><p class="dr-by">Exquisite carvings of Konark, 2023, paragraph 9</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Khondalite, semi-hard</p><blockquote class="dr-quote"><p>The craftsmen use three different types of stones namely the hard stone like Granite (Muguni), the semi hard stone like Khondolite (Sahana Pathar) &amp; Khadiakanda and the soft stone like Kochila pathar, Khadi pathar &amp; Nalikhadi pathar.</p><p>Odisha Artisan Grade Stone Policy, 2021</p></blockquote><p class="dr-by">Odisha Artisan Grade Stone Policy, 2021 (Steel &amp; Mines…, 2021, p. 2, paragraph 2; p. 1, title</p></li>
+<li class="dr-read"><p class="dr-v">Sandstone, in the Silparatnakosa</p><blockquote class="dr-quote"><p>Three types of major stones are mentioned in Silparatnakosa which are; Muguni (black granite), sahana (sandstone) and kuṇḍika (khondolite) (Mahapatra, 1995).</p></blockquote><p class="dr-by">Preserving Heritage: Traditional Sculpting Techniques of…, 2024, p. 33, Traditional Sculpting Techniques</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-stone-names">the carvers’ names forked against the rocks</a></p></details>
+</article>
+<article class="dr-card" data-group="stone" id="fig-differ-kunda" aria-labelledby="fig-differ-kunda-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-kunda-h">Is kunda sandstone or khondalite?</h4>
+<p class="dr-s"><span class="s" data-src="ed669009 0a5dc98c">The Odisha Review glosses kunda as sandstone; the Sukhuapada study gives kuṇḍa or kaṇḍa as khondalite.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Sandstone</p><blockquote class="dr-quote"><p>The Muguni (granite stone), Kunda (sand stone), Khadi Pathar (soap stone), Baulamalia (a type of coloured soft stone) are the best varieties of stone available in Jagannath Prasad and other parts of Odisha which give a thrill to this handicraft.</p></blockquote><p class="dr-by">Handicrafts : The Cultural Heritage of Odisha (Odisha Review,…, 2019, p. 61, Stone Carving, lines 155-160</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Khondalite</p><blockquote class="dr-quote"><p>These stones are locally now termed as muguni (granite), kuṇḍa/kaṇḍa (khondolite), khadi pathar (sandstone), baulamalia (coloured soft stone), maṅkada pathara (laterite) etc.</p></blockquote><p class="dr-by">Preserving Heritage: Traditional Sculpting Techniques of…, 2024, p. 33, Traditional Sculpting Techniques</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-stone-names">the carvers’ names forked against the rocks</a></p></details>
+</article>
+<article class="dr-card" data-group="stone" id="fig-differ-main" aria-labelledby="fig-differ-main-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-main-h">Which stone is the craft’s own?</h4>
+<p class="dr-s"><span class="s" data-src="ed847308 604fd151">The GI application names serpentine as the craft’s raw material and its most important feature, while the Orissa Reference Annual says the stones used are generally khondalites and granites.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Serpentine</p><blockquote class="dr-quote"><p>The most important feature of Konark stone carving is the raw material. Konark stone carving utilizes serpentine stone, which is not employed by other craftsman.</p></blockquote><p class="dr-by">Geographical Indications Journal (Supplementary - 1), 24 March…, 2008, G.I. Application Number 87, (K) Uniqueness, p. 61</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Khondalites and granites</p><blockquote class="dr-quote"><p>The stones used are generally the khandolites and granites for detailed delicate carvings.</p></blockquote><p class="dr-by">Orissan Handicrafts - Timeless Tradition, Orissa Reference…, 2005, p. 604</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-stone-uses">what each stone is for</a></p></details>
+</article>
+<article class="dr-card" data-group="stone" id="fig-differ-panels" aria-labelledby="fig-differ-panels-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-panels-h">What are Konark’s panels of King Narasimha cut from?</h4>
+<p class="dr-s"><span class="s" data-src="70ff37bd 4745f57e">World History Encyclopedia says Konark’s panels of King Narasimhadeva are pink and green khondalite; the V&A gives carboniferous shale for its own panel of him.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Pink and green khondalite</p><blockquote class="dr-quote"><p>Panels represent King Narasimhadeva in various roles</p><p>These are made from pink and green khondalite</p></blockquote><p class="dr-by">Konarak Sun Temple, Sculptures</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Carboniferous shale</p><blockquote class="dr-quote"><p>In this Konarak sculpture Narasimha is depicted with his guru</p><p>| Materials and techniques | Carboniferous shale |</p></blockquote><p class="dr-by">King Narasimha and his spiritual advisor, relief panel,…, physical description; materials and techniques</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-temple-stones">one temple, three stones</a></p></details>
+</article>
+<article class="dr-card" data-group="stone" id="fig-differ-workable" aria-labelledby="fig-differ-workable-h">
+<p class="dr-k">The stones</p>
+<h4 class="dr-q" id="fig-differ-workable-h">Does khondalite carve well?</h4>
+<p class="dr-s"><span class="s" data-src="8a849942 70817ed8 2bdf9f2d">Jajpur’s survey report calls its weathered khondalite soft, moderately hard and very suited to carving, while an OMC manager said Sukhuapoda’s khondalite is brittle, so stone is mined elsewhere.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Soft from weathering, suited to carving</p><blockquote class="dr-quote"><p>Khondalite of the district is very much suitable for Sculpture carving purposes due its softness due to the effect of weathering in Khondalite.</p><p>Khondalite is exposed as a gentle sloping low lying attaining an elevation of about 65 m from</p><p>Megascopically, the rock is medium to coarse grained, dark brown light brownish white in color, partially altered, moderately hard with in filled solutions of iron oxide in the inter granular spaces.</p></blockquote><p class="dr-by">District Survey Report (Khondalite) of Jajpur, Odisha (draft), 2024, Section 15, Quality/Grade of Mineral, lines 744-746; p. 17, line 480; p. 17, lines 481-483</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Brittle, mined elsewhere</p><blockquote class="dr-quote"><p>After two months of mining, quality stone was not available there. Now, mining was started with machines at Gobindapur in Cuttack.</p><p>Contacted, regional manager of the OMC, Gangadhar Nayak said that the khondalite stone mined from Sukhuapoda mine is brittle and hence stone is being mined from Gobindapur.</p></blockquote><p class="dr-by">Stone mining elsewhere hits Parabhadi hill hard - OrissaPOST, 2022, paragraph 7; paragraph 11</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-khondalite">khondalite, the rock named for the Khond hills</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-decay" aria-labelledby="fig-differ-decay-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-decay-h">Did poor stone bring Konark down?</h4>
+<p class="dr-s"><span class="s" data-src="bf67e5a1 0b3b7baf 75b8abae 6fade628 1f0a3e31">The main belief and the ASI’s guide blame poor, easily weathered khondalite; a review of the temple’s building says its stones lost only 2.4 mm in 750 years and tested sound in 1979 to 1984; and why the sanctum and tower fell is not yet known.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Poor khondalite, the main belief</p><blockquote class="dr-quote"><p>The main belief is that the temple crumbled gradually, as the use of poor quality khondalite led to the temple's eventual decay.</p></blockquote><p class="dr-by">Konarak Sun Temple, From Fame to Decay</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Easily weathered, the ASI’s guide</p><blockquote class="dr-quote"><p>The rest was built of poorquality khondalite. The selection of this easily-weathered garnetiferous felspathic</p><p>Three basic rock types were used in the construction of the Sun Temple - chlorite, laterite and khondalite.</p></blockquote><p class="dr-by">Konarak (Archaeological Survey of India guide), 2003, p. 23, lines 1000-1004; p. 23, lines 988-992</p></li>
+<li class="dr-read"><p class="dr-v">2.4 mm in 750 years</p><blockquote class="dr-quote"><p>The Sun Temple of Konark, also known as the Konark Temple (KT) in Odisha, stands out among the multitude of exquisitely crafted temples spread throughout India.</p><p>In contrast, the Khandalite stones of the KT have eroded by only 2.4 mm over 750 years (Behera, 2005).</p><p>Despite the temple's proximity to the sea, the stones have not suffered substantial damage</p></blockquote><p class="dr-by">The Konark Temple’s Construction: A Critical Review of the…, 2025, line 12; line 40</p></li>
+<li class="dr-read"><p class="dr-v">Tested satisfactory, 1979 to 1984</p><blockquote class="dr-quote"><p>The chemical testing of existing materials of KT during 1979-1984 confirmed the satisfactory condition of the temple stones (UNESCO: Lemaire &amp; Labasso, 1981).</p><p>The Sun Temple of Konark, also known as the Konark Temple (KT) in Odisha, stands out among the multitude of exquisitely crafted temples spread throughout India.</p></blockquote><p class="dr-by">The Konark Temple’s Construction: A Critical Review of the…, 2025, line 40; line 12</p></li>
+<li class="dr-read"><p class="dr-v">Not yet known</p><blockquote class="dr-quote"><p>the deul or the sanctum housing the deity covered by a shikhara</p><p>The reasons for the collapse of the deul and the shikhara are not as yet known.</p></blockquote><p class="dr-by">Konarak Sun Temple, The Architecture at Konarak; From Fame to Decay</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-khondalite-decay">Konark’s khondalite, crumbling</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-sand-who" aria-labelledby="fig-differ-sand-who-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-sand-who-h">Who ordered the porch filled with sand?</h4>
+<p class="dr-s"><span class="s" data-src="190e652c d5f5ea51">One account names Sir John Woodburn, Lieutenant Governor of Bengal, in 1903; the Hindustan Times names J. A. Bourdillon, on an engineer’s advice.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Sir John Woodburn, 1903</p><blockquote class="dr-quote"><p>It is the exact point where colonial engineers once poured sand into the collapsing hall under orders from Sir John Woodburn, then lieutenant governor of Bengal, fearing the structure would otherwise crumble.</p><p>the first physical breach in the sand-filled chamber since the British packed it tight and sealed it shut in 1903.</p><p>The porch has been relatively well-preserved, but it was filled with sand in 1903 on the directive of Sir John Woodburn, the Lieutenant Governor of Bengal. This measure was necessary at the time to protect the monument</p></blockquote><p class="dr-by">Indiana Jones moment at Konark: ASI drills into chamber sealed…, 2025, paragraph 4; paragraph 3 · The Konark Temple’s Construction: A Critical Review of the…, 2025, line 25</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">J. A. Bourdillon</p><blockquote class="dr-quote"><p>Workers sealed the four entrance gates and spent three years pouring sand into the 128-foot-tall structure from the top and sides</p><p>On the advice of engineer Bishan Swarup, Lieutenant Governor of Bengal J.A. Bourdillon ordered that the Jagamohan be filled with sand.</p></blockquote><p class="dr-by">ASI resumes operation to remove sand from 13th-century Sun…, 2025, paragraph 11</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-sand-hall">a hall full of sand</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-sand-doors" aria-labelledby="fig-differ-sand-doors-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-sand-doors-h">Which doors were sealed?</h4>
+<p class="dr-s"><span class="s" data-src="79fa64b9 d5f5ea51">The ASI’s guide says the jagamohana’s north and south doors were sealed and the filling done by 1905; the Hindustan Times says its four gates were sealed and sand poured in for three years.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">North and south, done in 1905</p><blockquote class="dr-quote"><p>Along with clearance was taken up the extremely tough job of conserving the badly shattered jagamohana.</p><p>To prevent its collapse, it was filled in permanently. After repairing the damaged portion of the ceiling, a lining of dry masonry was erected along the interior walls and the remaining space was filled with sand.</p><p>The northern and southern doors were sealed and the loose stones were re-set in their original position. The work for conserving the porch was completed in 1905.</p></blockquote><p class="dr-by">Konarak (Archaeological Survey of India guide), 2003, p. 33, lines 1443-1447; p. 33, lines 1448-1457; p. 34, lines 1459-1466</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Four gates, three years of sand</p><blockquote class="dr-quote"><p>Workers sealed the four entrance gates and spent three years pouring sand into the 128-foot-tall structure from the top and sides</p><p>On the advice of engineer Bishan Swarup, Lieutenant Governor of Bengal J.A. Bourdillon ordered that the Jagamohan be filled with sand.</p></blockquote><p class="dr-by">ASI resumes operation to remove sand from 13th-century Sun…, 2025, paragraph 11</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-sand-hall">a hall full of sand</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-sand-keep" aria-labelledby="fig-differ-sand-keep-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-sand-keep-h">Fill the porch again, or empty it?</h4>
+<p class="dr-s"><span class="s" data-src="79bd2049 e32e133e ae46e3bb">Frontline reported that the CBRI recommended refilling the jagamohana with sand, while the ASI considered removing the settled sand and has begun drilling to take it out.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Refill it: the CBRI</p><blockquote class="dr-quote"><p>Fresh sand has to be poured into the jagamohana now because the sand poured in by the British has settled down considerably.</p><p>The CBRI has submitted its report to the Government of India.</p><p>pour the sand from the top through a window called sukhanasi</p><p>They include filling the massive interior room of the jagamohana with sand, strengthening its tiered cantilevers and providing them support.</p></blockquote><p class="dr-by">A gigantic restoration effort in Konark, 2019, paragraph 12; paragraph 10</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Remove it: the ASI drills</p><blockquote class="dr-quote"><p>The process involves piercing through khondalite stone at a point between the structure's first and second tiers</p><p>Archaeological Survey of India (ASI) officials have started drilling into the weathered walls of the Jagamohan (assembly hall) of the Sun temple at Konark, the only surviving edifice of India's iconic medieval monuments, to remove the sand that was filled into it more than a century ago.</p><p>The hole is being drilled between the first and second pidha - the stepped horizontal tiers - on the western wall</p></blockquote><p class="dr-by">ASI resumes operation to remove sand from 13th-century Sun…, 2025, paragraph 6; paragraph 4 · Indiana Jones moment at Konark: ASI drills into chamber sealed…, 2025, paragraph 2</p></li>
+<li class="dr-read"><p class="dr-v">The sand has settled 4 m</p><blockquote class="dr-quote"><p>about 4 meters below the base of the amala. Therefore, sand is not giving support to the upper part of the Jagamohana as originally intended. Hence the Archaeological Survey of India is seriously considering to remove the sand filling.</p><p>The inspection has also revealed that the sandfill is</p></blockquote><p class="dr-by">Konark: The Black Pagoda, 2005, p. 111, paragraphs 4307-4310; p. 110, paragraph 4304</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-sand-hall">a hall full of sand</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-repair" aria-labelledby="fig-differ-repair-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-repair-h">Mend a temple with plain stone or carved?</h4>
+<p class="dr-s"><span class="s" data-src="a6ca6c26 427711a7">At Konark, an ASI officer said, gaps were filled with new plain stones to tell old work from new; at Puri’s Jagannath temple, Patnaik writes, weak stones were replaced with newly carved ones.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Plain new stones, at Konark</p><blockquote class="dr-quote"><p>The missing stones and gaps were filled with new plain stones as per the conservation policy of the ASI and international standards.</p><p>Normally, we use plain stones to differentiate the old work from the new.</p><p>It was a massive effort that involved restoring and conserving the tall plinth with its horses, giant wheels, sculptures, carvings, and so on. Arun Malik said:</p></blockquote><p class="dr-by">A gigantic restoration effort in Konark, 2019, paragraph 25</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Newly carved stones, at Puri</p><blockquote class="dr-quote"><p>In course of deplastering the main temple was found to have been plastered having nine distinct thick layers. The cracks, structural weekness detected were repaired and replaced by newly carved stones.</p></blockquote><p class="dr-by">Shree Jagannath Temple (Conservation &amp; Protection), by…, 2012, p. 47, lines 146-150</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-replica-original">replica and original</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-horses" aria-labelledby="fig-differ-horses-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-horses-h">How many horses draw the chariot?</h4>
+<p class="dr-s"><span class="s" data-src="a4e2849a 3bfa0079">UNESCO’s short description gives six horses; World History Encyclopedia gives seven.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Six</p><blockquote class="dr-quote"><p>the temple at Konarak is a monumental representation of the sun god Surya's chariot; its 24 wheels are decorated with symbolic designs and it is led by a team of six horses.</p></blockquote><p class="dr-by">Sun Temple, Konârak, description</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Seven</p><blockquote class="dr-quote"><p>On the north and south sides are 24 carved wheels, each about 3 m in diameter</p><p>the temple represents a chariot of the Sun God, with twelve pairs of wheels drawn by seven horses evoking its movement across the heavens</p><p>in the form of a colossal chariot with twelve pairs of lavishly-ornamented wheels, drawn by seven richly-caparisoned, galloping horses</p></blockquote><p class="dr-by">Sun Temple, Konârak, Outstanding Universal Value, brief synthesis · Konarak Sun Temple, The Architecture at Konarak</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-wheel">the wheel, traced once</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-wheels" aria-labelledby="fig-differ-wheels-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-wheels-h">Twelve wheels, or twenty-four?</h4>
+<p class="dr-s"><span class="s" data-src="a4e2849a 3bfa0079 3913a661">UNESCO and World History Encyclopedia’s account of the building give 24 wheels, twelve pairs; the same encyclopedia’s introduction gives 12.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">24 wheels</p><blockquote class="dr-quote"><p>the temple at Konarak is a monumental representation of the sun god Surya's chariot; its 24 wheels are decorated with symbolic designs and it is led by a team of six horses.</p></blockquote><p class="dr-by">Sun Temple, Konârak, description</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Twelve pairs, 24</p><blockquote class="dr-quote"><p>On the north and south sides are 24 carved wheels, each about 3 m in diameter</p><p>the temple represents a chariot of the Sun God, with twelve pairs of wheels drawn by seven horses evoking its movement across the heavens</p><p>in the form of a colossal chariot with twelve pairs of lavishly-ornamented wheels, drawn by seven richly-caparisoned, galloping horses</p></blockquote><p class="dr-by">Sun Temple, Konârak, Outstanding Universal Value, brief synthesis · Konarak Sun Temple, The Architecture at Konarak</p></li>
+<li class="dr-read"><p class="dr-v">12 wheels</p><blockquote class="dr-quote"><p>conceived as a giant stone chariot with 12 wheels, it is the most famous of the few sun temples built in India</p><p>The Konark or Konarak Sun temple is dedicated to the Hindu sun god Surya</p></blockquote><p class="dr-by">Konarak Sun Temple, introduction</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-wheel">the wheel, traced once</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-sundial" aria-labelledby="fig-differ-sundial-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-sundial-h">A wheel of seasons, or a sundial?</h4>
+<p class="dr-s"><span class="s" data-src="ce5a110b 3f01054d">UNESCO reads the wheels’ motifs as the cycle of the seasons and months; an OrissaPOST feature describes a sundial whose eight major spokes divide the day into eight parts.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Seasons and months</p><blockquote class="dr-quote"><p>On the north and south sides are 24 carved wheels, each about 3 m in diameter, as well as symbolic motifs referring to the cycle of the seasons and the months.</p></blockquote><p class="dr-by">Sun Temple, Konârak, Outstanding Universal Value, brief synthesis, paragraph 31</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A sundial</p><blockquote class="dr-quote"><p>Advanced Sundial Design: The large sundial has 8 major spokes dividing the day into 8 equal parts, with 8 minor spokes and 30 beads for precise time calculation.</p><p>East-West Innovation: Two identical sundials, one on the east and one on the west, ensure accurate timekeeping from morning to sunset.</p></blockquote><p class="dr-by">7 Wonders of Konark Sun Temple’s Magnificent Engineering, 2024, paragraph 3; paragraph 4</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-wheel">the wheel, traced once</a></p></details>
+</article>
+<article class="dr-card" data-group="temple" id="fig-differ-legend" aria-labelledby="fig-differ-legend-h">
+<p class="dr-k">Konark’s temple</p>
+<h4 class="dr-q" id="fig-differ-legend-h">Did 1,200 workers build it in 12 years?</h4>
+<p class="dr-s"><span class="s" data-src="6a63cf51 84a09b19">UNESCO records it as a legend; a sculptor of today tells it as his own descent.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">A legend</p><blockquote class="dr-quote"><p>the temple has raised up those lovely legends which are affiliated everywhere with absolute works of art</p><p>its construction caused the mobilization of 1,200 workers for 12 years. The architect, Bisu Moharana, having left his birthplace to devote himself to his work</p></blockquote><p class="dr-by">Sun Temple, Konârak, Criterion (i)</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">His ancestors</p><blockquote class="dr-quote"><p>gave credit for his success to the 1,200 artisans who had constructed the world famous Sun Temple at Konark in 13th century</p><p>I consider myself as one of their descendants</p><p>Those artisans had worked rigorously for 12 years to construct the magnificent structure.</p></blockquote><p class="dr-by">I owe my success to 1,200 Konark artisans: Maharana, 2018, paragraph 1; paragraph 2</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-record">what the record holds</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-strike" aria-labelledby="fig-differ-strike-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-strike-h">Is soft stone struck or scraped?</h4>
+<p class="dr-s"><span class="s" data-src="6de2355b 17301c64">A carver at the Centre’s workshop said soft stone takes a wooden mallet and hard stone another hammer; Odisha Tourism says soft stone is scraped with a flat-edged iron tool.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Struck with a wooden mallet</p><blockquote class="dr-quote"><p>using a hammer—and for soft stone, look, a wooden mallet is used. When it is hard stone, then another hammer is used—and this is a tagi (single-bevel chisel).</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 9:07–11:15</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Scraped with a flat-edged tool</p><blockquote class="dr-quote"><p>While for the harder stones this is done by chiseling out the extra material, with softer stones this is done by scraping out the same with a sharp flat-edged iron tool.</p><p>For the harder stones, this is done by chiseling out the extra material. With softer stones, it is done by scraping out the extra material with a sharp flat-edged iron tool.</p></blockquote><p class="dr-by">Stone carving (Handicrafts), paragraph 2 · Stone carving in Odisha - Wikipedia, 2016, paragraph 11</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-one-blow">one blow, four stones</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-measure" aria-labelledby="fig-differ-measure-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-measure-h">How is a figure measured out?</h4>
+<p class="dr-s"><span class="s" data-src="9c40e134 1807fae6 b0ef0f47">Three carvers at the workshop gave three answers: from the mind, with tape and compass; a ruler only for the centre line; and the parts estimated from known proportions.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">From the mind, tape and compass</p><blockquote class="dr-quote"><p>Scale से Tape Use करते हैं, Compass Use करते हैं।</p><p>It is done with a compass.</p><p>Measurements come from our mind.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 12:34–12:37; 12:38–12:39; 12:30–12:32</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A ruler for the centre line only</p><blockquote class="dr-quote"><p>No, we draw the lines directly on this.</p><p>We use a ruler only to find the center line.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 18:55–18:58; 19:44–19:47</p></li>
+<li class="dr-read"><p class="dr-v">Estimated from proportion</p><blockquote class="dr-quote"><p>This is the stone, we draw the full final outline on it. Since we know what the proportion of its parts should be, suppose we draw something like this... we mark this as the head.</p><p>How much the hands will be, how much the head will be, how much the feet will be—we estimate all of that and work.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 19:00–19:21; 21:52–22:10</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-centre-line">the centre line</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-months" aria-labelledby="fig-differ-months-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-months-h">When are the quarries under water?</h4>
+<p class="dr-s"><span class="s" data-src="5a043b77 eb43df0e">One carver gives June to September; another, at the field meeting, July to about November.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">June to September</p><blockquote class="dr-quote"><p>That is why what do we do? We keep some stock of stone at home for 6 to 7 months.</p><p>For at least 4 months of the year, between June and September, stone is not available here because that is the rainy season. During the rainy season, the quarries fill up completely with water, so those people cannot cut stone.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 5:02–5:40</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">July to about November</p><blockquote class="dr-quote"><p>beyond that, at least January, February, March, in between, we keep a little 5-10 quintal stones with us in stock</p><p>Third is, the rainy season, so at least from July to November, October last, November first, the rainy season is here, the quarries are completely filled with water here.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 2, 15 November 2026, B. Edited English transcript</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-quarry-year">a quarry’s year</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-price" aria-labelledby="fig-differ-price-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-price-h">What does 2,000 against 4,000 mean?</h4>
+<p class="dr-s"><span class="s" data-src="72236881 f5198f21">One carver gives 2,000 to 2,500 for flawed stone and 4,000 to 4,500 for good; another gives the same numbers as the price then and now.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Flawed against good</p><blockquote class="dr-quote"><p>whichever stone is flawed will be at a lower rate. This will be available within 2000-2500. But the stone that is good stone, its price is around 4000-4500 like that.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 3:37–4:02</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Then against now</p><blockquote class="dr-quote"><p>We brought it after weighing it, then we bought some more from them earlier it was 2000, 2500 rupees per quintal, it was a quintal. Now it has become 4000, 4500 like that.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 1, 14 November 2026, B. Edited English transcript</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-flaw-price">the price of a flaw</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-markup" aria-labelledby="fig-differ-markup-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-markup-h">How much dearer at the bench?</h4>
+<p class="dr-s"><span class="s" data-src="571bdc8d cd9246c8">One carver says a rupee of stone at the quarry costs 8 to 10 by the bench; another says 1,000 a quintal becomes 3,500 to 4,000.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">8 to 10 times, per kg</p><blockquote class="dr-quote"><p>In this way, if we were to buy a piece of stone from near the quarry, it would cost us 1 rupee. But if we obtain that stone at our own place, near home, it ends up costing us at least 8 rupees to 10 rupees per kg.</p><p>Because on the way, there are 3 or 4 checkpoints. The quarry owner takes money; whoever is in charge takes money. Then loading and unloading charges come up.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 19:00–19:47</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">3.5 to 4 times, per quintal</p><blockquote class="dr-quote"><p>the stone at the bottom of the quarry which was ₹1,000 per quintal, now to come to us, it has become ₹3,500 to 4,000.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 2, 15 November 2026, B. Edited English transcript</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-stone-road">a stone’s road</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-blocks" aria-labelledby="fig-differ-blocks-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-blocks-h">Whom were six khondalite blocks reserved for?</h4>
+<p class="dr-s"><span class="s" data-src="7bcd4dac 580ac2aa">Jajpur’s survey report says for the OMC to support carving artisans; Sambad English says for a project to make Puri a World Heritage City.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">For the artisans</p><blockquote class="dr-quote"><p>To support these artisans Govt of Odisha has reserved six Nos of Khondalite Blocks.</p><p>These minor mineral Blocks have been reserved in favour of Odisha Mining Corporation (OMC) which will explore these blocks and supply material to Heritage Projects as well as artisans all around, as per market demand.</p><p>Generation after generation are still continuing in Stone Carving business to make beautiful Sculptures which are sought after in national and international markets.</p></blockquote><p class="dr-by">District Survey Report (Khondalite) of Jajpur, Odisha (draft), 2024, section 2, line 187; section 2, lines 187-190; section 2, lines 184-186</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">For Puri’s heritage project</p><blockquote class="dr-quote"><p>Bhubaneswar: Odisha government has reserved 6 khondalite mining blocks for a project to be undertaken under Augmentation of Basic Amenities and Development of Heritage and Architecture (ABADHA) scheme to develop Puri as a World Heritage City.</p><p>As per the terms and conditions, the OMC will provide minerals to agencies engaged in the Puri heritage project. The remaining khondalite stones not required by the agencies designated by the Works Department or SJTA can be sold by the state-owned mining corporation as per the due process of law.</p></blockquote><p class="dr-by">Odisha reserves 6 khondalite blocks for Puri heritage project, 2019, paragraph 1; paragraph 5</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-quarry-rules">who may take stone from the hill</a></p></details>
+</article>
+<article class="dr-card" data-group="work" id="fig-differ-dhakotha-stone" aria-labelledby="fig-differ-dhakotha-stone-h">
+<p class="dr-k">Quarry, price and making</p>
+<h4 class="dr-q" id="fig-differ-dhakotha-stone-h">Has Dhakotha’s stone run out?</h4>
+<p class="dr-s"><span class="s" data-src="a90e3188 f153f47f">A craft study of 2010 to 2011 found Dhakotha’s carvers self-dependent on the soapstone mines around them; OrissaPOST later reported raw stone unavailable after the state restricted extraction.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Self-dependent on nearby mines</p><blockquote class="dr-quote"><p>As, there are several soapstone mines available around Dhakotha area, which is situated in Kendujhar districtxv, so, this feature makes Dhakotha craft cluster, self-dependent regarding continuous raw material availability.</p><p>This craft study cum design intervention initiative was conducted during 2010-2011 by this author.</p></blockquote><p class="dr-by">Craft Study and Product Design Interventions: Soapstone Craft…, 2017, section 5, Raw Materials; Abstract</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Unavailable after restrictions</p><blockquote class="dr-quote"><p>The art itself was dying a slow death as there has been a drastic reduction in people taking up sculpting as an occupation primarily due to the unavailability of raw materials as the state government had enforced various restrictions on extraction of stones</p><p>Keonjhar: The nationwide lockdown due to COVID-19 pandemic has pushed the already-struggling sculptors deeper into trouble in Dhakotha village of Keonjhar district.</p></blockquote><p class="dr-by">Keonjhar sculpture art dying a slow death amid lockdown -…, 2020, paragraph 2; paragraph 1</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-quarry-rules">who may take stone from the hill</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-count" aria-labelledby="fig-differ-count-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-count-h">How many carve stone in Odisha?</h4>
+<p class="dr-s"><span class="s" data-src="cb5fffb0 df00fe96 1f556426 c65e8f75">A carver says 30,000 to 40,000, the 2021 stone policy about 25 thousand, the Directorate’s figures 5,620, and the EPCH report 3,000.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">30,000 to 40,000</p><blockquote class="dr-quote"><p>There are at least 30,000 to 40,000 artists among us in Odisha who work with stone.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 4th Toolkit Workshop for…, 2026, 21:04–21:29</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About 25 thousand</p><blockquote class="dr-quote"><p>There are many families involved in stone craft who earn their livelihood by this. About 25 thousand stone craftsperson in the State are engaged in this traditional art, sometimes fine-tuned to meet modern requirement.</p></blockquote><p class="dr-by">Odisha Artisan Grade Stone Policy, 2021 (Steel &amp; Mines…, 2021, lines 31-33</p></li>
+<li class="dr-read"><p class="dr-v">5,620</p><blockquote class="dr-quote"><p>Stone carving has been identified as a 'Craft with development potential' by the Directorate of Handicrafts &amp; Cottage Industries, Orissa.</p><p>The total number of stone carving artisans in the state is 5620 with production status of 688.26 Lacs per annum.</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, lines 120-122; lines 119-120</p></li>
+<li class="dr-read"><p class="dr-v">3,000</p><blockquote class="dr-quote"><p>The stone work of odisha is very different from other places.</p><p>To truly indulge in stone craft 3,000 artisans,the living force behind this age-old tradition,can be found creating wonders from stone in these areas.</p></blockquote><p class="dr-by">Integrated Design &amp; Technical Development Project in Stone…, Stone work of Odisha, line 289; Stone work of Odisha, lines 293-296</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-how-many">how many carve in Odisha</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-konark-count" aria-labelledby="fig-differ-konark-count-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-konark-count-h">How many carve at Konark?</h4>
+<p class="dr-s"><span class="s" data-src="2e106e62 82e50afd">In the same diagnostic study, the Directorate’s statistics give Konark 200 carvers, and the study’s own account about 100 over five villages.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">200</p><blockquote class="dr-quote"><p>5. Jajpur Sukhuapada Balichandrapur 100</p><p>As per statistics of the Directorate of Handicrafts &amp; Cottage Industries, the stone carving artisan concentration in Orissa is shown in the following table.</p><p>10. Puri Puri sadar Puri 170 11. Puri Konark Gop 200</p><p>7. Khurdha Bhubaneswar Bhubaneswar Municipality 300</p><p>3. Cuttack Lalitgiri Mahanga 100</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, table, row 5; lines 103-104; table, rows 10-11</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About 100 in 5 villages</p><blockquote class="dr-quote"><p>1) Konark sub-cluster (60 kms from Bhubaneswar) is mainly spread over 5 odd villages with a population of app 100 artisans. There are also 8 craft production units employing 80 artisans.</p><p>Out of these, cluster spread over parts of Puri, Konark and Bhubaneswar is the most prominent stone carving cluster.</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, lines 172-174; lines 122-123</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-how-many">how many carve in Odisha</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-dhakotha-count" aria-labelledby="fig-differ-dhakotha-count-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-dhakotha-count-h">How many carve at Dhakotha?</h4>
+<p class="dr-s"><span class="s" data-src="8b8bde1c ba8a691b e5af9bbd">A 2010 to 2011 study counted about 400 statue carvers, the Directorate’s table 100, and a Dhakotha sculptor a few dozen still at work.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">About 400</p><blockquote class="dr-quote"><p>Out of approximately 500 soapstone craftsmen, around 400 craftsmen are involved in stone carving or statue making craft; while another pool of approximately 50 craftsmen are involved in traditional Pather Kundo or stone turning craft.</p><p>This craft study cum design intervention initiative was conducted during 2010-2011 by this author.</p></blockquote><p class="dr-by">Craft Study and Product Design Interventions: Soapstone Craft…, 2017, section 1, Introduction; Abstract</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">100</p><blockquote class="dr-quote"><p>6. Keonjhar Dhakhota Anandpur 100</p><p>As per statistics of the Directorate of Handicrafts &amp; Cottage Industries, the stone carving artisan concentration in Orissa is shown in the following table.</p><p>9. Mayurbhanj Lulung Udala 116</p><p>8. Mayurbhanj Khiching Sukruli 200</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, table, row 6; lines 103-104; table, row 9</p></li>
+<li class="dr-read"><p class="dr-v">A few dozen</p><blockquote class="dr-quote"><p>It should not be a big issue for the government as only a few dozens of people are still in this profession," said sculptor of the village.</p><p>"Owing to poor revenue, many artisans have switched to daily-wage labour. We are continuing in the profession due to our unending bond and love for the stone," said Subash Khillar of Dhakotha village.</p></blockquote><p class="dr-by">Keonjhar sculpture art dying a slow death amid lockdown -…, 2020, paragraph 11; paragraph 6</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-how-many">how many carve in Odisha</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-pathuria" aria-labelledby="fig-differ-pathuria-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-pathuria-h">How many in Pathuria Sahi still carve?</h4>
+<p class="dr-s"><span class="s" data-src="0b616538 02cd90b1">One carver says 15 to 20 of 45 families; another says the association’s 40 to 45 are now 28 to 30.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">15 to 20 of 45 families</p><blockquote class="dr-quote"><p>So in the settlement earlier there were 45 families. Every family works like this.</p><p>In Puri, in Puri madam, our settlement is Pathuria Sahi. Pathuria Sahi means it is near the temple, Jagannath temple.</p><p>but still now 15-20 families are doing stone work.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 1, 14 November 2026, B. Edited English transcript</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">28 to 30 of 40 to 45</p><blockquote class="dr-quote"><p>Stone association, earlier, still, earlier there were 40-45. Still 28-30 are there. Our generation is this only. Now this generation is not coming</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 2, 15 November 2026, B. Edited English transcript</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-forty-five-families">forty-five families</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-caste" aria-labelledby="fig-differ-caste-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-caste-h">Who are the Pathurias?</h4>
+<p class="dr-s"><span class="s" data-src="c352c81c 5392f3c1">The GI application names the Pathuria caste with surnames Das, Mistri, Nayak and Maharana; a carver of Pathuria Sahi says its families are one caste, the Maharana family.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">The Pathuria caste, four surnames</p><blockquote class="dr-quote"><p>The work is confined to people of Pathurias caste with surnames of Das, Mistri, Nayak, Maharana, etc. this has been mentioned in the year 1604 in an oriya inscription</p></blockquote><p class="dr-by">Geographical Indications Journal (Supplementary - 1), 24 March…, 2008, G.I. Application Number 87, proof of origin, p. 61</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">One caste, the Maharana family</p><blockquote class="dr-quote"><p>Pathuria Sahi, our single caste is there, which is the Maharana family. All families are of this same caste.</p><p>Pathuria Sahi means it is near the temple, Jagannath temple.</p><p>So if you stand on top of our house, you can see the temple completely.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 1, 14 November 2026, B. Edited English transcript</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-forty-five-families">forty-five families</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-age" aria-labelledby="fig-differ-age-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-age-h">How old is Odisha’s stone carving?</h4>
+<p class="dr-s"><span class="s" data-src="e47cc71b 4e3d8b67 c8726d8f f4547a59">The GI application says the late 6th or early 7th century; the Orissa Reference Annual points to Dhauli’s elephant of 2,200 years; the Puri gazetteer says mature by the 1st century BC to the 7th AD; the diagnostic study says from the 13th century.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Late 6th or early 7th century</p><blockquote class="dr-quote"><p>The art dates back to the late 6th century or early 7th century AD</p></blockquote><p class="dr-by">Geographical Indications Journal (Supplementary - 1), 24 March…, 2008, G.I. Application Number 87, proof of origin, p. 61</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">2,200 years, by Dhauli’s elephant</p><blockquote class="dr-quote"><p>ORISSA REFERENCE ANNUAL - 2005</p><p>Stone carving art is perhaps the most ancient, as is evident from the 2200 years old elephant sculpture of Dhauli.</p></blockquote><p class="dr-by">Orissan Handicrafts - Timeless Tradition, Orissa Reference…, 2005, p. 604, running head; p. 604</p></li>
+<li class="dr-read"><p class="dr-v">1st century BC to 7th century AD</p><blockquote class="dr-quote"><p>From 7th century onwards, the industry of stone carving became vigorous when large number of temples and other religious monuments were constructed.</p><p>The caves of Khandagiri, Udayagiri and Dhauli in the district indicate that stone carving had reached maturity as early as Ist century B. C. to 7th century A. D.</p></blockquote><p class="dr-by">Orissa District Gazetteers: Puri, lines 10731-10734; lines 10729-10731</p></li>
+<li class="dr-read"><p class="dr-v">From the 13th century</p><blockquote class="dr-quote"><p>Since then families have passed on this tradition from generation to generation.</p><p>The origin of stone carving in Orissa dates back to 13th century A. D. when medieval North India architecture of Kalinga School was in a flourishing stage.</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, lines 81-82; lines 78-79</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-record">what the record holds</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-training" aria-labelledby="fig-differ-training-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-training-h">Where were the training centres?</h4>
+<p class="dr-s"><span class="s" data-src="3f48e8c0 16e54fe0">A carver names Bhubaneswar, Konark and Balasore; the diagnostic study names SIDAC’s stone centres at Konark and Khiching.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Bhubaneswar, Konark, Balasore</p><blockquote class="dr-quote"><p>In Odisha, our state handicraft training institutes uh there were three. One was in Bhubaneswar, and another in Konark, there was a training center, and another was in Balasore.</p><p>So, they have closed all these systems, meaning they are running them on a six-month, four-month basis. But to become an artisan, at least five years of time is required. But the government rule was two years, initially, two years to finish the training.</p></blockquote><p class="dr-by">Artisan field meeting dossier, 14–15 November 2026: Sristi and…, 2026, Meeting 2, 15 November 2026, B. Edited English transcript</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Konark and Khiching</p><blockquote class="dr-quote"><p>21 field level training institutes spread over the state which provides craft based training(Two training centres on stone carvings are at Konark &amp; Khiching respectively)</p></blockquote><p class="dr-by">Diagnostic Study of Stone Carving Cluster, Bhubaneswar, 2014, lines 751-753</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-training">three training centres</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-gi-year" aria-labelledby="fig-differ-gi-year-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-gi-year-h">When was the GI filed?</h4>
+<p class="dr-s"><span class="s" data-src="3a8c554a 93bd4e83">The registry’s record gives 9 April 2007; a Millennium Post feature gives 2008.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">9 April 2007</p><blockquote class="dr-quote"><p>| Applicant Name | Orissa State Cooperative Handicrafts Corporation Limited |</p><p>| Application Number | 87 |</p><p>| Class | 19 | | Goods | Handicraft |</p><p>| Geographical Area | Odisha |</p><p>| Date of Filing | 09-04-2007 |</p></blockquote><p class="dr-by">Application Details: Konark Stone Carving, Application Number 87, application details</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">2008</p><blockquote class="dr-quote"><p>As per the memorandum filed with the GI registry in 2008</p><p>the artists of Konark have retained and improvised their unique skills of stonework in Odisha</p></blockquote><p class="dr-by">Exquisite carvings of Konark, 2023, paragraph 6</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-gi-69">GI 69</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-inspect" aria-labelledby="fig-differ-inspect-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-inspect-h">Who inspects the work?</h4>
+<p class="dr-s"><span class="s" data-src="0a182cc1 be2a68c1">The GI journal names an inspection body; the application as filed says customers and retailers inspect it themselves.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">An inspection body</p><blockquote class="dr-quote"><p>Executive Director, State Institue for Development ofArts &amp; Crafts.</p><p>Deputy Director, Handicrafts O/o Director Handicrafts &amp; Cottage Industries, Bhubaneswar, Orissa.</p><p>One National Awardee/ Master Craftsman/ Local Designer from Bhubaneshwar/ Konark</p><p>Asst Director, Development Commissioner of Handicrafts Bhubaneswar, Orissa.</p><p>Director, Orissa State Cooperative Handicrafts Corporation Limited (Utkalika).</p></blockquote><p class="dr-by">Geographical Indications Journal (Supplementary - 1), 24 March…, 2008, G.I. Application Number 87, (L) Inspection body, p. 62</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Customers and retailers</p><blockquote class="dr-quote"><p>Inspection of the end product is done by customers and retailers themselves as there are no standard parameters set for this artwork.</p></blockquote><p class="dr-by">Form GI-1: application for the registration of Konark Stone…, 2007, Form GI-1, xii. Inspection body</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-gi-69">GI 69</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-sahoo" aria-labelledby="fig-differ-sahoo-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-sahoo-h">What did Sudarshan Sahoo carve at Milton Keynes?</h4>
+<p class="dr-s"><span class="s" data-src="992f50d5 4da9fe74">Paramparik Karigar says the Jataka Tales; The Indian Express says a panel on the life of Buddha, his Jataka Tales being at Dhauli.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">The Jataka Tales</p><blockquote class="dr-quote"><p>Sudarshan Sahoo was born in 1939 and has been working with the medium of stone and wood</p><p>On the invitation of the Buddha Sangha, London, he carved the Jataka Tales in the Buddhist Pagoda at Milton Keynes.</p></blockquote><p class="dr-by">Paramparik Crafts, page 22: Stone Carving, Odisha, Stone Carving, Odisha</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">The life of Buddha</p><blockquote class="dr-quote"><p>He created beautiful carvings of the Jataka Tales at the Dhauli Peace Pagoda in 1971 which earned him worldwide recognition and appreciation.</p><p>a stone panel based around the life of Buddha was installed in Milton Keynes, London, in 1980.</p></blockquote><p class="dr-by">Sudarshan Sahoo awarded Padma Vibhushan; know about the…, 2021, Know more about the master sculptor</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-masters">masters and their teachers</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-award" aria-labelledby="fig-differ-award-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-award-h">When did Raghunath Mohapatra win the National Award?</h4>
+<p class="dr-s"><span class="s" data-src="932a7d40 3af58fec 44c1cdd3">OdishaTV says at 22, The Hindu at 21, and The New Indian Express in 1968.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">At 22</p><blockquote class="dr-quote"><p>Illustrious sculptor from Odisha, Padma Vibhushan Raghunath Mohapatra</p><p>He was conferred with Padma Shri in 1976 and also the Padma Bhushan in 2001 by the President of India.</p><p>Mohapatra had won a national award in sculpting at the age of 22 years</p></blockquote><p class="dr-by">Renowned Sculptor Padma Vibhushan Raghunath Mohapatra No More, 2021, paragraph 1; paragraph 4; paragraph 3</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">At 21</p><blockquote class="dr-quote"><p>Winning the National Award for sculpture at the young age of 21 helped him give shape to his imagination early on.</p></blockquote><p class="dr-by">Raghunath Mohapatra: The sculptor who dared to dream big, 2021, paragraph 4</p></li>
+<li class="dr-read"><p class="dr-v">In 1968</p><blockquote class="dr-quote"><p>In 1968, Mohapatra got the National Award for an 18-inch Konark Horse that he carved out of black stone.</p></blockquote><p class="dr-by">Passion for the stone, 2013, paragraph 7</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-masters">masters and their teachers</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-shri" aria-labelledby="fig-differ-shri-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-shri-h">His Padma Shri: 1974 or 1976?</h4>
+<p class="dr-s"><span class="s" data-src="fc8066be 932a7d40">The New Indian Express gives 1974; OdishaTV gives 1976.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">1974</p><blockquote class="dr-quote"><p>For this, he received the prestigious Padma Shri in 1974.</p><p>His talent came to limelight in the 1970s when he created a six-feet-tall grey stone statue of sun god which is now being displayed at the Central Hall of Parliament.</p></blockquote><p class="dr-by">Passion for the stone, 2013, paragraph 8</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">1976</p><blockquote class="dr-quote"><p>Illustrious sculptor from Odisha, Padma Vibhushan Raghunath Mohapatra</p><p>He was conferred with Padma Shri in 1976 and also the Padma Bhushan in 2001 by the President of India.</p><p>Mohapatra had won a national award in sculpting at the age of 22 years</p></blockquote><p class="dr-by">Renowned Sculptor Padma Vibhushan Raghunath Mohapatra No More, 2021, paragraph 1; paragraph 4; paragraph 3</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-masters">masters and their teachers</a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-vibhushan" aria-labelledby="fig-differ-vibhushan-h">
+<p class="dr-k">People and record</p>
+<h4 class="dr-q" id="fig-differ-vibhushan-h">His Padma Vibhushan: 2013 or 2018?</h4>
+<p class="dr-s"><span class="s" data-src="3d985234 148c3085">An architect who worked with him wrote 2013; OdishaTV wrote 2018.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">2013</p><blockquote class="dr-quote"><p>He was given the Padma Vibhushan in 2013, the first sthapathi ever to be given the second highest civilian award.</p><p>I first met Mohapatra (Raghunath Mohapatra) in Bhubaneswar in 1981.</p></blockquote><p class="dr-by">Raghunath Mohapatra: Memories carved in stone, 2021, paragraph 4; paragraph 1</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">2018</p><blockquote class="dr-quote"><p>Mohapatra had won a national award in sculpting at the age of 22 years and was conferred with numerous other recognitions including the Padma Vibhushan in 2018.</p></blockquote><p class="dr-by">Renowned Sculptor Padma Vibhushan Raghunath Mohapatra No More, 2021, paragraph 3</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-xref" href="#fig-masters">masters and their teachers</a></p></details>
+</article>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+</section>
