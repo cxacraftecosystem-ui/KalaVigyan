@@ -197,3 +197,11 @@ Every still is placed once (`pictures.md` gives each one's frame, film and credi
 - **Names.** Deepak Prajapati may be named in the captions of the two films whose Drive file names name him: the mustard oil (S5's stills) and the lead, zinc and mercury fill (the Deepak inlay film's three). No one else is named from a still (`pictures.md`, "The lead's decisions").
 - **Chapter 6's opener.** Its two S5 stills are in Figs. 20 and 26. The wheel lane may take one more frame of the oil film's cloth-rubbing (0:25 to 3:35, `pictures.md`) for it, with its credit entry; else the chapter opens on Fig. 25.
 - **P1 is placed once, in Fig. 32.** Fig. 86 sets the traced band beside the bidri piece; it does not show the P1 photograph again.
+
+## The lead's decisions during the build (2026-12-10)
+
+- **Sound in Fig. 37 (the ring test).**
+  - No Field Repository recording is played on the page: its lines are not marked publishable.
+  - A clip of a few seconds from the Centre's own film may be used, if only the pot's ring is heard and no voice. Trim it, keep it small, load it on demand, and credit it as the film stills are.
+  - With no such clip, the figure stays silent and says so.
+- **The 63 uncited facts.** The clay family's older facts with no quote cannot be cited, and the stitch refuses them. Never cite them. Where a figure needs one, the integration lane proposes it again with a source, or the figure does without.
