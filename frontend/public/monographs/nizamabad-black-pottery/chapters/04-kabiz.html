@@ -1,0 +1,383 @@
+<section class="kv-ch" id="kabiz" data-label="Kabiz: a temple soil, bark, leaves and soda" data-rail="Kabiz" aria-labelledby="kabiz-h">
+<style>
+#kabiz .tick, #kabiz .leader { stroke: var(--dye-nbp-line); stroke-width: 1; fill: none; }
+#kabiz .axis { stroke: var(--dye-nbp-line); stroke-width: 1.4; fill: none; }
+#kabiz .arrow { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+#kabiz svg[data-fit] .lab.kb-halo { paint-order: stroke; stroke: var(--sunk); stroke-width: 3px; stroke-linejoin: round; }
+#kabiz svg[data-fit] .lab.kb-on-dark { fill: var(--dye-nbp-silver); }
+#kabiz .kb-sub { margin-top: var(--space-5); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#kabiz .fig-key { margin-top: var(--space-4); }
+#kabiz .fig-key button { min-height: var(--target); }
+#kabiz .fig-legend { margin-top: var(--space-4); }
+#kabiz .kb-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: var(--space-5); align-items: start; }
+#kabiz .kb-open > * { min-width: 0; }
+#kabiz .kb-open .plate { margin: 0; }
+#kabiz .kb-open .ph { max-width: 240px; margin-inline: auto; }
+#kabiz .kb-open-text p + p { margin-top: var(--space-stack); }
+@media (min-width: 640px) { #kabiz .kb-open { grid-template-columns: minmax(0, 1fr) minmax(0, 200px); column-gap: var(--space-6); } #kabiz .kb-open .ph { max-width: none; } }
+#kabiz .kb-drawing .plate { margin-top: var(--space-5); }
+#kabiz .kb-drawing .plate .ph { max-width: 300px; margin-inline: auto; }
+#fig-before-dawn { --fig-drawing-max: 560px; }
+#fig-before-dawn .sky { fill: var(--dye-nbp-black); }
+#fig-before-dawn[data-state="day"] .sky { fill: var(--raised); }
+#fig-before-dawn .bank { fill: var(--earth-5); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-before-dawn[data-state="day"] .bank { fill: var(--earth-2); }
+#fig-before-dawn .seam { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-before-dawn .glint { stroke: var(--dye-nbp-silver); stroke-width: 1.6; stroke-linecap: round; }
+#fig-before-dawn .differ { fill: url(#fig-before-dawn-differ); }
+#fig-before-dawn .dh { stroke: var(--chart-differ); stroke-width: 1.2; }
+#fig-before-dawn .sack { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-before-dawn .tool { fill: none; stroke: var(--dye-nbp-line); stroke-width: 2; stroke-linecap: round; }
+#fig-before-dawn .flag { fill: var(--terracotta); }
+#fig-before-dawn[data-state="night"] [data-show="day"], #fig-before-dawn[data-state="day"] [data-show="night"] { display: none; }
+#fig-sack-recipe { --fig-drawing-max: 560px; }
+#fig-sack-recipe .pan { stroke: var(--dye-nbp-line); stroke-width: 1.4; fill: none; }
+#fig-sack-recipe .soil { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-sack-recipe .bark { fill: var(--earth-3); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-sack-recipe .bamboo { fill: var(--earth-1); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-sack-recipe .araus { fill: var(--earth-5); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-sack-recipe .soda { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-sack-recipe .sack { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.6; stroke-dasharray: 4 3; }
+#fig-sack-recipe .tag { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-sack-recipe[data-state="makers"] [data-show="paper"], #fig-sack-recipe[data-state="paper"] [data-show="makers"] { display: none; }
+#fig-three-plants .kb-plants { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-3); }
+#fig-three-plants .kb-plants > * { min-width: 0; margin: 0; }
+#fig-three-plants .kb-plants .ph img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; height: auto; }
+#fig-three-plants .ledger-h { fill: var(--dye-nbp-line); }
+#fig-reh-to-soda { --fig-drawing-max: 560px; }
+#fig-reh-to-soda .soil { fill: var(--earth-2); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-reh-to-soda .soil2 { fill: var(--earth-3); stroke: var(--dye-nbp-line); stroke-width: 1; }
+#fig-reh-to-soda .crust { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 0.8; }
+#fig-reh-to-soda .pack { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-reh-to-soda .bucket { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-reh-to-soda .rail { stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-reh-to-soda .node { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-reh-to-soda .node.reh { fill: var(--dye-nbp-silver); }
+#fig-reh-to-soda .node.soda { fill: var(--dye-nbp-kabiz); }
+#fig-reh-to-soda[data-state] .src { opacity: 0.25; }
+#fig-reh-to-soda[data-state="then"] .src.then, #fig-reh-to-soda[data-state="now"] .src.now { opacity: 1; }
+#fig-settling-bucket { --fig-drawing-max: 480px; }
+#fig-settling-bucket .glass { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.8; }
+#fig-settling-bucket .mix { fill: var(--dye-nbp-kabiz); fill-opacity: 0.7; }
+#fig-settling-bucket .top { fill: var(--dye-nbp-kabiz); }
+#fig-settling-bucket .clear { fill: var(--dye-nbp-kabiz); fill-opacity: 0.35; }
+#fig-settling-bucket .sed { fill: var(--earth-4); }
+#fig-settling-bucket .gr { fill: var(--dye-nbp-line); }
+#fig-settling-bucket .mark { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-settling-bucket[data-state="stirred"] [data-show="settled"], #fig-settling-bucket[data-state="settled"] [data-show="stirred"] { display: none; }
+#fig-cake-to-dip { --fig-drawing-max: 520px; }
+#fig-cake-to-dip .cake { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-cake-to-dip .years { fill: none; stroke: var(--dye-nbp-line); stroke-width: 2; stroke-dasharray: 5 4; }
+#fig-cake-to-dip .stn { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-cake-to-dip .ring { fill: none; stroke: var(--rule-strong); stroke-width: 2; }
+#fig-slip-faults { --fig-drawing-max: 480px; }
+#fig-slip-faults .cell { fill: var(--raised); stroke: var(--rule); stroke-width: 1; }
+#fig-slip-faults .cell.on { stroke: var(--indigo); stroke-width: 2.5; }
+#fig-slip-faults .vb { stroke: var(--dye-nbp-line); stroke-width: 1.4; }
+#fig-slip-faults .black { fill: var(--dye-nbp-black); }
+#fig-slip-faults .light { fill: var(--earth-4); }
+#fig-slip-faults .vl, #fig-slip-faults .vm { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1.2; }
+#fig-slip-faults .peel { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-silver); stroke-width: 0.8; }
+#fig-slip-faults .crack { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 2.2; stroke-linejoin: round; }
+#fig-slip-faults .shard { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-slip-faults[data-state] .pane { opacity: 0.3; }
+#fig-slip-faults[data-state="ok"] .pane.ok, #fig-slip-faults[data-state="thin"] .pane.thin, #fig-slip-faults[data-state="wet"] .pane.wet, #fig-slip-faults[data-state="undried"] .pane.undried { opacity: 1; }
+</style>
+<div class="kv-wrap kv-chapter">
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="kabiz-h">Kabiz: a temple soil, mango bark, leaves and soda</h2>
+<div class="kb-open">
+<div class="kb-open-text">
+<p class="t-lede"><span class="s" data-src="d2a86279">To get the glowing black effect, the GI journal says, the pottery is dipped into a slip of clay mixed with vegetable matter.</span></p>
+<p><span class="s" data-src="da05d1c5">Handmade in India, as quoted in Ceramics Technical, calls the clay slip kabiz.</span> <span class="s" data-src="fc4e26b3">In one potter’s account it is kavis, a colour made of clay and water, which is applied before the pottery is left to dry.</span></p>
+</div>
+<div class="kb-open-pic">
+<figure class="plate" id="pic-mortar">
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-pounding-in-small-mortar-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-pounding-in-small-mortar-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-pounding-in-small-mortar-960.jpg 960w" sizes="(min-width: 640px) 200px, 240px" width="960" height="1707" alt="Seen from above, a man seated on a concrete edge pounds with a long pestle in a small mortar." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Step 3 of the Centre’s film, the kabiz and the matka made ready: pounding in a small mortar.</p><p class="credit" data-credit="workshop-film-pounding-in-small-mortar"></p></figcaption>
+</figure>
+</div>
+</div>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-before-dawn" data-state="night" data-script="/monographs/nizamabad-black-pottery/figures/fig-before-dawn.js" data-facts="206a3f4f 3ee7271a eb87a8c7" aria-labelledby="fig-before-dawn-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-before-dawn-t">Found before dawn, by the way it shines</h3>
+<p class="chart-dek"><span class="s" data-src="206a3f4f">The Centre’s written process says kabiz is a special lustrous red soil harvested at a local temple site, Avantika Dham or Kotila, which a potter at the workshop placed 35 minutes from the potters’ homes.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 220" data-fit role="img" aria-labelledby="fig-before-dawn-st fig-before-dawn-sd"><title id="fig-before-dawn-st">A bank with a seam of kabiz soil, at four in the morning and by day</title><desc id="fig-before-dawn-sd">A bank at the temple site, 35 minutes from the potters’ homes, with a seam of the slip’s soil in it. At four in the morning, under a dark sky, the seam glints, and two accounts say how: a potter said it shines in the dark, a little red; another said a yellow shine sets it apart from other clay. The seam is hatched where the accounts differ. By day, the seam is dug with a hoe or a spade and packed into sacks.</desc>
+<defs><pattern id="fig-before-dawn-differ" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><path class="dh" d="M0 0V6"/></pattern></defs>
+<rect class="sky" width="328" height="96"/>
+<path class="bank" d="M0 96Q80 84 160 92T328 88V220H0Z"/>
+<path class="seam" d="M30 140Q100 128 170 138T300 134V152Q230 146 170 156T30 158Z"/>
+<g data-show="night"><path class="differ" d="M30 140Q100 128 170 138T300 134V152Q230 146 170 156T30 158Z"/><path class="glint" d="M60 136l4 -6M96 132l2 -7M128 134l5 -5M176 136l3 -6M214 136l4 -6M252 132l2 -6M284 134l4 -5"/></g>
+<path class="flag" d="M270 40H292L286 47L292 54H270Z"/><path class="leader" d="M270 40V90"/>
+<text class="lab kb-on-dark" data-show="night" x="8" y="22">4 in the morning</text>
+<text class="lab" data-show="day" x="8" y="22">by day</text>
+<text class="lab kb-on-dark" data-show="night" x="262" y="30" text-anchor="end">the temple site, 35 minutes away</text>
+<text class="lab" data-show="day" x="262" y="30" text-anchor="end">the temple site, 35 minutes away</text>
+<g data-show="night"><text class="lab strong kb-on-dark" x="8" y="60">“it shines a bit red”</text><text class="lab strong kb-on-dark" x="8" y="80">“that yellow shine”</text></g>
+<g data-show="day"><path class="tool" d="M84 110L106 146M100 140L114 134"/><path class="sack" d="M196 168Q194 186 206 196H244Q256 186 252 168Q238 176 224 166Q210 176 196 168Z"/><text class="lab strong kb-halo" x="8" y="188">dug with a farukha or a kudal,</text><text class="lab kb-halo" x="8" y="204">packed in sacks</text></g>
+<text class="lab strong kb-halo" x="170" y="126" text-anchor="middle">the soil seam</text>
+</svg>
+<div class="fig-key" role="toolbar" aria-label="Time of day" hidden><button type="button" aria-pressed="true" data-state="night">4 a.m.</button><button type="button" aria-pressed="false" data-state="day">Day</button></div>
+<ul class="fig-legend" aria-hidden="true"><li><svg viewBox="0 0 22 12"><rect class="differ" width="22" height="12"/></svg>the accounts differ</li></ul>
+</div>
+<div class="fig-notes">
+<div><h4>Red, or yellow?</h4><p><span class="s" data-src="3ee7271a">A Nizamabad black potter at the Centre’s 2026 workshop said the kavish clay shines in the dark, a little red.</span></p>
+<details class="differs"><summary>Sources differ: what colour does it shine?</summary><div class="differs-body"><p><span class="s" data-src="eb87a8c7">A Nizamabad potter at the Centre’s 2026 workshop said the clay they seek is told apart at dawn, around 4 in the morning, by a yellow shine that sets it apart from other clay.</span></p></div></details></div>
+<div><h4>The dig</h4><p><span class="s" data-src="3700fdad">A potter said the kavish soil is dug out with a farukha or a kudal, packed in sacks and carried away.</span></p></div>
+<div><h4>A yellow earth in other books</h4><p><span class="s" data-src="a929bba6">In the account given to Ceramics Technical, the dipping solution is a local yellow mud, peeli mithi, with mango bark, natural leaves and caustic soda.</span> <span class="s" data-src="1ba42c99">Pottery Techniques in Peasant India calls kabis a yellow levigated ochre, sometimes available in a tank bed, which is powdered and sifted before the other slip ingredients are mixed.</span></p></div>
+<div class="keep"><h4>Not explained</h4><p>No source the page holds says why the soil shines, and no reading of its minerals is held, so the drawing shows only where the potters say it glints.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-sack-recipe" data-state="makers" data-script="/monographs/nizamabad-black-pottery/figures/fig-sack-recipe.js" data-facts="d76c9e2c 131b4a3c 5181f406 3a8c9f46" aria-labelledby="fig-sack-recipe-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-sack-recipe-t">One sack of soil, by weight: kilograms of bark, grams of leaves</h3>
+<p class="chart-dek"><span class="s" data-src="d76c9e2c">A Nizamabad black potter at the Centre’s 2026 workshop said to one sack of kavish clay the potters add 3 kg of mango bark crushed into small pieces, 100 grams of bamboo leaves and 100 grams of araus leaves.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 236" data-fit role="img" aria-labelledby="fig-sack-recipe-st fig-sack-recipe-sd"><title id="fig-sack-recipe-st">The slip’s ingredients as heaps, each heap’s area in proportion to its mass</title><desc id="fig-sack-recipe-sd">Heaps on one scale, the area of each in proportion to its mass. The makers’ recipe, for one sack of the soil, whose weight is not given and is drawn as a dashed outline: 3 kilograms of mango bark, 100 grams of bamboo leaves, 100 grams of araus leaves and about 400 grams of soda. The conference paper’s recipe: 30 kilograms of yellow clay, 5 kilograms of mango bark, 1 kilogram each of bamboo and Aarush leaves, and 350 grams of Khar soda.</desc>
+<path class="pan" d="M4 112H324M4 190H324"/>
+<g data-show="makers"><path class="sack" d="M40 110Q34 70 52 46L60 38H120L128 46Q146 70 140 110Z"/><path class="sack" d="M60 38Q90 50 120 38"/><text class="lab strong" x="152" y="70">one sack of the soil</text><text class="lab" x="152" y="86">its weight not given</text></g>
+<g data-show="paper"><path class="soil" d="M15.0 112A75.0 67.5 0 0 1 165.0 112Z"/><text class="lab strong" x="176" y="80">yellow clay</text><text class="lab" x="176" y="96">30 kg</text></g>
+<g data-show="makers"><path class="bark" d="M20.3 190A23.7 21.3 0 0 1 67.7 190Z"/><text class="lab strong" x="44" y="208" text-anchor="middle">mango bark</text><text class="lab" x="44" y="224" text-anchor="middle">3 kg</text><path class="bamboo" d="M119.7 190A4.3 3.9 0 0 1 128.3 190Z"/><text class="lab strong" x="124" y="208" text-anchor="middle">bamboo leaves</text><text class="lab" x="124" y="224" text-anchor="middle">100 g</text><path class="araus" d="M199.7 190A4.3 3.9 0 0 1 208.3 190Z"/><text class="lab strong" x="204" y="208" text-anchor="middle">araus leaves</text><text class="lab" x="204" y="224" text-anchor="middle">100 g</text><path class="soda" d="M275.3 190A8.7 7.8 0 0 1 292.7 190Z"/><text class="lab strong" x="284" y="208" text-anchor="middle">soda</text><text class="lab" x="284" y="224" text-anchor="middle">about 400 g</text></g>
+<g data-show="paper"><path class="bark" d="M13.4 190A30.6 27.6 0 0 1 74.6 190Z"/><text class="lab strong" x="44" y="208" text-anchor="middle">mango bark</text><text class="lab" x="44" y="224" text-anchor="middle">5 kg</text><path class="bamboo" d="M110.3 190A13.7 12.3 0 0 1 137.7 190Z"/><text class="lab strong" x="124" y="208" text-anchor="middle">bamboo leaves</text><text class="lab" x="124" y="224" text-anchor="middle">1 kg</text><path class="araus" d="M190.3 190A13.7 12.3 0 0 1 217.7 190Z"/><text class="lab strong" x="204" y="208" text-anchor="middle">Aarush leaves</text><text class="lab" x="204" y="224" text-anchor="middle">1 kg</text><path class="soda" d="M275.9 190A8.1 7.3 0 0 1 292.1 190Z"/><text class="lab strong" x="284" y="208" text-anchor="middle">Khar soda</text><text class="lab" x="284" y="224" text-anchor="middle">350 g</text></g>
+<text class="lab" x="324" y="20" text-anchor="end">areas in proportion to mass</text>
+</svg>
+<div class="fig-key" role="toolbar" aria-label="Whose recipe" hidden><button type="button" aria-pressed="true" data-state="makers">The makers’, 2026</button><button type="button" aria-pressed="false" data-state="paper">A paper’s, 2023</button></div>
+<p class="kb-sub" aria-hidden="true">The slip as one study measured it, before firing</p>
+<svg viewBox="0 0 328 64" data-fit role="img" aria-labelledby="fig-sack-recipe-st2 fig-sack-recipe-sd2"><title id="fig-sack-recipe-st2">A specimen tag for the pre-fired kabiz</title><desc id="fig-sack-recipe-sd2">A tag for a sample of pre-fired kabiz from modern Nizamabad black ware, as one study analysed it: silicon 17.06 per cent, with traces of aluminium, magnesium, potassium, calcium and iron, the iron at 5.24 per cent.</desc>
+<rect class="tag" x="4" y="6" width="320" height="52" rx="6"/><circle class="soil" cx="26" cy="32" r="10"/>
+<text class="lab strong" x="46" y="26">Si 17.06% · Fe 5.24%</text><text class="lab" x="46" y="44">traces of Al, Mg, K, Ca</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>Soda by the sack</h4><p><span class="s" data-src="131b4a3c">The same potter said about 400 grams of soda, a little less than half a kilogram, goes into each sack of kavish, a soda like the one used for washing clothes.</span> <span class="s" data-src="8b9b0612">A Nizamabad potter at the workshop said kavish, the clay coating given to the pots, is made with mango bark, bamboo leaves, araus leaves and soda, mixed and soaked.</span></p></div>
+<div><h4>Another recipe</h4><p><span class="s" data-src="5181f406">A conference paper on Nizamabad’s black pottery gives the slip’s materials as 30 kilograms of yellow clay, 5 kilograms of mango bark, 1 kilogram each of bamboo and Aarush leaves, and 350 grams of Khar soda.</span> <span class="s" data-src="a6c451f3">The slip contains mango bark and bamboo leaves, with aarush or adhatoda leaves by the district’s account, or adusath leaves in Handmade in India.</span></p></div>
+<div><h4>Measured</h4><p><span class="s" data-src="3a8c9f46">In a Current Science analysis, the pre-fired kabiz of modern Nizamabad black ware showed a high percentage of Si (17.06%), with traces of Al, Mg, K, Ca and Fe (5.24%).</span></p></div>
+<div class="keep"><h4>Not weighed</h4><p>No source gives the weight of the makers’ sack, so its outline is drawn without a heap.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 11 values</summary><div class="fig-scroll" role="region" aria-label="The values, as a table" tabindex="0"><table><caption>Two recipes for the slip, and one analysis</caption><thead><tr><th scope="col">Ingredient</th><th scope="col">The makers, per sack, 2026</th><th scope="col">A paper, 2023</th></tr></thead><tbody>
+<tr><td>Soil or yellow clay</td><td>one sack, weight not given</td><td>30 kg</td></tr>
+<tr><td>Mango bark</td><td>3 kg</td><td>5 kg</td></tr>
+<tr><td>Bamboo leaves</td><td>100 g</td><td>1 kg</td></tr>
+<tr><td>Araus or Aarush leaves</td><td>100 g</td><td>1 kg</td></tr>
+<tr><td>Soda</td><td>about 400 g</td><td>350 g of Khar soda</td></tr>
+<tr><td>Pre-fired kabiz, Si</td><td colspan="2">17.06% (Tripathi and Singh, 2018)</td></tr>
+<tr><td>Pre-fired kabiz, Fe</td><td colspan="2">5.24% (Tripathi and Singh, 2018)</td></tr>
+</tbody></table></div></details>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-three-plants" data-facts="3510bb68 3fc3c8da 9b5b8d5e" aria-labelledby="fig-three-plants-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-three-plants-t">Mango bark, bamboo leaf, adhatoda leaf: one plant, seven names</h3>
+<p class="chart-dek"><span class="s" data-src="3510bb68">The Current Science study describes the kabiz of Nizamabad black ware as made of very fine clay, mango tree bark, bamboo leaf and the leaf of Ahhatoda zeglanica medic.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<div class="kb-plants">
+<figure class="plate" id="pic-mango-bark"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/mango-tree-bark-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/mango-tree-bark-500.jpg 500w, /monographs/nizamabad-black-pottery/img/mango-tree-bark-960.jpg 960w" sizes="(min-width: 640px) 180px, 30vw" width="960" height="1263" alt="Close view of the rough, dark grey, fissured bark of a mango tree’s trunk." loading="lazy" decoding="async"></div><figcaption><p class="cap">Mango bark; the tree’s place is not recorded.</p><p class="credit" data-credit="mango-tree-bark"></p></figcaption></figure>
+<figure class="plate" id="pic-bamboo-leaves"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/bamboo-leaves-bambusa-textilis-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/bamboo-leaves-bambusa-textilis-500.jpg 500w, /monographs/nizamabad-black-pottery/img/bamboo-leaves-bambusa-textilis-960.jpg 960w" sizes="(min-width: 640px) 180px, 30vw" width="960" height="1280" alt="Slender green bamboo leaves on thin culms." loading="lazy" decoding="async"></div><figcaption><p class="cap">Bamboo leaves, of a bamboo in Hawaii; the record names no species.</p><p class="credit" data-credit="bamboo-leaves-bambusa-textilis"></p></figcaption></figure>
+<figure class="plate" id="pic-adhatoda"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/justicia-adhatoda-flowering-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/justicia-adhatoda-flowering-500.jpg 500w, /monographs/nizamabad-black-pottery/img/justicia-adhatoda-flowering-960.jpg 960w" sizes="(min-width: 640px) 180px, 30vw" width="960" height="720" alt="A leafy shrub with broad green leaves and white flower spikes." loading="lazy" decoding="async"></div><figcaption><p class="cap">Justicia adhatoda in flower, in Lisbon.</p><p class="credit" data-credit="justicia-adhatoda-flowering"></p></figcaption></figure>
+</div>
+<p class="kb-sub" aria-hidden="true">The third plant’s names, source by source</p>
+<svg viewBox="0 0 328 190" data-fit role="img" aria-labelledby="fig-three-plants-st fig-three-plants-sd"><title id="fig-three-plants-st">The adhatoda’s names in the sources</title><desc id="fig-three-plants-sd">One plant, named seven ways: araus by a potter at the Centre’s workshop; aarush or adhatoda on the district’s page; adusath in Handmade in India; arsa, a wild plant, in Pottery Techniques in Peasant India; vasaka, Adhatoda vasica, in the 1903 Delhi catalogue; Ahhatoda zeglanica medic in the Current Science study; Aarush in a 2023 conference paper. The mango bark is aam ka chal in the 1966 survey and amkar or hamkar to the potters; the bamboo leaf is bans ka patta.</desc>
+<text class="lab strong" x="8" y="14">adhatoda leaf</text><path class="leader" d="M8 20H320"/>
+<text class="lab strong" x="8" y="36">araus</text><text class="lab" x="176" y="36">a potter, 2026</text>
+<text class="lab strong" x="8" y="53">aarush, adhatoda</text><text class="lab" x="176" y="53">the district’s page</text>
+<text class="lab strong" x="8" y="70">adusath</text><text class="lab" x="176" y="70">Handmade in India</text>
+<text class="lab strong" x="8" y="87">arsa</text><text class="lab" x="176" y="87">the 1966 survey</text>
+<text class="lab strong" x="8" y="104">vasaka, Adhatoda Vasica</text><text class="lab" x="176" y="104">Delhi catalogue, 1903</text>
+<text class="lab strong" x="8" y="121">Ahhatoda zeglanica medic</text><text class="lab" x="176" y="121">Current Science</text>
+<text class="lab strong" x="8" y="138">Aarush</text><text class="lab" x="176" y="138">a paper, 2023</text>
+<path class="leader" d="M8 150H320"/>
+<text class="lab strong" x="8" y="166">aam ka chal; amkar, hamkar</text><text class="lab" x="176" y="166">mango bark</text>
+<text class="lab strong" x="8" y="183">bans ka patta</text><text class="lab" x="176" y="183">bamboo leaf</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>The survey’s glosses</h4><p><span class="s" data-src="3fc3c8da">Pottery Techniques in Peasant India glosses the Nizamabad slip’s plant parts: aam ka chal is the bark of the mango tree, bans ka patta the green leaf of bamboo, and arsa a wild plant whose leaves are used.</span> <span class="s" data-src="4bbbc3fd">The Azamgarh district page names Kabeez or mango bark among the ingredients of the mud slip.</span></p></div>
+<div><h4>For the polish</h4><p><span class="s" data-src="9b5b8d5e">The official catalogue of the 1902-1903 Delhi exhibition says leaves of the bamboo and of the vasaka (Adhatoda Vasica) are used in certain forms of kabis, vegetable ingredients claimed to give it its polishing property.</span> <span class="s" data-src="c00b6645">The Current Science study concludes that the organic material Nizamabad potters use provides minerals which affect the end product and finish of the pottery.</span> What the plants give the black in the fire is in <a href="#fig-carbon-sources">the chapter on why the pot is black</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-reh-to-soda" data-script="/monographs/nizamabad-black-pottery/figures/fig-reh-to-soda.js" data-facts="59812010 6b55224c 17511ed0 51d5c6bd a71d4e0a 9d30b437" aria-labelledby="fig-reh-to-soda-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-reh-to-soda-t">Reh from barren fields, then soda from a packet</h3>
+<p class="chart-dek"><span class="s" data-src="59812010">A Nizamabad black potter at the Centre’s 2026 workshop said the potters once added the water of reh, a saline efflorescence brought from barren fields where grain does not grow, to make kavish, and now add soda because reh is no longer to be had.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 176" data-fit role="img" aria-labelledby="fig-reh-to-soda-st fig-reh-to-soda-sd"><title id="fig-reh-to-soda-st">The slip’s alkali, from a field’s crust to a packet</title><desc id="fig-reh-to-soda-sd">Left, a barren field in section, a white crust of reh on its surface; its water once went into the slip. Right, a packet of washing soda, which goes in now. Both arrows lead to a bucket of kavish.</desc>
+<path class="soil" d="M8 70H128V150H8Z"/><path class="soil2" d="M8 110H128V150H8Z"/>
+<path class="crust" d="M8 62Q24 58 40 64T72 62T104 64T128 62V70H8Z"/>
+<g class="src then"><path class="arrow" d="M132 96Q150 110 156 122M150 118L156 124L158 116"/><text class="lab strong" x="8" y="22">then: reh</text><text class="lab" x="8" y="38">a white crust on fields</text><text class="lab" x="8" y="54">where grain does not grow</text></g>
+<path class="pack" d="M232 70H300V140H232Z"/><path class="leader" d="M232 84H300"/>
+<g class="src now"><path class="arrow" d="M228 104Q212 116 206 124M210 118L206 126L214 124"/><text class="lab strong" x="324" y="22" text-anchor="end">now: soda</text><text class="lab" x="324" y="38" text-anchor="end">like washing soda</text></g>
+<text class="lab" x="266" y="112" text-anchor="middle">soda</text>
+<path class="bucket" d="M150 128H212L206 170H156Z"/>
+<text class="lab strong kb-halo" x="181" y="118" text-anchor="middle">kavish</text>
+</svg>
+<div class="fig-key" role="toolbar" aria-label="Then or now" hidden><button type="button" aria-pressed="false" data-state="then">Then</button><button type="button" aria-pressed="false" data-state="now">Now</button></div>
+<p class="kb-sub" aria-hidden="true">The slip’s alkali in the record</p>
+<svg viewBox="0 0 328 238" data-fit role="img" aria-labelledby="fig-reh-to-soda-st2 fig-reh-to-soda-sd2"><title id="fig-reh-to-soda-st2">Five records of the slip’s alkali, from 1895 to 2026</title><desc id="fig-reh-to-soda-sd2">A rail of five records. 1895, Dobbs: kabiz with reh, mango bark or catechu and babul gum, pounded with rain or pond water, never well water. 1903, the Delhi catalogue: yellow fuller’s earth, powdered mango bark and crude carbonate of soda. 1966, Saraswati: the decanted water of reh, a salt crust of sodium carbonate, sulphate and chloride. 2018, Tripathi and Singh: a natural soda called reh. 2026, the Centre: soda powder to draw out the leaves’ and bark’s resins. Pale marks are reh; dark marks are soda bought.</desc>
+<path class="rail" d="M22 12V226"/>
+<circle class="node reh src then" cx="22" cy="18" r="7"/><text class="lab strong src then" x="40" y="22">1895 · reh, mango bark or catechu,</text><text class="lab src then" x="40" y="38">babul gum; rain or pond water</text>
+<circle class="node soda src now" cx="22" cy="66" r="7"/><text class="lab strong src now" x="40" y="70">1903 · crude carbonate of soda,</text><text class="lab src now" x="40" y="86">yellow earth, mango bark</text>
+<circle class="node reh src then" cx="22" cy="114" r="7"/><text class="lab strong src then" x="40" y="118">1966 · reh’s decanted water:</text><text class="lab src then" x="40" y="134">sodium carbonate, sulphate, chloride</text>
+<circle class="node reh src then" cx="22" cy="162" r="7"/><text class="lab strong src then" x="40" y="166">2018 · a natural soda called reh</text>
+<circle class="node soda src now" cx="22" cy="210" r="7"/><text class="lab strong src now" x="40" y="214">2026 · soda, to draw out</text><text class="lab src now" x="40" y="230">the resins of leaves and bark</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>Why soda</h4><p><span class="s" data-src="9d30b437">The Centre’s written process for its 2026 workshop says soda powder, a detergent powder, is added to the kabiz to extract the resins of the leaves and the bark.</span></p></div>
+<div><h4>What reh is</h4><p><span class="s" data-src="51d5c6bd">Pottery Techniques in Peasant India describes reh, whose decanted water went into the Nizamabad slip, as a saline efflorescence of sodium carbonate, sulphate and chloride with varying calcium and magnesium salts, found on alluvial soils.</span> <span class="s" data-src="a71d4e0a">The Current Science study names the soda in the kabiz of Nizamabad black ware as a natural soda called reh.</span></p></div>
+<div><h4>The old recipes</h4><p><span class="s" data-src="6b55224c">A monograph on the pottery and glass industries of the North-Western Provinces and Oudh says kabiz was prepared with the saline earth reh, mango bark or catechu and babul gum, pounded with rain or pond water, never well water.</span> <span class="s" data-src="17511ed0">The official catalogue of the 1902-1903 Delhi exhibition says Azamgarh’s finer black pottery was washed before firing with kabis of yellow fuller’s earth, powdered mango bark and crude carbonate of soda.</span> How much of the district is such sodic land is in <a class="kv-figref inline" href="#fig-usar-reh" data-fig-ref></a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-settling-bucket" data-state="settled" data-script="/monographs/nizamabad-black-pottery/figures/fig-settling-bucket.js" data-facts="b6b3d53a" aria-labelledby="fig-settling-bucket-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-settling-bucket-t">Seven or eight hours in the bucket: the colour stays on top</h3>
+<p class="chart-dek"><span class="s" data-src="b6b3d53a">A Nizamabad black potter at the Centre’s 2026 workshop said a piece of dried kavish is pounded with a little water in an okhli, dissolved and left for seven or eight hours so that the colour stays on top and the rest settles, then strained through a net or cloth, and the pots are coated by dipping.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 230" data-fit role="img" aria-labelledby="fig-settling-bucket-st fig-settling-bucket-sd"><title id="fig-settling-bucket-st">A bucket of dissolved kavish, just stirred and after seven or eight hours</title><desc id="fig-settling-bucket-sd">A bucket of the dissolved slip. Just stirred, it is one even colour, with grains through it. After seven or eight hours, the part the potters want, its colour, stays on top, and what is of no use settles to the bottom. No source gives the sizes of what settles or how fast, so only these two states are drawn.</desc>
+<path class="mix" data-show="stirred" d="M96 50H232L222 196H106Z"/>
+<g data-show="stirred" class="gr"><circle cx="128" cy="80" r="2"/><circle cx="170" cy="110" r="2.4"/><circle cx="200" cy="74" r="1.8"/><circle cx="140" cy="140" r="2.2"/><circle cx="190" cy="160" r="2"/><circle cx="160" cy="176" r="2.4"/><circle cx="118" cy="120" r="1.8"/><circle cx="210" cy="130" r="2"/></g>
+<g data-show="settled"><path class="top" d="M96 50H232L227 124H101Z"/><path class="sed" d="M105 168H223L222 196H106Z"/><path class="clear" d="M101 124H227L223 168H105Z"/><g class="gr"><circle cx="128" cy="186" r="2"/><circle cx="150" cy="190" r="2.4"/><circle cx="176" cy="184" r="1.8"/><circle cx="196" cy="188" r="2.2"/><circle cx="212" cy="186" r="2"/></g></g>
+<path class="glass" d="M92 40H236L224 200H104Z"/>
+<text class="lab strong" data-show="settled" x="240" y="88">the colour,</text><text class="lab" data-show="settled" x="240" y="102">on top</text>
+<text class="lab strong" data-show="settled" x="240" y="184">of no use:</text><text class="lab" data-show="settled" x="240" y="198">settled</text>
+<text class="lab strong" data-show="stirred" x="240" y="120">just stirred</text>
+<text class="lab" x="8" y="66">pounded with</text><text class="lab" x="8" y="80">a little water</text><text class="lab" x="8" y="94">in an okhli,</text><text class="lab" x="8" y="108">dissolved</text>
+<text class="lab" x="164" y="222" text-anchor="middle">then strained through a net or cloth</text>
+</svg>
+<div class="fig-key" role="toolbar" aria-label="How long it has stood" hidden><button type="button" aria-pressed="false" data-state="stirred">Just stirred</button><button type="button" aria-pressed="true" data-state="settled">7 or 8 hours</button></div>
+<p class="kb-sub" aria-hidden="true">How long it stands, by three accounts: not to scale</p>
+<svg viewBox="0 0 328 70" data-fit role="img" aria-labelledby="fig-settling-bucket-st2 fig-settling-bucket-sd2"><title id="fig-settling-bucket-st2">Hours, days, a fortnight</title><desc id="fig-settling-bucket-sd2">Three accounts of how long the slip stands, in order and not to scale: seven or eight hours, a potter in 2026; some days, IICD; about a fortnight of souring, Pottery Techniques in Peasant India.</desc>
+<path class="axis" d="M16 40H312"/>
+<circle class="mark" cx="40" cy="40" r="6"/><circle class="mark" cx="164" cy="40" r="6"/><circle class="mark" cx="288" cy="40" r="6"/>
+<text class="lab strong" x="40" y="24" text-anchor="middle">7 or 8 hours</text><text class="lab strong" x="164" y="24" text-anchor="middle">some days</text><text class="lab strong" x="288" y="24" text-anchor="middle">a fortnight</text>
+<text class="lab" x="40" y="62" text-anchor="middle">a potter, 2026</text><text class="lab" x="164" y="62" text-anchor="middle">IICD, 2020</text><text class="lab" x="288" y="62" text-anchor="middle">survey, 1966</text>
+</svg>
+</div>
+<div class="fig-notes">
+<div><h4>Days, not hours</h4><p><span class="s" data-src="37bff7ad">IICD describes Kabbish as a slip of mango bark, bamboo leaves and fine local terracotta clay, soaked in water with some soda and, after some days, beaten fine with mortar and pestle.</span></p></div>
+<div><h4>A fortnight’s souring</h4><p><span class="s" data-src="5f1756a2">Pottery Techniques in Peasant India says Nizamabad potters made a very good slip by souring kabis with leaves, bark and reh water for about a fortnight, then drying, pulverising and sifting it.</span></p></div>
+<div class="keep"><h4>Not measured</h4><p>No source gives how fine the colour is or how fast the rest sinks, so the column shows only the potters’ two states.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-cake-to-dip" data-facts="d847c936" aria-labelledby="fig-cake-to-dip-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-cake-to-dip-t">A cake kept for three years, used a piece at a time</h3>
+<p class="chart-dek"><span class="s" data-src="d847c936">A Nizamabad black potter at the Centre’s 2026 workshop said the kavish paste is made into round cakes like chipri or upla, dried in the sun and kept in stock, where it serves the work for one, two or three years.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-cake-to-dip-st fig-cake-to-dip-sd"><title id="fig-cake-to-dip-st">The slip’s cycle round its stock of cakes</title><desc id="fig-cake-to-dip-sd">At the centre, a stack of round flat cakes of the dried paste, kept in stock for one, two or three years, drawn as a dashed arc. Round them, the steps each time a piece is used: one, a piece broken off; two, pounded in a mortar, the okhli, with a pestle, the musar; three, dissolved in water and left to settle; four, filtered through cloth; five, the pots dipped, or poured over; six, set in the sun to dry, which leaves a smooth layer.</desc>
+<circle class="ring" cx="164" cy="150" r="80"/>
+<path class="years" d="M164 96A54 54 0 1 1 110 150"/>
+<ellipse class="cake" cx="164" cy="166" rx="34" ry="9"/><ellipse class="cake" cx="164" cy="154" rx="34" ry="9"/><ellipse class="cake" cx="164" cy="142" rx="34" ry="9"/>
+<text class="lab strong" x="164" y="124" text-anchor="middle">cakes</text>
+<text class="lab" x="164" y="192" text-anchor="middle">1 to 3 years</text>
+<circle class="stn" cx="204.0" cy="80.7" r="11"/><text class="lab strong" x="204.0" y="84.7" text-anchor="middle">1</text>
+<text class="lab strong" x="214.0" y="57.4" text-anchor="start">a piece</text><text class="lab" x="214.0" y="72.4" text-anchor="start">broken off</text>
+<circle class="stn" cx="244.0" cy="150.0" r="11"/><text class="lab strong" x="244.0" y="154.0" text-anchor="middle">2</text>
+<text class="lab strong" x="264.0" y="150.0" text-anchor="start">pounded</text><text class="lab" x="264.0" y="165.0" text-anchor="start">in the okhli</text>
+<circle class="stn" cx="204.0" cy="219.3" r="11"/><text class="lab strong" x="204.0" y="223.3" text-anchor="middle">3</text>
+<text class="lab strong" x="214.0" y="246.6" text-anchor="start">dissolved,</text><text class="lab" x="214.0" y="261.6" text-anchor="start">left to settle</text>
+<circle class="stn" cx="124.0" cy="219.3" r="11"/><text class="lab strong" x="124.0" y="223.3" text-anchor="middle">4</text>
+<text class="lab strong" x="114.0" y="246.6" text-anchor="end">through</text><text class="lab" x="114.0" y="261.6" text-anchor="end">a cloth</text>
+<circle class="stn" cx="84.0" cy="150.0" r="11"/><text class="lab strong" x="84.0" y="154.0" text-anchor="middle">5</text>
+<text class="lab strong" x="64.0" y="150.0" text-anchor="end">dipped, or</text><text class="lab" x="64.0" y="165.0" text-anchor="end">poured over</text>
+<circle class="stn" cx="124.0" cy="80.7" r="11"/><text class="lab strong" x="124.0" y="84.7" text-anchor="middle">6</text>
+<text class="lab strong" x="114.0" y="57.4" text-anchor="end">sun-dried:</text><text class="lab" x="114.0" y="72.4" text-anchor="end">a smooth layer</text>
+</svg>
+<figure class="plate" id="pic-dipped-pots">
+<div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-slip-dipped-pots-on-cloth-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-slip-dipped-pots-on-cloth-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-slip-dipped-pots-on-cloth-960.jpg 960w" sizes="(min-width: 640px) 300px, 100vw" width="960" height="1707" alt="Five freshly dipped pots and cylinders, wet and brown, standing on a cloth." loading="lazy" decoding="async"></div>
+<figcaption><p class="cap">Step 4 of the Centre’s film, the kabiz coating: five freshly dipped pots stand on a cloth.</p><p class="credit" data-credit="workshop-film-slip-dipped-pots-on-cloth"></p></figcaption>
+</figure>
+</div>
+<div class="fig-notes">
+<div><h4>Okhli and musar</h4><p><span class="s" data-src="8d0eac52">The Centre’s written process for its 2026 workshop names the tools of the kabiz’s preparation: the ingredients are pounded in a mortar, the okhli, with a pestle, the musar, then dissolved in water and filtered through cloth.</span> The settling between is <a class="kv-figref inline" href="#fig-settling-bucket" data-fig-ref></a>.</p></div>
+<div><h4>Dipped or poured</h4><p><span class="s" data-src="4680bd67">IICD says Kabbish is applied by dipping or pouring, and the piece is then kept in the Sun to dry, which ensures a smooth layer forms on its surface.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+
+<div class="spread"><figure class="kv-fig wide" id="fig-slip-faults" data-script="/monographs/nizamabad-black-pottery/figures/fig-slip-faults.js" data-facts="54ed7281 642f3c2b" aria-labelledby="fig-slip-faults-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-slip-faults-t">Wet pot, thin slip: what the bhatti shows on one vase</h3>
+<p class="chart-dek"><span class="s" data-src="642f3c2b">A Nizamabad black potter at the Centre’s 2026 workshop said a vessel that is not completely dry will break and crack in the bhatti.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing kb-drawing">
+<svg viewBox="0 0 328 360" data-fit role="img" aria-labelledby="fig-slip-faults-st fig-slip-faults-sd"><title id="fig-slip-faults-st">The traced vase four times after the firing</title><desc id="fig-slip-faults-sd">The page’s traced vase, four times as it leaves the bhatti. Top left, a dry pot with its slip right: black and whole. Top right, a slip too thin: the pot comes out light. Bottom left, slip put on a pot still wet: the kavish peels in the bhatti, parts looking detached and uneven. Bottom right, a pot not completely dry: it breaks and cracks.</desc>
+<g class="pane ok"><rect class="cell" x="4" y="4" width="156" height="172" rx="6"/><g transform="translate(82 30.1) scale(0.8)"><path class="vb black" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><text class="lab strong" x="82" y="22" text-anchor="middle">dry pot, slip right</text><text class="lab" x="82" y="170" text-anchor="middle">black, whole</text></g>
+<g class="pane thin"><rect class="cell" x="168" y="4" width="156" height="172" rx="6"/><g transform="translate(246 30.1) scale(0.8)"><path class="vb light" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/></g><text class="lab strong" x="246" y="22" text-anchor="middle">slip too thin</text><text class="lab" x="246" y="170" text-anchor="middle">comes out light</text></g>
+<g class="pane wet"><rect class="cell" x="4" y="184" width="156" height="172" rx="6"/><g transform="translate(82 210.1) scale(0.8)"><path class="vb black" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="peel" d="M-30 56L-18 50L-13 64L-26 72Z"/><path class="peel" d="M8 96L24 90L29 106L13 112Z"/><path class="peel" d="M-10 118L4 115L7 128L-7 131Z"/></g><text class="lab strong" x="82" y="202" text-anchor="middle">slip on a wet pot</text><text class="lab" x="82" y="350" text-anchor="middle">peels, uneven</text></g>
+<g class="pane undried"><rect class="cell" x="168" y="184" width="156" height="172" rx="6"/><g transform="translate(246 210.1) scale(0.8)"><path class="vb black" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="vl" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="vm" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="crack" d="M6 26L-3 52L11 74L-1 100L9 128"/></g><path class="shard" d="M298 332L314 312L318 332Z"/><text class="lab strong" x="246" y="202" text-anchor="middle">pot not dry</text><text class="lab" x="246" y="350" text-anchor="middle">breaks, cracks</text></g>
+</svg>
+<div class="fig-key" role="toolbar" aria-label="Light one outcome" hidden><button type="button" aria-pressed="false" data-state="ok">Dry, slip right</button><button type="button" aria-pressed="false" data-state="thin">Slip too thin</button><button type="button" aria-pressed="false" data-state="wet">Slip on a wet pot</button><button type="button" aria-pressed="false" data-state="undried">Pot not dry</button></div>
+</div>
+<div class="fig-notes">
+<div><h4>Peeling</h4><p><span class="s" data-src="54ed7281">The same potter said kavish put on a vessel that is still wet peels off in the bhatti, leaving parts of the vessel looking detached and uneven.</span></p></div>
+<div><h4>Light, not black</h4><p>A pot that comes out light, and the thicker kavish the potters give it, are in <a href="#fig-light-means-thin">the chapter on why the pot is black</a>. How the potter sees that a pot is dry is <a class="kv-figref inline" href="#fig-water-ladder" data-fig-ref></a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure></div>
+</div>
+</section>
