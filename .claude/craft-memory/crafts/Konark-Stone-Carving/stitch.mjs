@@ -458,7 +458,7 @@ function numberedFigures(page) {
 }
 
 const SENTENCE = /<span\s+class="s(?:\s[^"]*)?"[^>]*>/g;
-const TRANSLATED = /[ऀ-ॿঀ-৿؀-ۿఀ-౿]/g;
+const TRANSLATED = /[ऀ-ॿঀ-৿଀-୿؀-ۿఀ-౿]/g;
 const LATIN = /[A-Za-z]/g;
 const isTranslated = (text) => (text.match(TRANSLATED) ?? []).length > (text.match(LATIN) ?? []).length;
 const HAS_SENTENCE = /<span\s+class="s(?:\s[^"]*)?"/;
