@@ -1,0 +1,234 @@
+<section class="kv-ch" id="kin" data-label="Kin crafts" data-rail="Kin" aria-labelledby="kin-h">
+<style>
+#kin .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#kin .v-body { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
+#kin .v-lip, #kin .v-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#kin .v-mouth { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#fig-mirror-crafts .mr-ctl { margin-bottom: var(--space-4); }
+#fig-mirror-crafts .mr-halves { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-mirror-crafts .mr-halves > * { min-width: 0; }
+#fig-mirror-crafts .mr-half { padding: var(--space-4); border: 1px solid var(--rule); border-radius: var(--radius-card); background: var(--raised); }
+#fig-mirror-crafts .mr-half[data-front="true"] { border-color: var(--ink-1); }
+#fig-mirror-crafts .mr-h { font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-mirror-crafts .mr-sub { margin-top: 2px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-mirror-crafts .mr-pic { margin-top: var(--space-3); display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); align-items: center; }
+#fig-mirror-crafts .mr-pic > * { min-width: 0; }
+#fig-mirror-crafts .mr-pic svg { display: block; width: 100%; max-width: 300px; height: auto; margin-inline: auto; }
+#fig-mirror-crafts .plate { margin: 0; }
+#fig-mirror-crafts .plate .ph { aspect-ratio: 1 / 1; }
+#fig-mirror-crafts .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
+#fig-mirror-crafts .mr-rows { margin: var(--space-4) 0 0; }
+#fig-mirror-crafts .mr-rows > div { padding: var(--space-2) 0; border-top: 1px solid var(--rule); }
+#fig-mirror-crafts .mr-rows dt { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-mirror-crafts .mr-rows dd { margin: 4px 0 0; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-mirror-crafts .sec-alloy { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-mirror-crafts .sec-black { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-mirror-crafts .sec-silver { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#fig-mirror-crafts .sec-patina { fill: var(--dye-nbp-black); }
+#fig-mirror-crafts .leader { fill: none; stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#fig-mirror-crafts .sec-svg { max-width: 640px; margin: var(--space-5) auto 0; }
+#fig-mirror-crafts .sec-svg svg { display: block; width: 100%; height: auto; }
+#fig-black-wares .bw-line svg { display: block; width: 100%; max-width: 560px; height: auto; margin-inline: auto; }
+#fig-black-wares .bw-rail { stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-dot { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-dot.red { fill: var(--raised); stroke: var(--madder); stroke-width: 1.6px; }
+#fig-black-wares .bw-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: var(--space-5) 0 0; padding: 0; list-style: none; }
+#fig-black-wares .bw-cards > li { min-width: 0; padding: var(--space-4); border: 1px solid var(--rule); border-radius: var(--radius-card); background: var(--raised); }
+#fig-black-wares .bw-h { font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-black-wares .bw-where { margin-top: 2px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-black-wares .bw-how { display: inline-block; margin-top: var(--space-2); padding: 2px 8px; border: 1px solid var(--rule-strong); border-radius: var(--radius-pill); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-black-wares .bw-cards .plate { margin: var(--space-3) 0 0; }
+#fig-black-wares .bw-cards .plate .ph { aspect-ratio: 4 / 3; }
+#fig-black-wares .bw-cards .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
+#fig-black-wares .bw-s { margin-top: var(--space-3); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-black-wares .bw-s + .bw-s { margin-top: var(--space-2); }
+#fig-black-wares .bw-mirror { margin-top: var(--space-3); padding-top: var(--space-2); border-top: 1px solid var(--rule); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-kin-shared .sh-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin: 0; padding: 0; list-style: none; }
+#fig-kin-shared .sh-list > li { min-width: 0; padding: var(--space-3) 0; border-top: 1px solid var(--rule); }
+#fig-kin-shared .sh-h { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+#fig-kin-shared .sh-s { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-kin-shared .sh-here { margin-top: 4px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 640px) {
+#fig-mirror-crafts .mr-pic { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+#fig-black-wares .bw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+#fig-mirror-crafts .mr-halves { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+#fig-black-wares .bw-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-kin-shared .sh-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="kin-h">Kin: a metal that is its mirror, and black wares made other ways</h2>
+<p class="t-lede"><span class="s" data-src="53b899c0 c96ffd62">Bidriware is a metal craft of Bidar in which designs engraved on a cast zinc-copper alloy are inlaid with silver, its black ground in striking contrast to the lustrous silver.</span></p>
+<p class="kn-d">Nizamabad’s pots look like bidri and are made the other way round. Then seven black wares of India and the Americas, each black for its own reason, and the questions Nizamabad shares with the clay pages of this site.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-mirror-crafts" data-script="/monographs/nizamabad-black-pottery/figures/fig-mirror-crafts.js" data-facts="ba429e0f 5daf44e5 1bbc056a 54d37743 69eaefa4 20a90641 5704d0a9" aria-labelledby="fig-mirror-crafts-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-mirror-crafts-t">Mirror crafts: bidri blackens metal around real silver; Nizamabad blackens clay, then fills it with a “silver”</h3>
+<p class="chart-dek"><span class="s" data-src="860ceac4">Watt’s Dictionary of the Economic Products of India notes that black pottery is often etched and a preparation of tin and mercury rubbed into the patterns in imitation of metal bidri-ware.</span> Choose which craft stands in front; each row sets the two side by side.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-key mr-ctl" role="toolbar" aria-label="Which craft stands in front"><button type="button" aria-pressed="true" data-front="bidri">Bidri in front</button><button type="button" aria-pressed="false" data-front="nbp">Nizamabad in front</button></div>
+<div class="mr-halves">
+<div class="mr-half" data-half="bidri" data-front="true">
+<p class="mr-h">Bidri, Bidar</p><p class="mr-sub">Black metal, real silver</p>
+<div class="mr-pic">
+<figure class="plate" id="pic-kin-bidri"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/bidri-huqqa-base-met-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/bidri-huqqa-base-met-500.jpg 500w, /monographs/nizamabad-black-pottery/img/bidri-huqqa-base-met-960.jpg 960w" sizes="(min-width: 1200px) 220px, (min-width: 640px) 45vw, 100vw" width="960" height="1017" alt="A round, black bidri huqqa base covered in flowers and lines of poetry inlaid in silver and brass." loading="lazy" decoding="async"></div><figcaption><p class="cap">A bidri huqqa base inlaid with silver and brass, India, early 18th century.</p><p class="credit" data-credit="bidri-huqqa-base-met"></p></figcaption></figure>
+</div>
+<dl class="mr-rows">
+<div><dt>The body</dt><dd><span class="s" data-src="ba429e0f">The bidri base alloy is 16 parts zinc to one of copper, a proportion of 94 to 6.</span></dd></div>
+<div><dt>The silver</dt><dd><span class="s" data-src="1bbc056a">The silver wire, called bithana, is held on the engraved design with a flat chisel and hammered in.</span> <span class="s" data-src="54d37743">Hyderabad’s standards asked for inlay silver of at least 96%.</span></dd></div>
+<div><dt>The black, and when</dt><dd><span class="s" data-src="5daf44e5">The finished piece is dipped in a boiling solution of fort earth and ammonium chloride, which turns the zinc alloy black while the silver keeps its colour.</span></dd></div>
+<div><dt>The soil</dt><dd><span class="s" data-src="69eaefa4">The blackening uses soil from around Bidar fort, which sources describe as found only there and as having oxidising properties.</span> <span class="s" data-src="2d4d70a3">It can be used three or four times before it loses its power to blacken.</span></dd></div>
+<div><dt>Why black</dt><dd><span class="s" data-src="20a90641">The compounds of the black patina had not been identified, La Niece and Martin reported, and a V&amp;A record calls the chemistry still unidentified.</span></dd></div>
+<div><dt>How deep</dt><dd><span class="s" data-src="5704d0a9">An experimental patina on a zinc alloy of about 4% copper measured only about three to ten micrometres thick in section.</span></dd></div>
+</dl>
+</div>
+<div class="mr-half" data-half="nbp" data-front="false">
+<p class="mr-h">Nizamabad, Azamgarh</p><p class="mr-sub">Black clay, a “silver” of other metals</p>
+<div class="mr-pic">
+<svg viewBox="0 0 160 170" role="img" aria-labelledby="fig-mirror-crafts-vt"><title id="fig-mirror-crafts-vt">The vase traced in the first figure, black with its silver band</title>
+<g class="nbp-vase" transform="translate(80 8) scale(1.0)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g>
+</svg>
+</div>
+<dl class="mr-rows">
+<div><dt>The body</dt><dd>A fine, mica-rich pond clay: <a href="#fig-mica">mica in the clay</a>.</dd></div>
+<div><dt>The silver</dt><dd>A paste of zinc, lead or tin with mercury, rubbed in by the thumb: <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a> and <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a>.</dd></div>
+<div><dt>The black, and when</dt><dd>Made in the clay, in a sealed fire, before the inlay goes in: <a href="#fig-close-the-lid">close the lid</a>.</dd></div>
+<div><dt>The soil</dt><dd>A slip soil dug at a temple site and found before dawn: <a href="#fig-before-dawn">found before dawn</a>.</dd></div>
+<div><dt>Why black</dt><dd>Carbon held at the surface and iron robbed of its oxygen: <a href="#fig-two-blacks">two blacks</a>.</dd></div>
+<div><dt>How deep</dt><dd>Not measured in a Nizamabad sherd: <a href="#not-measured">what nobody has measured</a>.</dd></div>
+</dl>
+</div>
+</div>
+<div class="sec-svg">
+<svg viewBox="0 0 328 150" data-fit role="img" aria-labelledby="fig-mirror-crafts-st fig-mirror-crafts-sd"><title id="fig-mirror-crafts-st">One inlaid line of each craft, cut across</title><desc id="fig-mirror-crafts-sd">Two sections side by side, not to scale. Left, bidri: a pale zinc-copper alloy with a thin black skin on top, made after the inlay, and a silver wire hammered into a groove, its top left bright. Right, Nizamabad: a black clay body, black before the inlay, and a groove filled with a silver-coloured paste of other metals.</desc>
+<text class="lab strong" x="8" y="16">Bidri</text><text class="lab strong" x="172" y="16">Nizamabad</text>
+<path class="sec-alloy" d="M8 50 H52 C54 70 56 80 62 82 C68 80 70 70 72 50 H156 V120 H8 Z"/>
+<path class="sec-patina" d="M8 46 H52 V50 H8 Z M72 46 H156 V50 H72 Z"/>
+<path class="sec-silver" d="M52 46 H72 V50 C70 70 68 80 62 82 C56 80 54 70 52 50 Z"/>
+<path class="sec-black" d="M172 46 H216 C218 68 220 78 226 80 C232 78 234 68 236 46 H320 V120 H172 Z"/>
+<path class="sec-silver" d="M216 46 H236 C234 68 232 78 226 80 C220 78 218 68 216 46 Z"/>
+<path class="leader" d="M30 46 V30"/><text class="lab" x="8" y="26">black skin, after</text>
+<path class="leader" d="M62 86 V128"/><text class="lab" x="8" y="142">silver wire, real</text>
+<path class="leader" d="M130 80 V100"/><text class="lab" x="96" y="112">zinc alloy</text>
+<path class="leader" d="M300 46 V30"/><text class="lab" x="236" y="26">black body, before</text>
+<path class="leader" d="M226 84 V128"/><text class="lab" x="172" y="142">a paste of other metals</text>
+</svg>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<p class="fig-cap">The bidri patina is drawn in the page’s Nizamabad black: no source on this page samples the patina’s colour. How Nizamabad’s inlay is said to descend from bidri is told in <a href="#fig-bidri-influence">bidri’s influence</a>.</p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-black-wares" data-facts="18bd4218 91c75d1d deb5e090 96ce1810 6518e8fa f1dca849 d4a74781" aria-labelledby="fig-black-wares-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-black-wares-t">Seven wares of India and the Americas, each black, or not, for its own reason</h3>
+<p class="chart-dek">The line puts in order the one date each source gives; it is spaced by order, not by years. Below, each ware with how its colour is made and the thing it shares with Nizamabad. Where no open picture was found, none is shown.</p>
+</figcaption>
+<div class="fig-body">
+<div class="bw-line">
+<svg viewBox="0 0 328 236" data-fit role="img" aria-labelledby="fig-black-wares-st fig-black-wares-sd"><title id="fig-black-wares-st">The wares in the order of the dates their sources give</title><desc id="fig-black-wares-sd">In order: proto-Northern Black Polished Ware, 12th to 8th centuries BCE; Northern Black Polished Ware, about 700 to 200 BCE; Nani Rayan’s black-on-red ware in Khavda taluka, Kutch, 1st century; Meghalaya’s black pottery carried to Tyrshang in the 19th century; San Ildefonso’s black-on-black, from 1910, perfected by 1918; Oaxaca’s barro negro polished black in the 1950s; Gorakhpur’s red terracotta, a GI in 2020. Dates are placed in order, evenly spaced.</desc>
+<line class="bw-rail" x1="20" y1="14" x2="20" y2="224"/>
+<circle class="bw-dot" cx="20" cy="20" r="5"/><text class="lab strong" x="34" y="24">12th–8th c. BCE</text><text class="lab" x="160" y="24">proto-NBPW</text>
+<circle class="bw-dot" cx="20" cy="52" r="5"/><text class="lab strong" x="34" y="56">c. 700–200 BCE</text><text class="lab" x="160" y="56">NBPW, Ganga plain</text>
+<circle class="bw-dot red" cx="20" cy="84" r="5"/><text class="lab strong" x="34" y="88">1st century</text><text class="lab" x="160" y="88">Nani Rayan, Kutch</text>
+<circle class="bw-dot" cx="20" cy="116" r="5"/><text class="lab strong" x="34" y="120">19th century</text><text class="lab" x="160" y="120">Larnai to Tyrshang</text>
+<circle class="bw-dot" cx="20" cy="148" r="5"/><text class="lab strong" x="34" y="152">1910, 1918</text><text class="lab" x="160" y="152">San Ildefonso</text>
+<circle class="bw-dot" cx="20" cy="180" r="5"/><text class="lab strong" x="34" y="184">1950s</text><text class="lab" x="160" y="184">barro negro, Oaxaca</text>
+<circle class="bw-dot red" cx="20" cy="212" r="5"/><text class="lab strong" x="34" y="216">2020</text><text class="lab" x="160" y="216">Gorakhpur, its GI</text>
+</svg>
+<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot" cx="11" cy="6" r="4.5"/></svg>A black ware</li><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot red" cx="11" cy="6" r="4.5"/></svg>A red ware, black only as paint or not at all</li></ul>
+</div>
+<ul class="bw-cards">
+<li><p class="bw-h">Northern Black Polished Ware</p><p class="bw-where">The Ganga plain, Uttar Pradesh among it</p><span class="bw-how">Black and burnished</span>
+<figure class="plate" id="pic-kin-nbpw"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-500.jpg 500w, /monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="963" alt="Glossy black sherds of Northern Black Polished Ware laid out in a museum case." loading="lazy" decoding="async"></div><figcaption><p class="cap">Fragments from Kausambi and Rajghat, Uttar Pradesh, about 500 to 400 BC, in the British Museum.</p><p class="credit" data-credit="nbpw-fragments-kausambi-rajghat"></p></figcaption></figure>
+<p class="bw-s"><span class="s" data-src="91c75d1d">Northern Black Polished Ware, a luxury burnished pottery used by elites, names an urban Iron Age culture of the Indian subcontinent of about 700 to 200 BCE.</span></p>
+<p class="bw-s"><span class="s" data-src="18bd4218">Its forerunner, of the 12th to 8th centuries BCE, has a lustrous black surface with red spots, from evident problems in a high-temperature firing.</span></p>
+<p class="bw-s"><span class="s" data-src="aa475e12">A conference paper on Nizamabad’s pottery places it in the Mauryan period, 400 BCE.</span></p>
+<p class="bw-mirror">Its chemistry is weighed beside Nizamabad’s in <a href="#fig-two-blacks">two blacks</a>.</p></li>
+<li><p class="bw-h">Khavda pottery</p><p class="bw-where">Khavda, Kutch, Gujarat</p><span class="bw-how">Red, painted black</span>
+<figure class="plate" id="pic-kin-khavda"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-500.jpg 500w, /monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="720" alt="Red clay plates, pots and cups painted with dark patterns, stacked on shelves." loading="lazy" decoding="async"></div><figcaption><p class="cap">Khavda pottery from Ludia village, Kutch: red, with painted patterns.</p><p class="credit" data-credit="khavda-pottery-ludia-kutch"></p></figcaption></figure>
+<p class="bw-s"><span class="s" data-src="a06fc5a0 1a226428">Gaatha traces Khavda pottery to the Indus Valley, whose black painted ware had a red base painted over with black geometric designs.</span></p>
+<p class="bw-s"><span class="s" data-src="91804b3b">Its potters dig their clay, rann ki mitti, from a nearby lake, most often in the dry seasons.</span> <span class="s" data-src="e89a6afe">With the change in climate, Gaatha reports, that clay has turned more saline.</span></p>
+<p class="bw-s"><span class="s" data-src="c705d182">The men make the pots and the women paint them with clay-based paints.</span> <span class="s" data-src="c8320557">The potters suffer as people prefer steel and brass vessels to earthenware.</span></p>
+<p class="bw-mirror">Kutch is where Nizamabad’s potters are said to have come from: <a href="#fig-from-kutch">from Kutch</a>.</p></li>
+<li><p class="bw-h">Longpi Ham-Pai</p><p class="bw-where">Longpi, Ukhrul, Manipur</p><span class="bw-how">Red-hot, under dry leaves</span>
+<figure class="plate" id="pic-kin-longpi"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-500.jpg 500w, /monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="924" alt="A round black Longpi cooking pot with a lid and cane handles." loading="lazy" decoding="async"></div><figcaption><p class="cap">A black Longpi pot with its lid, from Manipur.</p><p class="credit" data-credit="longpi-pottery-manipur"></p></figcaption></figure>
+<p class="bw-s"><span class="s" data-src="f86c7d2f">Longpi’s potters, in two villages of Ukhrul district, make their Ham-Pai without the potter’s wheel.</span> <span class="s" data-src="3c76ec63">It is a paste of ground black serpentine stone and a brown clay the villagers say is found only there.</span></p>
+<p class="bw-s"><span class="s" data-src="7d65a700">The pots are heated in a bonfire until red, then covered with dried leaves to turn them black, and rubbed with leaves of Machi Ni.</span> <span class="s" data-src="7e9402bd">They are polished three times, with a bamboo stick called Ham Lel, bones, stone and beeswax.</span></p>
+<p class="bw-s"><span class="s" data-src="303eb2f4">All engraving is done before the paste is dry.</span> <span class="s" data-src="6c4b5bcf">In the dry season the wind cracks the pots, so they are kept under wet cloths to dry slower.</span></p>
+<p class="bw-mirror">Nizamabad’s potters also stop a pot drying too fast: <a href="#fig-slip-faults">thick or thin, wet or dry</a>.</p></li>
+<li><p class="bw-h">Khiew larnai</p><p class="bw-where">Larnai and Tyrshang, West Jaintia Hills, Meghalaya</p><span class="bw-how">Fired, then dipped in bark</span>
+<p class="bw-s"><span class="s" data-src="b907e7c6">In Larnai and Tyrshang, women have long made a black pottery called khiew larnai or khiew ranei.</span> <span class="s" data-src="96ce1810">It began in Larnai, and the Shylla clan carried it to Tyrshang in the 19th century, where it passes from mother to daughter.</span></p>
+<p class="bw-s"><span class="s" data-src="1cb27454">Its black clay comes from 40 to 50 feet deep in the Sung Valley, mixed with crushed serpentine for strength.</span> <span class="s" data-src="f2506de1">The pots are hand-moulded, dried in shade, burnished and burnt in an open wood fire.</span></p>
+<p class="bw-s"><span class="s" data-src="4e61d596">They are not blackened in a kiln: the fired pots are dipped in a milky solution of crushed Sohlia bark, which turns them a permanent black.</span> <span class="s" data-src="66afdcd4">A 2025 survey counted 86 artisans in the two villages, from 49 families.</span></p>
+<p class="bw-mirror">Bark blackens here after the fire; at Nizamabad bark goes into the slip before it: <a href="#fig-three-plants">three plants that carbonise</a>.</p></li>
+<li><p class="bw-h">Gorakhpur terracotta</p><p class="bw-where">Aurangabad, Bhathat block, Gorakhpur, Uttar Pradesh</p><span class="bw-how">Fired red, orange or brown</span>
+<p class="bw-s"><span class="s" data-src="ab278c48">A 2024 study found Gorakhpur’s terracotta makers mainly in Aurangabad village, about 200 households making idols, bells, diyas, vases and elephants and horses.</span> <span class="s" data-src="9ca2cd70">The firing gives their terracotta an orange, red, yellow or brown colour.</span></p>
+<p class="bw-s"><span class="s" data-src="bc8b7dc1">It uses two clays, a porous clay and a kabis clay, from the ponds of Aurangabad, Bharwalia and Budhadih.</span> <span class="s" data-src="387632cc">The clay can be had only in May and June, the ponds being full of water the rest of the year.</span></p>
+<p class="bw-s"><span class="s" data-src="c67157c3">Cow-dung cakes, once free in the village, must now be bought.</span> <span class="s" data-src="d4a74781">The craft joined Uttar Pradesh’s One District One Product scheme in 2018 and won its GI on 20 April 2020.</span></p>
+<p class="bw-mirror">A pond clay, a kabis, and dung bought for the fire, as at Nizamabad: <a href="#fig-pond-lives">the pond’s three lives</a>.</p></li>
+<li><p class="bw-h">Black-on-black</p><p class="bw-where">San Ildefonso Pueblo, New Mexico</p><span class="bw-how">Smothered with dung</span>
+<figure class="plate" id="pic-kin-san-ildefonso"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg 500w, /monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="720" alt="A shallow black bowl with a polished black body and matte black painted designs." loading="lazy" decoding="async"></div><figcaption><p class="cap">A black-on-black bowl by Maria Martinez and Popovi Da, at the Field Museum.</p><p class="credit" data-credit="san-ildefonso-black-on-black-bowl"></p></figcaption></figure>
+<p class="bw-s"><span class="s" data-src="6518e8fa">María and Julián Martinez are credited with a polished-black on matte-black ware in 1910, fired in a cow-dung fire and perfected by 1918.</span></p>
+<p class="bw-s"><span class="s" data-src="811519d4">Its polish gives the clay a silver-black, light-reflecting lustre.</span> <span class="s" data-src="5613f325">Popovi Da perfected a gunmetal black by knowing exactly when to cut the oxidation.</span></p>
+<p class="bw-mirror">The same smothering keeps air from Nizamabad’s pots: <a href="#fig-build-matka">build the matka</a>.</p></li>
+<li><p class="bw-h">Barro negro</p><p class="bw-where">San Bartolo Coyotepec, Oaxaca, Mexico</p><span class="bw-how">Polished before the fire</span>
+<p class="bw-s"><span class="s" data-src="f1dca849">Barro negro had only a greyish matte finish until, in the 1950s, Doña Rosa polished it before firing to give a black metallic sheen.</span></p>
+<p class="bw-s"><span class="s" data-src="50673553">Pieces polished with a quartz stone just before they are dry, then fired a little lower, come out shiny black, not dull grey, but more breakable.</span> <span class="s" data-src="52ccf957">Cleaning its earth can take a month, and each piece about twenty days.</span></p>
+<p class="bw-mirror">Nizamabad’s pots are rubbed before the fire too: <a href="#fig-ghont-particles">the stone and the flat particles</a>.</p></li>
+</ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<p class="fig-cap">No open picture of Meghalaya’s, Gorakhpur’s or Oaxaca’s ware was found for this page, so their cards carry words only.</p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-kin-shared" aria-labelledby="fig-kin-shared-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-kin-shared-t">Seven of Nizamabad’s questions, met on three other pages of this site</h3>
+<p class="chart-dek">Each thread joins something Nizamabad’s potters face to another KalaVigyan page whose cited sentence speaks to it, cited as that page cites it.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="sh-list">
+<li><p class="sh-h">A body without clay</p><p class="sh-s"><span class="s" data-src="7ae94119">Blue pottery of Jaipur is based on ground quartz, and its GI application calls it primarily a ceramic body of quartz.</span></p><p class="sh-here">At Nizamabad, a pond clay: <a href="#fig-mica">mica in the clay</a> · on <a href="/crafts/Blue-Pottery-Of-Jaipur">Blue Pottery of Jaipur</a></p></li>
+<li><p class="sh-h">Air let in</p><p class="sh-s"><span class="s" data-src="6dbbd10d">Ceramics Monthly reports that one Jaipur workshop fires its wood kiln in oxidation for 8 hours to 1000°C.</span></p><p class="sh-here">At Nizamabad, air kept out: <a href="#fig-close-the-lid">close the lid</a> · on <a href="/crafts/Blue-Pottery-Of-Jaipur">Blue Pottery of Jaipur</a></p></li>
+<li><p class="sh-h">One firing</p><p class="sh-s"><span class="s" data-src="4a9e1f93">Hendley’s Jeypore Museum handbook says the painted ware is glazed and goes to the kiln, only one baking being required.</span></p><p class="sh-here">At Nizamabad: <a href="#fig-four-clocks">four accounts of one firing</a> · on <a href="/crafts/Blue-Pottery-Of-Jaipur">Blue Pottery of Jaipur</a></p></li>
+<li><p class="sh-h">The kiln’s smoke</p><p class="sh-s"><span class="s" data-src="0af0de10">A 2010 baseline study says the blue pottery cluster’s wood-fired kilns give off much smoke and fumes that are potentially carcinogenic.</span></p><p class="sh-here">At Nizamabad, ash and the blanket: <a href="#fig-ash-blanket">ash and the blanket</a> · on <a href="/crafts/Blue-Pottery-Of-Jaipur">Blue Pottery of Jaipur</a></p></li>
+<li><p class="sh-h">Wheel and kiln, by name</p><p class="sh-s"><span class="s" data-src="3170e2fc">One Kot Jewar workshop names its tools regmaal, patti, koochi, chaak, the potter’s wheel, and bhatti, the kiln.</span></p><p class="sh-here">At Nizamabad, the same words: <a class="kv-figref inline" href="#fig-words" data-fig-ref></a> · on <a href="/crafts/Blue-Pottery-Of-Jaipur">Blue Pottery of Jaipur</a></p></li>
+<li><p class="sh-h">Uttar Pradesh’s other pottery</p><p class="sh-s"><span class="s" data-src="4c0c158e">In Khurja, shaped items are air-dried and then fired in kilns, often wood- or coal-fired.</span> <span class="s" data-src="7e879c68">Khurja pottery passed off as blue pottery sells at almost half the price, the NIFT documentation says.</span></p><p class="sh-here">At Nizamabad, the electric kiln: <a href="#fig-electric-black">can an electric kiln make black?</a> · on <a href="/crafts/Khurja-Pottery">Khurja Pottery</a></p></li>
+<li><p class="sh-h">A soil that runs out</p><p class="sh-s"><span class="s" data-src="356f52e2">Because Bidar fort is a heritage conservation site, bidri’s dependence on its clay threatens the craft.</span></p><p class="sh-here">At Nizamabad, ponds that hold no clay: <a href="#fig-pond-lives">the pond’s three lives</a> · on <a href="/crafts/Bidriware">Bidriware</a></p></li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+</div>
+</section>

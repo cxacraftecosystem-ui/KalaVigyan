@@ -1,0 +1,444 @@
+<section class="kv-ch" id="reading" data-label="Reading tools" data-rail="Reading" aria-labelledby="reading-h">
+<style>
+#reading .rd-block { margin-top: var(--space-2); }
+#reading .htr { padding: var(--space-5) var(--space-4); background: var(--sunk); border-top: 1px solid var(--ink-1); }
+#reading .htr .rd-d { margin-top: var(--space-1); }
+#reading .htr-demo { margin-top: var(--space-4); padding-inline-start: var(--space-3); border-inline-start: 2px solid var(--turmeric); font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#reading .htr-keys { display: grid; gap: var(--space-2); margin: var(--space-4) 0 0; padding: 0; list-style: none; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#reading .htr-keys li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--space-3); align-items: start; }
+#reading .htr-k { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-top: 2px; border: 1px solid var(--ink-2); border-radius: 50%; font: 600 var(--text-label)/1 var(--font-ui); color: var(--ink-1); }
+#reading .htr-grades { display: grid; gap: var(--space-1); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+#reading .htr-grades li { display: grid; grid-template-columns: 12px minmax(0, 1fr); gap: var(--space-2); align-items: baseline; }
+#reading .htr-grades .rel { position: relative; top: 1px; }
+#reading .htr-grades b { font: 600 var(--text-label)/1 var(--font-ui); }
+#reading .htr-more { margin-top: var(--space-4); font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
+#reading .htr-more a { color: var(--indigo); text-underline-offset: 3px; }
+#reading .rd-h { font: 400 var(--text-h3)/var(--lh-h3) var(--font-headline); color: var(--ink-1); }
+#reading .rd-d { margin-top: var(--space-2); max-width: 60ch; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+#reading .asknext { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+#reading .asknext a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-4); min-height: 44px; padding: var(--space-3) 0; border-bottom: 1px solid var(--rule); color: var(--ink-1); text-decoration: none; }
+#reading .asknext .aq { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#reading .asknext .ago { display: inline-flex; align-items: center; gap: 6px; color: var(--indigo); font: 500 var(--text-label)/1 var(--font-ui); }
+#reading .asknext .ago svg { width: 14px; height: 14px; }
+#reading .asknext a:hover .aq { color: var(--indigo-hover); }
+#fig-lang .tl-bar { display: inline-flex; max-width: 100%; margin: 0 0 var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); overflow: hidden; background: var(--raised); }
+#fig-lang .tl-bar[hidden] { display: none; }
+#fig-lang .tl-bar button { display: inline-flex; align-items: center; min-height: var(--target); padding: 0 1rem; border: 0; border-inline-start: 1px solid var(--rule); background: transparent; color: var(--ink-2); font: 500 var(--text-ui)/1 var(--font-ui); cursor: pointer; white-space: nowrap; }
+#fig-lang .tl-bar button:first-child { border-inline-start: 0; }
+#fig-lang .tl-bar button:hover { color: var(--ink-1); background: var(--sunk); }
+#fig-lang .tl-bar button[aria-pressed="true"] { background: var(--indigo); color: var(--on-indigo); }
+#fig-lang .tl-bar button:focus-visible { outline: 2px solid var(--indigo); outline-offset: -4px; }
+#fig-lang .tl-bar button[aria-pressed="true"]:focus-visible { outline-color: var(--on-indigo); }
+#fig-lang .tl-note { max-width: 70ch; margin: 0 0 var(--space-5); font: 400 var(--text-label)/1.55 var(--font-ui); color: var(--ink-2); }
+#fig-lang .tl-panel { padding-top: var(--space-4); border-top: 2px solid var(--ink-1); }
+#fig-lang .tl-panel + .tl-panel { margin-top: var(--space-6); }
+#fig-lang[data-tl-on] .tl-panel + .tl-panel { margin-top: 0; }
+#fig-lang[data-tl-on] .tl-lang { display: none; }
+#fig-lang .tl-lang { margin-bottom: var(--space-3); font: 600 var(--text-label)/1.4 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+#fig-lang .tl-panel[data-tl="en"] { font-family: var(--font-reading); }
+#fig-lang .tl-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+#fig-lang .tl-col { min-width: 0; }
+#fig-lang .tl-h { margin: var(--space-5) 0 0; font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-lang .tl-col > .tl-h:first-child { margin-top: 0; }
+#fig-lang .tl-h a { margin-inline-start: var(--space-2); font-weight: 500; color: var(--indigo); text-underline-offset: 3px; }
+#fig-lang .tl-p, #fig-lang .tl-list, #fig-lang .tl-words dd { margin-top: var(--space-2); font-size: var(--text-body-sm); line-height: var(--script-leading, var(--lh-body-sm)); color: var(--ink-1); }
+#fig-lang .tl-d a { color: var(--indigo); text-underline-offset: 3px; }
+#fig-lang .tl-go { color: var(--indigo); text-underline-offset: 3px; white-space: nowrap; }
+#fig-lang .tl-go:hover { color: var(--indigo-hover); }
+#fig-lang .tl-d { margin-top: var(--space-1); font-size: var(--text-label); line-height: var(--script-leading, 1.5); color: var(--ink-2); }
+#fig-lang .tl-list { display: grid; gap: var(--space-2); padding-inline-start: 1.4em; }
+#fig-lang .tl-words { display: grid; gap: var(--space-3); margin: var(--space-2) 0 0; }
+#fig-lang .tl-words div { padding-top: var(--space-2); border-top: 1px solid var(--rule); }
+#fig-lang .tl-words dt { font-size: var(--text-body-sm); font-weight: 600; line-height: var(--script-leading, 1.4); color: var(--ink-1); }
+#fig-lang .tl-words dd { margin-inline-start: 0; margin-top: 2px; }
+#fig-lang .tl-en, #fig-lang .kv-figref { font-family: var(--font-reading); }
+#fig-lang .tl-h .tl-en { font-family: var(--font-ui); }
+#fig-story .sp-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+#fig-story .sp { min-width: 0; }
+#fig-story .sp-f { display: flex; flex-direction: column; height: 100%; margin: 0; border: 2px solid var(--ink-1); border-radius: var(--radius-plate); background: var(--raised); overflow: hidden; }
+#fig-story .sp-ph { aspect-ratio: 4 / 3; min-height: 0; overflow: hidden; background: var(--sunk); }
+#fig-story .sp-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#fig-story .sp-cap { flex: 1 0 auto; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-3); align-items: start; padding: var(--space-3); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-story .sp-n { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-top: 1px; border: 1.5px solid var(--ink-2); border-radius: 50%; font: 600 var(--text-label)/1 var(--font-ui); color: var(--ink-2); font-variant-numeric: lining-nums; }
+#fig-story .sp-cap .credit { margin: var(--space-2) 0 0; font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-2); overflow-wrap: anywhere; }
+#fig-quiz .qz-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#fig-quiz .qz { display: flex; flex-direction: column; min-width: 0; padding: var(--space-4); border: 1px solid var(--rule); border-top: 2px solid var(--ink-1); border-radius: var(--radius-card); background: var(--raised); }
+#fig-quiz .qz-n { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); font-variant-numeric: lining-nums; }
+#fig-quiz .qz-q { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-quiz .qz-opts { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: auto; padding-top: var(--space-3); }
+#fig-quiz .qz-opts button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--rule-strong); border-radius: var(--radius-pill); background: var(--ground); color: var(--ink-1); font: 500 var(--text-label)/1.2 var(--font-ui); cursor: pointer; text-align: start; }
+#fig-quiz .qz-opts button:hover { border-color: var(--ink-1); }
+#fig-quiz .qz-opts button[aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
+#fig-quiz .qz-mark:empty { display: none; }
+#fig-quiz .qz-mark { font: 400 var(--text-label)/1 var(--font-ui); color: var(--ink-2); }
+#fig-quiz .qz-ans { margin-top: var(--space-3); }
+#fig-quiz .qz-ans > summary { display: inline-flex; align-items: center; min-height: var(--target); cursor: pointer; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; }
+#fig-quiz .qz-ans[open] > summary { color: var(--ink-2); text-decoration: none; }
+#fig-quiz .qz-ans p { margin-top: var(--space-2); padding-inline-start: 12px; border-inline-start: 2px solid var(--turmeric); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-words .fig-key { margin-bottom: var(--space-4); }
+#fig-words .fig-key button { min-height: var(--target); padding: 8px 14px; font-size: var(--text-label); line-height: 1.25; text-align: start; }
+#fig-words .gl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--space-6); margin: 0; }
+#fig-words .gl-e { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); padding-block: var(--space-3); border-top: 1px solid var(--rule); min-width: 0; }
+#fig-words .gl-e[hidden] { display: none; }
+#fig-words dt { font: 400 1.0625rem/1.35 var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-words dt i { font-style: italic; }
+#fig-words .gl-hi { display: block; margin-top: 2px; font-size: calc(1rem * var(--script-scale, 1.08)); line-height: var(--script-leading, 1.75); color: var(--ink-1); }
+#fig-words dd { margin: 0; min-width: 0; }
+#fig-words .gl-g { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-words .gl-pic { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-3); align-items: start; margin: var(--space-3) 0 0; }
+#fig-words .gl-pic .ph { width: 72px; height: 72px; }
+#fig-words .gl-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#fig-words .gl-pic figcaption { margin: 0; min-width: 0; }
+#fig-words .gl-pic .cap { font: italic 400 var(--text-label)/1.4 var(--font-reading); color: var(--ink-2); }
+#fig-words .gl-pic .credit { margin-top: 4px; padding-top: 4px; }
+#fig-words .gl-by + .gl-g { display: block; margin-top: var(--space-2); }
+#fig-words .gl-hi span + span::before { content: " · "; color: var(--ink-3); }
+#fig-words .gl-by { display: block; margin-top: 2px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-quiz .qz-ans b { font-weight: 600; }
+@media (forced-colors: active) { #fig-lang .tl-bar button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
+@media (min-width: 640px) { #fig-story .sp-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); } #fig-story .sp:not(.sp-wide) .sp-ph { aspect-ratio: 3 / 4; } #fig-story .sp-wide { grid-column: 1 / -1; } #fig-story .sp-wide .sp-ph { aspect-ratio: 2 / 1; } #fig-words .gl-e { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: var(--space-3); } }
+@media (min-width: 768px) { #fig-words .gl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-quiz .qz-list { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; } #fig-quiz .qz-list > .qz:last-child:nth-child(odd) { grid-column: 1 / -1; } #fig-lang .tl-cols { display: block; columns: 2; column-gap: var(--space-7); } #fig-lang .tl-col { display: contents; } #fig-lang .tl-h { break-after: avoid; } #fig-lang .tl-list > li, #fig-lang .tl-words > div, #fig-lang .tl-d { break-inside: avoid; } }
+@media print { #fig-words .fig-key { display: none; } #fig-words .gl-e[hidden] { display: grid; } #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } #fig-lang .tl-bar { display: none; } #fig-lang .tl-panel[hidden] { display: block; } #fig-lang[data-tl-on] .tl-lang { display: block; } }
+
+#fig-story .sp-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#fig-story .sp { min-width: 0; }
+#fig-story .sp-d svg { display: block; width: 100%; max-width: 140px; height: auto; margin-inline: auto; }
+#fig-story .sp-cap { display: flex; gap: 8px; margin-top: var(--space-2); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-1); }
+#fig-story .sp-n { flex: none; font-weight: 600; }
+#fig-story .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#fig-story .v-body { stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
+#fig-story .v-clay .v-body { fill: var(--dye-nbp-clay); }
+#fig-story .v-kabiz .v-body { fill: var(--dye-nbp-kabiz); }
+#fig-story .v-sheen .v-body { stroke: var(--dye-nbp-sheen); stroke-width: 2.4px; }
+#fig-story .v-cut .v-band { fill: none; stroke: var(--dye-nbp-clay); stroke-width: 1px; }
+#fig-story .v-sealed .v-body { fill: var(--dye-nbp-kabiz); }
+#fig-story .sp-mk { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 2px; }
+#fig-story .sp-lid { fill: none; stroke: var(--dye-nbp-line); stroke-width: 3px; }
+#fig-story .v-black .v-body, #fig-story .v-silver .v-body { fill: var(--dye-nbp-black); }
+#fig-story .v-black .v-band { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 1px; stroke-dasharray: 2 2; }
+#fig-story .v-silver .v-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1.6px; }
+@media (min-width: 1024px) { #fig-story .sp-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="reading-h">The page in the potters’ Hindi, retold for a student</h2>
+<p class="t-lede"><span class="s" data-src="8b9b0612">A Nizamabad potter at the Centre’s 2026 workshop named the slip <span lang="hi">काविश</span>, kavish: a clay coating of mango bark, bamboo leaves, araus leaves and soda, mixed and soaked.</span></p>
+<p class="rd-d">So this chapter gives the page’s answer in Hindi as well as English, the craft’s words as its makers and sources print them, one pot’s journey in eight drawings, and 26 questions to check yourself.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<div class="main rd-block">
+<div class="htr" role="group" aria-labelledby="reading-how-h">
+<h3 class="rd-h" id="reading-how-h">How to read this page</h3>
+<p class="rd-d">Every numeral opens a source. Try it on this sentence:</p>
+<p class="htr-demo"><span class="s" data-src="366c1697">Potters keep oxygen out of the kiln during firing, because oxygen would turn the pottery red instead of black.</span></p>
+<ol class="htr-keys">
+<li><span class="htr-k" aria-hidden="true">a</span><span>The numerals after a sentence name its sources, numbered as they first appear on the page and the same in every chapter.</span></li>
+<li><span class="htr-k" aria-hidden="true">b</span><span>Press one, and it opens each source’s own words, quoted exactly.</span></li>
+<li><span class="htr-k" aria-hidden="true">c</span><span>Under the quote is where it sits in the source: a page, a line, a paragraph, or the minute of a recorded interview.</span></li>
+<li><span class="htr-k" aria-hidden="true">d</span><div><p>Then its grade, which says what kind of evidence it is:</p>
+<ul class="htr-grades">
+<li><span class="rel A" aria-hidden="true"></span><span><b>A</b>, a peer-reviewed journal article, a statute or a standard;</span></li>
+<li><span class="rel B" aria-hidden="true"></span><span><b>B</b>, a government record, an institution’s or a museum’s record, the Centre’s own interviews and written process, or a scholarly book;</span></li>
+<li><span class="rel C" aria-hidden="true"></span><span><b>C</b>, the general web, the press among it;</span></li>
+<li><span class="rel D" aria-hidden="true"></span><span><b>D</b>, unknown.</span></li>
+</ul></div></li>
+</ol>
+<p class="htr-more">The words of Nizamabad’s potters come from the Centre’s 2026 workshop, quoted as its transcripts record them. <a href="#sources">Every source, numbered once</a> lists them all.</p>
+</div>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-lang" data-script="/monographs/nizamabad-black-pottery/figures/fig-lang.js" data-facts="7c7efffd 366c1697 cca7886a 8b9b0612 33ca3bf8 d21e6e77 20f45055 84bd0fe3 eb87a8c7 e3a4862f f9f19f01 c3e06062 6210c2c8 db3b6553 2f9e0e27 42c8b33f 56c5ab09 ed82b61d 98c4bb03 03973322" aria-labelledby="fig-lang-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-lang-t">The answer and one sentence a chapter, for a student, in Hindi and English</h3>
+<p class="chart-dek">The figure opens in Hindi; choose English to read it as written. In Hindi every numeral stays, and each still opens its source’s own words.</p>
+</figcaption>
+<div class="fig-body">
+<div class="tl-bar" role="toolbar" aria-label="Language of the passages" hidden><button type="button" data-tl="en" aria-pressed="false">English</button><button type="button" data-tl="hi" aria-pressed="true"><span class="ui" lang="hi">हिन्दी</span></button></div>
+<p class="tl-note">The Hindi here is a machine translation of the English, sentence by sentence, made for this page. It has not yet been checked by a reader of Hindi, and no Urdu is given yet. Hindi, because it is the language the potters spoke at the Centre’s workshop. Numbers and citations stay as they are, and quotes stay in their sources’ words.</p>
+<div class="tl-panel" data-tl="en" lang="en" dir="ltr">
+<p class="tl-lang ui">English</p>
+<div class="tl-cols">
+<div class="tl-col">
+<h4 class="tl-h">The answer, simply</h4>
+<p class="tl-d">For a reader of 14 to 17: six plain sentences, then one for each chapter. Each is cited as the page’s are.</p>
+<ol class="tl-list"><li><span class="s" data-src="7c7efffd">Nizamabad stands on the banks of the river Tons, 17 km from Azamgarh town.</span> <a href="#fig-nizamabad-tons">Nizamabad on the Tons</a></li><li><span class="s" data-src="366c1697">Potters keep oxygen out of the firing, because oxygen would turn the pots red instead of black.</span> <a href="#fig-close-the-lid">close the lid</a></li><li><span class="s" data-src="cca7886a">They fire the pots inside a large clay pot with goat-dung cakes, siai, beneath and around them, and the dense smoke in the sealed space turns them deep black.</span> <a href="#fig-build-matka">build the matka</a></li><li><span class="s" data-src="8b9b0612">Before the fire the pots are coated with kavish, a clay made with mango bark, bamboo leaves, araus leaves and soda, mixed and soaked.</span> <a href="#fig-sack-recipe">one sack’s recipe</a></li><li><span class="s" data-src="33ca3bf8">Mustard oil is rubbed on before the firing to make the pots shinier and smoother.</span> <a href="#fig-mustard-oil">mustard oil</a></li><li><span class="s" data-src="d21e6e77">The silver lines are not silver: a paste of zinc and mercury, or of lead and mercury, is rubbed into the carved grooves with the thumbs.</span> <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a></li></ol>
+</div>
+<div class="tl-col">
+<h4 class="tl-h">Then one sentence for each chapter</h4>
+<ol class="tl-list" start="7"><li><span class="s" data-src="20f45055">The metals go only on pieces for display; cups, plates, glasses and large cooking pots are fired black without them.</span> <a class="tl-go" href="#work">Work</a></li><li><span class="s" data-src="84bd0fe3">Potters dig clay from the ponds in the dry months and store it at home for the year.</span> <a class="tl-go" href="#clay">Clay</a></li><li><span class="s" data-src="eb87a8c7">The slip’s soil is told apart at dawn, around 4 in the morning, by a yellow shine.</span> <a class="tl-go" href="#kabiz">Kabiz</a></li><li><span class="s" data-src="e3a4862f">A shaped pot rests 25 minutes before kharad, the turning and scraping that smooths it.</span> <a class="tl-go" href="#wheel">Wheel</a></li><li><span class="s" data-src="f9f19f01">The dried, slipped pot is anointed with mustard oil and rubbed with a woollen cloth, as a shoe is polished.</span> <a class="tl-go" href="#shine">Shine</a></li><li><span class="s" data-src="c3e06062">The engraving is called naqqashi, and its designs are mostly drawn freehand, without tracing.</span> <a class="tl-go" href="#nakkashi">Nakkashi</a></li><li><span class="s" data-src="6210c2c8">Goat dung is used because it is small enough to reach all the way down around the pots, where big cow-dung cakes cannot.</span> <a class="tl-go" href="#fire">Fire</a></li><li><span class="s" data-src="db3b6553">Smoke from the fuel, trapped in the firing, makes the pottery black.</span> <a class="tl-go" href="#black">Black</a></li><li><span class="s" data-src="2f9e0e27">Zinc settles in the thin openings, and the lines do not lose their shine with time.</span> <a class="tl-go" href="#inlay">Inlay</a></li><li><span class="s" data-src="42c8b33f">Filling tin, mercury and lead into the engraving injures the thumb, a potter said.</span> <a class="tl-go" href="#health">Health</a></li><li><span class="s" data-src="56c5ab09">Village ponds turned to fish farming stay full of water for one to three years, and no clay can be dug until they dry.</span> <a class="tl-go" href="#land">Land</a></li><li><span class="s" data-src="ed82b61d">The GI application says this kind of pottery came from the Kutch region of Gujarat.</span> <a class="tl-go" href="#history">History</a></li><li><span class="s" data-src="98c4bb03">Nizamabad black pottery is a registered geographical indication, which won its GI tag in 2015.</span> <a class="tl-go" href="#market">Market</a></li><li><span class="s" data-src="03973322">The work behind one potter is shared by six or seven people, who make, finish, dry, coat, scrub and fire the pots.</span> <a class="tl-go" href="#people">People</a></li></ol>
+</div>
+</div>
+</div>
+<div class="tl-panel" data-tl="hi" lang="hi" dir="ltr">
+<p class="tl-lang ui">हिन्दी</p>
+<div class="tl-cols">
+<div class="tl-col">
+<h4 class="tl-h">उत्तर, सरल शब्दों में</h4>
+<p class="tl-d">14 से 17 साल के पाठक के लिए: छह सरल वाक्य, फिर हर अध्याय का एक वाक्य। हर वाक्य का स्रोत पन्ने के वाक्यों की तरह दिया गया है।</p>
+<ol class="tl-list"><li><span class="s" data-src="7c7efffd">निज़ामाबाद टोंस नदी के किनारे बसा है, आज़मगढ़ शहर से 17 किमी दूर।</span> <a href="#fig-nizamabad-tons">Nizamabad on the Tons</a></li><li><span class="s" data-src="366c1697">कुम्हार पकाते समय ऑक्सीजन को भीतर नहीं आने देते, क्योंकि ऑक्सीजन से बर्तन काले के बजाय लाल हो जाते।</span> <a href="#fig-close-the-lid">close the lid</a></li><li><span class="s" data-src="cca7886a">वे बर्तनों को मिट्टी के एक बड़े मटके के भीतर पकाते हैं, जिनके नीचे और चारों ओर बकरी की मेंगनी के उपले, सियाई, रखे जाते हैं; बंद जगह का घना धुआँ उन्हें गहरा काला कर देता है।</span> <a href="#fig-build-matka">build the matka</a></li><li><span class="s" data-src="8b9b0612">पकाने से पहले बर्तनों पर काविश चढ़ाई जाती है: आम की छाल, बाँस की पत्ती, अड़हौस की पत्ती और सोडा से बनी मिट्टी, जिसे मिलाकर भिगोया जाता है।</span> <a href="#fig-sack-recipe">one sack’s recipe</a></li><li><span class="s" data-src="33ca3bf8">पकाने से पहले सरसों का तेल मला जाता है, ताकि बर्तन ज़्यादा चमकीले और चिकने हों।</span> <a href="#fig-mustard-oil">mustard oil</a></li><li><span class="s" data-src="d21e6e77">चाँदी जैसी रेखाएँ चाँदी की नहीं हैं: जस्ते और पारे का, या सीसे और पारे का लेप अँगूठों से खुदी हुई नालियों में भरा जाता है।</span> <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a></li></ol>
+</div>
+<div class="tl-col">
+<h4 class="tl-h">फिर हर अध्याय का एक वाक्य</h4>
+<ol class="tl-list" start="7"><li><span class="s" data-src="20f45055">धातु केवल सजावट के नमूनों पर लगती है; प्याले, थालियाँ, गिलास और खाना पकाने के बड़े बर्तन बिना धातु के काले पकाए जाते हैं।</span> <a class="tl-go" href="#work" lang="en">Work</a></li><li><span class="s" data-src="84bd0fe3">कुम्हार सूखे महीनों में तालाबों से मिट्टी खोदते हैं और साल भर के लिए घर में रखते हैं।</span> <a class="tl-go" href="#clay" lang="en">Clay</a></li><li><span class="s" data-src="eb87a8c7">काविश की मिट्टी भोर में, सुबह क़रीब 4 बजे, अपनी पीली चमक से पहचानी जाती है।</span> <a class="tl-go" href="#kabiz" lang="en">Kabiz</a></li><li><span class="s" data-src="e3a4862f">गढ़ा हुआ बर्तन खराद से पहले 25 मिनट रखा जाता है; खराद वह घुमाना और छीलना है जो उसे चिकना करता है।</span> <a class="tl-go" href="#wheel" lang="en">Wheel</a></li><li><span class="s" data-src="f9f19f01">सूखे, लेप चढ़े बर्तन पर सरसों का तेल लगाकर उसे ऊनी कपड़े से रगड़ा जाता है, जैसे जूता चमकाया जाता है।</span> <a class="tl-go" href="#shine" lang="en">Shine</a></li><li><span class="s" data-src="c3e06062">खुदाई को नक़्क़ाशी कहते हैं, और उसके नमूने अधिकतर बिना छाप के, सीधे हाथ से बनाए जाते हैं।</span> <a class="tl-go" href="#nakkashi" lang="en">Nakkashi</a></li><li><span class="s" data-src="6210c2c8">बकरी की मेंगनी इसलिए लगती है कि वह इतनी छोटी है कि बर्तनों के चारों ओर नीचे तक पहुँच जाती है, जहाँ गोबर के बड़े उपले नहीं पहुँचते।</span> <a class="tl-go" href="#fire" lang="en">Fire</a></li><li><span class="s" data-src="db3b6553">ईंधन का धुआँ, पकाते समय भीतर बंद रहकर, बर्तनों को काला करता है।</span> <a class="tl-go" href="#black" lang="en">Black</a></li><li><span class="s" data-src="2f9e0e27">जस्ता पतली दरारों में बैठ जाता है, और रेखाओं की चमक समय के साथ नहीं जाती।</span> <a class="tl-go" href="#inlay" lang="en">Inlay</a></li><li><span class="s" data-src="42c8b33f">एक कुम्हार ने कहा कि खुदाई में टिन, पारा और सीसा भरने से अँगूठा ज़ख़्मी होता है।</span> <a class="tl-go" href="#health" lang="en">Health</a></li><li><span class="s" data-src="56c5ab09">मछली पालन वाले गाँव के तालाब एक से तीन साल तक पानी से भरे रहते हैं, और सूखने तक उनसे मिट्टी नहीं खोदी जा सकती।</span> <a class="tl-go" href="#land" lang="en">Land</a></li><li><span class="s" data-src="ed82b61d">जीआई आवेदन कहता है कि इस तरह के मिट्टी के बर्तन गुजरात के कच्छ क्षेत्र से आए।</span> <a class="tl-go" href="#history" lang="en">History</a></li><li><span class="s" data-src="98c4bb03">निज़ामाबाद की काली मिट्टी के बर्तन एक पंजीकृत भौगोलिक संकेत हैं, जिन्हें 2015 में जीआई टैग मिला।</span> <a class="tl-go" href="#market" lang="en">Market</a></li><li><span class="s" data-src="03973322">एक कुम्हार के पीछे का काम छह-सात लोग बाँटते हैं, जो बर्तन बनाते, सँवारते, सुखाते, लेप चढ़ाते, माँजते और पकाते हैं।</span> <a class="tl-go" href="#people" lang="en">People</a></li></ol>
+</div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-words" data-script="/monographs/nizamabad-black-pottery/figures/fig-words.js" data-facts="8b9b0612 da05d1c5 59812010 8d0eac52 8be0be35 e3a4862f 82caf32a 13963b87 cca7886a 2ee99268 0b3b8345 52e66306 9495bd52 b88239b9 68a5ec0e 07f109a8 b33c6bce db1bae5a 371e56a4 c0cd7c6d 95c43285" aria-labelledby="fig-words-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-words-t">The craft’s words: 22 terms, in Devanagari where a source prints them</h3>
+<p class="chart-dek">Each word is glossed in a phrase from its source, named beneath it, with the figure that tells more. Devanagari is given only where a source on this page prints the word, most of them in the potters’ own recorded lines.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-key" role="toolbar" aria-label="Show one kind of word"><button type="button" aria-pressed="true" data-kind="all">All <b>22</b></button><button type="button" aria-pressed="false" data-kind="slip">The slip <b>5</b></button><button type="button" aria-pressed="false" data-kind="clay">Clay and wheel <b>3</b></button><button type="button" aria-pressed="false" data-kind="fire">The fire <b>7</b></button><button type="button" aria-pressed="false" data-kind="silver">Carving and silver <b>6</b></button><button type="button" aria-pressed="false" data-kind="people">People <b>1</b></button></div>
+<dl class="gl">
+<div class="gl-e" data-kind="slip"><dt><i>kavish</i><span class="gl-hi" lang="hi">काविश</span></dt><dd><span class="gl-g"><span class="s" data-src="8b9b0612">the clay coating given to the pots, of mango bark, bamboo leaves, araus leaves and soda</span></span><span class="gl-by">a potter at the Centre’s workshop, 13:23 to 15:12 · <a href="#fig-sack-recipe">one sack’s recipe</a></span></dd></div>
+<div class="gl-e" data-kind="slip"><dt><i>kabiz, kabis, kavis, kabeez</i></dt><dd><span class="gl-g"><span class="s" data-src="da05d1c5">the slip, as Handmade in India names it; the other spellings are weighed on the board of disputes</span></span><span class="gl-by">Ceramics Technical, quoting Handmade in India · <a href="#fig-differ-slip-name">the board of disputes</a></span></dd></div>
+<div class="gl-e" data-kind="slip"><dt><i>araus</i><span class="gl-hi" lang="hi">अड़हौस</span></dt><dd><span class="gl-g"><span class="s" data-src="8b9b0612">a leaf that goes into the kavish beside mango bark and bamboo leaves</span></span><span class="gl-by">the same potter, 13:23 to 15:12 · <a href="#fig-three-plants">three plants that carbonise</a></span></dd></div>
+<div class="gl-e" data-kind="slip"><dt><i>reh</i></dt><dd><span class="gl-g"><span class="s" data-src="59812010">a saline efflorescence from barren fields where grain does not grow, once added to the kavish and now replaced by soda</span></span><span class="gl-by">a potter at the Centre’s workshop · <a href="#fig-reh-to-soda">reh to soda</a></span></dd></div>
+<div class="gl-e" data-kind="slip"><dt><i>okhli, musar</i></dt><dd><span class="gl-g"><span class="s" data-src="8d0eac52">the mortar and the pestle that pound the kabiz’s ingredients</span></span><span class="gl-by">the Centre’s written process · <a href="#fig-settling-bucket">seven hours in a bucket</a></span></dd></div>
+<div class="gl-e" data-kind="clay"><dt><i>pinda, chakka</i></dt><dd><span class="gl-g"><span class="s" data-src="8be0be35">round balls of filtered clay for the wheel, the chakka</span></span><span class="gl-by">the Centre’s written process and a potter at its workshop · <a href="#fig-lump-to-pinda">from pond lump to pinda</a></span></dd></div>
+<div class="gl-e" data-kind="clay"><dt><i>kharad</i></dt><dd><span class="gl-g"><span class="s" data-src="e3a4862f">the turning and scraping that smooths a pot’s uneven surfaces</span></span><span class="gl-by">the Centre’s written process · <a href="#fig-kharad">kharad</a></span></dd></div>
+<div class="gl-e" data-kind="clay"><dt><i>chaak</i><span class="gl-hi" lang="hi">चाक</span></dt><dd><span class="gl-g"><span class="s" data-src="82caf32a">the potter’s wheel; the district gave out electric ones</span></span><span class="gl-by">an artisan, to News18 · <a href="#fig-stone-to-electric">stone wheel to electric</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>bhatti</i><span class="gl-hi" lang="hi">भट्ठी</span></dt><dd><span class="gl-g"><span class="s" data-src="13963b87">the kiln, spelt بھٹھی in Urdu</span></span><span class="gl-by">a potter at the Centre’s workshop, and Wiktionary · <a href="#fig-build-matka">build the matka</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>siai</i></dt><dd><span class="gl-g"><span class="s" data-src="cca7886a">goat-dung cakes, put beneath and around the pots in the firing</span></span><span class="gl-by">the Centre’s written process · <a href="#fig-build-matka">build the matka</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>kora</i><span class="gl-hi" lang="hi">कोरा</span></dt><dd><span class="gl-g"><span class="s" data-src="2ee99268">paddy straw, for packing</span></span><span class="gl-by">a potter at the Centre’s workshop, 0:37 to 0:48 · <a href="#fig-grass-to-blanket">grass and wet clay, then a blanket</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>kanda</i></dt><dd><span class="gl-g"><span class="s" data-src="0b3b8345">cow dung, kept at home for the year to bake the pots</span></span><span class="gl-by">Ceramics Technical · <a href="#fig-potters-year">the potters’ year</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>aawan</i></dt><dd><span class="gl-g"><span class="s" data-src="52e66306">the kiln, as Outlook Traveller names it</span></span><span class="gl-by">Outlook Traveller · <a href="#fig-four-clocks">four accounts of one firing</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>Kunda</i></dt><dd><span class="gl-g"><span class="s" data-src="9495bd52">the saggar, or chamber, set in a pit covered with cow dung</span></span><span class="gl-by">a conference paper · <a href="#fig-five-fires">five fires in the record</a></span></dd></div>
+<div class="gl-e" data-kind="fire"><dt><i>black oxide</i></dt><dd><span class="gl-g"><span class="s" data-src="b88239b9">what the GI journal says the firing creates on the polished pot</span></span><span class="gl-by">the GI journal · <a href="#fig-four-explanations">the explanations of the black</a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>nakkashi</i><span class="gl-hi" lang="hi">नक्काशी</span></dt><dd><span class="gl-g"><span class="s" data-src="68a5ec0e">the designs carved on the pots with pointed tools, in a Hindi report</span></span><span class="gl-by">a Hindi news report · <a href="#fig-fifty-designs">more than fifty designs</a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>Kalam</i></dt><dd><span class="gl-g"><span class="s" data-src="07f109a8">the long, thin metal needle the patterns are scratched with</span></span><span class="gl-by">a conference paper · <a href="#fig-four-tools">four tools for one cut</a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>para, ranga</i></dt><dd><span class="gl-g"><span class="s" data-src="b33c6bce">mercury and zinc, priced by the kilogram in 2014</span></span><span class="gl-by">Ceramics Technical · <a class="kv-figref inline" href="#fig-inlay-rare" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>chandi</i></dt><dd><span class="gl-g"><span class="s" data-src="db1bae5a">silver, used in place of mercury for one pot made for the prime minister</span></span><span class="gl-by">a craft documentation report · <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>lakh</i><span class="gl-hi" lang="hi">लाख</span></dt><dd><span class="gl-g"><span class="s" data-src="371e56a4">lacquer, whose shine the ODOP portal’s Hindi gives the finished surface</span></span><span class="gl-by">the ODOP portal, in Hindi · <a href="#fig-mustard-oil">mustard oil</a></span></dd></div>
+<div class="gl-e" data-kind="silver"><dt><i>Bindri</i></dt><dd><span class="gl-g"><span class="s" data-src="c0cd7c6d">the name the Times of India gives the silver work, though its method differs from Bidar’s</span></span><span class="gl-by">the Times of India · <a class="kv-figref inline" href="#fig-mirror-crafts" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="people"><dt><i>kumhar</i><span class="gl-hi" lang="hi">कुम्हार</span></dt><dd><span class="gl-g"><span class="s" data-src="95c43285">potter, from Sanskrit कुम्भकार, spelt کمہار in Urdu</span></span><span class="gl-by">a potter at the Centre’s workshop, and Wiktionary · <a href="#fig-seven-hands">six or seven hands</a></span></dd></div>
+</dl>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-story" aria-labelledby="fig-story-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-story-t">One pot from the pond to the shelf, in eight drawings</h3>
+<p class="chart-dek">The vase traced in the first figure, drawn at each step in the page’s material colours: clay, slip, black and silver. Each step links the figure that tells it.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="sp-list">
+<li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 1: pond clay, dug in the dry months"><g class="nbp-vase sp-v v-clay"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">1</span><span><span class="vh">Step 1 of 8. </span>Pond clay, dug in the dry months · <a href="#fig-pond-lives">the pond’s three lives</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 2: thrown on the wheel, rested, turned"><g class="nbp-vase sp-v v-clay"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">2</span><span><span class="vh">Step 2 of 8. </span>Thrown on the wheel, rested, turned · <a href="#fig-kharad">kharad</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 3: dipped in kavish"><g class="nbp-vase sp-v v-kabiz"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">3</span><span><span class="vh">Step 3 of 8. </span>Dipped in kavish · <a href="#fig-cake-to-dip">from cake to dip</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 4: oiled and rubbed to a shine"><g class="nbp-vase sp-v v-kabiz v-sheen"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">4</span><span><span class="vh">Step 4 of 8. </span>Oiled and rubbed to a shine · <a href="#fig-mustard-oil">mustard oil</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 5: carved freehand"><g class="nbp-vase sp-v v-kabiz v-cut"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">5</span><span><span class="vh">Step 5 of 8. </span>Carved freehand · <a href="#fig-fifty-designs">more than fifty designs</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 6: sealed in the matka with siai"><g class="nbp-vase sp-v v-sealed"><path class="sp-mk" d="M-58 30 C-62 80 -56 140 -40 166 L40 166 C56 140 62 80 58 30 Z"/><path class="sp-lid" d="M-62 30 H62"/><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">6</span><span><span class="vh">Step 6 of 8. </span>Sealed in the matka with siai · <a href="#fig-build-matka">build the matka</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 7: out black"><g class="nbp-vase sp-v v-black"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">7</span><span><span class="vh">Step 7 of 8. </span>Out black · <a href="#fig-two-blacks">two blacks</a></span></p></li><li class="sp"><div class="sp-d"><svg viewBox="-70 -6 140 180" role="img" aria-label="Step 8: silvered and polished"><g class="nbp-vase sp-v v-silver"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g></svg></div><p class="sp-cap"><span class="sp-n" aria-hidden="true">8</span><span><span class="vh">Step 8 of 8. </span>Silvered and polished · <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a></span></p></li>
+</ol>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-quiz" data-script="/monographs/nizamabad-black-pottery/figures/fig-quiz.js" aria-labelledby="fig-quiz-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-quiz-t">Check yourself: 26 questions on this page</h3>
+<p class="chart-dek">Choose an answer. Its word opens beneath it, with the figure that tells it and cites its sources.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="qz-list">
+<li class="qz" id="fig-quiz-q1">
+<p class="qz-n">Question 1 of 26</p>
+<p class="qz-q">What keeps the pots black in the firing?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 1"><button type="button" aria-pressed="false"><span class="qz-o">oil</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">air kept out</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">paint</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a glaze</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Air kept out</b> <a href="#fig-close-the-lid">close the lid</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q2">
+<p class="qz-n">Question 2 of 26</p>
+<p class="qz-q">What is siai?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 2"><button type="button" aria-pressed="false"><span class="qz-o">a slip</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a needle</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">goat-dung cakes</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a wheel</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Goat-dung cakes</b> <a href="#fig-build-matka">build the matka</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q3">
+<p class="qz-n">Question 3 of 26</p>
+<p class="qz-q">Why goat dung, and not cow-dung cakes?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 3"><button type="button" aria-pressed="false"><span class="qz-o">it smells less</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">it reaches down round the pots</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it is red</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it is free</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>It is small enough to reach down round the pots</b> <a href="#fig-build-matka">build the matka</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q4">
+<p class="qz-n">Question 4 of 26</p>
+<p class="qz-q">What replaced reh in the slip?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 4"><button type="button" aria-pressed="false" data-ok><span class="qz-o">soda</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">salt</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">lime</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">sugar</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Soda</b> <a href="#fig-reh-to-soda">reh to soda</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q5">
+<p class="qz-n">Question 5 of 26</p>
+<p class="qz-q">Which metal do most accounts of the “silver” name?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 5"><button type="button" aria-pressed="false"><span class="qz-o">silver</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">mercury</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">copper</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">gold</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Mercury</b> <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q6">
+<p class="qz-n">Question 6 of 26</p>
+<p class="qz-q">What rubs the paste into the grooves, in the Centre’s account?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 6"><button type="button" aria-pressed="false"><span class="qz-o">a brush</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a cloth</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">the thumbs</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a stick</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The thumbs</b> <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q7">
+<p class="qz-n">Question 7 of 26</p>
+<p class="qz-q">What does a pot that comes out light tell the potter?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 7"><button type="button" aria-pressed="false"><span class="qz-o">it cracked</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">the kavish must be thicker</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it is red</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it rings</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The kavish must be made thicker</b> <a href="#fig-light-means-thin">light means thin</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q8">
+<p class="qz-n">Question 8 of 26</p>
+<p class="qz-q">What happens to kavish put on a wet pot?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 8"><button type="button" aria-pressed="false" data-ok><span class="qz-o">it peels</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it shines</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it turns silver</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">nothing</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>It peels in the bhatti</b> <a href="#fig-slip-faults">thick or thin, wet or dry</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q9">
+<p class="qz-n">Question 9 of 26</p>
+<p class="qz-q">What oil is rubbed on before the firing?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 9"><button type="button" aria-pressed="false"><span class="qz-o">coconut</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">mustard</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">castor</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">olive</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Mustard</b> <a href="#fig-mustard-oil">mustard oil</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q10">
+<p class="qz-n">Question 10 of 26</p>
+<p class="qz-q">What is the engraving called?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 10"><button type="button" aria-pressed="false"><span class="qz-o">zari</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">naqqashi</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">bandhani</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">bidri</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Naqqashi</b> <a href="#fig-fifty-designs">more than fifty designs</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q11">
+<p class="qz-n">Question 11 of 26</p>
+<p class="qz-q">How are most designs drawn?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 11"><button type="button" aria-pressed="false"><span class="qz-o">from stencils</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">freehand</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">printed</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">moulded</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Freehand</b> <a href="#fig-fifty-designs">more than fifty designs</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q12">
+<p class="qz-n">Question 12 of 26</p>
+<p class="qz-q">What is the bhatti?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 12"><button type="button" aria-pressed="false" data-ok><span class="qz-o">the kiln</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">the wheel</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">the slip</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">the pond</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The kiln</b> <a href="#fig-build-matka">build the matka</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q13">
+<p class="qz-n">Question 13 of 26</p>
+<p class="qz-q">On which river does Nizamabad stand?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 13"><button type="button" aria-pressed="false"><span class="qz-o">Ganga</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Ghaghara</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">Tons</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Gomti</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The Tons</b> <a href="#fig-nizamabad-tons">Nizamabad on the Tons</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q14">
+<p class="qz-n">Question 14 of 26</p>
+<p class="qz-q">In which year did the craft win its GI tag, in one source?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 14"><button type="button" aria-pressed="false"><span class="qz-o">2005</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">2010</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">2015</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">2020</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>2015, though a paper says 2013</b> <a href="#fig-gi-459">GI 459</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q15">
+<p class="qz-n">Question 15 of 26</p>
+<p class="qz-q">From which region of Gujarat does the GI application bring the craft?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 15"><button type="button" aria-pressed="false"><span class="qz-o">Saurashtra</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">Kutch</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Surat</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Patan</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Kutch</b> <a href="#fig-from-kutch">from Kutch</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q16">
+<p class="qz-n">Question 16 of 26</p>
+<p class="qz-q">Why does a fish-farmed pond give no clay?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 16"><button type="button" aria-pressed="false"><span class="qz-o">salt</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">it stays full of water for years</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">sand</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">weeds</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>It stays full of water for one to three years</b> <a href="#fig-pond-lives">the pond’s three lives</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q17">
+<p class="qz-n">Question 17 of 26</p>
+<p class="qz-q">Which pieces carry the metal?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 17"><button type="button" aria-pressed="false"><span class="qz-o">cooking pots</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">cups</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">pieces for display</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">glasses</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Pieces for display</b> <a href="#fig-table-shelf">metal only where no one eats</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q18">
+<p class="qz-n">Question 18 of 26</p>
+<p class="qz-q">What does too hot a fire do?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 18"><button type="button" aria-pressed="false"><span class="qz-o">turns the pot red</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">melts it and raises bubbles</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">makes it ring</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">nothing</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>It loses its shape, melts and bubbles</b> <a href="#fig-fire-faults">too hot, too wet, too fast</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q19">
+<p class="qz-n">Question 19 of 26</p>
+<p class="qz-q">How many people share the work behind one potter?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 19"><button type="button" aria-pressed="false"><span class="qz-o">two</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">six or seven</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">twenty</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">one</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Six or seven</b> <a href="#fig-seven-hands">six or seven hands</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q20">
+<p class="qz-n">Question 20 of 26</p>
+<p class="qz-q">What did The Wire report mercury now sells at, a kilogram?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 20"><button type="button" aria-pressed="false"><span class="qz-o">Rs 1,400</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">Rs 14,000</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Rs 140,000</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">Rs 4,000</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Rs 14,000</b> <a class="kv-figref inline" href="#fig-inlay-rare" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q21">
+<p class="qz-n">Question 21 of 26</p>
+<p class="qz-q">What turns bidri black?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 21"><button type="button" aria-pressed="false"><span class="qz-o">smoke</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">a bath of fort earth and ammonium chloride</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">paint</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">oil</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>A bath of fort earth and ammonium chloride</b> <a class="kv-figref inline" href="#fig-mirror-crafts" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q22">
+<p class="qz-n">Question 22 of 26</p>
+<p class="qz-q">Is bidri’s silver real?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 22"><button type="button" aria-pressed="false" data-ok><span class="qz-o">yes, silver wire</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">no, it is tin</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">no, it is paint</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">no, it is zinc</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Yes: silver wire, hammered in</b> <a class="kv-figref inline" href="#fig-mirror-crafts" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q23">
+<p class="qz-n">Question 23 of 26</p>
+<p class="qz-q">How do Meghalaya’s potters blacken their pots?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 23"><button type="button" aria-pressed="false"><span class="qz-o">in a kiln</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">by dipping them in bark solution</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">with paint</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">with oil</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>By dipping the fired pots in a bark solution</b> <a class="kv-figref inline" href="#fig-black-wares" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q24">
+<p class="qz-n">Question 24 of 26</p>
+<p class="qz-q">How is a shaped pot smoothed on the wheel?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 24"><button type="button" aria-pressed="false" data-ok><span class="qz-o">kharad</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">ghont</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">kavish</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">siai</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Kharad</b> <a href="#fig-kharad">kharad</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q25">
+<p class="qz-n">Question 25 of 26</p>
+<p class="qz-q">What is a pinda?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 25"><button type="button" aria-pressed="false"><span class="qz-o">a kiln</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">a ball of clay for the wheel</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a tool</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a dye</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>A ball of clay for the wheel</b> <a href="#fig-lump-to-pinda">from pond lump to pinda</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q26">
+<p class="qz-n">Question 26 of 26</p>
+<p class="qz-q">When is the slip’s soil found?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 26"><button type="button" aria-pressed="false"><span class="qz-o">at noon</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">at dusk</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">at dawn</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">at midnight</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>At dawn, by its yellow shine</b> <a href="#fig-before-dawn">found before dawn</a></p></details>
+</li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<div class="main rd-block">
+<h3 class="rd-h">Ask next</h3>
+<p class="rd-d">Six questions the sources leave open. Each starts a new answer on KalaVigyan, drawn from cited sources as this page is.</p>
+<ul class="asknext"><li><a href="/ask?q=How+much+of+a+Nizamabad+pot%E2%80%99s+black+is+carbon%2C+and+how+much+is+reduced+iron%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">How much of a Nizamabad pot’s black is carbon, and how much is reduced iron?</span><span class="ago"><span>Ask</span></span></a></li><li><a href="/ask?q=What+does+soda+do+to+the+particles+of+the+kavish%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">What does soda do to the particles of the kavish?</span><span class="ago"><span>Ask</span></span></a></li><li><a href="/ask?q=How+much+mercury+do+Nizamabad%E2%80%99s+potters+take+in+while+filling+the+grooves%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">How much mercury do Nizamabad’s potters take in while filling the grooves?</span><span class="ago"><span>Ask</span></span></a></li><li><a href="/ask?q=How+hot+does+a+sealed+matka+get+at+Nizamabad%2C+measured+inside%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">How hot does a sealed matka get at Nizamabad, measured inside?</span><span class="ago"><span>Ask</span></span></a></li><li><a href="/ask?q=Which+ponds+near+Nizamabad+still+give+clay+for+black+pottery%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">Which ponds near Nizamabad still give clay for black pottery?</span><span class="ago"><span>Ask</span></span></a></li><li><a href="/ask?q=Could+a+paste+without+mercury+fill+a+Nizamabad+groove+and+keep+its+shine%3F&amp;craft=Nizamabad-Black-Pottery"><span class="aq">Could a paste without mercury fill a Nizamabad groove and keep its shine?</span><span class="ago"><span>Ask</span></span></a></li></ul>
+</div>
+</div>
+
+</div>
+</section>

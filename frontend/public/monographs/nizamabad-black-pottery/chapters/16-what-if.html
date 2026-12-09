@@ -1,0 +1,201 @@
+<section class="kv-ch" id="what-if" data-label="What if" data-rail="What if" aria-labelledby="what-if-h">
+<style>
+#what-if .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#what-if .v-body { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
+#what-if .v-lip, #what-if .v-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#what-if .v-mouth { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 1px; }
+#what-if .v-thin .v-body { fill: var(--dye-nbp-sheen); }
+#what-if .v-thin .v-band, #what-if .v-thin .v-lip { stroke: var(--dye-nbp-black); }
+#what-if .v-gone .v-body { fill: none; stroke: var(--dye-nbp-line); stroke-dasharray: 4 3; }
+#what-if .x-peel { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#what-if .x-crack { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#what-if .x-bub { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#what-if .x-low { fill: var(--dye-nbp-clay); stroke: none; opacity: 0.9; }
+#what-if .x-cupb { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#what-if .x-drop { fill: var(--chart-series); }
+#what-if .x-water { fill: none; stroke: var(--chart-series); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#fig-what-if .wi-lab { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-what-if .wi-lab > * { min-width: 0; }
+#fig-what-if .wi-draw svg { display: block; width: 100%; max-width: 520px; height: auto; margin-inline: auto; }
+#fig-what-if .wi-x { display: none; }
+#fig-what-if.on-open .wi-main .v-body { fill: var(--raised); stroke: var(--madder); stroke-width: 2px; }
+#fig-what-if.on-open .wi-main .v-band, #fig-what-if.on-open .wi-main .v-lip, #fig-what-if.on-open .wi-main .v-mouth { stroke: var(--madder); fill: none; }
+#fig-what-if.on-thin .wi-main .v-body { fill: var(--dye-nbp-sheen); }
+#fig-what-if.on-hot .wi-main { transform: translate(110px, 40px) scale(1.3, 1.08) skewX(-6deg); }
+#fig-what-if.on-fish-pond .wi-main .v-body { fill: none; stroke-dasharray: 4 3; }
+#fig-what-if.on-fish-pond .wi-main .v-band, #fig-what-if.on-fish-pond .wi-main .v-lip, #fig-what-if.on-fish-pond .wi-main .v-mouth { display: none; }
+#fig-what-if .wi-now { margin: var(--space-3) 0 0; padding: 0; list-style: none; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-what-if .wi-now .m { display: none; padding-block: 4px; border-top: 1px solid var(--rule); }
+#fig-what-if .wi-now .wi-none { display: list-item; padding-block: 4px; border-top: 1px solid var(--rule); color: var(--ink-2); }
+#fig-what-if[class*="on-"] .wi-now .wi-none { display: none; }
+#fig-what-if .wi-ctl .fig-key button { min-height: var(--target); }
+#fig-what-if.on-open .wi-x-open { display: inline; }
+#fig-what-if.on-open .wi-now .m-open { display: list-item; }
+#fig-what-if.on-thin .wi-x-thin { display: inline; }
+#fig-what-if.on-thin .wi-now .m-thin { display: list-item; }
+#fig-what-if.on-wet .wi-x-wet { display: inline; }
+#fig-what-if.on-wet .wi-now .m-wet { display: list-item; }
+#fig-what-if.on-undried .wi-x-undried { display: inline; }
+#fig-what-if.on-undried .wi-now .m-undried { display: list-item; }
+#fig-what-if.on-hot .wi-x-hot { display: inline; }
+#fig-what-if.on-hot .wi-now .m-hot { display: list-item; }
+#fig-what-if.on-cow-dung .wi-x-cow-dung { display: inline; }
+#fig-what-if.on-cow-dung .wi-now .m-cow-dung { display: list-item; }
+#fig-what-if.on-low-fired .wi-x-low-fired { display: inline; }
+#fig-what-if.on-low-fired .wi-now .m-low-fired { display: list-item; }
+#fig-what-if.on-fish-pond .wi-x-fish-pond { display: inline; }
+#fig-what-if.on-fish-pond .wi-now .m-fish-pond { display: list-item; }
+#what-if .wi-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#what-if .wi-grid > * { min-width: 0; }
+#what-if .wi-card { margin: 0; }
+#what-if .wi-card svg { display: block; width: 100%; max-width: 260px; height: auto; margin-inline: auto; }
+#what-if .wi-cons { font-style: normal; }
+#not-measured { margin-top: var(--space-8); padding: var(--space-5); border: 1px solid var(--rule-strong); border-radius: var(--radius-card); background: var(--raised); }
+#not-measured .wi-nm-h { font: 500 var(--text-h3)/var(--lh-h3) var(--font-reading); color: var(--ink-1); }
+#not-measured .wi-nm-d { position: relative; margin-top: var(--space-2); padding-inline-start: 34px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+#not-measured .wi-nm-d i { position: absolute; inset-inline-start: 0; top: 0.25em; width: 24px; height: 14px; border: 1px solid var(--rule-strong); background: repeating-linear-gradient(45deg, var(--rule-strong) 0 1px, transparent 1px 5px), repeating-linear-gradient(135deg, var(--rule-strong) 0 1px, transparent 1px 5px); }
+#not-measured .wi-nm-rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#not-measured .wi-nm-rows > li { min-width: 0; padding: var(--space-3) 0; border-top: 1px solid var(--rule); }
+#not-measured .wi-nm-ch { display: inline-flex; align-items: center; min-height: 44px; font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--indigo); }
+#not-measured .wi-nm-q { font: 500 var(--text-body)/1.4 var(--font-reading); color: var(--ink-1); }
+#not-measured .wi-nm-l { margin-top: 4px; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+@media (min-width: 640px) { #what-if .wi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-what-if .wi-lab { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; } #what-if .wi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } #not-measured .wi-nm-rows { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--space-5); } }
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="what-if-h">Change one step on one vase, and see what goes wrong</h2>
+<p class="t-lede"><span class="s" data-src="9e5543fa">A Nizamabad black potter at the Centre’s 2026 workshop said prices follow the finishing: a slightly inferior piece sells 10 to 20 lower than a well-finished one.</span></p>
+<p class="wi-d">Every change below is a rule of the potters broken, drawn on the vase traced in the first figure. Each names what follows and links the figure that tells it.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-what-if" data-script="/monographs/nizamabad-black-pottery/figures/fig-what-if.js" data-facts="366c1697 46b26eed 54ed7281 642f3c2b b6990317 6210c2c8 35dae65d 56c5ab09" aria-labelledby="fig-what-if-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-t">One vase, eight changes: choose any, and they combine</h3>
+<p class="chart-dek">At rest the vase is as made: black, its band silver. Each change is drawn where it acts, and the list beneath names what follows and where it is told.</p>
+</figcaption>
+<div class="fig-body">
+<div class="wi-lab">
+<div class="wi-draw"><svg viewBox="0 0 328 236" data-fit role="img" aria-labelledby="fig-what-if-st fig-what-if-sd"><title id="fig-what-if-st">The traced vase, with the changes chosen</title><desc id="fig-what-if-sd">At rest the vase is as made: black, with its silver band. Each change chosen is drawn on the same vase: open, it is drawn outlined in the page’s mark for disagreement, since no photograph shows a Nizamabad pot fired open; a thin kavish greys it; a wet dip peels it; an undried pot cracks; too hot, it slumps and bubbles; big cow-dung cakes leave its foot unreached; a low firing sets a tumbler beside it; a fish pond leaves only its outline.</desc>
+<g class="wi-x wi-x-fish-pond"><path class="x-water" d="M20 214 Q50 206 80 214 T140 214 T200 214 T260 214 T308 214"/><path class="x-water" d="M20 224 Q50 216 80 224 T140 224 T200 224 T260 224 T308 224"/></g>
+<g class="nbp-vase v-black wi-main" transform="translate(110 26) scale(1.25)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/><g class="wi-x wi-x-wet"><path class="x-peel" d="M-30 96 C-24 90 -14 92 -12 100 C-14 108 -26 110 -30 104 Z"/><path class="x-peel" d="M14 110 C20 104 30 106 30 114 C28 122 18 122 14 118 Z"/><path class="x-peel" d="M-6 124 C0 120 8 122 8 128 C6 134 -2 134 -6 130 Z"/></g><g class="wi-x wi-x-undried"><path class="x-crack" d="M10 2 L6 20 L12 34 L4 52 L10 70 L2 92 L8 110"/><path class="x-crack" d="M-26 120 L-16 126 L-20 136 L-10 140"/></g><g class="wi-x wi-x-hot"><circle class="x-bub" cx="-20" cy="100" r="4"/><circle class="x-bub" cx="-6" cy="118" r="3"/><circle class="x-bub" cx="18" cy="96" r="5"/><circle class="x-bub" cx="24" cy="126" r="3"/><circle class="x-bub" cx="2" cy="60" r="3.5"/></g><g class="wi-x wi-x-cow-dung"><path class="x-low" d="M-43.6 80 C-41.6 96 -33 116 -22.6 138 C-18.6 146 -14 151 -8.4 152.4 L8.4 152.4 C14 151 18.6 146 22.6 138 C33 116 41.6 96 43.6 80 Z"/></g></g>
+<g class="wi-x wi-x-low-fired" transform="translate(150 60)"><g class="x-cup"><path class="x-cupb" d="M96 104 L100 150 H124 L128 104 Z"/><path class="x-drop" d="M112 112 C108 118 108 122 112 124 C116 122 116 118 112 112 Z"/></g></g>
+<text class="lab wi-x wi-x-open" x="8" y="20">open: red, in the potters’ words</text>
+<text class="lab wi-x wi-x-thin" x="8" y="36">thin: light</text>
+<text class="lab wi-x wi-x-hot" x="220" y="20">too hot: bubbles</text>
+<text class="lab wi-x wi-x-fish-pond" x="8" y="206">no clay to dig</text>
+</svg>
+<ul class="wi-now" aria-label="What the vase shows now"><li class="wi-none">As made: black, with its silver band.</li><li class="m m-open"><span>Lid open: it fires red, as the potters say (<a href="#fig-close-the-lid">close the lid</a>)</span></li><li class="m m-thin"><span>A thin kavish: it comes out light (<a href="#fig-light-means-thin">light means thin</a>)</span></li><li class="m m-wet"><span>Dipped wet: the kavish peels (<a href="#fig-slip-faults">thick or thin, wet or dry</a>)</span></li><li class="m m-undried"><span>Not dry: it cracks in the bhatti (<a href="#fig-slip-faults">thick or thin, wet or dry</a>)</span></li><li class="m m-hot"><span>Too hot: shape lost, melting, bubbles (<a href="#fig-fire-faults">too hot, too wet, too fast</a>)</span></li><li class="m m-cow-dung"><span>Big cakes: the dung does not reach down (<a href="#fig-build-matka">build the matka</a>)</span></li><li class="m m-low-fired"><span>Low-fired: a tumbler develops a problem (<a href="#fig-soak-sherd">soak a sherd</a>)</span></li><li class="m m-fish-pond"><span>A fish pond: no clay for one to three years (<a href="#fig-pond-lives">the pond’s three lives</a>)</span></li></ul>
+</div>
+<div class="wi-ctl"><div class="fig-key" role="toolbar" aria-label="Changes to make to the vase"><button type="button" aria-pressed="false" data-k="open">Leave the lid open</button><button type="button" aria-pressed="false" data-k="thin">Make the kavish thin</button><button type="button" aria-pressed="false" data-k="wet">Dip a pot still wet</button><button type="button" aria-pressed="false" data-k="undried">Fire it before it is dry</button><button type="button" aria-pressed="false" data-k="hot">Fire it too hot</button><button type="button" aria-pressed="false" data-k="cow-dung">Pack big cow-dung cakes</button><button type="button" aria-pressed="false" data-k="low-fired">Fire a tumbler low</button><button type="button" aria-pressed="false" data-k="fish-pond">Dig from a fish pond</button></div></div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<div class="wide wi-grid">
+<figure class="kv-fig wi-card" id="fig-what-if-thin" data-facts="46b26eed" aria-labelledby="fig-what-if-thin-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-thin-t">Make the kavish thin</h3>
+<p class="chart-dek wi-cons">It comes out light: <a href="#fig-light-means-thin">light means thin</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-thin-st"><title id="fig-what-if-thin-st">The traced vase: make the kavish thin. It comes out light.</title><g class="nbp-vase v-thin" transform="translate(70 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-wet" data-facts="54ed7281" aria-labelledby="fig-what-if-wet-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-wet-t">Dip a pot still wet</h3>
+<p class="chart-dek wi-cons">The kavish peels in the bhatti: <a href="#fig-slip-faults">thick or thin, wet or dry</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-wet-st"><title id="fig-what-if-wet-st">The traced vase: dip a pot still wet. The kavish peels in the bhatti.</title><g class="nbp-vase v-black" transform="translate(70 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/><path class="x-peel" d="M-30 96 C-24 90 -14 92 -12 100 C-14 108 -26 110 -30 104 Z"/><path class="x-peel" d="M14 110 C20 104 30 106 30 114 C28 122 18 122 14 118 Z"/><path class="x-peel" d="M-6 124 C0 120 8 122 8 128 C6 134 -2 134 -6 130 Z"/></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-undried" data-facts="642f3c2b" aria-labelledby="fig-what-if-undried-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-undried-t">Fire it before it is dry</h3>
+<p class="chart-dek wi-cons">It cracks and breaks: <a href="#fig-slip-faults">thick or thin, wet or dry</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-undried-st"><title id="fig-what-if-undried-st">The traced vase: fire it before it is dry. It cracks and breaks.</title><g class="nbp-vase v-black" transform="translate(70 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/><path class="x-crack" d="M10 2 L6 20 L12 34 L4 52 L10 70 L2 92 L8 110"/><path class="x-crack" d="M-26 120 L-16 126 L-20 136 L-10 140"/></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-hot" data-facts="b6990317" aria-labelledby="fig-what-if-hot-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-hot-t">Fire it too hot</h3>
+<p class="chart-dek wi-cons">It loses its shape, melts, bubbles: <a href="#fig-fire-faults">too hot, too wet, too fast</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-hot-st"><title id="fig-what-if-hot-st">The traced vase: fire it too hot. It loses its shape, melts, bubbles.</title><g class="nbp-vase v-black v-slump" transform="translate(70 30) scale(1.05 0.86) skewX(-6)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/><circle class="x-bub" cx="-20" cy="100" r="4"/><circle class="x-bub" cx="-6" cy="118" r="3"/><circle class="x-bub" cx="18" cy="96" r="5"/><circle class="x-bub" cx="24" cy="126" r="3"/><circle class="x-bub" cx="2" cy="60" r="3.5"/></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-cow-dung" data-facts="6210c2c8" aria-labelledby="fig-what-if-cow-dung-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-cow-dung-t">Pack big cow-dung cakes, not goat dung</h3>
+<p class="chart-dek wi-cons">They do not reach down round the pots: <a href="#fig-build-matka">build the matka</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-cow-dung-st"><title id="fig-what-if-cow-dung-st">The traced vase: pack big cow-dung cakes, not goat dung. They do not reach down round the pots.</title><g class="nbp-vase v-black" transform="translate(70 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/><path class="x-low" d="M-43.6 80 C-41.6 96 -33 116 -22.6 138 C-18.6 146 -14 151 -8.4 152.4 L8.4 152.4 C14 151 18.6 146 22.6 138 C33 116 41.6 96 43.6 80 Z"/></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-low-fired" data-facts="35dae65d" aria-labelledby="fig-what-if-low-fired-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-low-fired-t">Fire a tumbler low and drink from it</h3>
+<p class="chart-dek wi-cons">A problem, after some time: <a href="#fig-soak-sherd">soak a sherd</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-low-fired-st"><title id="fig-what-if-low-fired-st">The traced vase: fire a tumbler low and drink from it. A problem, after some time.</title><g class="nbp-vase v-black" transform="translate(56 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/><path class="v-lip" d="M-17.6 17.6 Q0 21.4 17.6 17.6"/><path class="v-mouth" d="M-9.8 3.4 A9.8 2.2 0 1 0 9.8 3.4 A9.8 2.2 0 1 0 -9.8 3.4 Z"/><path class="v-band" d="M-33.6 35.0 L-31.6 36.8 L-28.4 35.4 L-26.3 38.3 L-23.3 36.7 L-21.2 39.4 L-18.3 37.8 L-16.0 40.4 L-13.1 38.6 L-10.7 41.0 L-7.8 39.1 L-5.4 41.5 L-2.7 39.4 L0.0 41.6 L2.5 39.4 L5.3 41.5 L7.6 39.1 L10.5 41.1 L13.0 38.6 L15.8 40.4 L18.1 37.8 L21.1 39.5 L23.1 36.8 L26.1 38.3 L28.3 35.5 L31.4 36.8 L33.4 35.1"/><path class="v-band" d="M-44.1 68.6 L-42.8 70.9 L-39.3 70.7 L-38.3 73.9 L-34.7 73.6 L-33.6 76.7 L-30.1 76.1 L-28.9 79.2 L-25.6 78.3 L-23.8 81.4 L-20.6 80.3 L-18.8 83.2 L-15.6 81.8 L-13.5 84.6 L-10.6 82.9 L-8.3 85.5 L-5.4 83.6 L-2.9 86.0 L-0.2 83.9 L2.7 86.0 L5.2 83.7 L8.1 85.6 L10.4 83.0 L13.2 84.6 L15.4 81.9 L18.6 83.2 L20.4 80.3 L23.6 81.5 L25.4 78.4 L28.7 79.3 L29.9 76.2 L33.4 76.9 L34.5 73.7 L38.1 74.1 L39.1 70.8 L42.5 71.1 L43.9 68.8"/></g><g transform="translate(0 0)"><g class="x-cup"><path class="x-cupb" d="M96 104 L100 150 H124 L128 104 Z"/><path class="x-drop" d="M112 112 C108 118 108 122 112 124 C116 122 116 118 112 112 Z"/></g></g></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+<figure class="kv-fig wi-card" id="fig-what-if-fish-pond" data-facts="56c5ab09" aria-labelledby="fig-what-if-fish-pond-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-what-if-fish-pond-t">Dig from a pond kept for fish</h3>
+<p class="chart-dek wi-cons">No clay for one to three years: <a href="#fig-pond-lives">the pond’s three lives</a>.</p>
+</figcaption>
+<div class="fig-body"><svg viewBox="0 0 160 196" data-fit role="img" aria-labelledby="fig-what-if-fish-pond-st"><title id="fig-what-if-fish-pond-st">The traced vase: dig from a pond kept for fish. No clay for one to three years.</title><g class="nbp-vase v-gone" transform="translate(70 22) scale(0.95)"><path class="v-body" d="M0 0.6 C6 0.4 10.5 0.8 13.5 2.2 C19 3.6 22.2 6.2 22.2 9.4 C22.2 12.8 19.6 15.8 17.6 17.6 C17.3 18.4 17.6 19.1 18.6 19.8 C26 25.5 37 36 41.6 50 C44.6 59 44.8 70 43.6 80 C41.6 96 33 116 22.6 138 C18.6 146 14 151 8.4 152.4 L-8.4 152.4 C-14 151 -18.6 146 -22.6 138 C-33 116 -41.6 96 -43.6 80 C-44.8 70 -44.6 59 -41.6 50 C-37 36 -26 25.5 -18.6 19.8 C-17.6 19.1 -17.3 18.4 -17.6 17.6 C-19.6 15.8 -22.2 12.8 -22.2 9.4 C-22.2 6.2 -19 3.6 -13.5 2.2 C-10.5 0.8 -6 0.4 0 0.6 Z"/></g><path class="x-water" d="M8 176 Q28 170 48 176 T88 176 T128 176 T152 176"/><path class="x-water" d="M8 184 Q28 178 48 184 T88 184 T128 184 T152 184"/></svg></div>
+<div class="fig-foot"><p class="src-line" data-src-line></p></div>
+</figure>
+</div>
+</div>
+
+<div class="spread">
+<div class="wide" id="not-measured" role="region" aria-labelledby="not-measured-h">
+<h3 class="wi-nm-h" id="not-measured-h">What nobody has measured</h3>
+<p class="wi-nm-d"><i aria-hidden="true"></i>One question from each chapter, where its sources stop, and the figure that holds what they do say. The cross-hatch is the page’s mark for a reading no source gives.</p>
+<ul class="wi-nm-rows">
+<li><a class="wi-nm-ch" href="#answer">The answer</a><p class="wi-nm-q">What does a Nizamabad pot look like fired open, with the lid off?</p><p class="wi-nm-l">No photograph of one is held; the red stays in the potters’ words in <a href="#fig-close-the-lid">close the lid</a>.</p></li>
+<li><a class="wi-nm-ch" href="#work">The work</a><p class="wi-nm-q">How large is each piece?</p><p class="wi-nm-l">No source measures the pieces; they stand at one height in <a href="#fig-fourteen-pieces">the fourteen pieces</a>.</p></li>
+<li><a class="wi-nm-ch" href="#clay">Pond clay</a><p class="wi-nm-q">What are the ponds’ clays made of today?</p><p class="wi-nm-l">The one analysis of Nizamabad’s clays is from 1998: <a href="#fig-mica">mica in the clay</a>.</p></li>
+<li><a class="wi-nm-ch" href="#kabiz">Kabiz</a><p class="wi-nm-q">Why does the kabiz soil shine at dawn, and what does the soda do to it?</p><p class="wi-nm-l">No source analyses either; what the potters do is in <a href="#fig-before-dawn">found before dawn</a> and <a href="#fig-reh-to-soda">reh to soda</a>.</p></li>
+<li><a class="wi-nm-ch" href="#wheel">Wheel and kharad</a><p class="wi-nm-q">How much water does a pot lose before kharad?</p><p class="wi-nm-l">The sources give times, not weights: <a href="#fig-kharad">kharad</a>.</p></li>
+<li><a class="wi-nm-ch" href="#shine">Ghont and oil</a><p class="wi-nm-q">What does the mustard oil add to the black?</p><p class="wi-nm-l">No source measures it: <a href="#fig-mustard-oil">mustard oil</a>.</p></li>
+<li><a class="wi-nm-ch" href="#nakkashi">Nakkashi</a><p class="wi-nm-q">How deep and wide is a carved line?</p><p class="wi-nm-l">No source measures one, so the groove is drawn unscaled in <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a>.</p></li>
+<li><a class="wi-nm-ch" href="#fire">The sealed fire</a><p class="wi-nm-q">How hot does the inside of the matka get?</p><p class="wi-nm-l">No thermocouple has read a Nizamabad matka; the potters open it to look, and the accounts are set side by side in <a href="#fig-clay-events">what the clay passes through</a>.</p></li>
+<li><a class="wi-nm-ch" href="#black">Why black</a><p class="wi-nm-q">How deep does the black go, and how much of it is carbon, how much iron?</p><p class="wi-nm-l">No Nizamabad sherd has been cut and measured; the two blacks are drawn apart in <a href="#fig-two-blacks">two blacks</a>.</p></li>
+<li><a class="wi-nm-ch" href="#inlay">Silver without silver</a><p class="wi-nm-q">What is in the paste, by weight?</p><p class="wi-nm-l"><span class="s" data-src="7b4f31a5">Elsewhere amalgam is worked hot: after a WHO study, Bhutan’s metal units replaced coal heating with electric heating for amalgamation.</span> Every account’s metals are in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a>.</p></li>
+<li><a class="wi-nm-ch" href="#health">Mercury, lead and the hand</a><p class="wi-nm-q">How much mercury and lead reach the makers, and the people who eat from the pots?</p><p class="wi-nm-l"><span class="s" data-src="8603daab 9c19148d">India’s standard IS 9806 sets limits for lead and cadmium released from ceramic foodware, and in Bhutan the WHO found metal artisans’ families exposed through dust on clothing; no Nizamabad piece or potter has been tested.</span> What the potters say is in <a href="#fig-table-shelf">metal only where no one eats</a>.</p></li>
+<li><a class="wi-nm-ch" href="#land">Azamgarh’s ponds</a><p class="wi-nm-q">How many of the ponds still give clay?</p><p class="wi-nm-l">No count of ponds by use is held for the potters’ villages: <a href="#fig-ponds-by-use">the ponds by use</a>.</p></li>
+<li><a class="wi-nm-ch" href="#history">History</a><p class="wi-nm-q">When was the first black pot fired at Nizamabad?</p><p class="wi-nm-l">The sources give six ages: <a href="#fig-six-ages">six ages for one craft</a>, weighed on <a href="#fig-differ-age">the board of disputes</a>.</p></li>
+<li><a class="wi-nm-ch" href="#market">Market and law</a><p class="wi-nm-q">How many pieces carry the metal, and what share of the trade are they?</p><p class="wi-nm-l">No source counts them: <a href="#fig-price-ruler">what a piece fetches</a>.</p></li>
+<li><a class="wi-nm-ch" href="#people">The potters</a><p class="wi-nm-q">How many potters are at work now?</p><p class="wi-nm-l">The counts disagree: <a href="#fig-how-many">how many potters</a>.</p></li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>

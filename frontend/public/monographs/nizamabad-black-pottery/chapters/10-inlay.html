@@ -12,7 +12,7 @@
 #inlay .in-draw .plate .ph { aspect-ratio: 4 / 5; }
 #inlay .in-draw .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
 #inlay .body { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#inlay .cut { fill: var(--raised); stroke: var(--dye-nbp-silver); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#inlay .cut { fill: var(--sunk); stroke: var(--dye-nbp-sheen); stroke-width: 1px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; }
 #inlay .sheen { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #inlay .paste { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
 #inlay .paste-in { fill: var(--dye-nbp-silver); }
@@ -53,7 +53,7 @@
 #fig-eight-recipes .ep-legend .l-on { background: var(--dye-nbp-black); border: 1px solid var(--dye-nbp-line); }
 #fig-eight-recipes .ep-legend .l-off { border: 1px dashed var(--rule-strong); }
 #fig-eight-recipes .ep-legend .l-gone { border: 1px solid var(--madder); background: linear-gradient(to bottom, transparent 45%, var(--madder) 45% 58%, transparent 58%); }
-#fig-amalgam .in-draw .plate .ph { aspect-ratio: 3 / 4; }
+#fig-amalgam .in-draw .plate .ph { aspect-ratio: 1 / 1; }
 #fig-amalgam .in-draw .plate .ph img { object-position: 50% 62%; }
 #fig-thumb-work .th-thumb path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fig-thumb-work .skin { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
@@ -62,7 +62,7 @@
 #fig-thumb-work .band { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-thumb-work .band-edge { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-thumb-work .groove-empty { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 2px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
-#fig-thumb-work .groove-full { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 3px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .groove-full { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 3px; stroke-linecap: round; }
 #fig-thumb-work .stroke-path { fill: none; stroke: var(--indigo); stroke-width: 1.4px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
 #fig-thumb-work .th-ctl { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
 #fig-thumb-work .th-ctl button { min-height: var(--target); }
@@ -77,10 +77,10 @@
 #fig-inlay-rare .wt-old { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; }
 #fig-inlay-rare .wt-lab { fill: var(--dye-nbp-black); font-weight: 600; }
 #fig-inlay-rare .yr { fill: var(--ink-1); font: 600 14px/1 var(--font-ui); }
-#fig-inlay-rare .divider { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .divider { stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 2 4; vector-effect: non-scaling-stroke; }
 #fig-inlay-rare .rare-svg { max-width: 760px; margin-inline: auto; }
 #fig-inlay-rare .rare-svg svg { display: block; width: 100%; height: auto; }
-#fig-inlay-rare .rare-wide { display: none; }
+#fig-inlay-rare .rare-svg svg.rare-wide { display: none; }
 @media (min-width: 640px) {
 #fig-eight-recipes .ep-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -88,10 +88,10 @@
 #inlay .in-open { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
 #inlay .in-draw { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
 #fig-eight-recipes .ep-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-#fig-inlay-rare .rare-narrow { display: none; }
-#fig-inlay-rare .rare-wide { display: block; }
+#fig-inlay-rare .rare-svg svg.rare-narrow { display: none; }
+#fig-inlay-rare .rare-svg svg.rare-wide { display: block; }
 }
-@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-thumb-work .th-move { transition: transform 1.6s var(--ease-inout); } :root:not([data-reduced-motion="true"]) #fig-thumb-work .groove-full { transition: stroke-dashoffset 1.6s var(--ease-inout); } }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-thumb-work .th-move { transition: transform 1.6s var(--ease-inout); }  }
 </style>
 <div class="kv-wrap kv-chapter">
 
@@ -125,7 +125,7 @@
 <line class="panel-rule" x1="110" y1="30" x2="110" y2="186"/><line class="panel-rule" x1="218" y1="30" x2="218" y2="186"/>
 <text class="lab strong" x="8" y="20"><tspan class="step-n">1</tspan> Carved</text>
 <text class="lab strong" x="116" y="20"><tspan class="step-n">2</tspan> Rubbed in</text>
-<text class="lab strong" x="224" y="20"><tspan class="step-n">3</tspan> Washed, polished</text>
+<text class="lab strong" x="224" y="20"><tspan class="step-n">3</tspan> Polished</text>
 <path class="body" d="M6 70 H40 L44 70 C46 92 48 104 54 106 C60 104 62 92 64 70 H104 V176 H6 Z"/>
 <path class="cut" d="M44 70 C46 92 48 104 54 106 C60 104 62 92 64 70 Z"/>
 <path class="sheen" d="M6 70 H44 M64 70 H104"/>
@@ -135,11 +135,11 @@
 <path class="body" d="M222 70 H256 L260 70 C262 92 264 104 270 106 C276 104 278 92 280 70 H320 V176 H222 Z"/>
 <path class="paste-in" d="M260 70 C262 92 264 104 270 106 C276 104 278 92 280 70 Z"/>
 <path class="sheen" d="M222 70 H260 M280 70 H320"/>
-<path class="leader" d="M54 112 V200"/><text class="lab" x="8" y="214">the cut, through</text><text class="lab" x="8" y="229">to the body</text>
-<path class="leader" d="M188 60 L200 40"/><text class="lab" x="160" y="36">paste, smeared</text>
+<path class="leader" d="M54 112 V200"/><text class="lab" x="8" y="214">the cut, into</text><text class="lab" x="8" y="229">the body</text>
+<path class="leader" d="M188 60 L196 44"/><text class="lab" x="150" y="38">paste</text>
 <path class="leader" d="M162 112 V200"/><text class="lab" x="116" y="214">alloy settles</text><text class="lab" x="116" y="229">in the groove</text>
-<path class="leader" d="M300 70 L304 46"/><text class="lab" x="250" y="40">sheen kept</text>
-<path class="leader" d="M270 112 V200"/><text class="lab" x="224" y="214">a silver line,</text><text class="lab" x="224" y="229">level</text>
+<path class="leader" d="M300 70 L304 46"/><text class="lab" x="270" y="38">sheen</text>
+<path class="leader" d="M270 112 V200"/><text class="lab" x="224" y="214">a silver line</text><text class="lab" x="224" y="229">left level</text>
 </svg>
 <figure class="plate" id="pic-inlay-palm"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1707" alt="A small black vase held in a palm, a flower and leaves in fine silver lines on its body." loading="lazy" decoding="async"></div><figcaption><p class="cap">Moment 3 on a finished vase, from step 14 of the film: only the lines are silver.</p><p class="credit" data-credit="workshop-film-inlaid-vase-in-palm"></p></figcaption></figure>
 </div>
@@ -252,12 +252,12 @@
 <path class="grain" d="M140 116 L143 112 L147 114 L145 118 Z"/><path class="grain" d="M160 108 L163 104 L167 106 L165 110 Z"/><path class="grain" d="M168 120 L171 116 L175 118 L173 122 Z"/><path class="grain" d="M190 128 L192 123 L196 124 L197 128 Z"/>
 <path class="hg" d="M228 128 C232 118 246 112 266 112 C286 112 304 118 314 128 Z"/>
 <circle class="grain" cx="244" cy="122" r="1.6"/><circle class="grain" cx="256" cy="118" r="1.6"/><circle class="grain" cx="268" cy="121" r="1.6"/><circle class="grain" cx="280" cy="117" r="1.6"/><circle class="grain" cx="292" cy="122" r="1.6"/><circle class="grain" cx="262" cy="125" r="1.4"/><circle class="grain" cx="300" cy="125" r="1.4"/>
-<path class="leader" d="M50 132 V150"/><text class="lab" x="8" y="164">liquid metal</text>
-<path class="leader" d="M93 132 V150"/><text class="lab" x="60" y="182">grains of zinc, tin or lead</text>
-<path class="leader" d="M160 132 V150"/><text class="lab" x="116" y="164">combines readily</text>
-<path class="leader" d="M270 132 V150"/><text class="lab" x="224" y="164">soft, to be rubbed</text><text class="lab" x="224" y="179">into the groove</text>
+<path class="leader" d="M50 132 V150"/><text class="lab" x="8" y="164">mercury,</text><text class="lab" x="8" y="179">a liquid</text>
+<path class="leader" d="M93 106 L93 50"/><text class="lab" x="40" y="44">grains of metal</text>
+<path class="leader" d="M160 132 V150"/><text class="lab" x="116" y="164">combines</text><text class="lab" x="116" y="179">readily</text>
+<path class="leader" d="M270 132 V150"/><text class="lab" x="224" y="164">soft, for</text><text class="lab" x="224" y="179">the groove</text>
 </svg>
-<figure class="plate" id="pic-inlay-granules"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1707" alt="Silvery granules on a black plate under a fingertip; above them, a black vase with one flower already silvered." loading="lazy" decoding="async"></div><figcaption><p class="cap">The granules worked on a black plate in step 13 of the film, a flower already silvered above. What they hold is the film title’s, not the frame’s.</p><p class="credit" data-credit="workshop-film-silvery-granules-on-plate"></p></figcaption></figure>
+<figure class="plate" id="pic-inlay-granules"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1707" alt="Silvery granules on a black plate under a fingertip; above them, a black vase with one flower already silvered." loading="lazy" decoding="async"></div><figcaption><p class="cap">Granules worked on a black plate in step 13 of the film; what they hold is named by the film’s title, not seen.</p><p class="credit" data-credit="workshop-film-silvery-granules-on-plate"></p></figcaption></figure>
 </div>
 </div>
 <div class="fig-notes">
@@ -288,7 +288,7 @@
 <path class="band-edge" d="M8 131.5 L13 133.3 L18 131.9 L23 134.8 L28 133.2 L33 135.9 L38 134.3 L43 136.9 L48 135.1 L53 137.5 L58 135.6 L63 138.0 L68 135.9 L73 138.1 L78 135.9 L83 138.0 L88 135.6 L93 137.6 L98 135.1 L103 136.9 L108 134.3 L113 136.0 L118 133.3 L123 134.8 L128 132.0 L133 133.3 L138 131.6 L143 133.3 L148 132.0 L153 134.8 L158 133.3 L163 136.0 L168 134.3 L173 136.9 L178 135.1 L183 137.6 L188 135.6 L193 138.0 L198 135.9 L203 138.1 L208 135.9 L213 138.0 L218 135.6 L223 137.5 L228 135.1 L233 136.9 L238 134.3 L243 135.9 L248 133.2 L253 134.8 L258 131.9 L263 133.3 L268 131.6 L273 133.3 L278 131.9 L283 134.8 L288 133.2 L293 135.9 L298 134.3 L303 136.9 L308 135.1 L313 137.5 L320 135.6"/>
 <path class="band-edge" d="M8 181.4 L13 183.7 L18 183.5 L23 186.1 L28 185.8 L33 183.4 L38 182.8 L43 185.1 L48 184.6 L53 182.6 L58 182.2 L63 184.9 L68 184.4 L73 182.4 L78 182.1 L83 184.6 L88 184.1 L93 182.0 L98 181.7 L103 184.3 L108 183.8 L113 181.7 L118 181.5 L123 184.1 L128 183.6 L133 181.5 L138 181.4 L143 184.0 L148 183.6 L153 181.4 L158 181.4 L163 184.0 L168 183.6 L173 181.5 L178 181.5 L183 184.1 L188 183.6 L193 181.7 L198 181.7 L203 184.3 L208 183.8 L213 182.0 L218 182.1 L223 184.6 L228 184.1 L233 182.4 L238 182.6 L243 184.9 L248 184.4 L253 182.8 L258 183.4 L263 185.8 L268 185.1 L273 183.4 L278 183.7 L283 186.1 L288 185.5 L293 183.4 L298 182.8 L303 185.1 L308 184.6 L313 182.6 L320 182.2"/>
 <path class="groove-empty" d="M20 158 C40 146 60 170 80 158 C100 146 120 170 140 158 C160 146 180 170 200 158 C220 146 240 170 260 158 C280 146 300 170 312 160"/>
-<path class="groove-full" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0" d="M20 158 C40 146 60 170 80 158 C100 146 120 170 140 158 C160 146 180 170 200 158 C220 146 240 170 260 158 C280 146 300 170 312 160"/>
+<path class="groove-full" d="M20 158 C40 146 60 170 80 158 C100 146 120 170 140 158 C160 146 180 170 200 158 C220 146 240 170 260 158 C280 146 300 170 312 160"/>
 <path class="stroke-path" d="M24 50 H286"/><path class="stroke-path" d="M278 44 L288 50 L278 56"/>
 <g class="th-move" transform="translate(0 0)">
 <g class="th-thumb" transform="translate(205 80) scale(0.52)"><path class="skin" d="M-200 -10 C-140 0 -60 8 40 6 C100 5 145 8 165 20 C180 30 182 56 172 70 C162 82 140 86 100 86 C30 88 -50 94 -120 104 C-150 108 -180 112 -200 114 Z"/><path class="nail" d="M102 14 C130 12 158 16 170 32 C178 46 174 66 160 76 C145 82 120 82 106 80 C98 60 98 32 102 14 Z"/><path class="crease" d="M38 20 C42 40 44 62 46 84"/></g>
