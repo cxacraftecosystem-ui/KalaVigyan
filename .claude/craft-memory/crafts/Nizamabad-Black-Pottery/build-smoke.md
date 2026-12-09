@@ -39,7 +39,8 @@ All four are the quick render on `craft-lane/nbp-smoke` (`gh workflow run "Craft
 | 48382655277 | `0a03947f` | accessibility failed: colour contrast on six pressed buttons | blank columns 4, small labels 0, small targets 0, dark strokes 8, told twice 0 | First render. The screens also showed Fig. 1's pit filled black (an open path with no `fill: none`). |
 | 48383636881 | `c4bcbfda` | all six pass | blank columns 0, dark strokes 1, the rest 0 | Pressed buttons took `--indigo-on`, a token that does not exist; now `--on-indigo`. The openers set in the column as cropped plates; Figs. 38 and 42's photographs fitted to their drawings' height; overlays and the slip drawn without strokes on their own fill; gridlines dropped for axis ticks; Fig. 1's divider in `--rule-strong`; Fig. 1's pit unfilled. |
 | 48384203046 | `44ecf0db` | all six pass | all five 0 | Fig. 41's slab outline moved off its fill; Fig. 46's water shown (the cup's fill hid it); five more cited sentences. |
-| 48384816928 | `a06076ba` | see below | see below | Fig. 34's clock from 768 px, Fig. 39's labels, Fig. 1's key leaders. |
+| 48384816928 | `a06076ba` | all six pass | all five 0 | Fig. 34's clock from 768 px, Fig. 39's labels. The screens showed the 8 h tick label under the clock's "8 pm", and Fig. 1's keys A, D and E without leaders. |
+| 48385389905 | `166d56c6` | all six pass | all five 0 | The tick dropped and the leaders drawn. The lane's last render: every gate passes and no check finds anything in its chapters. |
 
 ## For other lanes
 
@@ -61,4 +62,4 @@ All four are the quick render on `craft-lane/nbp-smoke` (`gh workflow run "Craft
 
 ## Tokens and minutes
 
-About 50 minutes of wall time on 10 December 2026 (local clock 00:10 to about 01:00), with three CI quick renders of about 3 minutes each. Context peaked near 190,000 tokens; about 70,000 output tokens (three chapters, two part files, six scripts, the geometry and build helpers in the scratchpad, these notes); cumulative input across about 120 turns roughly 12 to 15 million tokens, almost all cached re-reads. KalaVigyan MCP: none called; facts and their quotes were read from `citations.json` after `stitch.mjs --fetch`. No source reads, no proposals.
+About an hour of wall time on 10 December 2026 (from about 00:10 on the local clock), with five CI quick renders of about 3 minutes each. Context peaked near 190,000 tokens; about 70,000 output tokens (three chapters, two part files, six scripts, the geometry and build helpers in the scratchpad, these notes); cumulative input across about 120 turns roughly 12 to 15 million tokens, almost all cached re-reads. KalaVigyan MCP: none called; facts and their quotes were read from `citations.json` after `stitch.mjs --fetch`. No source reads, no proposals.
