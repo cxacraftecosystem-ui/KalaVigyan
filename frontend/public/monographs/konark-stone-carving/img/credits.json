@@ -1,0 +1,1069 @@
+{
+  "schemaVersion": 1,
+  "pictures": {
+    "chlorite-schist-specimen-geodil": {
+      "files": [
+        "chlorite-schist-specimen-geodil-500.jpg",
+        "chlorite-schist-specimen-geodil-960.jpg"
+      ],
+      "shows": "A hand specimen of chlorite schist, GeoDIL number 332 (not from Odisha)",
+      "author": "Mike Davis",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Chlorite_schist_(GeoDIL_number_-_332).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "dhauli-elephant": {
+      "files": [
+        "dhauli-elephant-500.jpg",
+        "dhauli-elephant-960.jpg"
+      ],
+      "shows": "The elephant carved from the rock above the edicts of Asoka at Dhauli, near Bhubaneswar",
+      "author": "AmlanTheTramp",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dhauli_Elephant_Statue.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-both-side-carving-chisels-close-e081becefe9c": {
+      "files": [
+        "field-both-side-carving-chisels-close-e081becefe9c-500.jpg",
+        "field-both-side-carving-chisels-close-e081becefe9c-960.jpg"
+      ],
+      "shows": "The edges of four both-side carving chisels on the grid, close, 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/e081bece-fe9c-586d-8c74-42bea16d4bea",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-both-side-carving-chisels-grid-94c7960b3796": {
+      "files": [
+        "field-both-side-carving-chisels-grid-94c7960b3796-500.jpg",
+        "field-both-side-carving-chisels-grid-94c7960b3796-960.jpg"
+      ],
+      "shows": "Four both-side carving chisels on the A3 one-inch grid, 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/94c7960b-3796-5ad8-90f7-b1c495654fc1",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-brush-close-be01db18ad71": {
+      "files": [
+        "field-brush-close-be01db18ad71-500.jpg",
+        "field-brush-close-be01db18ad71-960.jpg"
+      ],
+      "shows": "The bristles and ferrule of the flat brush on the grid, close, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/be01db18-ad71-5b14-b8a2-2f4ed30d4e22",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-brush-grid-7da9e15d0624": {
+      "files": [
+        "field-brush-grid-7da9e15d0624-500.jpg",
+        "field-brush-grid-7da9e15d0624-960.jpg"
+      ],
+      "shows": "A flat brush with a black handle on the A3 one-inch grid, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/7da9e15d-0624-5099-8955-5779f0c5a37b",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-chisel-set-grid-935638f586d0": {
+      "files": [
+        "field-chisel-set-grid-935638f586d0-500.jpg",
+        "field-chisel-set-grid-935638f586d0-960.jpg"
+      ],
+      "shows": "A set of three shaping chisels on the A3 one-inch grid (the record's Chisel Set, Shaping Tool), 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/935638f5-86d0-5200-9359-f727de8066df",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-chisels-close-ed95e5281042": {
+      "files": [
+        "field-chisels-close-ed95e5281042-500.jpg",
+        "field-chisels-close-ed95e5281042-960.jpg"
+      ],
+      "shows": "The ends of three chisels on the grid, close, 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/ed95e528-1042-59a3-97b7-1c72d0af282b",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-chisels-grid-b8e7480df7b1": {
+      "files": [
+        "field-chisels-grid-b8e7480df7b1-500.jpg",
+        "field-chisels-grid-b8e7480df7b1-960.jpg"
+      ],
+      "shows": "Three chisels lying across the A3 one-inch grid (the record's Chisel), 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/b8e7480d-f7b1-5a48-897c-f4174a828fec",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-compass-grid-1d3b7d134866": {
+      "files": [
+        "field-compass-grid-1d3b7d134866-500.jpg",
+        "field-compass-grid-1d3b7d134866-960.jpg"
+      ],
+      "shows": "A compass with two steel points on the A3 one-inch grid (the record's Compass), 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/1d3b7d13-4866-51f7-a294-ded7034d155d",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-diamond-blade-chisels-grid-aca2a2c42b4b": {
+      "files": [
+        "field-diamond-blade-chisels-grid-aca2a2c42b4b-500.jpg",
+        "field-diamond-blade-chisels-grid-aca2a2c42b4b-960.jpg"
+      ],
+      "shows": "Two diamond blade chisels on the A3 one-inch grid (the record's Diamond Blade Chisel), 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/aca2a2c4-2b4b-51ce-aee3-6610716bff3b",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-engineering-divider-7e17fa1f6f87": {
+      "files": [
+        "field-engineering-divider-7e17fa1f6f87-500.jpg",
+        "field-engineering-divider-7e17fa1f6f87-960.jpg"
+      ],
+      "shows": "A brass divider on the A3 one-inch grid (the record's Compass / Engineering Divider), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/7e17fa1f-6f87-5f55-a5c7-cb72cad4fc4f",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-engraving-tools-close-1-4ccab1372411": {
+      "files": [
+        "field-engraving-tools-close-1-4ccab1372411-500.jpg",
+        "field-engraving-tools-close-1-4ccab1372411-960.jpg"
+      ],
+      "shows": "Nine engraving tools on the grid, close, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/4ccab137-2411-5c9b-921f-3e0e463ea158",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-engraving-tools-close-2-bb5c3cad82b2": {
+      "files": [
+        "field-engraving-tools-close-2-bb5c3cad82b2-500.jpg",
+        "field-engraving-tools-close-2-bb5c3cad82b2-960.jpg"
+      ],
+      "shows": "The pointed ends of the engraving tools on the grid, close, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/bb5c3cad-82b2-5375-a09d-2e4a02ee4ab1",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-engraving-tools-grid-40cf15314cd0": {
+      "files": [
+        "field-engraving-tools-grid-40cf15314cd0-500.jpg",
+        "field-engraving-tools-grid-40cf15314cd0-960.jpg"
+      ],
+      "shows": "Four engraving tools on the A3 one-inch grid, one with a painted end (the record's Sculpting Engraving Tool), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/40cf1531-4cd0-5bca-8c9c-407f89fb4886",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-engraving-tools-grid-landscape-f0ca79338ea2": {
+      "files": [
+        "field-engraving-tools-grid-landscape-f0ca79338ea2-500.jpg",
+        "field-engraving-tools-grid-landscape-f0ca79338ea2-960.jpg"
+      ],
+      "shows": "Nine engraving tools standing on the A3 one-inch grid, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/f0ca7933-8ea2-5a32-a3ff-dea98f74263a",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-filer-grid-5eef384b06b0": {
+      "files": [
+        "field-filer-grid-5eef384b06b0-500.jpg",
+        "field-filer-grid-5eef384b06b0-960.jpg"
+      ],
+      "shows": "A rusted flat file on the A3 one-inch grid (the record's Filer), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/5eef384b-06b0-580e-9b57-c041d971b467",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-fine-sculpting-chisels-close-d2ed778557b2": {
+      "files": [
+        "field-fine-sculpting-chisels-close-d2ed778557b2-500.jpg",
+        "field-fine-sculpting-chisels-close-d2ed778557b2-960.jpg"
+      ],
+      "shows": "The fine sculpting chisels on the grid, close, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/d2ed7785-57b2-5f0a-895e-00bac71aeab6",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-fine-sculpting-chisels-grid-b1245afd92ca": {
+      "files": [
+        "field-fine-sculpting-chisels-grid-b1245afd92ca-500.jpg",
+        "field-fine-sculpting-chisels-grid-b1245afd92ca-960.jpg"
+      ],
+      "shows": "Ten fine sculpting chisels on the A3 one-inch grid (the record's Sculpting Chisel Fine), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/b1245afd-92ca-501b-ade4-b495ca214bcb",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-iron-hammer-grid-a281ef5ca3ab": {
+      "files": [
+        "field-iron-hammer-grid-a281ef5ca3ab-500.jpg",
+        "field-iron-hammer-grid-a281ef5ca3ab-960.jpg"
+      ],
+      "shows": "An iron hammer with a wooden handle on the field team's A3 grid of one-inch squares (the record's Hammer), 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/a281ef5c-a3ab-502d-97ab-5fb5487baa22",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-l-scale-4244cc243d66": {
+      "files": [
+        "field-l-scale-4244cc243d66-500.jpg",
+        "field-l-scale-4244cc243d66-960.jpg"
+      ],
+      "shows": "A steel L scale on the A3 one-inch grid (the record's L Scale), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/4244cc24-3d66-5af8-8d96-d4bd75a38513",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-l-scale-grid-0db1e72ed090": {
+      "files": [
+        "field-l-scale-grid-0db1e72ed090-500.jpg",
+        "field-l-scale-grid-0db1e72ed090-960.jpg"
+      ],
+      "shows": "The steel L scale on the A3 one-inch grid, a second view, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/0db1e72e-d090-589e-bb7d-37591a90a82a",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-sandpaper-grid-20032d7a6f5b": {
+      "files": [
+        "field-sandpaper-grid-20032d7a6f5b-500.jpg",
+        "field-sandpaper-grid-20032d7a6f5b-960.jpg"
+      ],
+      "shows": "A sheet of sandpaper, its back printed P 120, on the A3 one-inch grid, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/20032d7a-6f5b-5f00-aafe-64d7b651152f",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-sculpting-tools-both-side-close-906e0d75f09f": {
+      "files": [
+        "field-sculpting-tools-both-side-close-906e0d75f09f-500.jpg",
+        "field-sculpting-tools-both-side-close-906e0d75f09f-960.jpg"
+      ],
+      "shows": "The ends of three both-side sculpting tools on the grid, close, 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/906e0d75-f09f-5f39-9837-cda1aac79d95",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-sculpting-tools-both-side-grid-3abd47bc970a": {
+      "files": [
+        "field-sculpting-tools-both-side-grid-3abd47bc970a-500.jpg",
+        "field-sculpting-tools-both-side-grid-3abd47bc970a-960.jpg"
+      ],
+      "shows": "Three both-side sculpting tools on the A3 one-inch grid, 2026-11-18",
+      "author": "Jambeswar Behera",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/3abd47bc-970a-5e40-9292-c3baa069dd2a",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-seal-stone-fed3cc364877": {
+      "files": [
+        "field-seal-stone-fed3cc364877-500.jpg",
+        "field-seal-stone-fed3cc364877-960.jpg"
+      ],
+      "shows": "The seal stone, a dark grey rectangular block, on the A3 one-inch grid (the record's Seal Stone), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/fed3cc36-4877-5017-9b80-2f0f3ebc0e31",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-seal-stone-grid-18fe0388b956": {
+      "files": [
+        "field-seal-stone-grid-18fe0388b956-500.jpg",
+        "field-seal-stone-grid-18fe0388b956-960.jpg"
+      ],
+      "shows": "The seal stone on the A3 one-inch grid, a second view (the record's Seal Stone), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/18fe0388-b956-5709-9256-981a6f3102aa",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-wooden-mallet-e2687faabc24": {
+      "files": [
+        "field-wooden-mallet-e2687faabc24-500.jpg",
+        "field-wooden-mallet-e2687faabc24-960.jpg"
+      ],
+      "shows": "The wooden mallet on the A3 one-inch grid, a second view, 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/e2687faa-bc24-5acc-bf78-d9b6315fb436",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-wooden-mallet-grid-056d71731965": {
+      "files": [
+        "field-wooden-mallet-grid-056d71731965-500.jpg",
+        "field-wooden-mallet-grid-056d71731965-960.jpg"
+      ],
+      "shows": "A wooden mallet on the A3 one-inch grid (the record's Wooden Mallet), 2026-11-13",
+      "author": "Draupadi Gedi",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/056d7173-1965-5036-b7d0-d87a22ca5d32",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "khiching-kichakeswari-temple-carving": {
+      "files": [
+        "khiching-kichakeswari-temple-carving-500.jpg",
+        "khiching-kichakeswari-temple-carving-960.jpg"
+      ],
+      "shows": "Carved stone work on the Kichakeswari temple, Khiching, Mayurbhanj, Odisha",
+      "author": "R Ashwani Banjan Murmu",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Stone_Craft_Work_Kichakeswari_temple.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "khondalite-rushikonda-outcrop": {
+      "files": [
+        "khondalite-rushikonda-outcrop-500.jpg",
+        "khondalite-rushikonda-outcrop-960.jpg"
+      ],
+      "shows": "Khondalite rock at Rushikonda, Visakhapatnam, Andhra Pradesh (not Odisha)",
+      "author": "Adityamadhav83",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Khondalite_Suite_of_Rocks_at_Rushikonda.JPG",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-1815-chariot-sketch": {
+      "files": [
+        "konark-1815-chariot-sketch-500.jpg",
+        "konark-1815-chariot-sketch-960.jpg"
+      ],
+      "shows": "Pen and ink drawing of the processional chariot sculpture of the Surya temple at Konarak, 1815",
+      "author": "Anonymous (1815)",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:1815_sketch_of_the_sculpture_at_Konarak_Sun_Temple,_Odisha_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-1848-fergusson-lithograph": {
+      "files": [
+        "konark-1848-fergusson-lithograph-500.jpg",
+        "konark-1848-fergusson-lithograph-960.jpg"
+      ],
+      "shows": "The Surya Temple at Konarak: a tinted lithograph drawn by James Fergusson and lithographed by T. C. Dibdin, 1848",
+      "author": "James Fergusson / Thomas Colman Dibdin",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Konark_Temple_painting_1848_Odisha_in_British_Museum.png",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "converted from PNG to JPEG; resized"
+    },
+    "konark-alasa-kanya-natamandira": {
+      "files": [
+        "konark-alasa-kanya-natamandira-500.jpg",
+        "konark-alasa-kanya-natamandira-960.jpg"
+      ],
+      "shows": "An alasa kanya from the natamandira (dance hall) of the Sun Temple, Konark, circa 13th century CE",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alasya_Kanya_from_the_Natyamandap_of_the_Sun_Temple,_Konark,_Orissa_,_circa_13th_century_CE.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-dance-sculptures-wall": {
+      "files": [
+        "konark-dance-sculptures-wall-500.jpg",
+        "konark-dance-sculptures-wall-960.jpg"
+      ],
+      "shows": "Dance sculptures on a wall of the Konark Sun Temple, 2019",
+      "author": "Ankita Patil (Mukdam)",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Dance_Sculptures,_Konark_Sun_Temple,_Konark,_Odisha.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-jagamohana-weathered-sculpture": {
+      "files": [
+        "konark-jagamohana-weathered-sculpture-500.jpg",
+        "konark-jagamohana-weathered-sculpture-960.jpg"
+      ],
+      "shows": "Weathered figure sculpture on the wall of the jagamohana (audience hall), Konark Sun Temple, 21 March 2018",
+      "author": "Sdbhadra",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sculpture_on_AudienceHall_(Jagamohana,_Pidha_Deul).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-mandapa-east-elevation-1822": {
+      "files": [
+        "konark-mandapa-east-elevation-1822-500.jpg",
+        "konark-mandapa-east-elevation-1822-960.jpg"
+      ],
+      "shows": "Drawing of the elevation of the east side of the mandapa of the Temple of the Sun, Konarak, 1822",
+      "author": "Unknown artist (1822)",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:1822_drawing_of_elevation_of_the_east_side_of_the_Mandapa_of_the_Temple_of_the_Sun,_Konarak.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": null
+    },
+    "konark-musicians-dancers-mandapa": {
+      "files": [
+        "konark-musicians-dancers-mandapa-500.jpg",
+        "konark-musicians-dancers-mandapa-768.jpg"
+      ],
+      "shows": "Sculptures of musicians and dancers beside mythical creatures, mandapa, Sun Temple, Konark",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sculptures_of_musicians_and_dancers_alongside_mythical_creatures,_Mandapa,_Sun_Temple,_Konark,_Orissa.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "cropped; resized"
+    },
+    "konark-niche-figure-above-weathered-wall": {
+      "files": [
+        "konark-niche-figure-above-weathered-wall-500.jpg",
+        "konark-niche-figure-above-weathered-wall-768.jpg"
+      ],
+      "shows": "A standing figure in a dark stone niche high on a wall of the Konark Sun Temple, the weathered wall below",
+      "author": "Joydeep Chakraborty",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:13th_Century_sculptures_at_Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "cropped to the upper wall; resized"
+    },
+    "konark-sun-temple-on-its-plain": {
+      "files": [
+        "konark-sun-temple-on-its-plain-500.jpg",
+        "konark-sun-temple-on-its-plain-960.jpg"
+      ],
+      "shows": "The Konark Sun Temple across its lawns, Puri district, Odisha, 18 November 2025",
+      "author": "Joydeep Chakraborty",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Konark_Sun_Temple_Puri_district,_Odisha,_India_1.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-temple-section-anfossi": {
+      "files": [
+        "konark-temple-section-anfossi-500.jpg",
+        "konark-temple-section-anfossi-960.jpg"
+      ],
+      "shows": "Structure of the main building at Konark: the sikhara drawn in outline beside the jagamohana, with bada, gandi and mastaka marked (after Percy Brown)",
+      "author": "Gérald Anfossi",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan-temple-konarak.png",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "converted from PNG to JPEG on white; resized"
+    },
+    "konark-wall-dancing-deity-niche": {
+      "files": [
+        "konark-wall-dancing-deity-niche-500.jpg",
+        "konark-wall-dancing-deity-niche-768.jpg"
+      ],
+      "shows": "A many-armed dancing deity in a niche on the outer wall of the Konark Sun Temple, 13th century",
+      "author": "Joydeep Chakraborty",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:13th_Century_stone_curvings_at_Konark_Sun_Temple_Puri_district,_Odisha,_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "cropped to the niche; resized"
+    },
+    "konark-wheel-frontal": {
+      "files": [
+        "konark-wheel-frontal-500.jpg",
+        "konark-wheel-frontal-960.jpg"
+      ],
+      "shows": "A carved stone wheel of the Konark Sun Temple, frontal, 13th century",
+      "author": "Joydeep Chakraborty",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Wheel_engraved_in_the_13th_century_built_Konark_Sun_Temple_in_Orissa,_India.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "konark-wheel-replica-national-science-centre": {
+      "files": [
+        "konark-wheel-replica-national-science-centre-500.jpg",
+        "konark-wheel-replica-national-science-centre-960.jpg"
+      ],
+      "shows": "A replica of a Konark wheel in stone, an exhibit at the National Science Centre, Delhi",
+      "author": "Abhishek-Sahni007",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Stone_Wheel_Replica.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "museum-bm-konarak-navagraha-surya-soma-mangala": {
+      "files": [
+        "museum-bm-konarak-navagraha-surya-soma-mangala-500.jpg",
+        "museum-bm-konarak-navagraha-surya-soma-mangala-960.jpg"
+      ],
+      "shows": "Surya, Soma and Mangala, carvings of the nine planets from the Sun Temple at Konarak, British Museum",
+      "author": "14GTR",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Surya,_Soma_and_Mangala.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "museum-bm-konarak-planet": {
+      "files": [
+        "museum-bm-konarak-planet-500.jpg",
+        "museum-bm-konarak-planet-960.jpg"
+      ],
+      "shows": "Personification of a planet, Konarak, Orissa, 13th century, British Museum, Asia 1951.7-20.4",
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Konarak,_Orissa,_British_Museum.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "museum-indian-museum-gajasurasamhara-puri-khondalite": {
+      "files": [
+        "museum-indian-museum-gajasurasamhara-puri-khondalite-500.jpg",
+        "museum-indian-museum-gajasurasamhara-puri-khondalite-960.jpg"
+      ],
+      "shows": "Gajasurasamhara murti of Siva in khondalite, circa 10th century CE, from the Circuit House, Puri; Indian Museum, Kolkata",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gajasurasamhara_murti_of_Siva,_made_of_khondalite,_circa_10th_century_CE,_Circuit_House,_Puri,_Odisha._Indian_Museum,_Kolkata.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": null
+    },
+    "museum-indian-museum-surya-shiva-konark-khondalite": {
+      "files": [
+        "museum-indian-museum-surya-shiva-konark-khondalite-500.jpg",
+        "museum-indian-museum-surya-shiva-konark-khondalite-960.jpg"
+      ],
+      "shows": "Composite image of Surya and Shiva, Konark, 13th century CE, khondalite, Indian Museum, Kolkata",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Composite_image_of_Surya_and_Shiva,_Konark,_13th_century_CE,_Khondalite,_Indian_Museum,_Kolkata.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": null
+    },
+    "museum-met-bhubaneswar-figure": {
+      "files": [
+        "museum-met-bhubaneswar-figure-500.jpg",
+        "museum-met-bhubaneswar-figure-960.jpg"
+      ],
+      "shows": "Figure, sculpture, India (Orissa, Bhubaneswar), 11th to 12th century, Metropolitan Museum of Art",
+      "author": "The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:MET_264792.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": null
+    },
+    "raghunath-mohapatra-konark-horse-bhubaneswar": {
+      "files": [
+        "raghunath-mohapatra-konark-horse-bhubaneswar-500.jpg",
+        "raghunath-mohapatra-konark-horse-bhubaneswar-960.jpg"
+      ],
+      "shows": "The Konark Horse at Master Canteen Square, Bhubaneswar, built by the sculptor Raghunath Mohapatra (front view)",
+      "author": "Subhrasingh",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Konark_Horse,_Bhubaneswar_(front_view).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-ashok-kumar-mohapatra-fine-chisel": {
+      "files": [
+        "workshop-ashok-kumar-mohapatra-fine-chisel-500.jpg",
+        "workshop-ashok-kumar-mohapatra-fine-chisel-960.jpg"
+      ],
+      "shows": "Ashok Kumar Mohapatra works the back of the stone head with a fine chisel, his badge at his chest, 15 November 2026",
+      "author": "Piece by Ashok Kumar Mohapatra; Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1hne9WNwQUSBOufcTARwvoPV_3rHwRyA5/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-ashok-kumar-mohapatra-holds-buddha-head": {
+      "files": [
+        "workshop-ashok-kumar-mohapatra-holds-buddha-head-500.jpg",
+        "workshop-ashok-kumar-mohapatra-holds-buddha-head-960.jpg"
+      ],
+      "shows": "Ashok Kumar Mohapatra holds the stone Buddha head he is carving, his workshop badge naming him, 15 November 2026",
+      "author": "Piece by Ashok Kumar Mohapatra; Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1IYDqAYCU-UQ6JOU8HmglNmEz7mTarGRR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-buddha-head-curls-from-behind": {
+      "files": [
+        "workshop-buddha-head-curls-from-behind-500.jpg",
+        "workshop-buddha-head-curls-from-behind-960.jpg"
+      ],
+      "shows": "The stone Buddha head from behind, its curls carved, a band of green tape at the neck, a carver's hand with a tool, 18 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1_J43_8m05XO5wnnuM-OMCOGxKo_4P9Ml/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-buddha-head-front-hands": {
+      "files": [
+        "workshop-buddha-head-front-hands-500.jpg",
+        "workshop-buddha-head-front-hands-960.jpg"
+      ],
+      "shows": "A carved stone Buddha head on a stepped base, front view, a carver's hands at its sides, 18 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1B0kv0xtxgkRCkB4craS3c_l-FYteYBi-/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-buddha-head-on-stepped-base": {
+      "files": [
+        "workshop-buddha-head-on-stepped-base-500.jpg",
+        "workshop-buddha-head-on-stepped-base-960.jpg"
+      ],
+      "shows": "A carved stone Buddha head on a stepped base, outdoors at the workshop, 18 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/15wpmkuO4qpYVJsCrgEiIfaWdRus7RdQH/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "cropped; resized"
+    },
+    "workshop-draupadi-gedi-badge-and-stone-powder": {
+      "files": [
+        "workshop-draupadi-gedi-badge-and-stone-powder-500.jpg",
+        "workshop-draupadi-gedi-badge-and-stone-powder-960.jpg"
+      ],
+      "shows": "Draupadi Gedi's badge, her hands and her grey relief amid white stone powder and chisels on the green sheet, 16 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1P0jB4D6twRB_bHvpKHJfBTN2GcGOt5iK/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-draupadi-gedi-mallet-and-chisel": {
+      "files": [
+        "workshop-draupadi-gedi-mallet-and-chisel-500.jpg",
+        "workshop-draupadi-gedi-mallet-and-chisel-960.jpg"
+      ],
+      "shows": "Draupadi Gedi's hands with a wooden mallet and a chisel on a grey stone relief, stone powder on the green sheet, 16 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1QZo3cvdxGvsHv8gm7cr5YQlnv-cfBFsm/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-draupadi-gedi-seated-carving": {
+      "files": [
+        "workshop-draupadi-gedi-seated-carving-500.jpg",
+        "workshop-draupadi-gedi-seated-carving-960.jpg"
+      ],
+      "shows": "Draupadi Gedi, seated cross-legged, raises a wooden mallet over a chisel set in a grey stone relief, 16 November 2026",
+      "author": "Photo: the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-film-black-stone-openwork-figure": {
+      "files": [
+        "workshop-film-black-stone-openwork-figure-500.jpg",
+        "workshop-film-black-stone-openwork-figure-960.jpg"
+      ],
+      "shows": "A black stone openwork piece: a figure inside a flaming arch on a base, on a red cloth (maker not named in the film)",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:37.000; cropped to the piece; resized"
+    },
+    "workshop-film-chisel-in-pink-dust": {
+      "files": [
+        "workshop-film-chisel-in-pink-dust-500.jpg",
+        "workshop-film-chisel-in-pink-dust-960.jpg"
+      ],
+      "shows": "A chisel at the corner of the pink block in a heap of pink chips and dust",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:28.875; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-display-of-carved-pieces": {
+      "files": [
+        "workshop-film-display-of-carved-pieces-500.jpg",
+        "workshop-film-display-of-carved-pieces-960.jpg"
+      ],
+      "shows": "Carved stone pieces laid out on a red cloth: small figures, panels, heads and pink and grey pieces",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:28.750; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-grey-relief-panel-in-box": {
+      "files": [
+        "workshop-film-grey-relief-panel-in-box-500.jpg",
+        "workshop-film-grey-relief-panel-in-box-960.jpg"
+      ],
+      "shows": "A grey stone relief panel of many-armed figures in its white box, on a red cloth (maker not named in the film)",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:40.875; cropped to the piece; resized"
+    },
+    "workshop-film-hacksaw-cutting-pale-block": {
+      "files": [
+        "workshop-film-hacksaw-cutting-pale-block-500.jpg",
+        "workshop-film-hacksaw-cutting-pale-block-960.jpg"
+      ],
+      "shows": "A carver saws into a pale stone block with a hacksaw, the block held in his lap",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:07.300; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-hammer-and-chisel-small-piece": {
+      "files": [
+        "workshop-film-hammer-and-chisel-small-piece-500.jpg",
+        "workshop-film-hammer-and-chisel-small-piece-960.jpg"
+      ],
+      "shows": "A carver strikes a chisel with a small iron hammer into a pale piece held in his lap",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:05.250; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-jambeswar-behera-carving-name-card": {
+      "files": [
+        "workshop-film-jambeswar-behera-carving-name-card-500.jpg",
+        "workshop-film-jambeswar-behera-carving-name-card-960.jpg"
+      ],
+      "shows": "Jambeswar Behera, seated, strikes a chisel with an iron hammer; his name card stands at the lower right",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:20.000; cropped to remove the burned-in logos and a bystander; resized"
+    },
+    "workshop-film-jambeswar-behera-seated-at-work": {
+      "files": [
+        "workshop-film-jambeswar-behera-seated-at-work-500.jpg",
+        "workshop-film-jambeswar-behera-seated-at-work-960.jpg"
+      ],
+      "shows": "Jambeswar Behera seated cross-legged on the floor, carving the pink block, pink dust on the carpet around him",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:21.375; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-block-hammer-and-chisel": {
+      "files": [
+        "workshop-film-pink-block-hammer-and-chisel-500.jpg",
+        "workshop-film-pink-block-hammer-and-chisel-960.jpg"
+      ],
+      "shows": "Jambeswar Behera drives a chisel with an iron hammer into the side of the pink block; his name card stands at the right",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:30.875; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-block-outline-chiselled": {
+      "files": [
+        "workshop-film-pink-block-outline-chiselled-500.jpg",
+        "workshop-film-pink-block-outline-chiselled-960.jpg"
+      ],
+      "shows": "Jambeswar Behera cuts along the outline drawn on a pink stone block with a chisel; his name card stands at the top right (the film's name card beside the block names him)",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:10.875 of the film; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-block-roughing-out": {
+      "files": [
+        "workshop-film-pink-block-roughing-out-500.jpg",
+        "workshop-film-pink-block-roughing-out-960.jpg"
+      ],
+      "shows": "Jambeswar Behera roughs out the same pink block with a chisel, chips and pink dust around it, chisels lying beside it",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:26.000; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-relief-figures-emerging": {
+      "files": [
+        "workshop-film-pink-relief-figures-emerging-500.jpg",
+        "workshop-film-pink-relief-figures-emerging-960.jpg"
+      ],
+      "shows": "The pink block cut down to a sunken panel with figures emerging, a chisel at work at the top; two iron rods lie beside it",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:13.625; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-relief-hand-close": {
+      "files": [
+        "workshop-film-pink-relief-hand-close-500.jpg",
+        "workshop-film-pink-relief-hand-close-960.jpg"
+      ],
+      "shows": "A carver's hand on the roughed figures of the pink relief panel, close",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:19.250; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-pink-relief-near-finished": {
+      "files": [
+        "workshop-film-pink-relief-near-finished-500.jpg",
+        "workshop-film-pink-relief-near-finished-960.jpg"
+      ],
+      "shows": "The pink relief panel with its standing figures, carved, an L-shaped step at one end",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:25.375; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-sanding-carved-face": {
+      "files": [
+        "workshop-film-sanding-carved-face-500.jpg",
+        "workshop-film-sanding-carved-face-960.jpg"
+      ],
+      "shows": "A carver rubs a carved stone face with a folded piece of sandpaper",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:10.000; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-saw-cuts-in-pale-block": {
+      "files": [
+        "workshop-film-saw-cuts-in-pale-block-500.jpg",
+        "workshop-film-saw-cuts-in-pale-block-960.jpg"
+      ],
+      "shows": "Parallel saw cuts in a pale stone block under a carver's hand, white powder around",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:09.675; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-two-carvers-hands-pale-block": {
+      "files": [
+        "workshop-film-two-carvers-hands-pale-block-500.jpg",
+        "workshop-film-two-carvers-hands-pale-block-960.jpg"
+      ],
+      "shows": "Two carvers' hands on a pale, veined stone block, one holding a chisel upright in it; a wooden mallet stands behind",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 0:53.875; cropped to remove the burned-in logos; resized"
+    },
+    "workshop-film-white-seated-figure": {
+      "files": [
+        "workshop-film-white-seated-figure-500.jpg",
+        "workshop-film-white-seated-figure-960.jpg"
+      ],
+      "shows": "A small pale stone seated figure on a lotus base, on a red cloth (maker not named in the film)",
+      "author": "Still: the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:34.125; cropped to the piece"
+    }
+  }
+}
