@@ -13,6 +13,15 @@
 
 Bamboo Root Carving, live 2026-12-06, is the best page live: 669 cited sentences, 133 sources (116 of its own), 70 numbered figures and 83 in all, and 37 disputes. `node .claude/craft-memory/tools/chapter-counts.mjs Bamboo-Root-Carving` gives its counts by chapter, which set this page's targets.
 
+## Storyboard (2026-12-09, done)
+
+- `storyboard.md`: 19 chapters, 99 figures (88 bespoke, 13 of them conditional), the homes table, per-chapter targets (746 cited sentences, 125 works of the page's own, 135 in all), twelve new ideas, the wow list.
+- `research-gaps.md`: gaps G01 to G72 in four lanes (SMK, MM, PHML, KHR), datasets D1 to D6, the Centre's unsent facts C01 to C50, and this lane's 60 proposals with their outcomes.
+- The Centre's written process was supplied (`supply_source`, supplied id `a0f525b7-e9e7-4302-b116-083cd1b54512`; cite at `https://drive.google.com/file/d/1XYhWTq1kzC6qC1zLXzUNxe9Bxp7yty0s/view`).
+- This lane's 60 facts from the Centre's record: 56 published, 4 refused by NOVELTY (outcomes and fact ids in `research-gaps.md` section 7). The page holds 252 facts.
+- Next: the research lanes, MM first (the C-facts and the film's stills cost no reads).
+- **A lesson for the lead to add** (`lessons.md`, by pull request): a quote whose first or last word touches an em dash in the source ("buys it—like", "thing—understand") fails the QUOTES gate; an em dash inside a quote passes. Start and end every quote at a space or a full stop. Two of this lane's 60 failed so and published once fixed.
+
 ## Plan
 
 The skill's phases, with its new loop (`.claude/skills/kalavigyan-craft-monograph/SKILL.md`, lessons 48 to 60):

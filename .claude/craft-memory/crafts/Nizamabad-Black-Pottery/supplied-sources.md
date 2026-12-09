@@ -34,7 +34,13 @@ The owner's word: "Go ahead with Nizamabad Black Pottery (3rd workshop) with Odi
 
 ## The Centre's documents
 
-The written process PDF (`suvadeep/Black pottery written process/`) is supplied once the Drive copy finishes.
+The written process PDF (`suvadeep/Black pottery written process/`) was supplied by the storyboard lane on 2026-12-09 (`supply_source`, OWN_COPY, supplied id `a0f525b7-e9e7-4302-b116-083cd1b54512`, graded C by the site), downloaded alone ahead of the Drive copy. Do not supply it again.
+
+| Document | Cite as (url) | Title | Text on this machine |
+|---|---|---|---|
+| Black Pottery written process (two pages, based on the workshop's film) | https://drive.google.com/file/d/1XYhWTq1kzC6qC1zLXzUNxe9Bxp7yty0s/view | Black Pottery written process: documentation of the process, history and participants (Shristi O Anusandhan 3rd Toolkit Workshop for Mud Craft Tradition) | `C:/Users/anujk/AppData/Local/Temp/claude/0b349d0e1b22b378/b27331b6-af38-43bf-af58-b1e7d19004b2/scratchpad/nbp/written-process.joined.txt` (the supplied text: wrapped lines joined, as supplied) |
+
+Credit its words to "the Centre's written process for its 2026 workshop". It names the three makers interviewed; quote none of that line.
 
 ## The Drive material
 
