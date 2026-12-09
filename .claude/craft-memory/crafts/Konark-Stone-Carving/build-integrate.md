@@ -8,11 +8,11 @@ Branch `craft/Konark-Stone-Carving`, worktree `C:/dev/IIT/kv-ksc`, 2026-12-10, a
 |---|---|---|
 | Cited sentences | 726 | 723 (22 of them Odia) |
 | Sources | 128 | 137 |
-| Numbered figures | 90 | 90 (130 figure elements, 36 scripts) |
+| Numbered figures | 90 (128 figure elements, 32 scripts) | 90 (130 figure elements, 40 scripts) |
 | Facts told in two chapters (`toldTwice`) | 26 | 9, all the masthead's sanctioned retelling (below) |
-| Plain links to other lanes' figures | 174 | 0 (the masthead's own list and the links to differ cards excepted) |
+| Plain links to figures | 174 | 12, by design: the masthead's list of six and six links to differ cards |
 | Facts resting only on a hidden Wikipedia page | 7 cited | 0 cited |
-| Chapters with nothing the reader does | 3 (work, people, kin) | 0 |
+| Chapters with nothing the reader does | 3 (work, people, kin) | 0; seven storyboard interactions built |
 
 Bamboo Root Carving, the best page live: 669 cited sentences, 133 sources, 70 numbered figures.
 
@@ -32,7 +32,7 @@ Bamboo Root Carving, the best page live: 669 cited sentences, 133 sources, 70 nu
 
 ## 2. Links
 
-Every plain `<a href="#fig-…">words</a>` and `kv-xref` link to a numbered figure, in all nineteen chapters, is a `kv-figref` link now (174 links; 194 `kv-figref` on the page). Body chapters were rewritten by hand so each sentence reads with "Fig. N"; the tail's what-if cards, kin threads, glossary, story, quiz and board took the bare reference, as Bamboo's do. Left as plain anchors: the masthead's "The answer, part by part" list (its own words, by design) and six links to differ cards (`#fig-differ-khadi`, `-strike`, `-months`, `-pathuria`), which are not numbered figures.
+Every plain `<a href="#fig-…">words</a>` and `kv-xref` link to a numbered figure, in all nineteen chapters, is a `kv-figref` link now: 162 converted, 229 `kv-figref` on the page against 53 before. Body chapters were rewritten by hand so each sentence reads with "Fig. N"; the tail's what-if cards, kin threads, glossary, story, quiz and board took the bare reference, as Bamboo's do. Left as plain anchors: the masthead's "The answer, part by part" list (its own words, by design) and six links to differ cards (`#fig-differ-khadi`, `-strike`, `-months`, `-pathuria`), which are not numbered figures.
 
 ## 3. One fact, one home
 
@@ -57,7 +57,7 @@ Neither Wikipedia page is among the page's sources now. The strict stitch still 
 ## 5. The carvers shown
 
 The lead's rule leaves out only a person whose age is unrecorded and who may be a minor. The three named adult carvers are now shown at work, each named by the Centre's record (badge or name card):
-- **Chapter 2's opener:** Ashok Kumar Mohapatra holds the Buddha head he is carving (`workshop-ashok-kumar-mohapatra-holds-buddha-head`, unused before). The grey relief panel moved beside the sentence on story bases in frames.
+- **Chapter 2's opener:** Ashok Kumar Mohapatra holds the Buddha head he is carving (`workshop-ashok-kumar-mohapatra-holds-buddha-head`, unused before). The story-bases sentences joined the lede's column beside it; the grey relief panel, which stood beside them alone and left a blank column at 1440, is now unused.
 - **Chapter 15's opener:** Draupadi Gedi carves her grey relief with a wooden mallet (`workshop-draupadi-gedi-seated-carving`, unused before), in place of the small pale figure.
 - **Fig. 72, in their words:** Jambeswar Behera at his bench, his name card beside his block, heads the voices. The still was cropped again (800 × 574 from the 960 frame): a bystander's hand with a bangle at the lower right, of unrecorded age, is out of the frame; `credits.json` says so.
 - **Fig. 88, the story, step 4:** Draupadi Gedi's relief in its own white powder, her badge on her lap (`workshop-draupadi-gedi-badge-and-stone-powder`, unused before), linking Fig. 67.
