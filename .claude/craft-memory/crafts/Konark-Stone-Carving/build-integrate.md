@@ -66,13 +66,25 @@ Not used: `workshop-film-two-carvers-hands-pale-block` (P55): neither pair of ha
 
 ## 6. Interactions built
 
-Chapters 2, 15 and 17 had nothing the reader does. Four figures from the storyboard's list now have a 44 px toolbar (`.fig-key`), arrow-key navigation, a status line that says each state, and are complete at rest and in print without it (each script is `figures/<figure id>.js`):
+Chapters 2, 15 and 17 had nothing the reader does, and the record lane had built two of its chapters' eleven storyboard interactions. Seven figures from the storyboard's list now have a toolbar of 44 px buttons (`.fig-key`), arrow-key navigation, a status line that says each state, and are complete at rest and in print without it. Each script is `figures/<figure id>.js`, one shared pattern: the buttons set the figure's `data-on` and fade every `[data-part]` that is not the chosen one.
+- **Fig. 2, the GI's four kinds:** light one shelf (the divine, the secular figure, flora, fauna, outside the four) with its note.
+- **Fig. 4, dance in stone:** both poses, tribhanga with its three bends lettered, or chowk.
 - **Fig. 6, the wheel:** light the rim, the wide spokes, the thin spokes, the hub, the 24 wheels or the horses; the rest fades.
+- **Fig. 65, how the work is sold:** light the roads into one band (the town, Odisha, India, abroad) with its note.
+- **Fig. 66, who buys:** light one room (temple, home, hotel, procession) with the notes that speak of it.
 - **Fig. 63, the law stops the block, not the god:** both loads, the raw block (bar down) or the carved murti (bar up); the murti is Fig. 32's tracing.
 - **Fig. 73, Pathuria Sahi:** now or once; "once" fills every plot that was a carving family, so the emptied lanes show.
 - **Fig. 85, the kin atlas:** light the threads to one page; its questions and cards stay lit, the rest fade. The single thread path was split into its 22 threads, plus one new.
 
-Still unbuilt from the storyboard, each figure complete without it: press-to-light in Fig. 2, the wall/bench toggle in Fig. 3, the pose stepper in Fig. 4, step-through in Fig. 59, press-a-road and press-a-room in Figs. 65 and 66, listen in Fig. 72 (no audio is held), the murti dragged to dodge a flaw in Fig. 19.
+Still unbuilt from the storyboard, each figure complete without it: the wall/bench toggle in Fig. 3 (one photograph pair only), step-through in Fig. 59 (its three states stand side by side), listen in Fig. 72 (no audio is held), the murti dragged to dodge a flaw in Fig. 19 (five cut buttons instead).
+
+## 6a. What no check measured, seen in the screens
+
+Run 48389893853's screens, 1440 and 360, light and dark, read chapter by chapter in contact sheets and at twice their size where a label looked tight:
+- **Credit lines read "Photo: Photo: the Centre…" and "Photo: Still: the Centre's 2026 workshop film…"** on 26 pictures: the stitch writes "Photo:" before every author. `credits.json` authors now carry no prefix ("a still from the Centre's 2026 workshop film…", "the Centre, IIT Kharagpur, 2026; piece by Ashok Kumar Mohapatra"); `pictures.md` says so.
+- **Labels cut off by their own drawing at 360** (no check measures text clipped by an SVG's viewBox): Fig. 9's mineral line, Fig. 13's key, Fig. 14's pass label, Fig. 46's ruler label over the ticks, Fig. 48's "full, 1905", Fig. 49's two headings, Fig. 55's surnames line and the Maharana stone, Fig. 70's two right-hand labels, Fig. 85's first question and "Mahabalipuram", Fig. 10's "Below: to scale" over the section. Each is shortened, split, moved or right-aligned. A width estimate over every SVG label at 360 (scratch script, 0.47 em a character, calibrated on Fig. 85's screen) now flags none but Fig. 1's 1440 layout, which the 360 screens show whole.
+- **Fig. 74 was a bar chart of unlike counts**, which its storyboard ruled out. It is now the designed column: fourteen courses centred and stacked, the widest at the base, each labelled on a halo.
+- **The two portrait openers** (Ashok Kumar Mohapatra, Draupadi Gedi) stood 1.8 times as tall as wide; both are cropped to 4:5 by CSS, as the masthead's portrait is.
 
 ## 7. Research added to beat Bamboo's sources
 
