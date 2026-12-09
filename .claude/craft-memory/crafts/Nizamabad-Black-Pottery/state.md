@@ -22,6 +22,25 @@ Bamboo Root Carving, live 2026-12-06, is the best page live: 669 cited sentences
 - Next: the research lanes, MM first (the C-facts and the film's stills cost no reads).
 - **A lesson for the lead to add** (`lessons.md`, by pull request): a quote whose first or last word touches an em dash in the source ("buys it—like", "thing—understand") fails the QUOTES gate; an em dash inside a quote passes. Start and end every quote at a space or a full stop. Two of this lane's 60 failed so and published once fixed.
 
+## Build preparation (2026-12-09, done)
+
+- **The frame.** `frontend/public/monographs/nizamabad-black-pottery/frame.html`, from Bamboo Root Carving's (lesson 9):
+  - its title, kicker ("Clay · Black pottery") and place ("Nizamabad, Azamgarh, Uttar Pradesh");
+  - one slot for each of the storyboard's chapters, `01-answer` to `18-reading`, with `19-differ` inside Sources;
+  - `frame-additions.css` as `<style id="kv-frame-additions">` after `kv-frame`;
+  - the material tokens `--dye-nbp-clay`, `-kabiz`, `-black`, `-silver` and `-sheen`, each sampled with sharp from a named photograph, and the line token `--dye-nbp-line` for both themes. Their sources are in `build-brief.md`.
+- **The contract.** `chapters/README.md`, from the template.
+- **The brief.** `build-brief.md`:
+  - five lanes (smoke, pond, wheel, record, silver), 15 to 20 bespoke figures each;
+  - the figure ids, the traced figures (the vase from P1 in Fig. 1, by smoke), the tokens, the homes, and the film stills by figure.
+- **The stitch.** The frame stitches with `--fetch`: no chapters yet, and every marker waiting. The full command, with the kin the page cites:
+
+  ```
+  node .claude/craft-memory/crafts/Nizamabad-Black-Pottery/stitch.mjs --fetch --strict --with Bidriware --with Blue-Pottery-Of-Jaipur --with Khurja-Pottery
+  ```
+
+- **Next:** the lanes start when every chapter is at target or its shortfall is a named gap (lesson 48).
+
 ## Plan
 
 The skill's phases, with its new loop (`.claude/skills/kalavigyan-craft-monograph/SKILL.md`, lessons 48 to 60):
