@@ -21,3 +21,22 @@ The skill's phases, with its new loop (`.claude/skills/kalavigyan-craft-monograp
 3. Build lanes, each clearing its chapters with the quick render and the measured checks.
 4. Review rounds.
 5. Release with its pair.
+
+## Build prepared (2026-12-09)
+
+The frame, the chapter contract and the lanes' brief are ready; the five build lanes start when every chapter is at target or its shortfall is a named gap (lesson 48).
+
+- **Frame.** `frontend/public/monographs/konark-stone-carving/frame.html`, from Bamboo Root Carving's (lesson 9): title, kicker "Stone · Stone carving" and place "Puri and Konark, Odisha"; 18 chapter markers, `01-answer` to `18-reading`, and `19-differ` inside Sources; `template/frame-additions.css` as `<style id="kv-frame-additions">` after `kv-frame`; the stone tokens `--dye-ksc-khadi`, `-kochila`, `-sahana`, `-muguni` and `-khondalite`, each sampled with sharp from a named photograph, and the line token `--dye-ksc-line` under both dark-mode selectors (lesson 52). No GI seal in the masthead: the GI is masthead sentence 6 and Fig. 62.
+- **Contract.** `chapters/README.md`, copied from the template with the names filled.
+- **Brief.** `build-brief.md` beside this file: where the lanes work, the lanes table, the figure ids, the traced figures, the tokens with their photographs and facts, and the homes.
+- **Lanes.** strike (masthead, 01, 03, 04, 09: 18 figures), bench (05, 07, 08: 17, traces the murti), land (06, 10, 11 and the data credits: 17), record (02, 12, 13, 15: 18, traces the wheel), tail (14, 16, 17, 18, 19: 15 and the site's tools).
+- **Stitch.** The full command, with the kin crafts the page cites:
+  ```
+  node .claude/craft-memory/crafts/Konark-Stone-Carving/stitch.mjs --fetch --strict --with Mysuru-Stone-Carving --with Mahabalipuram-Stone-Sculpture --with Varanasi-Soft-Stone-Jali-Work --with Agra-Marble-Inlay --with Meghalaya-Stone-Carving
+  ```
+  Run without `--strict` and with no chapter files, it stitched the frame alone: 130,353 bytes, every marker waiting, and `citations.json` read for the six pages (1,518 facts, 314 sources; 480 of the facts this craft's). No placeholder chapter file was needed, and none was made. `--strict` refuses until every chapter has a file, as it should. **Render:** `gh workflow run "Craft page" --ref craft/Konark-Stone-Carving -f slug=Konark-Stone-Carving`.
+- **For the lead.**
+  - The stitch warns that one source shows a file path as its title: `https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf`. Give it its title in a new `source-titles.json` beside this file.
+  - The stitch wrote a frame-only `index.html` and the six-page `citations.json`; commit both, or leave `index.html` for the first stitch with chapters.
+  - **For the skill** (lesson 60): the check loop's step 1 says to stitch with `--strict`, which a lane branch cannot pass while other lanes' chapters have no file. The brief tells lanes to drop `--strict` and check that only other lanes' markers wait; the skill should say the same.
+  - No token for serpentine, laterite, naali or Barbil's pink stone: no photograph in `img/` shows a stone named as any of them (the brief, "No token yet").
