@@ -1,6 +1,6 @@
 # Konark Stone Carving: the integration lane
 
-Branch `craft/Konark-Stone-Carving`, worktree `C:/dev/IIT/kv-ksc`, 2026-12-10, about 00:30 to RUN_END IST. One agent, no subagents. Inputs: the skill's builder's rules and check loop, lessons 36 and 48 to 60, `build-brief.md` (the homes), the five lanes' notes ("For other lanes" and "For the lead" above all), `storyboard.md` (the homes, the new ideas, the interactions), `pictures.md` (the lead's decisions) and `supplied-sources.md`. `stitch.mjs` was not touched; the lead's uncommitted change to it (the Odia block in `TRANSLATED`) was in the worktree when this lane began and was left uncommitted, as the lead's.
+Branch `craft/Konark-Stone-Carving`, worktree `C:/dev/IIT/kv-ksc`, 2026-12-10, about 00:30 to 01:50 IST. One agent, no subagents. Inputs: the skill's builder's rules and check loop, lessons 36 and 48 to 60, `build-brief.md` (the homes), the five lanes' notes ("For other lanes" and "For the lead" above all), `storyboard.md` (the homes, the new ideas, the interactions), `pictures.md` (the lead's decisions) and `supplied-sources.md`. `stitch.mjs` was not touched; the lead's uncommitted change to it (the Odia block in `TRANSLATED`) was in the worktree when this lane began and was left uncommitted, as the lead's.
 
 ## The page, before and after
 
@@ -83,7 +83,9 @@ Still unbuilt from the storyboard, each figure complete without it: the wall/ben
 Run 48389893853's screens, 1440 and 360, light and dark, read chapter by chapter in contact sheets and at twice their size where a label looked tight:
 - **Credit lines read "Photo: Photo: the Centre…" and "Photo: Still: the Centre's 2026 workshop film…"** on 26 pictures: the stitch writes "Photo:" before every author. `credits.json` authors now carry no prefix ("a still from the Centre's 2026 workshop film…", "the Centre, IIT Kharagpur, 2026; piece by Ashok Kumar Mohapatra"); `pictures.md` says so.
 - **Labels cut off by their own drawing at 360** (no check measures text clipped by an SVG's viewBox): Fig. 9's mineral line, Fig. 13's key, Fig. 14's pass label, Fig. 46's ruler label over the ticks, Fig. 48's "full, 1905", Fig. 49's two headings, Fig. 55's surnames line and the Maharana stone, Fig. 70's two right-hand labels, Fig. 85's first question and "Mahabalipuram", Fig. 10's "Below: to scale" over the section. Each is shortened, split, moved or right-aligned. A width estimate over every SVG label at 360 (scratch script, 0.47 em a character, calibrated on Fig. 85's screen) now flags none but Fig. 1's 1440 layout, which the 360 screens show whole.
-- **Fig. 74 was a bar chart of unlike counts**, which its storyboard ruled out. It is now the designed column: fourteen courses centred and stacked, the widest at the base, each labelled on a halo.
+- **Fig. 74 was a bar chart of unlike counts**, which its storyboard ruled out. It is now the designed column: fourteen courses centred and stacked, the widest at the base, each labelled in stone ink where its words fit the course and on a halo where they run past it.
+- **Fig. 65's "Town and bench"** ran into its road label "from home"; the band is "The town" now.
+- **Chapter 2's two opening spreads** each left a blank under two short paragraphs beside a tall margin picture; the story-bases sentences joined the lede's column and the second spread is gone.
 - **The two portrait openers** (Ashok Kumar Mohapatra, Draupadi Gedi) stood 1.8 times as tall as wide; both are cropped to 4:5 by CSS, as the masthead's portrait is.
 
 ## 7. Research added to beat Bamboo's sources
@@ -92,12 +94,30 @@ The page held 128 sources against Bamboo's 133, and 126 once the two Wikipedia p
 
 ## 8. Renders
 
-RENDERS
+Quick renders of `craft/Konark-Stone-Carving`, `Craft page`, `quick=true`. A dispatch on the branch cancels the run in progress (48388726337 was cancelled by the next one but had written its gates first).
+
+| Run | Commit | Gates | Checks | What it cleared, or showed |
+|---|---|---|---|---|
+| 48384748400 | 5d95dd16 (lanes merged) | all pass | told twice 26; the rest 0 | the baseline |
+| 48388726337 | d8d5ac58 | all pass | told twice 9, small targets 1 (Fig. 6's "All", 43 px wide) | homes, links, weak sources, the carvers, four interactions |
+| 48389893853 | bb3f2e90 | all pass | told twice 9, small targets 1 | the muguni card, kin sources (137 works); its screens showed the doubled credit prefix, the clipped labels, Fig. 74's bars, the tall openers |
+| 48391083834 | 2ad41d2e | all pass | told twice 9; every other check 0 | 44 px toolbar buttons, credits, crops, Fig. 74's column, Fig. 10 |
+| 48392477079 | d26881f8 | all pass | told twice 9; every other check 0 | labels inside their drawings at 360, Figs. 2, 4, 65 and 66 interactive |
+| **48394082984** | 12ff0196 | **all pass** | **told twice 9 (the masthead); blank columns, small labels, small targets and dark strokes 0** | chapter 2's opener, Fig. 74's ink, Fig. 65's band label |
+
+Gates on the last render (page digest dfea7dbaf022bfca): figures 99 on the page, citations 723 of 723 resolving from 137 sources, console 0 errors, overflow none, accessibility no failing rule at 360 light, 360 dark and 1440 light, weight 1.25 MB first load (3.20 MB after scrolling). Its screens were read for chapter 2's opener and Figs. 65 and 74 at 1440 and 360; the earlier runs' screens for every chapter, at 360 light and dark and 1440 light, in contact sheets.
 
 ## 9. What remains, and why
 
-REMAINS
+- **Facts told in two chapters: 9**, all the masthead's sanctioned retelling (section 3), named in `state.md`.
+- **Chapters short of their targets**, as the research left them and the lanes named (`research-gaps.md` 9.1 and 9.3, research-e and -f "Named gaps"): the answer 4 of 6, inside the stone 17 of 30, reading a block 9 of 25, carving 40 of 66, the tools 21 of 34, market 47 of 50, the carvers 43 of 50, reading tools 68 of 80. The page's totals beat Bamboo's (723 cited sentences against 669, 137 works against 133, 90 numbered figures against 70), but chapters 5 and 8 against Bamboo's 23 and 65 will read thin to a reviewer. Research, not integration, closes them.
+- **Weak forms the lanes named**, not rebuilt here: Fig. 13's four "micrographs" are lenses of words (no open thin section, G19); Fig. 21's hills are schematic (no relief profile); Fig. 12 is an HTML rack; the record lane's pieces, bodies, rooms and bench are drawn after photographs, not traced.
+- **Picture slots still empty:** a block being moved (P5), a quarry (P25), a lane of Pathuria Sahi (P50), a cutter machine (P56). `workshop-film-two-carvers-hands-pale-block` stays unused: neither pair of hands is named or of recorded age.
+- **The Odia** is a machine translation, labelled unchecked; the owner arranges a reader of Odia.
+- **Weight after scrolling** is 3.22 MB against the 3 MB budget; the gate reads the first load (1.25 MB) and passes. Recompressing the largest film stills is the lever if a reviewer asks.
+- **The strict stitch's seven warnings** name held Wikipedia-only facts the page no longer cites (section 4); `stitch.mjs`, the lead's, warns for every held fact.
+- **`stitch.mjs`** has the lead's uncommitted change (the Odia block in `TRANSLATED`); every stitch here ran with it, so the 22 Odia sentences count as translations.
 
 ## Tokens and minutes
 
-MINUTES
+About an hour and a half of wall time on 2026-12-10 (from about 00:30 to 01:50 IST by the machine's clock), one agent, no subagents, six quick renders. Tokens: roughly 1.1 million read (the skill, lessons, brief, five lanes' notes, storyboard sections, pictures, the chapters' markup and about forty contact sheets and crops of the screens) and about 90,000 written; the session's own meter is the authority. Gate cost: six fact proposals, about $0.01.
