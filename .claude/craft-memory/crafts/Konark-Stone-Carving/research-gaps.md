@@ -256,3 +256,149 @@ Craft facts in the 17 transcripts (`fv-text/<id>.txt`, cited at `https://kalavig
 - **The lesson for the next lane** (for `lessons.md` through the lead): cut a transcript quote at spaces, never inside an em-dash compound, and write a number in the statement as the quote writes it ("one", not "1").
 - **Totals after this lane:** 157 + 3 = **160 published facts**, 18 works of the Centre's own among the page's sources.
 
+
+## 8. The settle pass (2026-12-09, 16:45 to 17:05 UTC)
+
+The queue had drained. The settle pass read the outcomes the lanes had not read, re-sent the fixable refusals once under `ksc-settle-NNN`, and counted the page against target (`storyboard.md`, "Published against target (settle, 2026-12-09)").
+
+**How the outcomes were read.** Lanes A, B and D had read theirs; lane C had read 18 of its 91. The settle pass read 23 of lane C's with `get_proposal` (c-001, 002, 003, 006, 007, 008, 010, 012, 015, 016, 018, 019, 020, 022, 023, 024, 025, 034, 036, 043, 046, 076, 085) and the six lane D refusals it re-sends. The other 50 of lane C's, a-095 to a-100 and b-033b were confirmed published by finding each statement on the page's own record (`/api/crafts/Konark-Stone-Carving/page`), which carries the fact id; a proposal is either published there or refused, so the remaining reads would have added only the gates' wording.
+
+**Lane C, outcomes (91 sent): 83 published, 8 refused.**
+- Published, with fact ids: c-001 `86f06cfd`, c-002 `d8bb2d94`, c-003 `9a777fa2`, c-006 `1f196a9b`, c-007 `a7a4ca50`, c-008 `7bcd4dac`, c-010 `bab42ee3`, c-012 `bfb47ea9`, c-015 `469b8467`, c-016 `28eb4d93`, c-018 `1333244c`, c-019 `846fc6cd`, c-022 `7852a8e3`, c-024 `abdb5661`, c-027 `152cbd24`, c-028 `81ecbe1b`, c-029 `3fea4bbd`, c-030 `6b648d52`, c-031 `1dba4a34`, c-032 `bbbc074c`, c-033 `dbec8b8f`, c-039 `40a415cd`, c-040 `a36e1805`, c-042 `ffe3303e`, c-043 `fe7617f1`, c-045 `f787ff7c`, c-047 `280b708e`, c-048 `a04248b9`, c-052 `d1c89865`, c-055 `3fd38ef9`, c-056 `580ac2aa`, c-057 `a87ff818`, c-058 `1d5c15bb`, c-059 `0d4bf5f6`, c-060 `a90e3188`, c-061 `6e184adc`, c-063 `70ec96b4`, c-064 `8b8bde1c`, c-066 `d3569a28`, c-067 `02ca8220`, c-068 `f153f47f`, c-069 `416dfdb2`, c-070 `e5af9bbd`, c-071 `12bf3b1d`, c-072 `0a01f9c6`, c-073 `d07c5f69`, c-074 `1f10a9cc`, c-075 `3973a7f0`, c-077 `011d6c4d`, c-078 `1898a066`, c-079 `5f9dd8bd`, c-080 `a837d09c`, c-081 `22894441`, c-082 `d9c5f215`, c-083 `a20c7520`, c-084 `befd15f5`, c-086 `81ef58cd`, c-087 `66a64b5b`, c-088 `6639ed7a`, c-089 `28394f56`, c-090 `90e06e9a`, c-092 `02892e69`, c-093 `48886dc4`, c-094 `bc96a85d`, c-095 `0a2c8f5a`; and the 18 lane C read itself (its sections 2 and 5).
+- Refused: c-020 NOVELTY (the reason grants that "preventing industrial over-exploitation is not stated by any held fact": re-sent, below); c-034 QUOTES ("16, 19 in the statement appears in none of its quotes": the sizes are printed `24"X24"X16"` and the matcher does not split them; re-sent without the sizes, below); c-023, c-025, c-036, c-046 (too general), c-076, c-085 NOVELTY, let go.
+- Lane A's six queued: a-095 `d666263a`, a-096 `a2cb93f5`, a-097 `2a60e2dc`, a-098 `b22cb620`, a-099 `8f6618df`, a-100 `eac90adf`, all published. Lane B's b-033b: published `69f32b52`.
+
+**The re-sends: 10 sent in two batches (16:59:39 and 17:02:17 UTC), 8 published, 2 refused.**
+
+| Key | Re-send of | Sharpened how | Proposal id | Outcome |
+|---|---|---|---|---|
+| ksc-settle-001 | d-001 (d-001b) | cited at the page's held copy, the Ovid full text (`https://www.ovid.com/jnls/ijoe/fulltext/10.4103/ijoem.ijoem_222_23~sculpting-a-modern-menace`), not PMC; quotes re-read there, "in the ancient period" as the quote says | `a4b4da79-21fc-47b4-9b7f-3cac068498e8` | published `06f6a7df` (ch. 14, Fig. 67) |
+| ksc-settle-002 | d-082 | both years in one statement, naming 591965fd's 2019-20 counts as the later year, six quotes from both activity reports | `14847868-9342-4401-9975-0348496e4732` | **refused, NOVELTY** again: the gate reads the 2018-19 pair (30, 39) as the 2019-20 pair (39, 30) reversed. Let go: Fig. 61 draws 2019-20 only |
+| ksc-settle-003 | d-003 (d-003b) | Ovid copy; the 114 and 109 quotes | `bac919df-4e51-44e9-b444-98fc793e7256` | **refused, NOVELTY** (read as covered by 8991c882's recommended masks, though its own reason calls the 95% "the only remaining question"); re-sent as settle-010 |
+| ksc-settle-004 | a-051 | unchanged, under a new key | `672e39eb-619c-4adb-99f3-1e177eec4f27` | published `8222324a` (ch. 12, Fig. 61) |
+| ksc-settle-005 | d-006 (d-006b) | Ovid copy; "most had more than one symptom" from the same sentence | `f5a2bd7c-fe6f-40f8-97c6-7ed5d9ab3c3a` | published `6562e9d9` (ch. 14, Fig. 68) |
+| ksc-settle-006 | c-034 | sizes dropped; codes, stone and prices only, five quotes | `8a7480b8-09e3-4518-9899-ba665518537a` | published `b0bf5300` (ch. 13, Fig. 64) |
+| ksc-settle-007 | d-084 | Ovid copy; the Acts and the notifiable sentence | `91bcfdb1-f54c-4639-961a-92acdcf2848d` | published `352dbec2` (ch. 14, Fig. 69 note) |
+| ksc-settle-008 | c-020 | the over-exploitation clause alone | `b510dbee-9dee-4494-97bd-12fcbbecb97e` | published `30eb1591` (ch. 6, Fig. 25) |
+| ksc-settle-009 | d-085 | Ovid copy; "TB among silica diseases" dropped (no quote held it), the programme and TB-elimination sentences | `c4f374d3-b09c-49f4-8f0c-152500e11400` | published `20bd822b` (ch. 14, Fig. 69 note) |
+| ksc-settle-010 | d-003 (second try) | "in practice", the same two quotes | `2ad7f199-a0d2-46e0-9763-ed9cf8be14ee` | published `cb4512fd` (ch. 14, Fig. 70) |
+
+Every quote was checked first with `read_source`'s matcher (all passed). No other QUOTES refusal in the four logs was left unfixed: sb-028, 040, 042, b-033, b-051, b-091, c-007, c-008, c-071, c-092, d-003, d-007, d-022, d-026, d-071 and d-073 were fixed by their lanes and published.
+
+**The page after the settle pass: 468 published facts, 95 distinct works** (110 held before the run; storyboard lane 50, lane A 67, lane B 78 with its open-question item, lane C 83, lane D 72, settle 8).
+
+**Lessons (for `lessons.md`, through the lead):**
+- **Cite a held source at the address the page holds.** Every PMC refusal (d-001, d-003b, d-006, d-007, d-084, d-085 and the b re-sends) was the gate failing to fetch PMC; the same article is held at its Ovid address, where every quote passed at once.
+- **The matcher does not split numbers glued by quote marks or letters** (`24"X24"X16"`): state such a value only if a quote prints it as separate words, or leave it out.
+- **Two years with the same numbers in reverse read as one fact to the NOVELTY gate.** Refused twice (d-082, settle-002); a figure that needs both years should ask a reviewer, not re-send.
+
+**Not done here:** lane B's four CONFLICT items (decay, Woodburn against Bourdillon, refill against removal, Konark's plain stones against Puri's carved ones) wait for the lead's export of the new facts, as lane B found (a conflict may name only exported facts). They are in lane G's list below.
+
+## 9. Second wave
+
+The table in `storyboard.md` ("Published against target (settle, 2026-12-09)") sets what is short. Nine chapters are short of facts (163 in all) and eight of works (52); the page needs 50 more works to reach 145. The method is unchanged (`research-brief.md`); the settle pass's lessons above and lane A's (send the most distinctive lines first; fold a second speaker's phrasing into a held fact with `propose_source` instead of a new fact) apply. **Works can also be raised without new facts:** `propose_source` adds a second source to a held fact, and adds a work to its chapter with no NOVELTY risk.
+
+### 9.1 What each short chapter still needs
+
+**Ch. 3 Khadi to muguni: 10 facts short (works met).**
+- Needs: the names behind kenduadi, kendumundi and kenthumundi (G04); the Odia spellings of the stones and tools in a reviewed source (G06); kochila as a rock (G02); Barbil's pink stone (G33).
+- Not yet tried: the ODOP Jajpur sheet's "Kendumundi" line on its own (lines 5-7; d-069 was refused for its hard-and-soft uses, not for the name); the Kendujhar gazetteer's gloss of khadi as "a piece of soapstone" (lines 3344-3345, flagged by lane C, never sent); the Purnachandra Odia Bhashakosha (archive.org scans) and the GI application's Odia text for G06; later editions of IBM's *Indian Minerals Yearbook* talc chapter; the district survey reports for minor minerals of Mayurbhanj and Kendujhar (decorative stone) not yet read.
+- Searched already: lane B's G01 to G05 searches (khondalite, chlorite, Odisha serpentine and soapstone); lane C's for Barbil's pink stone (no geological source).
+
+**Ch. 4 Inside the stone: 18 facts and 6 works short.**
+- Needs: each mineral's hardness against a steel edge for Odisha's stones (G07); serpentine's sheets and density (G05); foliation and splitting (G08, part held); veins (G09, part held); wetting and colour (G10); micrographs (G19).
+- Not yet tried: the body of Raymahashay and Sharma 1993 (porosity, garnet percentage), through a library copy supplied with `supply_source`; Nayak 2026, *Khondalite: a geological gem* (PGA), if a copy can be supplied; the Dhakotha study's (Jha 2017) remaining material lines and Table 1; studies of khondalite in Odisha's other temples (Lingaraj, Jagannath) as building stone; Behera's chlorite passage re-cut to what b-008's refusal left new.
+- Searched already: lane B's G07, G05, G10 and G19 searches (khondalite physico-mechanical properties; Odisha soapstone Mohs hardness; chisel and talc; conservation optics; open thin sections of Odisha's carving stones).
+- **Likely to stay short** (lesson 48): the science of these stones is written about temples and mines, not about carving; G07, G10 and G19 are named gaps below. A realistic ceiling is about 25 of 30.
+
+**Ch. 5 Reading a block: 14 facts and 6 works short.**
+- Needs: how a block is judged (sound, wetting, grain, all four sides); what flaws cost; quality across Keonjhar's deposits (G24).
+- Not yet tried: Sharma's *Preserving Heritage: Traditional Sculpting Techniques of Sukhuapada Village, Odisha* (Zenodo record 14435749) in full; the DI Odisha diagnostic study's lines on choosing stone; Gaatha's stone-selection paragraphs; the 261-minute session's Odisha passages (English lines about 2006-2098 and 2233-2584) on judging stone; Down To Earth 2020's remaining paragraphs.
+- Searched already: lane A's (a-039, a-072 and a-073 refused as covered or too general); lane C's G24 (no GSI or IBM text compares deposits).
+
+**Ch. 7 The block and the measure: 7 facts short (works met).**
+- Needs: a figure's proportions in an Odishan Shilpa text (G30); how a pointing machine is used in India (G31); the carvers' measuring tools.
+- Not yet tried: a library copy of Boner and Sarma's *Silpa Prakasa* (1966), supplied with `supply_source` by a contributor who holds it; the DI study's measuring lines; Raghunath Mohapatra's Shilpa Sastra practice in a reviewed source.
+- Searched already: lane A's "Silpa Prakasa Odisha temple sculpture proportions tala" and "Odishan iconometry tala proportion"; Britannica's "Pointing" only (too general).
+
+**Ch. 8 Carving: 33 facts and 5 works short (the largest).**
+- Needs: the stages from more sources than the GI and the Centre; time per stage; tools per stage; finishing grits and powders (G14); machines against hand; repairs; Fig. 33's polishing order (no fact holds "polish first" since sb-043 and a-004 were refused) and Fig. 39's warning (a-021, a-069, a-093 refused).
+- Not yet tried: Sharma, Zenodo 14435749 (Sukhuapada techniques) in full; the DI diagnostic study's process lines 355-380 (lane A used 366-373 and 387-397); the EPCH report's (held f44ef485) process and product-development pages; Wikipedia's "Stone carving in Odisha" beyond paragraphs 11 and 12; Gaatha paragraphs 24, 25, 34 and 56-58; the Centre's film *Odisha Stone Carving* (Drive), if its speech is transcribed and supplied.
+- Searched already: lane A's ("stone carving chisel tempering blacksmith Odisha Puri sculptors tools", "Odisha stone carving artisans tools process study"); this pass's "Odisha stone sculpture making process artisans Konark Lalitgiri Sukhuapada study".
+- **Risk:** the NOVELTY gate refused 15 of lane A's carving lines as covered. If the wave cannot pass about 50, the rest is named as a gap.
+
+**Ch. 9 Steel against stone: 16 facts and 6 works short.**
+- Needs: wood against iron on soft and hard stone (G11, part held); the brazed diamond tool (G12); forging, quenching and tempering (G15, G16); Puri's blacksmiths (G17, part held); tuli and guntha (G18).
+- Not yet tried: the DI diagnostic study's full tool list (lines about 385-400); Gaatha's tool paragraphs 59-63 beyond a-090 and a-091; news features on Puri's blacksmiths who make carvers' chisels; the GI application's own Odia tool list.
+- Searched already: lane A's G11, G12, G15 to G18 searches; the dossier and both expert-artisan sessions.
+
+**Ch. 10 Konark's stone and the sea: facts met (+20), 5 works short.**
+- Not yet tried, as second sources (`propose_source`): UNESCO's state of conservation reports for the Sun Temple; the ASI's Konark pages; the body of Raymahashay and Sharma 1993.
+
+**Ch. 11 Odisha's stone country: 26 facts and 5 works short.**
+- Needs: the carving villages and districts; the two belts (G32, G33); forest and quarry in Keonjhar (G28); Konark's past shoreline (G47); quarry photographs (G22, pictures lane).
+- Not yet tried: the Artisan Grade Stone Policy 2021 (supplied `d0c30509`) and its list of carving villages (Tapang, Ghatikia, ... Barangapally), flagged by lane B and never sent; the Kendujhar DSR's granite lines 220-229 (Palaspanga dyke), flagged by lane B; the Jajpur DSR's lines 187-215 beyond c-008 and c-009; the Orissa District Gazetteers of Puri, Cuttack, Balasore and Khordha (archive.org, the same series as the Kendujhar and Mayurbhanj volumes used); the ODOP pages of Cuttack, Balasore and Puri; Jana et al. 2016 (supplied) beyond c-079 to c-083.
+- Searched already: lane C's (section 3 of `research-c.md`), including the quarry pictures and GSI Bhukosh (not usable: its licence).
+
+**Ch. 14 Dust and the body: 5 facts and 10 works short.**
+- Needs: measured dust by hand and machine (G50); respirable size (G51); talc dust (G53); hand-arm vibration (G55); silicosis and TB in Odisha (G56). Works more than facts: the chapter rests on 8 works.
+- Not yet tried: NHRC's eastern-region silicosis review (2012) and *Interventions on Silicosis* (2016), whose text lane D holds locally (`laned/dl3/nhrc.txt` in the session scratchpad), supplied with `supply_source`; Odisha's silicosis assistance or board in the Odisha Gazette; the Thai study of stone carvers that Ojha et al. cite (25.4%); other IJOEM studies of Indian stone workers; Agra's 35 HEALTH facts as kin (link, never restate).
+- Searched already: lane D's (OpenAlex, Crossref, Europe PMC, CORE, web, for particle sizes, talc dust and vibration among Indian carvers; the Jaipur ergonomics paper answered 403).
+
+**Ch. 15 The carvers: 34 facts and 9 works short (with ch. 8, the largest).**
+- Needs: who carves, how many, where they learned, women and the young, the association, Pathuria Sahi and the other carving villages, the makers' own words.
+- Not yet tried: the DI Odisha diagnostic study's lines 440-489 (market channels and margins; about 80 vending units in Konark, an association of 52 members; 20 outlets on Puri's beach and 20 on Badadanda) and its artisan counts, the stronger source for Gaatha's numbers; Gaatha paragraphs 19 (5,620 artisans), 21, 22 and 57-58 (skilled and semi-skilled counts, who carves the face; aggregate earnings only); the Artisan Grade Stone Policy's "About 25 thousand stone craftsperson in the State"; Naskar 2011, *A Study Among the Stone Carvers of Eastern India in Search for Cultural Continuity* (SSRN, doi 10.2139/ssrn.1916142, open copy); Sharma's case study of Sukhuapada (Zenodo 14435363, CC BY 4.0) in full, not its abstract; *Passion for the stone* (New Indian Express, 17 March 2013); *Raghunath Mohapatra: the sculptor who dared to dream big* (The Hindu, 2021); Mishra 2024 on SFURTI artisans (Zenodo 10974693, CC BY 4.0), if it covers stone; the dossier's artist pension and health-card lines, quoted without a named person or a death beside them.
+- Searched already: lane D's G69 (no census count; Panda 2009 paywalled); this pass's "Pathuria Sahi stone carvers Puri families".
+
+**Ch. 17 Kin: choose about 23 more kin facts** on Mysuru-Stone-Carving, Mahabalipuram-Stone-Sculpture, Varanasi-Soft-Stone-Jali-Work and Agra-Marble-Inlay (lane D's table holds 12), each cited with the stitch's `--with`, none proposed here.
+
+**Ch. 19 Where the sources differ: about 14 more disputes to record.** Eight are recorded on the page and five open questions. Sixteen candidates, each with the facts it joins (CONFLICT items through `propose_structure`, after the lead's export):
+1. Why Konark decayed: bf67e5a1 and 0b3b7baf (poor, easily weathered) against 75b8abae (2.4 mm in 750 years) and 6fade628 (satisfactory condition).
+2. Who ordered the sand fill: 190e652c (Woodburn, 1903) against d5f5ea51 (Bourdillon).
+3. The sand: 79bd2049 (CBRI: refill) against e32e133e and ae46e3bb (remove it).
+4. Repairs: a6ca6c26 (Konark: plain stones) against 427711a7 (Puri: newly carved stones), two practices.
+5. The reserved blocks: 7bcd4dac (for artisans) against 580ac2aa (for ABADHA's heritage project).
+6. Dhakotha's stone: a90e3188 (self-dependent, 2010-2011) against f153f47f and 058d00fe (restrictions; the stone of 15 to 20 years ago gone).
+7. Dhakotha's carvers: 8b8bde1c (about 400) against e5af9bbd (a few dozen).
+8. The wheel: ce5a110b (seasons and months) against 3f01054d (a sundial).
+9. Raghunath Mohapatra's Padma Vibhushan: 3d985234 (2013) against OdishaTV's 2018 (the OdishaTV line must be held first).
+10. Sharpening on sandstone: a9b2a526 (the dossier: "completely sharp") against the 261-minute session's line 2292 ("completely blunt"): a reviewer of the audio settles it first.
+11. The quarries' closed months: 5a043b77 (June to September) against eb43df0e (July to November).
+12. The stone's price: 72236881 (flawed against good) against f5198f21 (then against now).
+13. The markup: 571bdc8d (8 to 10 times per kg) against cd9246c8 (3,500 to 4,000 from 1,000 per quintal).
+14. Striking against scraping: 6de2355b (mallet and hammer) against 17301c64 (soft stone scraped), already flagged as sources differ.
+15. Pathuria Sahi: 0b616538 (15 to 20 families) against 02cd90b1 (28 to 30 in the association).
+16. Khondalite's workability: 8a849942 and 70817ed8 (weathered, moderately hard, suits carving) against 2bdf9f2d (Sukhuapoda's brittle), already flagged as sources differ.
+
+### 9.2 The lanes
+
+Three lanes that share no chapter. Each owns its sources as listed, so no two read the same lines (lane D's lesson: lanes C and D sent the same press facts minutes apart). The Centre's transcripts and dossier are shared by subject: stone and tool lines to E, process and health lines to F, people and market lines to G. At most 100 proposals each, batches of 20; the account's 480 reads an hour are shared with the Nizamabad pair.
+
+| Lane | Key | Chapters | Facts to bring | Works to add | Sources it owns |
+|---|---|---|---|---|---|
+| **E. Stone and steel** | `ksc-e-` | 1 (the lens), 3, 4, 5, 9; ch. 10's works by `propose_source` | about 55 (3: 10, 4: 18, 5: 14, 9: 16, less what cannot be found) | about 25 (4: 6, 5: 6, 9: 6, 10: 5) | geology and petrography (DSRs' geology lines, IBM, Jha 2017's material lines, Behera and Mitra on stone, the Orissa Review mineral survey, Raymahashay and Sharma's body), Odia dictionaries and the GI's Odia, ODOP Jajpur's stone line, the Kendujhar gazetteer's khadi gloss, the DI study's and Gaatha's tool lines, Sharma 14435749's stone-judging passages, UNESCO's state of conservation reports |
+| **F. The bench and the body** | `ksc-f-` | 7, 8, 14 | about 45 (7: 7, 8: 33, 14: 5) | about 15 (8: 5, 14: 10) | the DI study's process lines, Gaatha's process paragraphs, the EPCH report's process pages, Sharma 14435749's process passages, Wikipedia's remaining paragraphs, the 261-minute session's Odisha passages, a supplied *Silpa Prakasa*, NHRC (supplied), Odisha's silicosis provisions, the Thai carvers' study and other Indian stone-worker health studies |
+| **G. Land, people, kin and disputes** | `ksc-g-` | 11, 15, 17 (choose), 19 (structure) | about 60 (11: 26, 15: 34), about 23 kin facts chosen, about 14 CONFLICT items | about 14 (11: 5, 15: 9) | the Artisan Grade Stone Policy 2021, the Kendujhar and Jajpur DSRs' land lines, the district gazetteers of Puri, Cuttack, Balasore and Khordha, the ODOP district pages, Jana et al. 2016, the DI study's market and people lines, Gaatha's people paragraphs, Naskar 2011, Sharma 14435363, the New Indian Express and The Hindu profiles, Mishra 2024, the dossier's people lines, the kin pages |
+
+### 9.3 Shortfalls that sources cannot meet (lesson 48)
+
+Named gaps: each was searched and nothing that exists, open and about this craft, holds it. Each figure's "If the research fails" line applies.
+
+| Gap | Chapter, figure | What was searched | Becomes |
+|---|---|---|---|
+| G07 each stone's hardness against a steel edge | 1 (lens), 4, Fig. 14 | lane B: khondalite physico-mechanical properties; Odisha soapstone Mohs hardness; chisel and talc (scholarly and web); only the Orissa Review gem table (quartz 7.0, garnet 6.5 to 7.5, b-049) | Fig. 1 drops its lens; Fig. 14 carries the cited behaviours and the gem table's two hardnesses only |
+| G10 why wetting shows colour | 4, Fig. 16 | lane B: conservation optics of wet stone naming an Indian stone | Fig. 16 is the swatch and the two held sentences (sb-019, 6010b815) |
+| G19 micrographs of Odisha's carving stones | 4, Fig. 13 | lane B: open-licence thin sections of khondalite, chlorite, soapstone | Fig. 13 is dropped, as the storyboard foresaw |
+| G05 serpentine's density in Odisha | 3, 4, Fig. 8 | lane B: Odisha serpentine; the Baula-Nuasahi ultramafics (only PGE and chromite geology) | Fig. 8 draws the formula's counted elements |
+| G15, G16 forging, quenching and tempering of Odisha's chisels | 9, Fig. 43 | lane A: "stone carving chisel tempering blacksmith Odisha Puri sculptors tools", "Odisha stone carving artisans tools process study"; the dossier and both expert-artisan sessions (only Mahabalipuram and Mysuru lines, kin) | Fig. 43 shows the blacksmith from a-035 and sb-052; the heat treatment is linked to the kin pages |
+| G18 tuli and guntha | 9, Fig. 40 | the transcripts, the dossier, the GI application, Wikipedia, both expert-artisan sessions | Fig. 40 lists them unglossed, as the GI does |
+| G30 a Shilpa text's proportions | 7, Fig. 29 | lane A: "Silpa Prakasa Odisha temple sculpture proportions tala", "Odishan iconometry tala proportion"; no open copy (copies on dokumen.pub and Scribd are not citable); IJTK 2025 answered its landing page only | open until a contributor supplies a library copy; otherwise Fig. 29 rests on sb-035, a-065, a-080 |
+| G31 the pointing machine in India | 7, Fig. 31 | lane A: only Britannica's general "Pointing" | Fig. 31 rests on sb-036 and a-066 |
+| G23 pumping a flooded quarry | 6, Fig. 22 | lane C: the dossier's pumping line is a Cheekpur speaker's, not Odisha's; Odisha mining news | Fig. 22 draws the closed months and the stock (sb-005, sb-006, c-017) |
+| G51, G53, G55 respirable size, talc dust, hand-arm vibration among Indian carvers | 14, Figs. 68, 71 | lane D: OpenAlex, Crossref, Europe PMC, CORE and web; the Jaipur stone-carving ergonomics paper (Work, 2010) answered 403 | Fig. 68 says "extra fine" (d-072) and no size; Fig. 71's shaking rests on a-007 |
+| G47 a dated shoreline at Konark | 11, Fig. 56 | lane C: coastal geomorphology of the Odisha coast; ASI | Fig. 56 draws the palaeo-channel and the reported coast, undated |
+| G65 the Mukteswar temple's date | 12, Fig. 58 | lane D: Incredible India (empty); IGNCA forms (minor shrines only) | Fig. 58 holds Lingaraja's date only |
+| G33 Barbil's pink stone as a rock | 3, 11 | lane C: no geological source | the pink stone stays the EPCH's words (c2dbf258) |
+| G27 the rule that seizes raw stone | 6, 13, Fig. 63 | lane C: the Directorate of Handicrafts' "Notification for SoP" refused from this machine (robots, connection refused) | open: a contributor in India can supply it |
+
+If the wave ends short in ch. 8 (the gate's NOVELTY) or ch. 4 (the literature), the remainder is added to this table with the wave's searches, so every chapter is at target or names its shortfall before the build (lesson 48).

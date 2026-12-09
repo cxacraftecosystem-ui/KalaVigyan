@@ -1271,6 +1271,36 @@ Each chapter's cited sentences and works at or above its counterpart in Bamboo R
 
 After the settle pass, the research lead writes each chapter's published facts and new works beside these targets (the skill, phase 2).
 
+## Published against target (settle, 2026-12-09)
+
+Read 2026-12-09 at 17:04 UTC from the page's own record (`/api/crafts/Konark-Stone-Carving/page`, the same facts `get_page`'s brief lists): **468 published facts and 95 distinct works** (the page lists 99 source records; four are the same address twice). Every fact is counted once, in the chapter of its home figure: the lanes' logs give the home of each lane fact; a fact held before this run takes the first figure whose "Research: Held" line names it, with 26 set by hand from "Where each central fact is told" (17301c64 and sb-019 in Fig. 1; 81a14b29 in Fig. 62; 7f0b4bb6 in Fig. 40; sb-052 in Fig. 43; 0451d4a5 in Fig. 36; sb-007 in Fig. 26; sb-050 in Fig. 50; sb-028b, sb-040b, sb-042b in Figs. 42, 35, 37; and the rest by subject). Facts count against sentences one to one, as "The targets" did. "New" works are those no fact held before this run cites (77 of the 95, the Centre's own record among them). The settle pass's own outcomes are in `research-gaps.md`, section 8; the second wave is section 9.
+
+| # | Chapter | Target sentences | Target works | Facts published, homed here | Works they cite (new this wave) | Short: facts | Short: works | Where the facts sit |
+|---|---|---|---|---|---|---|---|---|
+| 0 | Opening | 6 | 9 | 0 (cites homes elsewhere) | all its facts published | 0 | 0 | masthead sentences 1 to 6 name a92948b8, e1c51a25, 9e191521, a3d4627c, 17301c64, sb-019, sb-029, sb-056, sb-001, sb-008, 81a14b29, df56ff68, bf67e5a1: all published |
+| 1 | The answer | 6 | 7 | 2 | 2 (1) | 0 by links | 0 by links | Fig. 1 homes 17301c64 and sb-019; it draws a3d4627c, sb-020, a-003 (7e4e9aa0), sb-028b, d-060 (4080d41e). Its lens waits on G07 (named gap below) |
+| 2 | The work | 28 | 10 | 40 | 17 (10) | **met (+12)** | met | Fig. 2: 10, Fig. 3: 12, Fig. 4: 8, Fig. 5: 4, Fig. 6: 6 |
+| 3 | Khadi to muguni | 58 | 22 | 48 | 23 (15) | **10** | met | Fig. 7: 17, Fig. 8: 6, Fig. 9: 6, Fig. 10: 14, Fig. 11: 4, Fig. 12: 1 |
+| 4 | Inside the stone | 30 | 13 | 12 | 7 (7) | **18** | **6** | Fig. 13: 2, Fig. 14: 3, Fig. 15: 2, Fig. 16: 0, Fig. 17: 5 |
+| 5 | Reading a block | 25 | 13 | 11 | 7 (6) | **14** | **6** | Fig. 18: 4, Fig. 19: 0, Fig. 20: 2, Fig. 21: 5 |
+| 6 | Out of the hill | 36 | 18 | 39 | 20 (20) | **met (+3)** | met | Fig. 22: 7, Fig. 23: 8, Fig. 24: 3, Fig. 25: 20, Fig. 26: 1 |
+| 7 | The block and the measure | 22 | 10 | 15 | 10 (8) | **7** | met | Fig. 27: 4, Fig. 28: 5, Fig. 29: 3, Fig. 30: 1, Fig. 31: 2 |
+| 8 | Carving | 66 | 15 | 33 | 10 (7) | **33** | **5** | Fig. 32: 9, Fig. 33: 0, Fig. 34: 4, Fig. 35: 5, Fig. 36: 4, Fig. 37: 7, Fig. 38: 4, Fig. 39: 0 |
+| 9 | Steel against stone | 34 | 18 | 18 | 12 (10) | **16** | **6** | Fig. 40: 7, Fig. 41: 2, Fig. 42: 3, Fig. 43: 2, Fig. 44: 1, Fig. 45: 3 |
+| 10 | Konark's stone and the sea | 36 | 20 | 56 | 15 (12) | **met (+20)** | **5** | Fig. 46: 12, Fig. 47: 10, Fig. 48: 12, Fig. 49: 12, Fig. 50: 4, Fig. 51: 6 |
+| 11 | Odisha's stone country | 62 | 28 | 36 | 23 (19) | **26** | **5** | Fig. 52: 12, Fig. 53: 7, Fig. 54: 2, Fig. 55: 1, Fig. 56: 6, Fig. 57: 8 |
+| 12 | History | 50 | 22 | 63 | 29 (16) | **met (+13)** | met | Fig. 58: 24, Fig. 59: 4, Fig. 60: 18, Fig. 61: 17 |
+| 13 | Market and law | 50 | 21 | 50 | 29 (22) | **met** | met | Fig. 62: 12, Fig. 63: 2, Fig. 64: 7, Fig. 65: 20, Fig. 66: 9 |
+| 14 | Dust and the body | 34 | 18 | 29 | 8 (8) | **5** | **10** | Fig. 67: 2, Fig. 68: 7, Fig. 69: 7, Fig. 70: 6, Fig. 71: 7 |
+| 15 | The carvers | 50 | 19 | 16 | 10 (9) | **34** | **9** | Fig. 72: 0, Fig. 73: 5, Fig. 74: 5, Fig. 75: 6 |
+| 16 | What if | 15 | 17 | links | links | 0 | 0 | each card links a home above |
+| 17 | Kin | 35 | 31 | 0 here (kin facts stay on their pages) | 12 kin facts chosen on 4 pages (`research-d.md`) | **about 23 kin facts to choose** | **to count once chosen** | cited with the stitch's `--with`, never proposed here |
+| 18 | Reading tools | 80 (30 translated) | 25 | site | site | 0 | 0 | the site's tools |
+| 19 | Where the sources differ | 45 | 45 | 8 disputes recorded on the page | the works of the facts they join | **about 14 more disputes to record** | as they land | recorded: khadipathara, the main stone, the Narasimha panels' stone, the horses, the wheels, who inspects, the GI filing year, Sudarshan Sahoo's Milton Keynes panel; 5 open questions also recorded; 16 candidates are listed in `research-gaps.md`, section 9 |
+| | **The page** | **768** | **≥ 145 (≥ 125 its own)** | **468** | **95 (77 new)** | **163 in nine chapters** (48 over in five do not offset) | **52 in eight chapters; 50 to reach 145** | |
+
+**What the table says.** Chapters 2, 6, 10, 12 and 13 are at or over target. Nine are short: most of all **8 Carving (33)**, **15 The carvers (34)**, **11 Odisha's stone country (26)**, **4 Inside the stone (18)** and **9 Steel against stone (16)**, then 5 (14), 3 (10), 7 (7) and 14 (5). Works are short in eight chapters, most in 14 (10) and 15 (9). Of the 768 sentences, 187 (Opening, the answer, what-if, reading tools, kin and the differ board) are carried by links, site tools, kin pages and disputes; the other 581 rest on facts homed in chapters 2 to 15, which hold 466. The build does not start until each short chapter reaches target or names its shortfall as a gap (lesson 48): the second wave and the named gaps are in `research-gaps.md`, section 9.
+
 ## Pictures, slot by slot
 
 Licences under ground rule 7. Every picture recompressed before review (lesson 30). **No picture in two slots.** The 32 field photographs are the tools on their grids; the Drive's film and volunteers' photographs (still downloading when this was written) fill the slots marked "Drive", by the pictures lane.
