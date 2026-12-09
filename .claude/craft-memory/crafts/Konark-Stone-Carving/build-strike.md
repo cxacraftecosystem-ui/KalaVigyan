@@ -4,7 +4,7 @@ Lane strike, 2026-12-09, worktree `C:/dev/IIT/kvb-ksc-strike`, branch `craft-lan
 
 ## Sentences
 
-106 cited sentences against the lane's target of 134: masthead 6 (target 6), answer 4 (6), stones 57 (58), inside 18 (30), tools 21 (34). Every sentence cites published facts read whole from `citations.json` after `--fetch`; each fact sits in one figure, and the other figures name it in a phrase with a link. Chapters 4 and 9 stay short because research did (`research-gaps.md` 9.3 and `research-e.md`, "Named gaps"): G07, G10 and G19 for chapter 4; G12, G15, G16 and G18 for chapter 9. No fact held for these chapters was left out.
+104 cited sentences against the lane's target of 134: masthead 6 (target 6), answer 4 (6), stones 55 (58), inside 18 (30), tools 21 (34); 38 works on the lane's stitched page. Every sentence cites published facts read whole from `citations.json` after `--fetch`; each fact sits in one figure, and the other figures name it in a phrase with a link. Chapters 4 and 9 stay short because research did (`research-gaps.md` 9.3 and `research-e.md`, "Named gaps"): G07, G10 and G19 for chapter 4; G12, G15, G16 and G18 for chapter 9. No fact held for these chapters was left out.
 
 ## Figures
 
@@ -38,7 +38,11 @@ Lane strike, 2026-12-09, worktree `C:/dev/IIT/kvb-ksc-strike`, branch `craft-lan
 
 | Run | Commit | What it showed | Cleared |
 |---|---|---|---|
-| 48373540116 | f3e28a44 | (filled below after the run) | |
+| 48373540116 | f3e28a44 | Every hard gate passed (19 figures, 104 of 104 sentences cited, no console error, no overflow, no accessibility violation, 0.74 MB first load). Checks: 0 blank columns, 0 small labels, 0 small targets; 10 thin strokes under 3:1 in dark (Fig. 15's thin vein on the panel; Fig. 10's stone outlines and leader; Fig. 1's notch; Fig. 14's grains; Fig. 17's bands and notch); 4 facts told twice. Screens: Fig. 40's fine-chisel tile overlapped the engraving tools at 1440; Fig. 1 small in its band. | first render |
+| 48374646495 | 5ba43b8c | Every hard gate passed. Checks: 0 blank columns, 0 small labels, 0 small targets, 0 dark strokes; 4 facts told twice (below). Screens: the kit tiles stand apart; Fig. 1 a quarter larger. | the 10 dark strokes (outlines dropped from stone fills, the thin vein and the leader in the line token at 2 px, the bands at full ink); the tile overlap; Fig. 1's size |
+| (last) | (last commit) | Fig. 1's chisel, mallet and hammer take fixed material colours (silver, pale, lamp black), so the iron head no longer turns light in dark mode. Started before stopping; not read. | |
+
+**Left open, and why.** "Facts told in more than one chapter" lists a3d4627c, 17301c64, 7687427a and bfb7d580, each in the opening and in its home figure. The check counts the masthead as a chapter; the build brief makes the masthead's six sentences the one sanctioned retelling of their homes' facts, so these four stay. The check is right that they repeat; the brief chose it.
 
 ## For other lanes
 
@@ -59,4 +63,6 @@ Lane strike, 2026-12-09, worktree `C:/dev/IIT/kvb-ksc-strike`, branch `craft-lan
 
 ## Tokens and minutes
 
-(filled at the end of the run)
+- **Minutes:** about 185, from about 21:20 to 00:25 IST (reading the skill, lessons, brief, storyboard, logs and pictures about 45; the masthead and four chapters about 95; two renders and their fixes about 45).
+- **Tokens:** about 420,000 read (the skill, ground rules, lessons, brief, storyboard, the research logs, 16 grid photographs and 9 screen crops among them) and about 95,000 written, estimated from the session's size; the session's own meter is the authority.
+- **Gate cost:** none; this lane proposed no facts.
