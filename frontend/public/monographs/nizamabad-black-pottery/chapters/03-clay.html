@@ -1,8 +1,8 @@
 <section class="kv-ch" id="clay" data-label="Pond clay: judged by hand, and running out" data-rail="Clay" aria-labelledby="clay-h">
 <style>
-#clay { --cl-edge: var(--dye-nbp-line); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #clay { --cl-edge: var(--ink-1); } }
-:root[data-theme="dark"] #clay { --cl-edge: var(--ink-1); }
+#clay { --cl-edge: var(--dye-nbp-line); --cl-ew: 1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #clay { --cl-edge: var(--ink-1); --cl-ew: 0; } }
+:root[data-theme="dark"] #clay { --cl-edge: var(--ink-1); --cl-ew: 0; }
 #clay .tick, #clay .leader { stroke: var(--dye-nbp-line); stroke-width: 1; fill: none; }
 #clay .axis { stroke: var(--dye-nbp-line); stroke-width: 1.4; fill: none; }
 #clay svg[data-fit] .lab.cl-halo { paint-order: stroke; stroke: var(--sunk); stroke-width: 3px; stroke-linejoin: round; }
@@ -44,12 +44,12 @@
 #fig-judge-pond[data-state="smooth"] .sandy, #fig-judge-pond[data-state="sandy"] .smooth { opacity: 0.25; }
 #fig-pond-lives { --fig-drawing-max: 560px; }
 #fig-pond-lives .bank { fill: var(--earth-2); stroke: var(--cl-edge); stroke-width: 1; }
-#fig-pond-lives .bed { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1; }
+#fig-pond-lives .bed { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: calc(1px * var(--cl-ew)); }
 #fig-pond-lives .water { fill: var(--series-rain); fill-opacity: 0.55; }
-#fig-pond-lives .an { fill: var(--earth-4); stroke: var(--dye-nbp-black); stroke-width: 0.5; }
+#fig-pond-lives .an { fill: var(--dye-nbp-black); stroke: none; }
 #fig-pond-lives .peb { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-black); stroke-width: 0.8; }
 #fig-pond-lives .poly { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.8; stroke-linecap: round; }
-#fig-pond-lives .net { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.4; stroke-dasharray: 2 2; }
+#fig-pond-lives .net { fill: none; stroke: var(--cl-edge); stroke-width: 1.4; stroke-dasharray: 2 2; }
 #fig-pond-lives .fish { fill: var(--raised); stroke: var(--cl-edge); stroke-width: 0.8; }
 #fig-pond-lives .press { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.2; stroke-linecap: round; }
 #fig-pond-lives[data-state="then"] [data-show]:not([data-show~="then"]), #fig-pond-lives[data-state="now"] [data-show]:not([data-show~="now"]), #fig-pond-lives[data-state="fish"] [data-show]:not([data-show~="fish"]) { display: none; }
@@ -66,7 +66,9 @@
 #fig-water-ladder { --fig-drawing-max: 560px; }
 #fig-water-ladder .vunder { fill: var(--dye-nbp-black); }
 #fig-water-ladder .vunder ~ .vl, #fig-water-ladder .vunder ~ .vm { display: none; }
-#fig-water-ladder .vb { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 1.6; }
+#fig-water-ladder .vb { fill: var(--dye-nbp-clay); stroke: var(--cl-edge); stroke-width: 1.6; }
+#fig-water-ladder .vb.dry { stroke: var(--dye-nbp-black); stroke-width: calc(1.6px * var(--cl-ew)); }
+#fig-water-ladder .wet-s .vl, #fig-water-ladder .wet-s .vm, #fig-water-ladder .damp-s .vl, #fig-water-ladder .damp-s .vm { stroke: var(--cl-edge); }
 #fig-water-ladder .wet { fill-opacity: 0.45; }
 #fig-water-ladder .damp { fill-opacity: 0.72; }
 #fig-water-ladder .vl, #fig-water-ladder .vm { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1.2; }
@@ -251,8 +253,8 @@
 <path class="water" data-show="then" d="M66 74C96 120 232 120 262 74Z"/>
 <path class="water" data-show="now" d="M104 106C130 124 198 124 224 106Z"/>
 <path class="water" data-show="fish" d="M42 42C70 44 86 128 164 128C242 128 258 44 286 42Z"/>
-<g data-show="then"><path class="an" transform="translate(112 64) scale(2.4)" d="M0.6 5.2Q0.6 2.4 3.6 2.4H11.6Q12.8 2.4 13.4 3.2L12.6 0.8L14.6 2.6L15.6 4.6L15.2 6.8L13.6 6.8V8.6H12.6V11.6H11.4V8.6H5V11.6H3.8V8.6Q0.6 8.4 0.6 6.2Z"/><path class="an" transform="translate(178 66) scale(2.2)" d="M1.8 5.2Q1.8 3 4.4 3H8.6L9.8 1.6L11 3H12.4L14.6 3.6L15.2 5.6L13.4 5.8V8.2H12.4V11.6H11.2V8.2H5V11.6H3.8V8.2Q1.8 8 1.8 6.2Z"/><path class="press" d="M128 100V112M138 100V114M210 102V114M220 102V112"/></g>
-<g data-show="now"><g class="peb"><circle cx="98" cy="110" r="3"/><circle cx="132" cy="130" r="2.4"/><circle cx="188" cy="132" r="3.2"/><circle cx="236" cy="104" r="2.6"/><circle cx="160" cy="134" r="2"/><circle cx="214" cy="124" r="2.2"/></g><path class="poly" d="M112 122q4 -4 8 0t8 0M196 126q4 -4 8 0t8 0M240 92q3 -4 6 0t6 0"/></g>
+<g data-show="then"><path class="an" transform="translate(112 64) scale(2.4)" d="M0.6 5.2Q0.6 2.4 3.6 2.4H11.6Q12.8 2.4 13.4 3.2L12.6 0.8L14.6 2.6L15.6 4.6L15.2 6.8L13.6 6.8V8.6H12.6V11.6H11.4V8.6H5V11.6H3.8V8.6Q0.6 8.4 0.6 6.2Z"/><path class="an" transform="translate(178 66) scale(2.2)" d="M1.8 5.2Q1.8 3 4.4 3H8.6L9.8 1.6L11 3H12.4L14.6 3.6L15.2 5.6L13.4 5.8V8.2H12.4V11.6H11.2V8.2H5V11.6H3.8V8.2Q1.8 8 1.8 6.2Z"/></g>
+<g data-show="now"><g class="peb"><circle cx="126" cy="132" r="2.4"/><circle cx="150" cy="135" r="2.6"/><circle cx="178" cy="135" r="2.2"/><circle cx="204" cy="131" r="2.4"/></g><path class="poly" d="M134 135q3 -3 6 0t6 0M188 135q3 -3 6 0t6 0"/></g>
 <g data-show="fish"><path class="net" d="M60 40V132M268 40V132M60 52H268"/><path class="fish" d="M120 88q10 -8 20 0q-10 8 -20 0zm20 0l6 -5v10z"/><path class="fish" d="M180 102q10 -8 20 0q-10 8 -20 0zm20 0l6 -5v10z"/></g>
 <text class="lab strong" data-show="then" x="164" y="22" text-anchor="middle">then: buffaloes and cows bathe;</text>
 <text class="lab" data-show="then" x="164" y="36" text-anchor="middle">their feet work the clay</text>

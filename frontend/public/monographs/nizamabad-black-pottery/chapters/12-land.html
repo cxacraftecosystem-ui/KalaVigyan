@@ -1,8 +1,8 @@
 <section class="kv-ch" id="land" data-label="Azamgarh’s ponds: the plain the clay comes from" data-rail="Land" aria-labelledby="land-h">
 <style>
-#land { --ld-edge: var(--dye-nbp-line); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #land { --ld-edge: var(--ink-1); } }
-:root[data-theme="dark"] #land { --ld-edge: var(--ink-1); }
+#land { --ld-edge: var(--dye-nbp-line); --ld-ew: 1; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #land { --ld-edge: var(--ink-1); --ld-ew: 0; } }
+:root[data-theme="dark"] #land { --ld-edge: var(--ink-1); --ld-ew: 0; }
 #land .ld-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: var(--space-5); }
 #land .ld-open > * { min-width: 0; }
 #land .ld-open .plate { margin: 0; }
@@ -88,10 +88,10 @@
 #fig-under-ponds .gs-c2 { fill: var(--earth-2); }
 #fig-under-ponds .gs-c3 { fill: var(--earth-3); }
 #fig-goats-cattle { --fig-drawing-max: 560px; }
-#fig-goats-cattle .an { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: 0.7; stroke-linejoin: round; }
+#fig-goats-cattle .an { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-black); stroke-width: calc(0.7px * var(--ld-ew)); stroke-linejoin: round; }
 #fig-goats-cattle .an.buf { fill: var(--earth-4); }
 #fig-goats-cattle .an.cow { fill: var(--dye-nbp-silver); }
-#fig-goats-cattle .an.sheep { fill: var(--raised); stroke: var(--ld-edge); }
+#fig-goats-cattle .an.sheep { fill: var(--dye-nbp-sheen); }
 #fig-goats-cattle .an-none { fill: url(#fig-goats-cattle-none); stroke: var(--rule-strong); stroke-width: 1; }
 #fig-goats-cattle .an-x { stroke: var(--rule-strong); stroke-width: 1; }
 #fig-goats-cattle[data-state="y1909"] [data-show="y1971"], #fig-goats-cattle[data-state="y1971"] [data-show="y1909"] { display: none; }
@@ -145,7 +145,7 @@
 <text class="lab ld-halo" x="158" y="92">Tons</text>
 <text class="lab ld-halo" x="4" y="56">Tons enters near</text>
 <text class="lab ld-halo" x="4" y="70">Ahiraula</text>
-<text class="lab ld-halo" x="324" y="130" text-anchor="end">leaves near Chorhar</text>
+<text class="lab ld-halo" x="324" y="154" text-anchor="end">leaves near Chorhar</text>
 <text class="lab strong ld-halo" x="48" y="168">Azamgarh</text>
 <text class="lab strong ld-halo" x="236" y="80">Mau</text>
 <text class="lab ld-halo" data-show="gi" x="324" y="214" text-anchor="end">hatched: the GI’s area</text>
@@ -220,7 +220,6 @@
 <svg viewBox="0 0 328 150" data-fit role="img" aria-labelledby="fig-ponds-by-use-st fig-ponds-by-use-sd"><title id="fig-ponds-by-use-st">A dry pond bed and a potter’s pit no deeper than two metres</title><desc id="fig-ponds-by-use-sd">A section through a village pond in the dry season: the water has shrunk to the middle, and on the exposed bed a pit is dug by hand, its depth marked as no more than 2 metres, the limit under which the Uttar Pradesh rule does not count digging clay for pottery as mining. The drawing is schematic: no source gives the pond’s own depth.</desc>
 <path class="pd-earth" d="M0 40H54C88 40 96 118 164 118C232 118 240 40 274 40H328V150H0Z"/>
 <path class="pd-water" d="M118 100C140 116 188 116 210 100Z"/>
-<path class="pd-dry" d="M54 40C70 40 82 62 94 80L118 100C140 116 188 116 210 100L234 80C246 62 258 40 274 40" fill="none"/>
 <path class="pd-pit" d="M70 56H100V86H70Z"/>
 <path class="pd-dim" d="M108 56V86M104 56H112M104 86H112"/>
 <text class="lab strong" x="116" y="70">2 m at most</text>
