@@ -1,0 +1,386 @@
+<section class="kv-ch" id="inlay" data-label="Silver without silver" data-rail="Inlay" aria-labelledby="inlay-h">
+<style>
+#inlay .in-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#inlay .in-open > * { min-width: 0; }
+#inlay .in-open .plate { margin: 0; }
+#inlay .in-open .plate .ph { aspect-ratio: 4 / 3; }
+#inlay .in-open .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 38%; }
+#inlay .in-draw { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+#inlay .in-draw > * { min-width: 0; }
+#inlay .in-draw svg { display: block; width: 100%; height: auto; }
+#inlay .in-draw .plate { margin: 0; }
+#inlay .in-draw .plate .ph { aspect-ratio: 4 / 5; }
+#inlay .in-draw .plate .ph img { width: 100%; height: 100%; object-fit: cover; }
+#inlay .body { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#inlay .cut { fill: var(--raised); stroke: var(--dye-nbp-silver); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#inlay .sheen { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#inlay .paste { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#inlay .paste-in { fill: var(--dye-nbp-silver); }
+#inlay .grain { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-black); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
+#inlay .hg { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#inlay .hl { fill: var(--raised); opacity: 0.85; }
+#inlay .leader { fill: none; stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#inlay .step-n { fill: var(--ink-1); font-weight: 600; }
+#inlay .panel-rule { stroke: var(--rule-strong); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#inlay .ground-line { stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-groove-filled { --fig-drawing-max: 760px; }
+#fig-groove-filled .fig-drawing { max-width: var(--fig-drawing-max); margin-inline: auto; }
+#fig-eight-recipes .pt-svg { max-width: 520px; margin-inline: auto; }
+#fig-eight-recipes .pt-svg svg { display: block; width: 100%; height: auto; }
+#fig-eight-recipes .pt-cell { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eight-recipes .pt-ghost { fill: none; stroke: var(--rule-strong); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#fig-eight-recipes .pt-sym { fill: var(--dye-nbp-silver); font: 600 20px/1 var(--font-ui); }
+#fig-eight-recipes .pt-name { fill: var(--dye-nbp-silver); }
+#fig-eight-recipes .pt-dot { fill: var(--dye-nbp-silver); }
+#fig-eight-recipes .pt-glass { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-eight-recipes .pt-dot-g { fill: var(--ink-1); }
+#fig-eight-recipes .pt-dot-gone { fill: none; stroke: var(--madder); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-eight-recipes .pt-hi .pt-cell { stroke: var(--indigo); stroke-width: 3px; }
+#fig-eight-recipes .pt-dim { opacity: 0.35; }
+#fig-eight-recipes .ep-key { margin-top: var(--space-5); }
+#fig-eight-recipes .ep-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#fig-eight-recipes .ep-list > li { min-width: 0; padding: var(--space-3); border: 1px solid var(--rule); border-radius: var(--radius-card); background: var(--raised); }
+#fig-eight-recipes .ep-list > li[hidden] { display: none; }
+#fig-eight-recipes .ep-tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; margin: 0 0 var(--space-2); padding: 0; list-style: none; max-width: 300px; }
+#fig-eight-recipes .ep-tiles li { display: grid; place-items: center; min-height: 34px; border: 1px dashed var(--rule-strong); border-radius: 3px; font: 500 var(--text-label)/1 var(--font-ui); color: var(--ink-3); }
+#fig-eight-recipes .ep-tiles li.on { border: 1px solid var(--dye-nbp-line); background: var(--dye-nbp-black); color: var(--dye-nbp-silver); font-weight: 600; }
+#fig-eight-recipes .ep-tiles li.gone { border: 1px solid var(--madder); color: var(--madder); text-decoration: line-through; }
+#fig-eight-recipes .ep-tiles li.glass.on { background: var(--raised); color: var(--ink-1); border: 1px solid var(--ink-1); }
+#fig-eight-recipes .ep-s { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-eight-recipes .ep-by { margin-top: 4px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-eight-recipes .ep-legend { margin-top: var(--space-4); }
+#fig-eight-recipes .ep-legend i { position: absolute; inset-inline-start: 0; top: 0.2em; width: 22px; height: 14px; border-radius: 2px; }
+#fig-eight-recipes .ep-legend .l-on { background: var(--dye-nbp-black); border: 1px solid var(--dye-nbp-line); }
+#fig-eight-recipes .ep-legend .l-off { border: 1px dashed var(--rule-strong); }
+#fig-eight-recipes .ep-legend .l-gone { border: 1px solid var(--madder); background: linear-gradient(to bottom, transparent 45%, var(--madder) 45% 58%, transparent 58%); }
+#fig-amalgam .in-draw .plate .ph { aspect-ratio: 3 / 4; }
+#fig-amalgam .in-draw .plate .ph img { object-position: 50% 62%; }
+#fig-thumb-work .th-thumb path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#fig-thumb-work .skin { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1.2px; }
+#fig-thumb-work .nail { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1px; }
+#fig-thumb-work .crease { fill: none; stroke: var(--dye-nbp-line); stroke-width: 0.8px; }
+#fig-thumb-work .band { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .band-edge { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .groove-empty { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 2px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .groove-full { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 3px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .stroke-path { fill: none; stroke: var(--indigo); stroke-width: 1.4px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
+#fig-thumb-work .th-ctl { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+#fig-thumb-work .th-ctl button { min-height: var(--target); }
+#fig-thumb-work .in-draw .plate .ph { aspect-ratio: 3 / 4; }
+#fig-inlay-rare .beam { stroke: var(--dye-nbp-line); stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .post { stroke: var(--dye-nbp-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .base { fill: var(--sunk); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .cord { stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .pan { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .wt-hg { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .wt-zn { fill: var(--dye-nbp-sheen); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .wt-old { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .wt-lab { fill: var(--dye-nbp-black); font-weight: 600; }
+#fig-inlay-rare .yr { fill: var(--ink-1); font: 600 14px/1 var(--font-ui); }
+#fig-inlay-rare .divider { stroke: var(--rule); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-inlay-rare .rare-svg { max-width: 760px; margin-inline: auto; }
+#fig-inlay-rare .rare-svg svg { display: block; width: 100%; height: auto; }
+#fig-inlay-rare .rare-wide { display: none; }
+@media (min-width: 640px) {
+#fig-eight-recipes .ep-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1024px) {
+#inlay .in-open { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+#inlay .in-draw { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+#fig-eight-recipes .ep-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-inlay-rare .rare-narrow { display: none; }
+#fig-inlay-rare .rare-wide { display: block; }
+}
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-thumb-work .th-move { transition: transform 1.6s var(--ease-inout); } :root:not([data-reduced-motion="true"]) #fig-thumb-work .groove-full { transition: stroke-dashoffset 1.6s var(--ease-inout); } }
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="inlay-h">Silver without silver: a paste of zinc, lead and mercury, rubbed in by the thumb</h2>
+<div class="in-open">
+<div>
+<p class="t-lede"><span class="s" data-src="8ca69c5e">T. N. Mukharji’s Art-Manufactures of India of 1888 found Azamgarh’s pottery generally jet black, with silvery floral patterns that give it the look of bidri ware, and called its process of manufacture a family secret.</span></p>
+<p class="in-d">The secret is now told in a dozen accounts, and they do not agree on the metal. This chapter fills one groove, sets every account’s metals in the periodic table, makes the paste, follows the thumb and prices the metal.</p>
+</div>
+<figure class="plate" id="pic-inlay-rubbing"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-rubbing-inlay-into-vase-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-rubbing-inlay-into-vase-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-rubbing-inlay-into-vase-960.jpg 960w" sizes="(min-width: 1200px) 270px, 100vw" width="960" height="1707" alt="Two hands hold a black vase with a carved pattern over a black plate scattered with silvery granules; one thumb presses on the carved flowers, and a small dropper bottle stands behind." loading="lazy" decoding="async"></div><figcaption><p class="cap">Step 13 of the Centre’s film: a thumb on the carved flowers, the silvery granules on the plate below.</p><p class="credit" data-credit="workshop-film-rubbing-inlay-into-vase"></p></figcaption></figure>
+</div>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-groove-filled" data-facts="d41395d2 d21e6e77 209d014e 2f9e0e27" aria-labelledby="fig-groove-filled-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-groove-filled-t">One groove in three moments: cut, rubbed full, washed to a line</h3>
+<p class="chart-dek"><span class="s" data-src="d41395d2">The GI journal says the grooves of the design are then filled in by hand with a fine silvery powder.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="in-draw">
+<svg viewBox="0 0 328 236" data-fit role="img" aria-labelledby="fig-groove-filled-st fig-groove-filled-sd"><title id="fig-groove-filled-st">A groove in the black body, cut through, in three moments</title><desc id="fig-groove-filled-sd">Three sections through the same carved groove in a black pot’s wall, not to scale. First, carved: an empty groove in the black body under its sheen. Second, rubbed in: silver paste fills the groove and lies smeared across the surface around it. Third, washed with water and polished: the smear is gone and only the line of silver in the groove is left, level with the black surface.</desc>
+<line class="panel-rule" x1="110" y1="30" x2="110" y2="186"/><line class="panel-rule" x1="218" y1="30" x2="218" y2="186"/>
+<text class="lab strong" x="8" y="20"><tspan class="step-n">1</tspan> Carved</text>
+<text class="lab strong" x="116" y="20"><tspan class="step-n">2</tspan> Rubbed in</text>
+<text class="lab strong" x="224" y="20"><tspan class="step-n">3</tspan> Washed, polished</text>
+<path class="body" d="M6 70 H40 L44 70 C46 92 48 104 54 106 C60 104 62 92 64 70 H104 V176 H6 Z"/>
+<path class="cut" d="M44 70 C46 92 48 104 54 106 C60 104 62 92 64 70 Z"/>
+<path class="sheen" d="M6 70 H44 M64 70 H104"/>
+<path class="body" d="M114 70 H148 L152 70 C154 92 156 104 162 106 C168 104 170 92 172 70 H212 V176 H114 Z"/>
+<path class="paste" d="M124 70 C132 64 140 62 148 62 C156 54 168 54 176 62 C186 62 196 65 204 70 L172 70 C170 92 168 104 162 106 C156 104 154 92 152 70 Z"/>
+<circle class="grain" cx="136" cy="64" r="2"/><circle class="grain" cx="160" cy="57" r="2.2"/><circle class="grain" cx="182" cy="63" r="1.8"/><circle class="grain" cx="196" cy="67" r="1.6"/><circle class="grain" cx="166" cy="60" r="1.5"/>
+<path class="body" d="M222 70 H256 L260 70 C262 92 264 104 270 106 C276 104 278 92 280 70 H320 V176 H222 Z"/>
+<path class="paste-in" d="M260 70 C262 92 264 104 270 106 C276 104 278 92 280 70 Z"/>
+<path class="sheen" d="M222 70 H260 M280 70 H320"/>
+<path class="leader" d="M54 112 V200"/><text class="lab" x="8" y="214">the cut, through</text><text class="lab" x="8" y="229">to the body</text>
+<path class="leader" d="M188 60 L200 40"/><text class="lab" x="160" y="36">paste, smeared</text>
+<path class="leader" d="M162 112 V200"/><text class="lab" x="116" y="214">alloy settles</text><text class="lab" x="116" y="229">in the groove</text>
+<path class="leader" d="M300 70 L304 46"/><text class="lab" x="250" y="40">sheen kept</text>
+<path class="leader" d="M270 112 V200"/><text class="lab" x="224" y="214">a silver line,</text><text class="lab" x="224" y="229">level</text>
+</svg>
+<figure class="plate" id="pic-inlay-palm"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-inlaid-vase-in-palm-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1707" alt="A small black vase held in a palm, a flower and leaves in fine silver lines on its body." loading="lazy" decoding="async"></div><figcaption><p class="cap">Moment 3 on a finished vase, from step 14 of the film: only the lines are silver.</p><p class="credit" data-credit="workshop-film-inlaid-vase-in-palm"></p></figcaption></figure>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>Rubbed in with the thumbs</h4><p><span class="s" data-src="d21e6e77">The Centre’s written process for its 2026 workshop calls the silver inlay the final touch: a metallic paste of zinc and mercury, or a lead-mercury blend, rubbed into the carved grooves with the thumbs, where the silver-coloured alloy settles.</span></p></div>
+<div><h4>Washed to a line</h4><p><span class="s" data-src="209d014e">The filled designs are washed with water and polished, so that the silvery powder sticks and shows a silvery hue against the black.</span></p></div>
+<div><h4>Why it stays</h4><p><span class="s" data-src="2f9e0e27">In the account given to Ceramics Technical, the zinc settles in the thin openings, and the etchings do not lose their shine with time.</span></p></div>
+<div class="keep"><h4>Not measured</h4><p>No source gives a groove’s width or depth, so the sections are drawn unscaled: <a href="#not-measured">what nobody has measured</a>. The black surface is cleaned before the inlay in step 12 of <a href="#fig-fourteen-steps">the film’s fourteen steps</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-eight-recipes" data-script="/monographs/nizamabad-black-pottery/figures/fig-eight-recipes.js" data-facts="17e2257a a585e608 fb2d41a3 50a5fa07 34c338fd 68a5ec0e d63e2c29 205b54b1 a088336f 73e23ae3 1ac893cb a20cc988 f18a7240 db1bae5a d21e6e77 42c8b33f" aria-labelledby="fig-eight-recipes-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-eight-recipes-t">One “silver”, sixteen accounts: mercury in most, zinc, tin and lead coming and going</h3>
+<p class="chart-dek">Five metals of the periodic table, set where the table puts them, and glass. Each dot is one account on this page that names the metal. Below, every account is a row of tiles: black with a silver symbol where it names the metal. Choose a metal to see only the accounts that name it.</p>
+</figcaption>
+<div class="fig-body">
+<div class="pt-svg">
+<svg viewBox="0 0 328 224" data-fit role="img" aria-labelledby="fig-eight-recipes-st fig-eight-recipes-sd"><title id="fig-eight-recipes-st">The inlay’s metals in their places in the periodic table</title><desc id="fig-eight-recipes-sd">A fragment of the periodic table, groups 11 to 14 across and periods 4 to 6 down. Zinc sits in group 12, period 4; silver in group 11, period 5; tin in group 14, period 5; mercury in group 12, period 6; lead in group 14, period 6. Glass, not an element, stands apart. Of the sixteen accounts on this page, mercury is named by 12, zinc by 8, tin by 7, lead by 6 with one more that says lead was removed, silver by 3, and glass by 1.</desc>
+<text class="lab" x="40" y="14" text-anchor="middle">11</text><text class="lab" x="112" y="14" text-anchor="middle">12</text><text class="lab" x="184" y="14" text-anchor="middle">13</text><text class="lab" x="256" y="14" text-anchor="middle">14</text>
+<text class="lab" x="314" y="50" text-anchor="middle">4</text><text class="lab" x="314" y="114" text-anchor="middle">5</text><text class="lab" x="314" y="178" text-anchor="middle">6</text>
+<rect class="pt-ghost" x="8" y="22" width="64" height="58" rx="3"/>
+<g class="pt-el" data-el="zn"><rect class="pt-cell" x="80" y="22" width="64" height="58" rx="3"/><text class="pt-sym" x="88" y="46">Zn</text><text class="lab pt-name" x="88" y="62">zinc</text><g class="pt-dots"><circle class="pt-dot" cx="90" cy="72" r="2.4"/><circle class="pt-dot" cx="97" cy="72" r="2.4"/><circle class="pt-dot" cx="104" cy="72" r="2.4"/><circle class="pt-dot" cx="111" cy="72" r="2.4"/><circle class="pt-dot" cx="118" cy="72" r="2.4"/><circle class="pt-dot" cx="125" cy="72" r="2.4"/><circle class="pt-dot" cx="132" cy="72" r="2.4"/><circle class="pt-dot" cx="139" cy="72" r="2.4"/></g></g>
+<rect class="pt-ghost" x="152" y="22" width="64" height="58" rx="3"/><rect class="pt-ghost" x="224" y="22" width="64" height="58" rx="3"/>
+<g class="pt-el" data-el="ag"><rect class="pt-cell" x="8" y="86" width="64" height="58" rx="3"/><text class="pt-sym" x="16" y="110">Ag</text><text class="lab pt-name" x="16" y="126">silver</text><g class="pt-dots"><circle class="pt-dot" cx="18" cy="136" r="2.4"/><circle class="pt-dot" cx="25" cy="136" r="2.4"/><circle class="pt-dot" cx="32" cy="136" r="2.4"/></g></g>
+<rect class="pt-ghost" x="80" y="86" width="64" height="58" rx="3"/><rect class="pt-ghost" x="152" y="86" width="64" height="58" rx="3"/>
+<g class="pt-el" data-el="sn"><rect class="pt-cell" x="224" y="86" width="64" height="58" rx="3"/><text class="pt-sym" x="232" y="110">Sn</text><text class="lab pt-name" x="232" y="126">tin</text><g class="pt-dots"><circle class="pt-dot" cx="234" cy="136" r="2.4"/><circle class="pt-dot" cx="241" cy="136" r="2.4"/><circle class="pt-dot" cx="248" cy="136" r="2.4"/><circle class="pt-dot" cx="255" cy="136" r="2.4"/><circle class="pt-dot" cx="262" cy="136" r="2.4"/><circle class="pt-dot" cx="269" cy="136" r="2.4"/><circle class="pt-dot" cx="276" cy="136" r="2.4"/></g></g>
+<rect class="pt-ghost" x="8" y="150" width="64" height="58" rx="3"/>
+<g class="pt-el" data-el="hg"><rect class="pt-cell" x="80" y="150" width="64" height="58" rx="3"/><text class="pt-sym" x="88" y="172">Hg</text><text class="lab pt-name" x="88" y="187">mercury</text><g class="pt-dots"><circle class="pt-dot" cx="90" cy="197" r="2.2"/><circle class="pt-dot" cx="96" cy="197" r="2.2"/><circle class="pt-dot" cx="102" cy="197" r="2.2"/><circle class="pt-dot" cx="108" cy="197" r="2.2"/><circle class="pt-dot" cx="114" cy="197" r="2.2"/><circle class="pt-dot" cx="120" cy="197" r="2.2"/><circle class="pt-dot" cx="126" cy="197" r="2.2"/><circle class="pt-dot" cx="132" cy="197" r="2.2"/><circle class="pt-dot" cx="138" cy="197" r="2.2"/><circle class="pt-dot" cx="90" cy="203" r="2.2"/><circle class="pt-dot" cx="96" cy="203" r="2.2"/><circle class="pt-dot" cx="102" cy="203" r="2.2"/></g></g>
+<rect class="pt-ghost" x="152" y="150" width="64" height="58" rx="3"/>
+<g class="pt-el" data-el="pb"><rect class="pt-cell" x="224" y="150" width="64" height="58" rx="3"/><text class="pt-sym" x="232" y="174">Pb</text><text class="lab pt-name" x="232" y="190">lead</text><g class="pt-dots"><circle class="pt-dot" cx="234" cy="199" r="2.4"/><circle class="pt-dot" cx="241" cy="199" r="2.4"/><circle class="pt-dot" cx="248" cy="199" r="2.4"/><circle class="pt-dot" cx="255" cy="199" r="2.4"/><circle class="pt-dot" cx="262" cy="199" r="2.4"/><circle class="pt-dot" cx="269" cy="199" r="2.4"/><circle class="pt-dot-gone" cx="276" cy="199" r="2.4"/></g></g>
+<g class="pt-el" data-el="glass"><rect class="pt-glass" x="152" y="96" width="64" height="38" rx="14"/><text class="lab" x="184" y="114" text-anchor="middle">glass</text><circle class="pt-dot-g" cx="184" cy="126" r="2.4"/></g>
+<text class="lab" x="8" y="222">Dots: accounts below that name it; hollow: removed</text>
+</svg>
+</div>
+<div class="fig-key ep-key" role="toolbar" aria-label="Show the accounts that name one metal" aria-controls="fig-eight-recipes-list"><button type="button" aria-pressed="true" data-el="all">All <b>16</b></button><button type="button" aria-pressed="false" data-el="hg">Mercury <b>12</b></button><button type="button" aria-pressed="false" data-el="zn">Zinc <b>8</b></button><button type="button" aria-pressed="false" data-el="sn">Tin <b>7</b></button><button type="button" aria-pressed="false" data-el="pb">Lead <b>7</b></button><button type="button" aria-pressed="false" data-el="ag">Silver <b>3</b></button><button type="button" aria-pressed="false" data-el="glass">Glass <b>1</b></button></div>
+<ol class="ep-list" id="fig-eight-recipes-list">
+<li data-els="pb zn hg"><ul class="ep-tiles" aria-label="Names lead, zinc and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="17e2257a">Several accounts fill the grooves with a mix of lead, zinc and mercury, and one gives the three in equal proportion.</span></p></li>
+<li data-els="pb zn hg"><ul class="ep-tiles" aria-label="Names lead, zinc and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="205b54b1">Wikipedia’s article on the craft says filling the carved design with powdered lead, mercury and zinc in equal proportion was a technique brought from Gujarat under the Mughal rule of Aurangzeb.</span></p></li>
+<li data-els="pb"><ul class="ep-tiles" aria-label="Says lead was used before and has been removed"><li>Zn</li><li>Ag</li><li>Sn</li><li>Hg</li><li class="gone">Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="a585e608">Asked about poisonous materials, a Nizamabad black potter at the Centre’s 2026 workshop said lead was used before but has been removed.</span></p></li>
+<li data-els="zn hg pb"><ul class="ep-tiles" aria-label="Names zinc and mercury, or lead and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s">The Centre’s own written process: zinc and mercury, or a lead-mercury blend, in <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a>.</p></li>
+<li data-els="sn hg pb"><ul class="ep-tiles" aria-label="Names tin, mercury and lead"><li>Zn</li><li>Ag</li><li class="on">Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s">Another potter at the same workshop names tin, mercury and lead, and what packing them does to the thumb, in <a href="#fig-fingerprint">the thumb and the fingerprint</a>.</p></li>
+<li data-els="glass zn hg"><ul class="ep-tiles" aria-label="Names glass, zinc and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass on">glass</li></ul><p class="ep-s"><span class="s" data-src="fb2d41a3">In the account given to Ceramics Technical, the inlay is a mixture of glass, zinc and mercury, filled by hand and rubbed in with the nail.</span></p></li>
+<li data-els="sn"><ul class="ep-tiles" aria-label="Names tin"><li>Zn</li><li>Ag</li><li class="on">Sn</li><li>Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="50a5fa07">The GI journal says tin is rubbed into the incised sections of the design to make the silvery patterns.</span></p></li>
+<li data-els="zn hg"><ul class="ep-tiles" aria-label="Names zinc and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="34c338fd">The Times of India reports that the etched designs are filled with a silver paint made from zinc and mercury.</span></p></li>
+<li data-els="zn hg"><ul class="ep-tiles" aria-label="Names zinc and mercury"><li class="on">Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="68a5ec0e">A Hindi news report says that after the firing the craftsmen carve many kinds of designs on the pots with pointed tools, then fill them with a special mixture of zinc and mercury.</span></p></li>
+<li data-els="zn hg pb sn"><ul class="ep-tiles" aria-label="Names zinc and mercury, and lead or tin amalgams"><li class="on">Zn</li><li>Ag</li><li class="on">Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="d63e2c29">Wikipedia’s article on Nizamabad black clay pottery says the grooves are filled with a silvery powder of zinc and mercury, and that lead or tin amalgams are used too.</span></p></li>
+<li data-els="hg sn"><ul class="ep-tiles" aria-label="Names mercury and tin"><li>Zn</li><li>Ag</li><li class="on">Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="a088336f">Kamaladevi Chattopadhyay’s Handicrafts of India, as Ceramics Technical quotes it, describes incising the pattern after baking and rubbing in mercury and tin.</span></p></li>
+<li data-els="ag hg sn"><ul class="ep-tiles" aria-label="Names silver foil, or mercury and tin"><li>Zn</li><li class="on">Ag</li><li class="on">Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="73e23ae3">The 1911 Azamgarh district gazetteer says that after the baking, silver foil or an amalgam of mercury and tin was rubbed with the thumb nail into lines etched on the unbaked ware.</span></p></li>
+<li data-els="ag hg sn"><ul class="ep-tiles" aria-label="Names silver foil, or more commonly mercury and tin"><li>Zn</li><li class="on">Ag</li><li class="on">Sn</li><li class="on">Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="1ac893cb">Notes on the industries of the United Provinces says Nizamabad’s white lines were made with silver foil or, more commonly, an amalgam of mercury and tin, let into the vessels before they went into the kiln.</span></p></li>
+<li data-els="hg pb"><ul class="ep-tiles" aria-label="Names mercury and lead"><li>Zn</li><li>Ag</li><li>Sn</li><li class="on">Hg</li><li class="on">Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="a20cc988">Pottery Techniques in Peasant India says Nizamabad’s potters, famous for their inlay, make a white powder by mixing mercury and lead, and apply it only to fired pots.</span></p></li>
+<li data-els="sn zn"><ul class="ep-tiles" aria-label="Names tin and zinc"><li class="on">Zn</li><li>Ag</li><li class="on">Sn</li><li>Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="f18a7240">Rustam J. Mehta’s The Handicrafts and Industrial Arts of India says the silvery-black colour of Azamgarh’s pottery is had by adding tin and zinc.</span></p></li>
+<li data-els="ag"><ul class="ep-tiles" aria-label="Names silver, in place of mercury"><li>Zn</li><li class="on">Ag</li><li>Sn</li><li>Hg</li><li>Pb</li><li class="glass">glass</li></ul><p class="ep-s"><span class="s" data-src="db1bae5a">In a craft documentation report, a Nizamabad potter said that for a pot made for the prime minister they used chandi, silver, in place of mercury as the filling.</span></p></li>
+</ol>
+<ul class="fig-legend ep-legend"><li><i class="l-on"></i>The account names the metal</li><li><i class="l-off"></i>It does not</li><li><i class="l-gone"></i>Named as used before, now removed</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 16 accounts as a table</summary><div class="fig-scroll" role="region" aria-label="The accounts and their metals, as a table" tabindex="0"><table><caption>Which metals each account names</caption><thead><tr><th scope="col">Account</th><th scope="col">Metals named</th></tr></thead><tbody>
+<tr><th scope="row">Several accounts, one in equal proportion</th><td>lead, zinc, mercury</td></tr>
+<tr><th scope="row">Wikipedia, on the craft’s history</th><td>lead, mercury, zinc, equal</td></tr>
+<tr><th scope="row">A potter at the Centre’s workshop</th><td>lead, used before, removed</td></tr>
+<tr><th scope="row">The Centre’s written process</th><td>zinc and mercury, or lead and mercury</td></tr>
+<tr><th scope="row">Another potter at the workshop</th><td>tin, mercury, lead</td></tr>
+<tr><th scope="row">Ceramics Technical</th><td>glass, zinc, mercury</td></tr>
+<tr><th scope="row">The GI journal</th><td>tin</td></tr>
+<tr><th scope="row">The Times of India</th><td>zinc, mercury</td></tr>
+<tr><th scope="row">A Hindi news report</th><td>zinc, mercury</td></tr>
+<tr><th scope="row">Wikipedia, on the inlay</th><td>zinc, mercury; lead or tin amalgams</td></tr>
+<tr><th scope="row">Kamaladevi Chattopadhyay</th><td>mercury, tin</td></tr>
+<tr><th scope="row">The 1911 district gazetteer</th><td>silver foil, or mercury and tin</td></tr>
+<tr><th scope="row">Notes on the industries of the United Provinces</th><td>silver foil, more commonly mercury and tin</td></tr>
+<tr><th scope="row">Pottery Techniques in Peasant India</th><td>mercury, lead</td></tr>
+<tr><th scope="row">Rustam J. Mehta</th><td>tin, zinc</td></tr>
+<tr><th scope="row">A craft documentation report</th><td>silver, for one pot, in place of mercury</td></tr>
+</tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-amalgam" data-facts="8fc060f6" aria-labelledby="fig-amalgam-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-amalgam-t">Why mercury makes a paste: a liquid metal that takes other metals in</h3>
+<p class="chart-dek"><span class="s" data-src="8fc060f6">CAMEO defines an amalgam as an alloy of mercury with another metal, such as tin, silver or lead, and says mercury readily combines with other metals to form a soft amalgam.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="in-draw">
+<svg viewBox="0 0 328 196" data-fit role="img" aria-labelledby="fig-amalgam-st fig-amalgam-sd"><title id="fig-amalgam-st">Mercury taking metal grains into a soft paste, in three moments</title><desc id="fig-amalgam-sd">Three moments, drawn without scale or proportion, since no source on this page measures the paste. First, a bead of liquid mercury beside separate grains of another metal. Second, the grains are taken into the bead, which loses its round shape. Third, a soft paste lies flat, grains held through it, ready to be rubbed into a groove.</desc>
+<line class="panel-rule" x1="110" y1="30" x2="110" y2="150"/><line class="panel-rule" x1="218" y1="30" x2="218" y2="150"/>
+<text class="lab strong" x="8" y="20"><tspan class="step-n">1</tspan> Mercury</text>
+<text class="lab strong" x="116" y="20"><tspan class="step-n">2</tspan> Taken in</text>
+<text class="lab strong" x="224" y="20"><tspan class="step-n">3</tspan> Soft paste</text>
+<line class="ground-line" x1="6" y1="128" x2="322" y2="128"/>
+<path class="hg" d="M22 128 C18 106 30 86 50 86 C70 86 82 106 78 128 Z"/><ellipse class="hl" cx="40" cy="100" rx="7" ry="4"/>
+<path class="grain" d="M86 128 L88 120 L94 119 L96 126 Z"/><path class="grain" d="M92 116 L95 110 L101 112 L99 118 Z"/><path class="grain" d="M84 112 L88 107 L92 110 L90 115 Z"/>
+<path class="hg" d="M126 128 C120 112 130 96 148 94 C158 90 172 96 178 108 C186 116 184 124 182 128 Z"/><ellipse class="hl" cx="146" cy="104" rx="6" ry="3"/>
+<path class="grain" d="M140 116 L143 112 L147 114 L145 118 Z"/><path class="grain" d="M160 108 L163 104 L167 106 L165 110 Z"/><path class="grain" d="M168 120 L171 116 L175 118 L173 122 Z"/><path class="grain" d="M190 128 L192 123 L196 124 L197 128 Z"/>
+<path class="hg" d="M228 128 C232 118 246 112 266 112 C286 112 304 118 314 128 Z"/>
+<circle class="grain" cx="244" cy="122" r="1.6"/><circle class="grain" cx="256" cy="118" r="1.6"/><circle class="grain" cx="268" cy="121" r="1.6"/><circle class="grain" cx="280" cy="117" r="1.6"/><circle class="grain" cx="292" cy="122" r="1.6"/><circle class="grain" cx="262" cy="125" r="1.4"/><circle class="grain" cx="300" cy="125" r="1.4"/>
+<path class="leader" d="M50 132 V150"/><text class="lab" x="8" y="164">liquid metal</text>
+<path class="leader" d="M93 132 V150"/><text class="lab" x="60" y="182">grains of zinc, tin or lead</text>
+<path class="leader" d="M160 132 V150"/><text class="lab" x="116" y="164">combines readily</text>
+<path class="leader" d="M270 132 V150"/><text class="lab" x="224" y="164">soft, to be rubbed</text><text class="lab" x="224" y="179">into the groove</text>
+</svg>
+<figure class="plate" id="pic-inlay-granules"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-silvery-granules-on-plate-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1707" alt="Silvery granules on a black plate under a fingertip; above them, a black vase with one flower already silvered." loading="lazy" decoding="async"></div><figcaption><p class="cap">The granules worked on a black plate in step 13 of the film, a flower already silvered above. What they hold is the film title’s, not the frame’s.</p><p class="credit" data-credit="workshop-film-silvery-granules-on-plate"></p></figcaption></figure>
+</div>
+</div>
+<div class="fig-notes">
+<div class="keep"><h4>Not measured</h4><p>No analysis of a Nizamabad paste or a filled groove is held, so the moments are drawn without proportion; every account’s metals are in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a>, and the gap in <a href="#not-measured">what nobody has measured</a>.</p></div>
+<div class="keep"><h4>What it asks of the body</h4><p>What mercury, lead and zinc do to the makers and to the people who eat from the pots is the next chapter’s, from <a href="#fig-table-shelf">metal only where no one eats</a> on.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-thumb-work" data-script="/monographs/nizamabad-black-pottery/figures/fig-thumb-work.js" data-facts="2b7069f4" aria-labelledby="fig-thumb-work-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-thumb-work-t">The inlay’s tool is a thumb, traced from the film</h3>
+<p class="chart-dek"><span class="s" data-src="2b7069f4">A Nizamabad black potter at the Centre’s 2026 workshop said that preparing the paste of lead, zinc and mercury takes practice, to know the proportion that makes it fill properly, and so does carving the nakashi so that the powder fills in properly.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="in-draw">
+<div>
+<svg viewBox="0 0 328 214" data-fit role="img" aria-labelledby="fig-thumb-work-st fig-thumb-work-sd"><title id="fig-thumb-work-st">A thumb pressing paste along a carved band</title><desc id="fig-thumb-work-sd">A thumb traced from step 13 of the Centre’s film lies along a black band edged in silver, its nail forward and its pad on a carved groove. Behind it the groove is filled with silver; the dashed arrow is the stroke the pad travels along the groove. At rest the stroke is finished and the whole groove is silver.</desc>
+<path class="band" d="M8 128 H320 V186 H8 Z"/>
+<path class="band-edge" d="M8 131.5 L13 133.3 L18 131.9 L23 134.8 L28 133.2 L33 135.9 L38 134.3 L43 136.9 L48 135.1 L53 137.5 L58 135.6 L63 138.0 L68 135.9 L73 138.1 L78 135.9 L83 138.0 L88 135.6 L93 137.6 L98 135.1 L103 136.9 L108 134.3 L113 136.0 L118 133.3 L123 134.8 L128 132.0 L133 133.3 L138 131.6 L143 133.3 L148 132.0 L153 134.8 L158 133.3 L163 136.0 L168 134.3 L173 136.9 L178 135.1 L183 137.6 L188 135.6 L193 138.0 L198 135.9 L203 138.1 L208 135.9 L213 138.0 L218 135.6 L223 137.5 L228 135.1 L233 136.9 L238 134.3 L243 135.9 L248 133.2 L253 134.8 L258 131.9 L263 133.3 L268 131.6 L273 133.3 L278 131.9 L283 134.8 L288 133.2 L293 135.9 L298 134.3 L303 136.9 L308 135.1 L313 137.5 L320 135.6"/>
+<path class="band-edge" d="M8 181.4 L13 183.7 L18 183.5 L23 186.1 L28 185.8 L33 183.4 L38 182.8 L43 185.1 L48 184.6 L53 182.6 L58 182.2 L63 184.9 L68 184.4 L73 182.4 L78 182.1 L83 184.6 L88 184.1 L93 182.0 L98 181.7 L103 184.3 L108 183.8 L113 181.7 L118 181.5 L123 184.1 L128 183.6 L133 181.5 L138 181.4 L143 184.0 L148 183.6 L153 181.4 L158 181.4 L163 184.0 L168 183.6 L173 181.5 L178 181.5 L183 184.1 L188 183.6 L193 181.7 L198 181.7 L203 184.3 L208 183.8 L213 182.0 L218 182.1 L223 184.6 L228 184.1 L233 182.4 L238 182.6 L243 184.9 L248 184.4 L253 182.8 L258 183.4 L263 185.8 L268 185.1 L273 183.4 L278 183.7 L283 186.1 L288 185.5 L293 183.4 L298 182.8 L303 185.1 L308 184.6 L313 182.6 L320 182.2"/>
+<path class="groove-empty" d="M20 158 C40 146 60 170 80 158 C100 146 120 170 140 158 C160 146 180 170 200 158 C220 146 240 170 260 158 C280 146 300 170 312 160"/>
+<path class="groove-full" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0" d="M20 158 C40 146 60 170 80 158 C100 146 120 170 140 158 C160 146 180 170 200 158 C220 146 240 170 260 158 C280 146 300 170 312 160"/>
+<path class="stroke-path" d="M24 50 H286"/><path class="stroke-path" d="M278 44 L288 50 L278 56"/>
+<g class="th-move" transform="translate(0 0)">
+<g class="th-thumb" transform="translate(205 80) scale(0.52)"><path class="skin" d="M-200 -10 C-140 0 -60 8 40 6 C100 5 145 8 165 20 C180 30 182 56 172 70 C162 82 140 86 100 86 C30 88 -50 94 -120 104 C-150 108 -180 112 -200 114 Z"/><path class="nail" d="M102 14 C130 12 158 16 170 32 C178 46 174 66 160 76 C145 82 120 82 106 80 C98 60 98 32 102 14 Z"/><path class="crease" d="M38 20 C42 40 44 62 46 84"/></g>
+</g>
+<text class="lab" x="8" y="30">The thumb, traced from step 13 of the film</text>
+<text class="lab" x="8" y="206">The band, groove filled behind the pad</text>
+</svg>
+<div class="th-ctl"><button class="kv-btn sm" type="button" data-replay>Replay the stroke</button></div>
+</div>
+<figure class="plate" id="pic-inlay-silvered"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-vase-silvered-over-pattern-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-vase-silvered-over-pattern-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-vase-silvered-over-pattern-960.jpg 960w" sizes="(min-width: 1200px) 300px, 100vw" width="960" height="1451" alt="A black vase silvered all over its carved flowers, held over a plate." loading="lazy" decoding="async"></div><figcaption><p class="cap">Late in step 13 of the film the whole carved pattern is silvered, before it is washed to its lines.</p><p class="credit" data-credit="workshop-film-vase-silvered-over-pattern"></p></figcaption></figure>
+</div>
+</div>
+<div class="fig-notes">
+<div class="keep"><h4>What it costs the thumb</h4><p>The injuries of the thumb, the torn gloves and the worn fingerprints are told in <a href="#fig-fingerprint">the thumb and the fingerprint</a>.</p></div>
+<div class="keep"><h4>A cut made to be filled</h4><p>How exact the cut must be, and who learns it, is in <a href="#fig-fifty-designs">more than fifty designs</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-inlay-rare" data-facts="b33c6bce 963a6af6" aria-labelledby="fig-inlay-rare-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-inlay-rare-t">Why the inlay became rare: a kilogram of mercury on the scale</h3>
+<p class="chart-dek"><span class="s" data-src="6d744d6e">Ceramics Technical reported in 2014 that engraved Nizamabad pottery was made only to order, because the engraving’s raw materials had become prohibitively expensive.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="rare-svg">
+<svg class="rare-narrow" viewBox="0 0 328 400" data-fit role="img" aria-labelledby="fig-inlay-rare-st fig-inlay-rare-sd"><title id="fig-inlay-rare-st">Two balances: mercury against zinc in 2014, and mercury then against now</title><desc id="fig-inlay-rare-sd">The first balance, for 2014 from Ceramics Technical: a kilogram of para, mercury, at 200 US dollars, against a kilogram of ranga, zinc, at 100 US dollars; the beam tips towards the mercury. The second balance, from The Wire: a kilogram of mercury as it once sold, at 6,000 to 8,000 rupees, against the same kilogram now, at 14,000 rupees; the beam tips towards now. The beams’ tilt shows which is dearer, not by how much.</desc>
+<text class="yr" x="8" y="18">2014, Ceramics Technical</text>
+<path class="post" d="M164 40 V170"/><path class="base" d="M128 170 H200 L190 180 H138 Z"/>
+<path class="beam" d="M64 70 L264 42"/><circle class="base" cx="164" cy="56" r="4"/>
+<path class="cord" d="M64 70 L44 118 M64 70 L84 118 M264 42 L244 90 M264 42 L284 90"/>
+<path class="pan" d="M36 118 Q64 132 92 118"/><path class="pan" d="M236 90 Q264 104 292 90"/>
+<path class="wt-hg" d="M48 118 L52 98 H76 L80 118 Z"/><text class="lab wt-lab" x="64" y="113" text-anchor="middle">1 kg</text>
+<path class="wt-zn" d="M248 90 L252 70 H276 L280 90 Z"/><text class="lab wt-lab" x="264" y="85" text-anchor="middle">1 kg</text>
+<text class="lab strong" x="8" y="152">para, mercury</text><text class="lab" x="8" y="167">$200 a kilogram</text>
+<text class="lab strong" x="220" y="124">ranga, zinc</text><text class="lab" x="220" y="139">$100 a kilogram</text>
+<line class="divider" x1="8" y1="200" x2="320" y2="200"/>
+<text class="yr" x="8" y="226">Mercury, The Wire: once, and now</text>
+<path class="post" d="M164 250 V380"/><path class="base" d="M128 380 H200 L190 390 H138 Z"/>
+<path class="beam" d="M64 252 L264 280"/><circle class="base" cx="164" cy="266" r="4"/>
+<path class="cord" d="M64 252 L44 300 M64 252 L84 300 M264 280 L244 328 M264 280 L284 328"/>
+<path class="pan" d="M36 300 Q64 314 92 300"/><path class="pan" d="M236 328 Q264 342 292 328"/>
+<path class="wt-old" d="M48 300 L52 280 H76 L80 300 Z"/><text class="lab" x="64" y="295" text-anchor="middle">1 kg</text>
+<path class="wt-hg" d="M248 328 L252 308 H276 L280 328 Z"/><text class="lab wt-lab" x="264" y="323" text-anchor="middle">1 kg</text>
+<text class="lab strong" x="8" y="334">once</text><text class="lab" x="8" y="349">Rs 6,000 to 8,000</text>
+<text class="lab strong" x="150" y="356">now</text><text class="lab" x="150" y="371">Rs 14,000 a kilogram</text>
+</svg>
+<svg class="rare-wide" viewBox="0 0 720 230" data-fit role="img" aria-labelledby="fig-inlay-rare-wt fig-inlay-rare-sd"><title id="fig-inlay-rare-wt">Two balances: mercury against zinc in 2014, and mercury then against now</title>
+<text class="yr" x="8" y="18">2014, Ceramics Technical</text>
+<path class="post" d="M174 40 V190"/><path class="base" d="M138 190 H210 L200 200 H148 Z"/>
+<path class="beam" d="M74 74 L274 46"/><circle class="base" cx="174" cy="60" r="4"/>
+<path class="cord" d="M74 74 L54 122 M74 74 L94 122 M274 46 L254 94 M274 46 L294 94"/>
+<path class="pan" d="M46 122 Q74 136 102 122"/><path class="pan" d="M246 94 Q274 108 302 94"/>
+<path class="wt-hg" d="M58 122 L62 102 H86 L90 122 Z"/><text class="lab wt-lab" x="74" y="117" text-anchor="middle">1 kg</text>
+<path class="wt-zn" d="M258 94 L262 74 H286 L290 94 Z"/><text class="lab wt-lab" x="274" y="89" text-anchor="middle">1 kg</text>
+<text class="lab strong" x="20" y="158">para, mercury</text><text class="lab" x="20" y="173">$200 a kilogram</text>
+<text class="lab strong" x="236" y="128">ranga, zinc</text><text class="lab" x="236" y="143">$100 a kilogram</text>
+<line class="divider" x1="360" y1="10" x2="360" y2="220"/>
+<text class="yr" x="384" y="18">Mercury, The Wire: once, and now</text>
+<path class="post" d="M554 40 V190"/><path class="base" d="M518 190 H590 L580 200 H528 Z"/>
+<path class="beam" d="M454 46 L654 74"/><circle class="base" cx="554" cy="60" r="4"/>
+<path class="cord" d="M454 46 L434 94 M454 46 L474 94 M654 74 L634 122 M654 74 L674 122"/>
+<path class="pan" d="M426 94 Q454 108 482 94"/><path class="pan" d="M626 122 Q654 136 682 122"/>
+<path class="wt-old" d="M438 94 L442 74 H466 L470 94 Z"/><text class="lab" x="454" y="89" text-anchor="middle">1 kg</text>
+<path class="wt-hg" d="M638 122 L642 102 H666 L670 122 Z"/><text class="lab wt-lab" x="654" y="117" text-anchor="middle">1 kg</text>
+<text class="lab strong" x="400" y="128">once</text><text class="lab" x="400" y="143">Rs 6,000 to 8,000</text>
+<text class="lab strong" x="600" y="158">now</text><text class="lab" x="600" y="173">Rs 14,000 a kilogram</text>
+</svg>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>In two or three years</h4><p><span class="s" data-src="963a6af6">The Wire reports that the cost of the zinc, lead and mercury that fill Nizamabad’s grooves had risen sharply within two or three years.</span></p></div>
+<div><h4>Orders with metal</h4><p><span class="s" data-src="fe76dcd3">A Nizamabad black potter at the Centre’s 2026 workshop said the highest cost in the work is the raw material, clay and upla, and that large orders using the metal cost more.</span></p></div>
+<div><h4>Leaving the craft</h4><p><span class="s" data-src="4a967c7c">Outlook Traveller reports that supply-chain malpractices, making clay and the silvery paint’s ingredients scarce and costly, lead many Nizamabad artisans to find other work or give up black pottery altogether.</span></p></div>
+<div class="keep"><h4>Three homes</h4><p>How few homes did the engraved work in 2014, and how many potters there are now, is counted in <a href="#fig-how-many">how many potters</a>; what a carved piece fetches, in <a href="#fig-price-ruler">what a piece fetches</a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+<details class="fig-table"><summary>All 6 values</summary><div class="fig-scroll" role="region" aria-label="The prices, as a table" tabindex="0"><table><caption>Prices of the inlay’s metals, as the sources give them</caption><thead><tr><th scope="col">Metal</th><th scope="col">When</th><th scope="col">Price a kilogram</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">Mercury (para)</th><td>2014</td><td>$200</td><td>Ceramics Technical</td></tr><tr><th scope="row">Zinc (ranga)</th><td>2014</td><td>$100</td><td>Ceramics Technical</td></tr><tr><th scope="row">Mercury</th><td>once</td><td>Rs 6,000 to 8,000</td><td>The Wire</td></tr><tr><th scope="row">Mercury</th><td>now</td><td>Rs 14,000</td><td>The Wire</td></tr></tbody></table></div></details>
+</div>
+</figure>
+</div>
+
+</div>
+</section>
