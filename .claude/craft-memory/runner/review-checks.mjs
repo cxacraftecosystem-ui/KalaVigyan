@@ -24,6 +24,7 @@ const STROKE_MIN_CONTRAST = 3;
 const STROKE_SAMPLES = 5;
 const STROKE_FADING_SHARE = 0.4;
 const FILL_MIN_AREA_PX = 400;
+const FILL_AREA_GRID = 5;
 const FILL_RIM_PX = 2;
 const FILL_MIN_CONTRAST = 3;
 const FILL_FADING_SHARE = 0.4;
@@ -41,7 +42,7 @@ const COLLECTORS = {
   labels: [pageLabels, { mark: MARK, below: LABEL_MIN_PX + 1, citation: CITATION }],
   clips: [pageLabelClips, { mark: MARK, unpainted: UNPAINTED }],
   targets: [pageTargets, { mark: MARK, targets: 'button, [role="button"], [role="radio"], [role="tab"], input[type="range"], a[href]', citation: CITATION }],
-  paint: [pagePaint, { mark: MARK, thinner: STROKE_THIN_PX, samples: STROKE_SAMPLES, shapes: "path, line, polyline, polygon, rect, circle, ellipse", unpainted: UNPAINTED, filled: "path, rect, circle, ellipse, polygon", largest: FILL_MIN_AREA_PX, rim: FILL_RIM_PX, material: { prefix: "--dye-", except: "-line" } }],
+  paint: [pagePaint, { mark: MARK, thinner: STROKE_THIN_PX, samples: STROKE_SAMPLES, shapes: "path, line, polyline, polygon, rect, circle, ellipse", unpainted: UNPAINTED, filled: "path, rect, circle, ellipse, polygon", largest: FILL_MIN_AREA_PX, grid: FILL_AREA_GRID, rim: FILL_RIM_PX, material: { prefix: "--dye-", except: "-line" } }],
   facts: [pageFacts, { mark: MARK, chapter: CHAPTER, sentence: "span.s[data-src]" }]
 };
 const MEASURED_AT = {

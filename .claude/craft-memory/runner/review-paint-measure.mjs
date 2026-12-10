@@ -1,4 +1,4 @@
-export function pagePaint({ mark, thinner, samples, shapes, unpainted, filled, largest, rim, material }) {
+export function pagePaint({ mark, thinner, samples, shapes, unpainted, filled, largest, grid, rim, material }) {
   const canvas = document.createElement("canvas");
   canvas.width = 1;
   canvas.height = 1;
@@ -92,6 +92,20 @@ export function pagePaint({ mark, thinner, samples, shapes, unpainted, filled, l
     const box = element.getBoundingClientRect();
     return colour === null || box.width === 0 || box.height === 0 ? null : { element, colour, box, inverse: null };
   };
+  const paintedArea = (element, box) => {
+    let bounds = null;
+    try {
+      bounds = element.getBBox();
+    } catch {
+      bounds = null;
+    }
+    if (!bounds || bounds.width === 0 || bounds.height === 0) return 0;
+    let inside = 0;
+    for (let row = 0; row < grid; row += 1) {
+      for (let column = 0; column < grid; column += 1) if (element.isPointInFill(new DOMPoint(bounds.x + (bounds.width * (column + 0.5)) / grid, bounds.y + (bounds.height * (row + 0.5)) / grid))) inside += 1;
+    }
+    return Math.round((box.width * box.height * inside) / (grid * grid));
+  };
   const strokeOf = (element, svg) => {
     const style = getComputedStyle(element);
     const stroke = painted(element, style, "stroke", svg);
@@ -113,14 +127,15 @@ export function pagePaint({ mark, thinner, samples, shapes, unpainted, filled, l
         const drawn = strokeOf(element, svg);
         const layer = layers[shapeAt];
         const thin = drawn !== null && drawn.width < thinner;
-        const large = layer !== null && element.matches(filled) && layer.box.width * layer.box.height >= largest;
+        const area = layer !== null && element.matches(filled) && layer.box.width * layer.box.height >= largest ? paintedArea(element, layer.box) : 0;
+        const large = area >= largest;
         if (!thin && !large) continue;
         const points = pointsOf(element);
         const box = element.getBoundingClientRect();
         const place = { region: region.getAttribute(mark.region), chapter: region.getAttribute(mark.chapter), key: `${svgAt}:${shapeAt}`, svg: svgIndex, element: named(element) };
         const sampled = { grounds: points.map((point) => fillAt(point, layers, shapeAt)), sampled: points.length > 0, x: Math.round(box.left + window.scrollX), y: Math.round(box.top + window.scrollY) };
         if (thin) strokes.push({ ...place, ...drawn, fill: layer?.colour ?? null, ...sampled });
-        if (large) fills.push({ ...place, fill: layer.colour, area: Math.round(layer.box.width * layer.box.height), rim: drawn !== null && drawn.width >= rim ? drawn : null, material: materials.has(rgbKey(layer.colour)), ...sampled });
+        if (large) fills.push({ ...place, fill: layer.colour, area, rim: drawn !== null && drawn.width >= rim ? drawn : null, material: materials.has(rgbKey(layer.colour)), ...sampled });
       }
     }
   }
