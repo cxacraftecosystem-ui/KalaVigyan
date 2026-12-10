@@ -1,0 +1,509 @@
+<section class="kv-ch" id="reading" data-label="Reading tools" data-rail="Reading" aria-labelledby="reading-h">
+<style>
+#reading .rd-block { margin-top: var(--space-2); }
+#reading .htr { padding: var(--space-5) var(--space-4); background: var(--sunk); border-top: 1px solid var(--ink-1); }
+#reading .htr .rd-d { margin-top: var(--space-1); }
+#reading .htr-demo { margin-top: var(--space-4); padding-inline-start: var(--space-3); border-inline-start: 2px solid var(--turmeric); font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#reading .htr-keys { display: grid; gap: var(--space-2); margin: var(--space-4) 0 0; padding: 0; list-style: none; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#reading .htr-keys li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: var(--space-3); align-items: start; }
+#reading .htr-k { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; margin-top: 2px; border: 1px solid var(--ink-2); border-radius: 50%; font: 600 var(--text-label)/1 var(--font-ui); color: var(--ink-1); }
+#reading .htr-grades { display: grid; gap: var(--space-1); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+#reading .htr-grades li { display: grid; grid-template-columns: 12px minmax(0, 1fr); gap: var(--space-2); align-items: baseline; }
+#reading .htr-grades .rel { position: relative; top: 1px; }
+#reading .htr-grades b { font: 600 var(--text-label)/1 var(--font-ui); }
+#reading .htr-more { margin-top: var(--space-4); font: 400 var(--text-label)/1.5 var(--font-ui); color: var(--ink-2); }
+#reading .htr-more a { color: var(--indigo); text-underline-offset: 3px; }
+#reading .rd-h { font: 400 var(--text-h3)/var(--lh-h3) var(--font-headline); color: var(--ink-1); }
+#reading .rd-d { margin-top: var(--space-2); max-width: 60ch; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+#reading .asknext { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+#reading .asknext a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-4); min-height: 44px; padding: var(--space-3) 0; border-bottom: 1px solid var(--rule); color: var(--ink-1); text-decoration: none; }
+#reading .asknext .aq { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
+#reading .asknext .ago { display: inline-flex; align-items: center; gap: 6px; color: var(--indigo); font: 500 var(--text-label)/1 var(--font-ui); }
+#reading .asknext .ago svg { width: 14px; height: 14px; }
+#reading .asknext a:hover .aq { color: var(--indigo-hover); }
+#fig-lang .tl-bar { display: inline-flex; max-width: 100%; margin: 0 0 var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); overflow: hidden; background: var(--raised); }
+#fig-lang .tl-bar[hidden] { display: none; }
+#fig-lang .tl-bar button { display: inline-flex; align-items: center; min-height: var(--target); padding: 0 1rem; border: 0; border-inline-start: 1px solid var(--rule); background: transparent; color: var(--ink-2); font: 500 var(--text-ui)/1 var(--font-ui); cursor: pointer; white-space: nowrap; }
+#fig-lang .tl-bar button:first-child { border-inline-start: 0; }
+#fig-lang .tl-bar button:hover { color: var(--ink-1); background: var(--sunk); }
+#fig-lang .tl-bar button[aria-pressed="true"] { background: var(--indigo); color: var(--on-indigo); }
+#fig-lang .tl-bar button:focus-visible { outline: 2px solid var(--indigo); outline-offset: -4px; }
+#fig-lang .tl-bar button[aria-pressed="true"]:focus-visible { outline-color: var(--on-indigo); }
+#fig-lang .tl-note { max-width: 70ch; margin: 0 0 var(--space-5); font: 400 var(--text-label)/1.55 var(--font-ui); color: var(--ink-2); }
+#fig-lang .tl-panel { padding-top: var(--space-4); border-top: 2px solid var(--ink-1); }
+#fig-lang .tl-panel + .tl-panel { margin-top: var(--space-6); }
+#fig-lang[data-tl-on] .tl-panel + .tl-panel { margin-top: 0; }
+#fig-lang[data-tl-on] .tl-lang { display: none; }
+#fig-lang .tl-lang { margin-bottom: var(--space-3); font: 600 var(--text-label)/1.4 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+#fig-lang .tl-panel[data-tl="en"] { font-family: var(--font-reading); }
+#fig-lang .tl-cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-6); }
+#fig-lang .tl-col { min-width: 0; }
+#fig-lang .tl-h { margin: var(--space-5) 0 0; font: 600 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-lang .tl-col > .tl-h:first-child { margin-top: 0; }
+#fig-lang .tl-h a { margin-inline-start: var(--space-2); font-weight: 500; color: var(--indigo); text-underline-offset: 3px; }
+#fig-lang .tl-p, #fig-lang .tl-list, #fig-lang .tl-words dd { margin-top: var(--space-2); font-size: var(--text-body-sm); line-height: var(--script-leading, var(--lh-body-sm)); color: var(--ink-1); }
+#fig-lang .tl-d a { color: var(--indigo); text-underline-offset: 3px; }
+#fig-lang .tl-go { color: var(--indigo); text-underline-offset: 3px; white-space: nowrap; }
+#fig-lang .tl-go:hover { color: var(--indigo-hover); }
+#fig-lang .tl-d { margin-top: var(--space-1); font-size: var(--text-label); line-height: var(--script-leading, 1.5); color: var(--ink-2); }
+#fig-lang .tl-list { display: grid; gap: var(--space-2); padding-inline-start: 1.4em; }
+#fig-lang .tl-words { display: grid; gap: var(--space-3); margin: var(--space-2) 0 0; }
+#fig-lang .tl-words div { padding-top: var(--space-2); border-top: 1px solid var(--rule); }
+#fig-lang .tl-words dt { font-size: var(--text-body-sm); font-weight: 600; line-height: var(--script-leading, 1.4); color: var(--ink-1); }
+#fig-lang .tl-words dd { margin-inline-start: 0; margin-top: 2px; }
+#fig-lang .tl-en, #fig-lang .kv-figref { font-family: var(--font-reading); }
+#fig-lang .tl-h .tl-en { font-family: var(--font-ui); }
+#fig-story .sp-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: var(--space-2) 0 0; padding: 0; list-style: none; }
+#fig-story .sp { min-width: 0; }
+#fig-story .sp-f { display: flex; flex-direction: column; height: 100%; margin: 0; border: 2px solid var(--ink-1); border-radius: var(--radius-plate); background: var(--raised); overflow: hidden; }
+#fig-story .sp-ph { aspect-ratio: 4 / 3; min-height: 0; overflow: hidden; background: var(--sunk); }
+#fig-story .sp-ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#fig-story .sp-cap { flex: 1 0 auto; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-3); align-items: start; padding: var(--space-3); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-story .sp-n { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-top: 1px; border: 1.5px solid var(--ink-2); border-radius: 50%; font: 600 var(--text-label)/1 var(--font-ui); color: var(--ink-2); font-variant-numeric: lining-nums; }
+#fig-story .sp-cap .credit { margin: var(--space-2) 0 0; font: 400 var(--text-caption)/1.5 var(--font-ui); color: var(--ink-2); overflow-wrap: anywhere; }
+#fig-quiz .qz-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); margin: 0; padding: 0; list-style: none; }
+#fig-quiz .qz { display: flex; flex-direction: column; min-width: 0; padding: var(--space-4); border: 1px solid var(--rule); border-top: 2px solid var(--ink-1); border-radius: var(--radius-card); background: var(--raised); }
+#fig-quiz .qz-n { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); font-variant-numeric: lining-nums; }
+#fig-quiz .qz-q { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-quiz .qz-opts { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: auto; padding-top: var(--space-3); }
+#fig-quiz .qz-opts button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border: 1px solid var(--rule-strong); border-radius: var(--radius-pill); background: var(--ground); color: var(--ink-1); font: 500 var(--text-label)/1.2 var(--font-ui); cursor: pointer; text-align: start; }
+#fig-quiz .qz-opts button:hover { border-color: var(--ink-1); }
+#fig-quiz .qz-opts button[aria-pressed="true"] { background: var(--indigo-wash); border-color: var(--indigo); color: var(--indigo-hover); }
+#fig-quiz .qz-mark:empty { display: none; }
+#fig-quiz .qz-mark { font: 400 var(--text-label)/1 var(--font-ui); color: var(--ink-2); }
+#fig-quiz .qz-ans { margin-top: var(--space-3); }
+#fig-quiz .qz-ans > summary { display: inline-flex; align-items: center; min-height: var(--target); cursor: pointer; font: 500 var(--text-label)/1.3 var(--font-ui); color: var(--indigo); text-decoration: underline; text-underline-offset: 3px; }
+#fig-quiz .qz-ans[open] > summary { color: var(--ink-2); text-decoration: none; }
+#fig-quiz .qz-ans p { margin-top: var(--space-2); padding-inline-start: 12px; border-inline-start: 2px solid var(--turmeric); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-words .fig-key { margin-bottom: var(--space-4); }
+#fig-words .fig-key button { min-height: var(--target); padding: 8px 14px; font-size: var(--text-label); line-height: 1.25; text-align: start; }
+#fig-words .gl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 var(--space-6); margin: 0; }
+#fig-words .gl-e { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-1); padding-block: var(--space-3); border-top: 1px solid var(--rule); min-width: 0; }
+#fig-words .gl-e[hidden] { display: none; }
+#fig-words dt { font: 400 1.0625rem/1.35 var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-words dt i { font-style: italic; }
+#fig-words .gl-bn { display: block; margin-top: 2px; font-size: calc(1rem * var(--script-scale, 1.08)); line-height: var(--script-leading, 1.75); color: var(--ink-1); }
+#fig-words dd { margin: 0; min-width: 0; }
+#fig-words .gl-g { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-words .gl-pic { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: var(--space-3); align-items: start; margin: var(--space-3) 0 0; }
+#fig-words .gl-pic .ph { width: 72px; height: 72px; }
+#fig-words .gl-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#fig-words .gl-pic figcaption { margin: 0; min-width: 0; }
+#fig-words .gl-pic .cap { font: italic 400 var(--text-label)/1.4 var(--font-reading); color: var(--ink-2); }
+#fig-words .gl-pic .credit { margin-top: 4px; padding-top: 4px; }
+#fig-words .gl-by + .gl-g { display: block; margin-top: var(--space-2); }
+#fig-words .gl-bn span + span::before { content: " · "; color: var(--ink-3); }
+#fig-words .gl-by { display: block; margin-top: 2px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-quiz .qz-ans b { font-weight: 600; }
+@media (forced-colors: active) { #fig-lang .tl-bar button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; } }
+@media (min-width: 640px) { #fig-story .sp-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); } #fig-story .sp:not(.sp-wide) .sp-ph { aspect-ratio: 3 / 4; } #fig-story .sp-wide { grid-column: 1 / -1; } #fig-story .sp-wide .sp-ph { aspect-ratio: 2 / 1; } #fig-words .gl-e { grid-template-columns: minmax(0, 10rem) minmax(0, 1fr); gap: var(--space-3); } }
+@media (min-width: 768px) { #fig-words .gl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { #fig-quiz .qz-list { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; } #fig-quiz .qz-list > .qz:last-child:nth-child(odd) { grid-column: 1 / -1; } #fig-lang .tl-cols { display: block; columns: 2; column-gap: var(--space-7); } #fig-lang .tl-col { display: contents; } #fig-lang .tl-h { break-after: avoid; } #fig-lang .tl-list > li, #fig-lang .tl-words > div, #fig-lang .tl-d { break-inside: avoid; } }
+@media print { #fig-words .fig-key { display: none; } #fig-words .gl-e[hidden] { display: grid; } #fig-quiz .qz-ans > summary { display: none; } #fig-quiz .qz-ans::details-content { content-visibility: visible; display: block; } #fig-lang .tl-bar { display: none; } #fig-lang .tl-panel[hidden] { display: block; } #fig-lang[data-tl-on] .tl-lang { display: block; } }
+#fig-story-p1 .sp-ph img { object-position: 50% 80%; }
+#fig-story-p2 .sp-ph img { object-position: 50% 45%; }
+#fig-story-p3 .sp-ph img { object-position: 30% 0%; }
+#fig-story-p5 .sp-ph img { object-position: 50% 30%; }
+
+@media (min-width: 1200px) { #fig-story .sp-list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 640px) and (max-width: 1199px) { #fig-story .sp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="reading-h">The page in Odia, retold for a student</h2>
+<p class="t-lede"><span class="s" data-src="1ff6d551">Odisha’s stone carving is handed down from generation to generation, and the few ancient texts on the art that survive are followed closely.</span></p>
+<p class="rd-d">So this chapter gives the page in Odia as well as English, with how to read a source, the words of the stone and the bench, the work in five photographs, and 24 questions to check yourself.</p>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<div class="main rd-block">
+<div class="htr" role="group" aria-labelledby="reading-how-h">
+<h3 class="rd-h" id="reading-how-h">How to read this page</h3>
+<p class="rd-d">Every numeral opens a source. Try it on this sentence:</p>
+<p class="htr-demo"><span class="s" data-src="a0c23de2">A Millennium Post feature says the carvers work with the traditional chisel and hammer and follow age-old doctrines laid down in texts written by the legendary Vishwakarma.</span></p>
+<ol class="htr-keys">
+<li><span class="htr-k" aria-hidden="true">a</span><span>The numerals after a sentence name its sources, numbered as they first appear on the page and the same in every chapter.</span></li>
+<li><span class="htr-k" aria-hidden="true">b</span><span>Press one, and it opens each source’s own words, quoted exactly.</span></li>
+<li><span class="htr-k" aria-hidden="true">c</span><span>Under the quote is where it sits in the source: a page, a line, a part of a transcript or a section.</span></li>
+<li><span class="htr-k" aria-hidden="true">d</span><div><p>Then its grade, which says what kind of evidence it is. The page classes each work by what it is:</p>
+<ul class="htr-grades">
+<li><span class="rel A" aria-hidden="true"></span><span><b>A</b>, a peer-reviewed journal article or conference paper, a statute or regulation, or a standard;</span></li>
+<li><span class="rel B" aria-hidden="true"></span><span><b>B</b>, a government or intergovernmental record, a university, research-institute or design-school publication, a museum record, a scholarly book or historical primary, or a reference work by a named publisher;</span></li>
+<li><span class="rel C" aria-hidden="true"></span><span><b>C</b>, the general web, the press among it;</span></li>
+<li><span class="rel D" aria-hidden="true"></span><span><b>D</b>, unknown.</span></li>
+</ul></div></li>
+</ol>
+<p class="htr-more">The words of Odisha’s carvers come from the Centre’s 2026 workshop and field meeting, quoted as their transcripts and notes record them. From 1200 px wide the margin beside each passage lists its sources by number. <a href="#sources">Every source, numbered once</a> lists them all.</p>
+</div>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-lang" data-script="/monographs/konark-stone-carving/figures/fig-lang.js" data-facts="a92948b8 e1c51a25 a3d4627c 17301c64 7687427a 662d1930 5183470f de486327 bfb7d580 6010b815 9195bc23 5a043b77 2d94135b 9a761785 ead50a54 e89b1b6f 20c8a098 c352c81c c470d1f8 9f9b9a36 4c205c8e 29aff0d5 4202c465" aria-labelledby="fig-lang-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-lang-t">The page retold for a student, in Odia and in English</h3>
+<p class="chart-dek">The figure opens in Odia, the carvers’ own language; choose English to read the student version as written. In Odia every numeral stays, and each still opens its source’s own words, in English.</p>
+</figcaption>
+<div class="fig-body">
+<div class="tl-bar" role="toolbar" aria-label="Language of the passages" hidden><button type="button" data-tl="en" aria-pressed="false">English</button><button type="button" data-tl="or" aria-pressed="true"><span class="ui" lang="or" data-script="Orya">ଓଡ଼ିଆ</span></button></div>
+<p class="tl-note">The Odia here is a machine translation of the English, made for this page sentence by sentence, and it has not been checked by a reader of Odia. It is the first KalaVigyan page in Odia, the language of Odisha’s carvers. The names of stones, tools, people, places, months and works, every number and every citation stay as they are in English, because no reviewed source yet prints the stone and tool names in Odia script.</p>
+<div class="tl-panel" data-tl="en" lang="en" dir="ltr">
+<p class="tl-lang ui">English</p>
+<div class="tl-cols">
+<div class="tl-col">
+<h4 class="tl-h">The student version</h4>
+<p class="tl-d">For a reader of 14 to 17: the answer in six plain sentences, then four words that can mislead, then the chapters, a sentence or two each. Each sentence is cited as the page’s are. Choose <span lang="or" data-script="Orya">ଓଡ଼ିଆ</span> to read it in Odia.</p>
+<h4 class="tl-h">The answer, simply</h4>
+<ol class="tl-list">
+<li><span class="s" data-src="a92948b8 e1c51a25">Odisha’s stone carvers reduce a block of stone to a finished piece with many tools, mainly in and around Konark and Bhubaneswar.</span> <a class="kv-figref inline" href="#fig-gi-kinds" data-fig-ref></a></li>
+<li><span class="s" data-src="a3d4627c">They name their stones by how hard they are: ultra soft white khadi, greenish kochila, pinkish sahana, and black muguni, hardest of all.</span> <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></li>
+<li><span class="s" data-src="17301c64">Hard stones are chiselled away; soft stones are scraped with a sharp, flat-edged iron tool.</span> <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a></li>
+<li><span class="s" data-src="7687427a">A carver splashes a little water on a stone to see its colour, and knows whether it is hard or soft the moment it is struck.</span> <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a></li>
+<li><span class="s" data-src="662d1930">Of every kilo of stone worked, only 300 to 350 grams is left in the finished piece.</span> <a class="kv-figref inline" href="#fig-kilo-balance" data-fig-ref></a></li>
+<li><span class="s" data-src="5183470f">Dust is the biggest issue for stone carvers, a carver said, and many die of TB.</span> <a class="kv-figref inline" href="#fig-two-clouds" data-fig-ref></a></li>
+</ol>
+<h4 class="tl-h">Words that can mislead</h4>
+<dl class="tl-words">
+<div><dt>khadi</dt><dd><span class="s" data-src="a3d4627c 29aff0d5">Odisha Tourism calls the ultra soft white khadipathara soapstone, while a Millennium Post feature says serpentine is locally called khadi pathara.</span> <a class="tl-go" href="#fig-differ-khadi">the sources differ</a></dd></div>
+<div><dt>soft stone</dt><dd><span class="s" data-src="4202c465">Odisha’s 2021 stone policy calls granite hard, khondalite semi-hard, and kochila, khadi and nalikhadi pathar soft.</span> <a class="tl-go" href="#fig-differ-strike">the sources differ</a></dd></div>
+<div><dt>muguni</dt><dd><span class="s" data-src="a3d4627c 9a95bad2">Odisha Tourism gives mugunipathara as black granite, while a carver’s interview, in its English rendering, glosses muguni as black chlorite.</span> <a class="tl-go" href="#fig-differ-muguni">the sources differ</a></dd></div>
+<div><dt>gunati</dt><dd><span class="s" data-src="7f0b4bb6 e0a30b6d">The GI application calls gunati a double sided chisel; a carver’s interview, in its English rendering, calls it a try square.</span> <a class="tl-go" href="#fig-differ-gunati">the sources differ</a></dd></div>
+</dl>
+</div>
+<div class="tl-col">
+<h4 class="tl-h">Then the chapters, a sentence or two each</h4>
+<ol class="tl-list" start="7">
+<li><span class="s" data-src="de486327">Even the pieces that come off are used: leaves and small Jagannaths are carved from them, each taking three to four days.</span> <a class="tl-go" href="#work">Work</a></li>
+<li><span class="s" data-src="bfb7d580">One carver’s family worked kochila, then kenduadi, then green stone, then red stone, as each was stopped in turn.</span> <a class="tl-go" href="#stones">Stones</a></li>
+<li><span class="s" data-src="6010b815">Serpentine looks solid grey at first but turns translucent green when it is worked or washed.</span> <a class="tl-go" href="#inside">Inside</a></li>
+<li><span class="s" data-src="9195bc23">A stone bought by its surface can hide pebbles and black spots that no one can see before carving.</span> <a class="tl-go" href="#block">Reading a block</a></li>
+<li><span class="s" data-src="5a043b77">For at least four months, June to September, the quarries fill with rainwater, so carvers keep stone in stock at home.</span> <a class="tl-go" href="#quarry">Quarry</a></li>
+<li><span class="s" data-src="2d94135b">A murti’s proportions are learned from the father and kept in mind; if the measurements go wrong, the murti is ruined.</span> <a class="tl-go" href="#measure">Measure</a></li>
+<li><span class="s" data-src="9a761785">Sandpaper runs from 36 to 3000, but 3000 is not used on soft stone.</span> <a class="tl-go" href="#making">Making</a></li>
+<li><span class="s" data-src="ead50a54">The guna tikki and tagi are not sold in the market: blacksmiths make them, with the carvers sitting beside them to say what they need.</span> <a class="tl-go" href="#tools">Tools</a></li>
+<li><span class="s" data-src="e89b1b6f">The Sun Temple at Konark was built of khondalite, with chlorite for its doorframes and a few sculptures, and laterite in its foundation.</span> <a class="tl-go" href="#weathering">Weathering</a></li>
+<li><span class="s" data-src="20c8a098">The soft stone one carver works is found in Keonjhar district, 300 to 350 kilometres beyond Puri.</span> <a class="tl-go" href="#land">Land</a></li>
+<li><span class="s" data-src="c352c81c">The GI application says the work is confined to the Pathuria caste, as an Odia inscription of 1604 mentions.</span> <a class="tl-go" href="#history">History</a></li>
+<li><span class="s" data-src="c470d1f8">Raw stone is seized on the road, a carver said, while carved work is not stopped.</span> <a class="tl-go" href="#market">Market</a></li>
+<li><span class="s" data-src="9f9b9a36">A mask can be worn for half an hour to an hour, a carver said, before it comes off because the wearer feels suffocated.</span> <a class="tl-go" href="#dust">Dust</a></li>
+<li><span class="s" data-src="4c205c8e">The young are not learning the craft, a carver said, and those who learn give up because of the dust and the shortage of stone.</span> <a class="tl-go" href="#people">People</a></li>
+<li><span class="s" data-src="743671ab">A piece costs its stone at 60 rupees a kilo, 8 to 15 days of labour at 500 to 1,000 rupees a day, and a middleman’s 500 rupees, a carver said.</span> <a class="tl-go" href="#fig-murti-price">Price</a></li>
+<li><span class="s" data-src="87134e40">Young workers on machines breathe in more dust the faster the work comes out, a carver said, and hand work breathes in less.</span> <a class="tl-go" href="#fig-two-clouds">Two clouds</a></li>
+<li><span class="s" data-src="eac90adf">Because the work does not give food, a carver said, many who carved stone now do carpentry or aluminium work.</span> <a class="tl-go" href="#fig-in-their-words">Voices</a></li>
+<li><span class="s" data-src="8968cb01">A stone can split along a water vein under the work, a carver said: where the vein is thick it holds, where it is thin it splits.</span> <a class="tl-go" href="#what-if">What if</a></li>
+</ol>
+</div>
+</div>
+</div>
+<div class="tl-panel" data-tl="or" lang="or" data-script="Orya" dir="ltr">
+<p class="tl-lang ui"><span class="ui" lang="or" data-script="Orya">ଓଡ଼ିଆ</span></p>
+<div class="tl-cols">
+<div class="tl-col">
+<h4 class="tl-h">ଛାତ୍ରଛାତ୍ରୀଙ୍କ ପାଇଁ</h4>
+<p class="tl-d"><span class="tl-en" lang="en" dir="ltr">14</span>-ରୁ <span class="tl-en" lang="en" dir="ltr">17</span> ବର୍ଷର ପାଠକଙ୍କ ପାଇଁ: ଛଅଟି ସରଳ ବାକ୍ୟରେ ଉତ୍ତର, ତା’ପରେ ଚାରିଟି ଶବ୍ଦ ଯାହା ଭୁଲ ବୁଝାଇପାରେ, ତା’ପରେ ଅଧ୍ୟାୟଗୁଡ଼ିକ, ପ୍ରତ୍ୟେକରେ ଗୋଟିଏ ବା ଦୁଇଟି ବାକ୍ୟ। ପୃଷ୍ଠାର ବାକ୍ୟ ପରି ପ୍ରତ୍ୟେକ ବାକ୍ୟର ଉତ୍ସ ଦିଆଯାଇଛି।</p>
+<h4 class="tl-h">ଉତ୍ତର, ସରଳ ଭାବେ</h4>
+<ol class="tl-list">
+<li><span class="s" data-src="a92948b8 e1c51a25"><span class="tl-en" lang="en" dir="ltr">Odisha</span>-ର ପଥର କାରିଗରମାନେ ଅନେକ ପ୍ରକାର ଯନ୍ତ୍ରରେ ଗୋଟିଏ ପଥର ଖଣ୍ଡକୁ ଏକ ସମ୍ପୂର୍ଣ୍ଣ ମୂର୍ତ୍ତିରେ ପରିଣତ କରନ୍ତି, ମୁଖ୍ୟତଃ <span class="tl-en" lang="en" dir="ltr">Konark</span> ଓ <span class="tl-en" lang="en" dir="ltr">Bhubaneswar</span> ଓ ତାହାର ଆଖପାଖରେ।</span> <a class="kv-figref inline" href="#fig-gi-kinds" data-fig-ref></a></li>
+<li><span class="s" data-src="a3d4627c">ସେମାନେ ପଥରର କାଠିନ୍ୟ ଅନୁସାରେ ତାହାର ନାମ ଦିଅନ୍ତି: ଅତି ନରମ ଧଳା <span class="tl-en" lang="en" dir="ltr">khadi</span>, ସବୁଜିଆ <span class="tl-en" lang="en" dir="ltr">kochila</span>, ଗୋଲାପୀ <span class="tl-en" lang="en" dir="ltr">sahana</span>, ଓ ସବୁଠାରୁ କଠିନ କଳା <span class="tl-en" lang="en" dir="ltr">muguni</span>।</span> <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></li>
+<li><span class="s" data-src="17301c64">କଠିନ ପଥରକୁ ଛେଣିରେ କାଟି ବାହାର କରାଯାଏ; ନରମ ପଥରକୁ ଏକ ଧାରୁଆ, ଚେପ୍ଟା ଧାର ଥିବା ଲୁହା ଯନ୍ତ୍ରରେ ଚାଞ୍ଛି ଦିଆଯାଏ।</span> <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a></li>
+<li><span class="s" data-src="7687427a">ଜଣେ କାରିଗର ପଥରର ରଙ୍ଗ ଦେଖିବା ପାଇଁ ତା ଉପରେ ଟିକିଏ ପାଣି ଛିଞ୍ଚନ୍ତି, ଓ ଯନ୍ତ୍ରରେ ଆଘାତ କରିବା ମାତ୍ରେ ଜାଣିପାରନ୍ତି ତାହା କଠିନ ନା ନରମ।</span> <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a></li>
+<li><span class="s" data-src="662d1930">ଯେଉଁ ପଥର ଉପରେ କାମ ହୁଏ, ତାହାର ପ୍ରତି <span class="tl-en" lang="en" dir="ltr">1 kg</span>-ରୁ ସମ୍ପୂର୍ଣ୍ଣ ମୂର୍ତ୍ତିରେ କେବଳ <span class="tl-en" lang="en" dir="ltr">300</span>-ରୁ <span class="tl-en" lang="en" dir="ltr">350</span> ଗ୍ରାମ ରହେ।</span> <a class="kv-figref inline" href="#fig-kilo-balance" data-fig-ref></a></li>
+<li><span class="s" data-src="5183470f">ଜଣେ କାରିଗର କହିଲେ, ପଥର କାରିଗରଙ୍କ ପାଇଁ ଧୂଳି ହିଁ ସବୁଠାରୁ ବଡ଼ ସମସ୍ୟା, ଓ ଅନେକେ <span class="tl-en" lang="en" dir="ltr">TB</span>-ରେ ମରନ୍ତି।</span> <a dir="ltr" class="kv-figref inline" href="#fig-two-clouds" data-fig-ref></a></li>
+</ol>
+<h4 class="tl-h">ଯେଉଁ ଶବ୍ଦ ଭୁଲ ବୁଝାଇପାରେ</h4>
+<dl class="tl-words">
+<div><dt>ଖଡ଼ି (khadi)</dt><dd><span class="s" data-src="a3d4627c 29aff0d5"><span class="tl-en" lang="en" dir="ltr">Odisha Tourism</span> ଅତି ନରମ ଧଳା <span class="tl-en" lang="en" dir="ltr">khadipathara</span>-କୁ <span class="tl-en" lang="en" dir="ltr">soapstone</span> କହେ, କିନ୍ତୁ <span class="tl-en" lang="en" dir="ltr">Millennium Post</span>-ର ଏକ ଲେଖା କହେ ଯେ <span class="tl-en" lang="en" dir="ltr">serpentine</span>-କୁ ସ୍ଥାନୀୟ ଭାବେ <span class="tl-en" lang="en" dir="ltr">khadi pathara</span> କୁହାଯାଏ।</span> <a class="tl-go" href="#fig-differ-khadi">ଉତ୍ସଗୁଡ଼ିକ ଭିନ୍ନ</a></dd></div>
+<div><dt>ନରମ ପଥର (soft stone)</dt><dd><span class="s" data-src="4202c465"><span class="tl-en" lang="en" dir="ltr">Odisha</span>-ର <span class="tl-en" lang="en" dir="ltr">2021</span> ପଥର ନୀତି <span class="tl-en" lang="en" dir="ltr">granite</span>-କୁ କଠିନ, <span class="tl-en" lang="en" dir="ltr">khondalite</span>-କୁ ଅର୍ଦ୍ଧ-କଠିନ, ଓ <span class="tl-en" lang="en" dir="ltr">kochila</span>, <span class="tl-en" lang="en" dir="ltr">khadi</span> ଓ <span class="tl-en" lang="en" dir="ltr">nalikhadi pathar</span>-କୁ ନରମ କହେ।</span> <a class="tl-go" href="#fig-differ-strike">ଉତ୍ସଗୁଡ଼ିକ ଭିନ୍ନ</a></dd></div>
+<div><dt>ମୁଗୁନି (muguni)</dt><dd><span class="s" data-src="a3d4627c 9a95bad2"><span class="tl-en" lang="en" dir="ltr">Odisha Tourism</span> ମୁଗୁନି ପଥରକୁ କଳା <span class="tl-en" lang="en" dir="ltr">granite</span> କହେ, କିନ୍ତୁ ଜଣେ କାରିଗରଙ୍କ ସାକ୍ଷାତକାରର ଇଂରାଜୀ ଅନୁବାଦ ମୁଗୁନିକୁ କଳା <span class="tl-en" lang="en" dir="ltr">chlorite</span> ବୋଲି ବୁଝାଏ।</span> <a class="tl-go" href="#fig-differ-muguni">ଉତ୍ସଗୁଡ଼ିକ ଭିନ୍ନ</a></dd></div>
+<div><dt>ଗୁଣତି (gunati)</dt><dd><span class="s" data-src="7f0b4bb6 e0a30b6d"><span class="tl-en" lang="en" dir="ltr">GI</span> ଆବେଦନ ଗୁଣତିକୁ ଦୁଇ ପାଖ ଧାର ଥିବା ଛେଣି କହେ; ଜଣେ କାରିଗରଙ୍କ ସାକ୍ଷାତକାରର ଇଂରାଜୀ ଅନୁବାଦ ଏହାକୁ ସମକୋଣ ମାପିବା ଯନ୍ତ୍ର କହେ।</span> <a class="tl-go" href="#fig-differ-gunati">ଉତ୍ସଗୁଡ଼ିକ ଭିନ୍ନ</a></dd></div>
+</dl>
+</div>
+<div class="tl-col">
+<h4 class="tl-h">ତା’ପରେ ଅଧ୍ୟାୟଗୁଡ଼ିକ, ପ୍ରତ୍ୟେକରେ ଗୋଟିଏ ବା ଦୁଇଟି ବାକ୍ୟ</h4>
+<ol class="tl-list" start="7">
+<li><span class="s" data-src="de486327">ଖସି ପଡ଼ୁଥିବା ଖଣ୍ଡ ମଧ୍ୟ କାମରେ ଲାଗେ: ସେଥିରୁ ପତ୍ର ଓ ଛୋଟ <span class="tl-en" lang="en" dir="ltr">Jagannath</span> ତିଆରି ହୁଏ, ପ୍ରତ୍ୟେକରେ ତିନିରୁ ଚାରି ଦିନ ଲାଗେ।</span> <a class="tl-go" href="#work">କାମ</a></li>
+<li><span class="s" data-src="bfb7d580">ଜଣେ କାରିଗରଙ୍କ ପରିବାର ପ୍ରଥମେ <span class="tl-en" lang="en" dir="ltr">kochila</span>, ତା’ପରେ <span class="tl-en" lang="en" dir="ltr">kenduadi</span>, ତା’ପରେ ସବୁଜ ପଥର ଓ ତା’ପରେ ଲାଲ ପଥରରେ କାମ କଲା, ଓ ପ୍ରତ୍ୟେକଟି କ୍ରମେ ବନ୍ଦ ହୋଇଗଲା।</span> <a class="tl-go" href="#stones">ପଥର</a></li>
+<li><span class="s" data-src="6010b815"><span class="tl-en" lang="en" dir="ltr">Serpentine</span> ପ୍ରଥମେ ଘନ ଧୂସର ଦେଖାଯାଏ, କିନ୍ତୁ କାମ କଲେ ବା ଧୋଇଲେ ତାହା ସ୍ୱଚ୍ଛ ସବୁଜ ହୋଇଯାଏ।</span> <a class="tl-go" href="#inside">ଭିତରେ</a></li>
+<li><span class="s" data-src="9195bc23">ଉପର ଦେଖି କିଣାଯାଇଥିବା ପଥର ଭିତରେ ଗୋଡ଼ି ଓ କଳା ଦାଗ ଲୁଚି ରହିପାରେ, ଯାହା ଖୋଦେଇ ପୂର୍ବରୁ କେହି ଦେଖିପାରନ୍ତି ନାହିଁ।</span> <a class="tl-go" href="#block">ପଥର ପଢ଼ିବା</a></li>
+<li><span class="s" data-src="5a043b77">ଅନ୍ତତଃ ଚାରି ମାସ, <span class="tl-en" lang="en" dir="ltr">June</span>-ରୁ <span class="tl-en" lang="en" dir="ltr">September</span>, ଖଣିଗୁଡ଼ିକ ବର୍ଷା ପାଣିରେ ଭରି ରହେ, ତେଣୁ କାରିଗରମାନେ ଘରେ ପଥର ସାଇତି ରଖନ୍ତି।</span> <a class="tl-go" href="#quarry">ଖଣି</a></li>
+<li><span class="s" data-src="2d94135b">ମୂର୍ତ୍ତିର ଅନୁପାତ ବାପାଙ୍କଠାରୁ ଶିଖାଯାଏ ଓ ମନରେ ରଖାଯାଏ; ମାପ ଭୁଲ ହେଲେ ମୂର୍ତ୍ତି ନଷ୍ଟ ହୋଇଯାଏ।</span> <a class="tl-go" href="#measure">ମାପ</a></li>
+<li><span class="s" data-src="9a761785">ଶିରିସ କାଗଜ <span class="tl-en" lang="en" dir="ltr">36</span>-ରୁ <span class="tl-en" lang="en" dir="ltr">3000</span> ପର୍ଯ୍ୟନ୍ତ ଥାଏ, କିନ୍ତୁ ନରମ ପଥରରେ <span class="tl-en" lang="en" dir="ltr">3000</span> ବ୍ୟବହାର ହୁଏ ନାହିଁ।</span> <a class="tl-go" href="#making">ଖୋଦେଇ</a></li>
+<li><span class="s" data-src="ead50a54"><span class="tl-en" lang="en" dir="ltr">guna tikki</span> ଓ <span class="tl-en" lang="en" dir="ltr">tagi</span> ବଜାରରେ ମିଳେ ନାହିଁ: କମାରମାନେ ସେଗୁଡ଼ିକ ତିଆରି କରନ୍ତି, ଓ କାରିଗରମାନେ ପାଖରେ ବସି କ’ଣ ଦରକାର ତାହା କହନ୍ତି।</span> <a class="tl-go" href="#tools">ଯନ୍ତ୍ର</a></li>
+<li><span class="s" data-src="e89b1b6f"><span class="tl-en" lang="en" dir="ltr">Konark</span>-ର ସୂର୍ଯ୍ୟ ମନ୍ଦିର <span class="tl-en" lang="en" dir="ltr">khondalite</span>-ରେ ତିଆରି, ଦ୍ୱାରବନ୍ଧ ଓ କିଛି ମୂର୍ତ୍ତି ପାଇଁ <span class="tl-en" lang="en" dir="ltr">chlorite</span>, ଓ ମୂଳଦୁଆରେ <span class="tl-en" lang="en" dir="ltr">laterite</span>।</span> <a class="tl-go" href="#weathering">କ୍ଷୟ</a></li>
+<li><span class="s" data-src="20c8a098">ଜଣେ କାରିଗର ଯେଉଁ ନରମ ପଥରରେ କାମ କରନ୍ତି, ତାହା <span class="tl-en" lang="en" dir="ltr">Puri</span>-ଠାରୁ <span class="tl-en" lang="en" dir="ltr">300</span>-ରୁ <span class="tl-en" lang="en" dir="ltr">350</span> କିଲୋମିଟର ଦୂର <span class="tl-en" lang="en" dir="ltr">Keonjhar</span> ଜିଲ୍ଲାରେ ମିଳେ।</span> <a class="tl-go" href="#land">ଭୂମି</a></li>
+<li><span class="s" data-src="c352c81c"><span class="tl-en" lang="en" dir="ltr">GI</span> ଆବେଦନ ଅନୁସାରେ ଏହି କାମ <span class="tl-en" lang="en" dir="ltr">Pathuria</span> ଜାତି ମଧ୍ୟରେ ସୀମିତ, ଯେପରି <span class="tl-en" lang="en" dir="ltr">1604</span>-ର ଏକ ଓଡ଼ିଆ ଶିଳାଲେଖରେ ଉଲ୍ଲେଖ ଅଛି।</span> <a class="tl-go" href="#history">ଇତିହାସ</a></li>
+<li><span class="s" data-src="c470d1f8">ଜଣେ କାରିଗର କହିଲେ, କଞ୍ଚା ପଥର ବାଟରେ ଜବତ ହୁଏ, କିନ୍ତୁ ଖୋଦିତ କାମକୁ ଅଟକାଯାଏ ନାହିଁ।</span> <a class="tl-go" href="#market">ବଜାର</a></li>
+<li><span class="s" data-src="9f9b9a36">ଜଣେ କାରିଗର କହିଲେ, ମାସ୍କ ଅଧ ଘଣ୍ଟାରୁ ଏକ ଘଣ୍ଟା ପିନ୍ଧିହୁଏ, ତା’ପରେ ଦମ ବନ୍ଦ ଲାଗିବାରୁ ଖୋଲିଦିଆଯାଏ।</span> <a class="tl-go" href="#dust">ଧୂଳି</a></li>
+<li><span class="s" data-src="4c205c8e">ଜଣେ କାରିଗର କହିଲେ, ଯୁବକମାନେ ଏହି କଳା ଶିଖୁନାହାନ୍ତି, ଓ ଯେଉଁମାନେ ଶିଖନ୍ତି ସେମାନେ ଧୂଳି ଓ ପଥର ଅଭାବ ଯୋଗୁଁ ଛାଡ଼ିଦିଅନ୍ତି।</span> <a class="tl-go" href="#people">କାରିଗର</a></li>
+<li><span class="s" data-src="743671ab">ଜଣେ କାରିଗର କହିଲେ, ଗୋଟିଏ ମୂର୍ତ୍ତିର ଦାମ୍ ହେଉଛି କିଲୋ ପିଛା <span class="tl-en" lang="en" dir="ltr">60</span> ଟଙ୍କାର ପଥର, ଦିନକୁ <span class="tl-en" lang="en" dir="ltr">500</span>ରୁ <span class="tl-en" lang="en" dir="ltr">1,000</span> ଟଙ୍କାରେ <span class="tl-en" lang="en" dir="ltr">8</span>ରୁ <span class="tl-en" lang="en" dir="ltr">15</span> ଦିନର ମଜୁରି, ଓ ମଝିଆଙ୍କ <span class="tl-en" lang="en" dir="ltr">500</span> ଟଙ୍କା।</span> <a class="tl-go" href="#fig-murti-price">ଦାମ୍</a></li>
+<li><span class="s" data-src="87134e40">ଜଣେ କାରିଗର କହିଲେ, ମେସିନରେ କାମ କରୁଥିବା ଯୁବକମାନେ କାମ ଯେତେ ଶୀଘ୍ର ବାହାରେ ସେତେ ଅଧିକ ଧୂଳି ନିଶ୍ୱାସରେ ନିଅନ୍ତି, ଓ ହାତ କାମରେ କମ୍ ଧୂଳି ଯାଏ।</span> <a class="tl-go" href="#fig-two-clouds">ଦୁଇ ମେଘ</a></li>
+<li><span class="s" data-src="eac90adf">ଜଣେ କାରିଗର କହିଲେ, ଏହି କାମରୁ ପେଟ ଚଳେ ନାହିଁ ବୋଲି ଆଗରୁ ପଥର କାମ କରୁଥିବା ଅନେକ ଲୋକ ଏବେ ବଢ଼େଇ କାମ ବା ଆଲୁମିନିୟମ କାମ କରନ୍ତି।</span> <a class="tl-go" href="#fig-in-their-words">କଣ୍ଠସ୍ୱର</a></li>
+<li><span class="s" data-src="8968cb01">ଜଣେ କାରିଗର କହିଲେ, କାମର ଚାପରେ ପଥର ତା’ର ପାଣି ଶିରା ବାଟେ ଫାଟିପାରେ: ଶିରା ମୋଟା ହେଲେ ଧରି ରଖେ, ପତଳା ହେଲେ ଫାଟିଯାଏ।</span> <a class="tl-go" href="#what-if">ଯଦି</a></li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-words" data-script="/monographs/konark-stone-carving/figures/fig-words.js" data-facts="a3d4627c cedf2a86 4202c465 252096ab 39b7f93e c2dbf258 cec4de57 6010b815 e89b1b6f 7f0b4bb6 bf8b2a9b 9e191521 ead50a54 1d5d65e4 7e28ac80 3891b805 1d5f8637 8968cb01 2d94135b 78534404 c352c81c 81a14b29 c1761227 712fc799 d95abe00 922b8fe6 41cc6374 b619ebac d2052ab1 3d985234 4da9fe74 384b7008 3024d7bd b3bd97fb" aria-labelledby="fig-words-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-words-t">Words of the stone and the bench: 34 entries, each glossed in its source’s words</h3>
+<p class="chart-dek">Each word is glossed in a phrase from its source, named beneath it, with the figure that tells more. Where sources disagree over a word, <a class="kv-figref inline" href="#fig-differ" data-fig-ref></a> quotes each reading.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-key" role="toolbar" aria-label="Show one kind of word"><button type="button" aria-pressed="true" data-kind="all">All <b>34</b></button><button type="button" aria-pressed="false" data-kind="stone">Stones <b>9</b></button><button type="button" aria-pressed="false" data-kind="tool">Tools <b>7</b></button><button type="button" aria-pressed="false" data-kind="work">Work and place <b>18</b></button></div>
+<dl class="gl">
+<div class="gl-e" data-kind="stone" id="fig-words-khadi"><dt><i>khadi, khadipathara</i></dt><dd><span class="gl-g"><span class="s" data-src="a3d4627c">the ultra soft white stone, soapstone in Odisha Tourism’s words</span></span><span class="gl-by">Odisha Tourism · <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-kochila"><dt><i>kochila, kochilapathara</i></dt><dd><span class="gl-g"><span class="s" data-src="cedf2a86">a greenstone rich in chlorite, also used</span></span><span class="gl-by">the Millennium Post · <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-sahana"><dt><i>sahana pathara</i></dt><dd><span class="gl-g"><span class="s" data-src="4202c465">khondalite, the semi-hard stone, in Odisha’s 2021 stone policy</span></span><span class="gl-by">Odisha’s 2021 stone policy · <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-muguni"><dt><i>muguni</i></dt><dd><span class="gl-g"><span class="s" data-src="252096ab">black granite, one of the Silparatnakosa’s three major stones</span></span><span class="gl-by">a study of Sukhuapada’s sculptors · <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-naali"><dt><i>naali</i></dt><dd><span class="gl-g"><span class="s" data-src="39b7f93e">a soft red stone, very good to work, with fine lines and no translucency</span></span><span class="gl-by">the GI journal · <a class="kv-figref inline" href="#fig-stone-uses" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-pink"><dt><i>pink stone</i></dt><dd><span class="gl-g"><span class="s" data-src="c2dbf258">a soft pink stone from the Barbil areas, polishing to mottled bright pink, green to black</span></span><span class="gl-by">the EPCH report · <a class="kv-figref inline" href="#fig-stone-uses" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-serpentine"><dt><i>serpentine</i></dt><dd><span class="gl-g"><span class="s" data-src="cec4de57">(Mg, Fe)₃Si₂O₅(OH)₄, often rich in other metal ores</span></span><span class="gl-by">the GI journal · <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-kenthumundi"><dt><i>kenthumundi</i></dt><dd><span class="gl-g"><span class="s" data-src="6010b815">where serpentine, grey until worked or washed, is got</span></span><span class="gl-by">the GI journal · <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="stone" id="fig-words-temple"><dt><i>khondalite, laterite, chlorite</i></dt><dd><span class="gl-g"><span class="s" data-src="e89b1b6f">Konark’s three stones: khondalite throughout, chlorite for doorframes, laterite in the foundation</span></span><span class="gl-by">a review of Konark’s building · <a class="kv-figref inline" href="#fig-temple-stones" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-tagi"><dt><i>tagi, gunati, thuk thuka, mugura, matama</i></dt><dd><span class="gl-g"><span class="s" data-src="7f0b4bb6">chisel, double sided chisel, wooden hammer, heavy wooden hammer, iron angle</span></span><span class="gl-by">the GI application · <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-ghasa"><dt><i>ghasa, ouha</i></dt><dd><span class="gl-g"><span class="s" data-src="bf8b2a9b">a sharpening stone; a file</span></span><span class="gl-by">the GI application · <a class="kv-figref inline" href="#fig-ghasa" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-muna"><dt><i>muna, patili, martual, thuk-thuki, nihana</i></dt><dd><span class="gl-g"><span class="s" data-src="9e191521">local names of the hammers and chisels</span></span><span class="gl-by">the GI journal · <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-guna"><dt><i>guna tikki</i></dt><dd><span class="gl-g"><span class="s" data-src="ead50a54">a chisel made by the blacksmith, with the carver sitting by</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-blacksmith" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-motam"><dt><i>motam</i></dt><dd><span class="gl-g"><span class="s" data-src="1d5d65e4">the L-shaped square a block’s base is trued against</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-truing-base" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-sabal"><dt><i>sabal, pethia</i></dt><dd><span class="gl-g"><span class="s" data-src="7e28ac80">a lever, and the stones placed beneath a lifted block</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-moving-block" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="tool" id="fig-words-kila"><dt><i>kila</i></dt><dd><span class="gl-g"><span class="s" data-src="3891b805">the wooden logs big stones are rolled on</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-moving-block" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-khutto"><dt><i>khutto</i></dt><dd><span class="gl-g"><span class="s" data-src="1d5f8637">the sized rough block, cut from a large one with a hand saw</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-truing-base" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-vein"><dt><i>water vein</i></dt><dd><span class="gl-g"><span class="s" data-src="8968cb01">a vein a stone can split along: where thick it holds, where thin it splits</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-water-vein" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-murti"><dt><i>murti</i></dt><dd><span class="gl-g"><span class="s" data-src="2d94135b">a figure carved to proportions learned from the father</span></span><span class="gl-by">a carver, the Centre’s workshop · <a class="kv-figref inline" href="#fig-proportion" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-parikrama"><dt><i>parikrama</i></dt><dd><span class="gl-g"><span class="s" data-src="78534404">the state’s projects round temples such as Puri’s, where quarry stone went</span></span><span class="gl-by">a carver, the Centre’s field meeting · <a class="kv-figref inline" href="#fig-parikrama-flow" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-pathuria"><dt><i>Pathuria</i></dt><dd><span class="gl-g"><span class="s" data-src="c352c81c">the caste the GI application confines the work to</span></span><span class="gl-by">the GI application · <a class="kv-figref inline" href="#fig-forty-five-families" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-gi"><dt><i>GI 69</i></dt><dd><span class="gl-g"><span class="s" data-src="81a14b29">the craft’s geographical indication, dated 10 July 2008, valid to 8 April 2027</span></span><span class="gl-by">the GI registry · <a class="kv-figref inline" href="#fig-gi-69" data-fig-ref></a></span></dd></div>
+
+<div class="gl-e" data-kind="work" id="fig-words-biswakarma"><dt><i>Biswakarma</i></dt><dd><span class="gl-g"><span class="s" data-src="c1761227">the community the Pathurias, who work stone, share with the Badheis and Kamars, who work wood and iron</span></span><span class="gl-by">the Baleshwar and Ganjam gazetteers · <a class="kv-figref inline" href="#fig-forty-five-families" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-dola-vimana"><dt><i>Dola Vimana</i></dt><dd><span class="gl-g"><span class="s" data-src="712fc799">the vimana that carries Radha and Krishna out at Dola Purnima, carved by one carver to stand at a hotel’s entrance too</span></span><span class="gl-by">a carver at the Centre’s workshop · <a class="kv-figref inline" href="#fig-who-buys" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-kunja"><dt><i>kunja</i></dt><dd><span class="gl-g"><span class="s" data-src="d95abe00">a Radha-Krishna arbour, one made in wood for a matha in Bhubaneswar, its eight sakhis turning on bearings</span></span><span class="gl-by">a carver at the Centre’s workshop · <a class="kv-figref inline" href="#fig-who-buys" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-buddha-purnima"><dt><i>Buddha Purnima</i></dt><dd><span class="gl-g"><span class="s" data-src="922b8fe6">the festival a Buddha’s head was being carved for at the workshop</span></span><span class="gl-by">a carver at the Centre’s workshop · <a class="kv-figref inline" href="#fig-who-buys" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-free-silica"><dt><i>free silica</i></dt><dd><span class="gl-g"><span class="s" data-src="41cc6374">what makes the manipulation of stone a dangerous process in a factory, in Odisha’s draft rules of 2021</span></span><span class="gl-by">the Odisha Gazette, 2021 · <a class="kv-figref inline" href="#fig-unseen-dust" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-silicosis-board"><dt><i>Silicosis Board</i></dt><dd><span class="gl-g"><span class="s" data-src="b619ebac">the board the Government of Orissa set up, which the NHRC asks every state to copy, since silicosis is a compensable injury</span></span><span class="gl-by">the NHRC’s background note on silicosis · <a class="kv-figref inline" href="#fig-unseen-dust" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-devadasi"><dt><i>devadasi</i></dt><dd><span class="gl-g"><span class="s" data-src="d2052ab1">the figure Raghunath Mohapatra was carving when officials of the state’s training centre hired him</span></span><span class="gl-by">The New Indian Express · <a class="kv-figref inline" href="#fig-masters" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-sthapathi"><dt><i>sthapathi</i></dt><dd><span class="gl-g"><span class="s" data-src="3d985234">Raghunath Mohapatra, the first sthapathi ever given the Padma Vibhushan, in 2013, an architect who worked with him wrote</span></span><span class="gl-by">an architect’s memoir in The Week · <a class="kv-figref inline" href="#fig-masters" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-jataka"><dt><i>Jataka Tales</i></dt><dd><span class="gl-g"><span class="s" data-src="4da9fe74">the stories Sudarshan Sahoo carved at the Dhauli Peace Pagoda in 1971</span></span><span class="gl-by">a news report of his Padma Vibhushan · <a class="kv-figref inline" href="#fig-masters" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-gurukul"><dt><i>gurukul</i></dt><dd><span class="gl-g"><span class="s" data-src="384b7008">the Sudarshan Art and Crafts Village, set up in Bhubaneswar in 1991 in the guru-shishya parampara</span></span><span class="gl-by">Paramparik Crafts; a news report · <a class="kv-figref inline" href="#fig-masters" data-fig-ref></a></span></dd></div>
+
+<div class="gl-e" data-kind="work" id="fig-words-matha"><dt><i>matha</i></dt><dd><span class="gl-g"><span class="s" data-src="3024d7bd">a hard-stone carver’s step, smoothing with a diamond, then rubbing by hand: cleaning it up</span></span><span class="gl-by">the Centre’s expert–artisan session · <a class="kv-figref inline" href="#fig-finish" data-fig-ref></a></span></dd></div>
+<div class="gl-e" data-kind="work" id="fig-words-peedha"><dt><i>peedha</i></dt><dd><span class="gl-g"><span class="s" data-src="b3bd97fb">what one carver sits on to carve a piece of two or three feet, which is carved sitting</span></span><span class="gl-by">carvers at the Centre’s workshop · <a class="kv-figref inline" href="#fig-murti-stages" data-fig-ref></a></span></dd></div>
+</dl>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-story" aria-labelledby="fig-story-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-story-t">From a sized block to a finished piece, in five photographs</h3>
+<p class="chart-dek">Five photographs of the Centre’s 2026 workshop, each of the step it names, with the figure that tells it. No photograph held shows a quarry or a block on the road; those steps are drawn in their own chapters.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="sp-list">
+<li class="sp sp-wide"><figure class="sp-f" id="fig-story-p1"><div class="sp-ph"><img src="/monographs/konark-stone-carving/img/workshop-film-saw-cuts-in-pale-block-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-film-saw-cuts-in-pale-block-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-film-saw-cuts-in-pale-block-960.jpg 960w" sizes="(min-width: 1200px) 1000px, 100vw" width="960" height="740" alt="Parallel saw cuts in a pale stone block under a carver’s hand, white powder around it." loading="lazy" decoding="async"></div><figcaption class="sp-cap"><span class="sp-n" aria-hidden="true">1</span><div><p><span class="vh">Step 1 of 5. </span>Saw cuts in a pale block: a soft block is sized before it is carved: <a class="kv-figref inline" href="#fig-truing-base" data-fig-ref></a></p><p class="credit" data-credit="workshop-film-saw-cuts-in-pale-block"></p></div></figcaption></figure></li>
+<li class="sp"><figure class="sp-f" id="fig-story-p2"><div class="sp-ph"><img src="/monographs/konark-stone-carving/img/workshop-film-hammer-and-chisel-small-piece-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-film-hammer-and-chisel-small-piece-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-film-hammer-and-chisel-small-piece-960.jpg 960w" sizes="(min-width: 1200px) 1000px, 100vw" width="960" height="740" alt="A carver strikes a chisel with a small iron hammer into a pale piece held in the lap." loading="lazy" decoding="async"></div><figcaption class="sp-cap"><span class="sp-n" aria-hidden="true">2</span><div><p><span class="vh">Step 2 of 5. </span>An iron hammer drives the chisel into a small pale piece held in the lap: <a class="kv-figref inline" href="#fig-mallet-hammer" data-fig-ref></a></p><p class="credit" data-credit="workshop-film-hammer-and-chisel-small-piece"></p></div></figcaption></figure></li>
+<li class="sp"><figure class="sp-f" id="fig-story-p3"><div class="sp-ph"><img src="/monographs/konark-stone-carving/img/workshop-draupadi-gedi-two-hands-on-relief-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-draupadi-gedi-two-hands-on-relief-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-draupadi-gedi-two-hands-on-relief-960.jpg 960w" sizes="(min-width: 1200px) 500px, 100vw" width="960" height="960" alt="Two hands steady a small grey stone relief on a block, white stone powder around it and long chisels beside it on a green sheet." loading="lazy" decoding="async"></div><figcaption class="sp-cap"><span class="sp-n" aria-hidden="true">3</span><div><p><span class="vh">Step 3 of 5. </span>Draupadi Gedi’s grey relief steadied in two hands, the long chisels of the kit beside it: <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a></p><p class="credit" data-credit="workshop-draupadi-gedi-two-hands-on-relief"></p></div></figcaption></figure></li>
+<li class="sp"><figure class="sp-f" id="fig-story-p4"><div class="sp-ph"><img src="/monographs/konark-stone-carving/img/workshop-draupadi-gedi-relief-in-stone-powder-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-draupadi-gedi-relief-in-stone-powder-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-draupadi-gedi-relief-in-stone-powder-960.jpg 960w" sizes="(min-width: 1200px) 500px, 100vw" width="960" height="792" alt="A small grey stone relief on a block amid the white stone powder and chips cut from it, long chisels beside it on a green sheet." loading="lazy" decoding="async"></div><figcaption class="sp-cap"><span class="sp-n" aria-hidden="true">4</span><div><p><span class="vh">Step 4 of 5. </span>Draupadi Gedi’s grey relief amid the white powder its carving has shed: <a class="kv-figref inline" href="#fig-seven-hundred-grams" data-fig-ref></a></p><p class="credit" data-credit="workshop-draupadi-gedi-relief-in-stone-powder"></p></div></figcaption></figure></li>
+<li class="sp"><figure class="sp-f" id="fig-story-p5"><div class="sp-ph"><img src="/monographs/konark-stone-carving/img/workshop-film-black-stone-openwork-figure-500.jpg" srcset="/monographs/konark-stone-carving/img/workshop-film-black-stone-openwork-figure-500.jpg 500w, /monographs/konark-stone-carving/img/workshop-film-black-stone-openwork-figure-960.jpg 960w" sizes="(min-width: 1200px) 1000px, 100vw" width="960" height="1038" alt="A black stone openwork piece: a figure inside a flaming arch on a base, on a red cloth." loading="lazy" decoding="async"></div><figcaption class="sp-cap"><span class="sp-n" aria-hidden="true">5</span><div><p><span class="vh">Step 5 of 5. </span>A finished piece in black stone, a figure in a flaming arch, on the workshop’s display; its maker is not named in the film: <a class="kv-figref inline" href="#fig-stone-uses" data-fig-ref></a></p><p class="credit" data-credit="workshop-film-black-stone-openwork-figure"></p></div></figcaption></figure></li>
+</ol>
+</div>
+</figure>
+</div>
+<div class="spread">
+<figure class="kv-fig wide" id="fig-quiz" data-script="/monographs/konark-stone-carving/figures/fig-quiz.js" aria-labelledby="fig-quiz-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-quiz-t">Check yourself: 24 questions on this page</h3>
+<p class="chart-dek">Choose an answer. Its word opens beneath it, with the figure that tells it and cites its sources.</p>
+</figcaption>
+<div class="fig-body">
+<ol class="qz-list">
+<li class="qz" id="fig-quiz-q1">
+<p class="qz-n">Question 1 of 24</p>
+<p class="qz-q">Which stone do the carvers call ultra soft and white?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 1"><button type="button" aria-pressed="false" data-ok><span class="qz-o">khadi</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">kochila</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">sahana</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">muguni</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Khadi</b>, soapstone in Odisha Tourism’s words <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q2">
+<p class="qz-n">Question 2 of 24</p>
+<p class="qz-q">Which of the four is hardest of all?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 2"><button type="button" aria-pressed="false"><span class="qz-o">khadi</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">kochila</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">sahana</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">muguni</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Muguni</b>, black granite <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q3">
+<p class="qz-n">Question 3 of 24</p>
+<p class="qz-q">How is a soft stone worked, in Odisha Tourism’s account?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 3"><button type="button" aria-pressed="false"><span class="qz-o">chiselled out</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">scraped with a flat-edged iron tool</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">ground with diamond</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">burnt</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Scraped</b>; hard stone is chiselled out <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q4">
+<p class="qz-n">Question 4 of 24</p>
+<p class="qz-q">Why does a carver splash water on a stone?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 4"><button type="button" aria-pressed="false"><span class="qz-o">to cool it</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">to soften it</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">to see its colour</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">to wash off dust</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>To see its colour</b>, red, green or black <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q5">
+<p class="qz-n">Question 5 of 24</p>
+<p class="qz-q">Grey serpentine, worked or washed, turns…</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 5"><button type="button" aria-pressed="false"><span class="qz-o">white</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">translucent green</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">black</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">red</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Translucent green</b> <a class="kv-figref inline" href="#fig-wet-test" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q6">
+<p class="qz-n">Question 6 of 24</p>
+<p class="qz-q">Where does a stone split along a water vein?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 6"><button type="button" aria-pressed="false"><span class="qz-o">where the vein is thick</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">where the vein is thin</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">never</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Where it is thin</b>; where thick it holds <a class="kv-figref inline" href="#fig-water-vein" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q7">
+<p class="qz-n">Question 7 of 24</p>
+<p class="qz-q">Damp or defective stone turns one day’s work into…</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 7"><button type="button" aria-pressed="false"><span class="qz-o">two days</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">four days</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">ten days</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Four days</b> <a class="kv-figref inline" href="#fig-flaw-price" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q8">
+<p class="qz-n">Question 8 of 24</p>
+<p class="qz-q">What is a khutto?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 8"><button type="button" aria-pressed="false"><span class="qz-o">a chisel</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">the sized rough block</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a mallet</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">a quarry</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The sized rough block</b> <a class="kv-figref inline" href="#fig-truing-base" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q9">
+<p class="qz-n">Question 9 of 24</p>
+<p class="qz-q">What is a ruler used for when the outline is drawn?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 9"><button type="button" aria-pressed="false"><span class="qz-o">every line</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">only the centre line</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">the face</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Only the centre line</b> <a class="kv-figref inline" href="#fig-centre-line" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q10">
+<p class="qz-n">Question 10 of 24</p>
+<p class="qz-q">Of a kilo worked, how much stays in the finished piece?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 10"><button type="button" aria-pressed="false"><span class="qz-o">100 to 150 g</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">300 to 350 g</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">600 to 700 g</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>300 to 350 grams</b> <a class="kv-figref inline" href="#fig-kilo-balance" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q11">
+<p class="qz-n">Question 11 of 24</p>
+<p class="qz-q">A large commission is first made in…</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 11"><button type="button" aria-pressed="false"><span class="qz-o">wax</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">clay, then fibre</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">wood</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Clay, then fibre</b>, then stone <a class="kv-figref inline" href="#fig-pointing" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q12">
+<p class="qz-n">Question 12 of 24</p>
+<p class="qz-q">Which sandpaper is not used on soft stone?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 12"><button type="button" aria-pressed="false"><span class="qz-o">36</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">3000</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>3000</b> <a class="kv-figref inline" href="#fig-finish" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q13">
+<p class="qz-n">Question 13 of 24</p>
+<p class="qz-q">Who makes the guna tikki and tagi?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 13"><button type="button" aria-pressed="false"><span class="qz-o">a factory</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">the blacksmiths</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">the carvers alone</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>The blacksmiths</b>, the carvers beside them <a class="kv-figref inline" href="#fig-blacksmith" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q14">
+<p class="qz-n">Question 14 of 24</p>
+<p class="qz-q">Where are diamond tools bought, a carver said?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 14"><button type="button" aria-pressed="false"><span class="qz-o">locally</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">in Rajasthan</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">abroad</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>In Rajasthan</b> <a class="kv-figref inline" href="#fig-diamond-brass" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q15">
+<p class="qz-n">Question 15 of 24</p>
+<p class="qz-q">Can a chip be replaced with a piece of another stone?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 15"><button type="button" aria-pressed="false"><span class="qz-o">yes, invisibly</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">no, the seam shows</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>No</b>: it will not match and the seam shows <a class="kv-figref inline" href="#fig-repairs" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q16">
+<p class="qz-n">Question 16 of 24</p>
+<p class="qz-q">The temple builders’ glue was lime boiled with…</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 16"><button type="button" aria-pressed="false"><span class="qz-o">jaggery</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">tamarind seed</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">rice</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Tamarind seed</b> <a class="kv-figref inline" href="#fig-lime-tamarind" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q17">
+<p class="qz-n">Question 17 of 24</p>
+<p class="qz-q">Which is seized on the road?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 17"><button type="button" aria-pressed="false" data-ok><span class="qz-o">raw stone</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">carved work</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Raw stone</b>; carved work goes through <a class="kv-figref inline" href="#fig-block-not-god" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q18">
+<p class="qz-n">Question 18 of 24</p>
+<p class="qz-q">When are the quarries under water, by one carver?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 18"><button type="button" aria-pressed="false"><span class="qz-o">January to March</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">June to September</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">November to December</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>June to September</b>; another carver says July to November <a href="#fig-differ-months">the sources differ</a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q19">
+<p class="qz-n">Question 19 of 24</p>
+<p class="qz-q">A rupee of stone at the quarry costs how much at the bench?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 19"><button type="button" aria-pressed="false"><span class="qz-o">2 rupees</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">8 to 10 rupees</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">50 rupees</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>8 to 10 rupees</b> a kg <a class="kv-figref inline" href="#fig-stone-road" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q20">
+<p class="qz-n">Question 20 of 24</p>
+<p class="qz-q">What is Konark Stone Carving’s GI certificate number?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 20"><button type="button" aria-pressed="false"><span class="qz-o">19</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">69</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">87</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>69</b> <a class="kv-figref inline" href="#fig-gi-69" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q21">
+<p class="qz-n">Question 21 of 24</p>
+<p class="qz-q">How long can a mask be worn before it comes off?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 21"><button type="button" aria-pressed="false"><span class="qz-o">all day</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">half an hour to an hour</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">ten minutes</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Half an hour to an hour</b> <a class="kv-figref inline" href="#fig-mask-hour" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q22">
+<p class="qz-n">Question 22 of 24</p>
+<p class="qz-q">Which dust settles in the lungs?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 22"><button type="button" aria-pressed="false"><span class="qz-o">chips</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">particles of 0.5 to 5 microns</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">sand grains</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>Particles of 0.5 to 5 microns</b> <a class="kv-figref inline" href="#fig-unseen-dust" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q23">
+<p class="qz-n">Question 23 of 24</p>
+<p class="qz-q">Why do carvers sit on the ground to work?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 23"><button type="button" aria-pressed="false"><span class="qz-o">tradition</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">on a table the work jumps</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">it is cooler</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>On a table the work keeps jumping</b> <a class="kv-figref inline" href="#fig-where-it-hurts" data-fig-ref></a></p></details>
+</li>
+<li class="qz" id="fig-quiz-q24">
+<p class="qz-n">Question 24 of 24</p>
+<p class="qz-q">How many Pathuria Sahi families still carve, by one carver?</p>
+<div class="qz-opts" role="toolbar" aria-label="Choices for question 24"><button type="button" aria-pressed="false"><span class="qz-o">all 45</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false" data-ok><span class="qz-o">15 to 20</span><span class="qz-mark" aria-hidden="true"></span></button><button type="button" aria-pressed="false"><span class="qz-o">none</span><span class="qz-mark" aria-hidden="true"></span></button></div>
+<details class="qz-ans"><summary>Show the answer</summary><p><b>15 to 20</b> of 45; another says 28 to 30 of 40 to 45 <a href="#fig-differ-pathuria">the sources differ</a></p></details>
+</li>
+</ol>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<div class="main rd-block">
+<h3 class="rd-h">Ask next</h3>
+<p class="rd-d">Six questions the sources leave open. Each starts a new answer on KalaVigyan, drawn from cited sources as this page is.</p>
+<ul class="asknext">
+<li><a href="/ask?q=How+hard+are+khadi%2C+kochila%2C+sahana+and+muguni+on+the+Mohs+scale%2C+measured+on+Odisha%E2%80%99s+own+stone%3F&amp;craft=Konark-Stone-Carving"><span class="aq">How hard are khadi, kochila, sahana and muguni on the Mohs scale, measured on Odisha’s own stone?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+<li><a href="/ask?q=Which+mineral+is+the+khadi+that+Puri%E2%80%99s+carvers+buy+today%3A+soapstone+or+serpentine%3F&amp;craft=Konark-Stone-Carving"><span class="aq">Which mineral is the khadi that Puri’s carvers buy today: soapstone or serpentine?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+<li><a href="/ask?q=How+much+respirable+silica+does+an+Odisha+carver+breathe+in+a+day%2C+by+hand+and+by+machine%3F&amp;craft=Konark-Stone-Carving"><span class="aq">How much respirable silica does an Odisha carver breathe in a day, by hand and by machine?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+<li><a href="/ask?q=Where+can+an+Odisha+carver+buy+artisan-grade+stone+legally+today%2C+and+at+what+price%3F&amp;craft=Konark-Stone-Carving"><span class="aq">Where can an Odisha carver buy artisan-grade stone legally today, and at what price?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+<li><a href="/ask?q=How+many+people+carve+stone+in+Odisha%2C+by+an+official+count%3F&amp;craft=Konark-Stone-Carving"><span class="aq">How many people carve stone in Odisha, by an official count?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+<li><a href="/ask?q=When+was+stone+first+carved+in+Pathuria+Sahi%2C+and+by+which+families%3F&amp;craft=Konark-Stone-Carving"><span class="aq">When was stone first carved in Pathuria Sahi, and by which families?</span><span class="ago"><span>Ask</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2.5 8 H13 M9 4 L13 8 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
