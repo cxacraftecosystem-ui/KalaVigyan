@@ -4,6 +4,7 @@
 #land { --ld-edge: var(--dye-nbp-line); --ld-ew: 1; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #land { --ld-edge: var(--ink-1); --ld-ew: 0; } }
 :root[data-theme="dark"] #land { --ld-edge: var(--ink-1); --ld-ew: 0; }
+#land .fx-light { --ld-edge: var(--dye-nbp-black); --ld-ew: 1; }
 #land .ld-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); margin-top: var(--space-5); }
 #land .ld-open > * { min-width: 0; }
 #land .ld-open .plate { margin: 0; }
@@ -49,7 +50,7 @@
 #fig-usar-reh .us-crust-g2 { fill: color-mix(in srgb, var(--dye-nbp-clay) 55%, var(--dye-nbp-silver)); }
 #fig-usar-reh .us-crust-d2 { fill: var(--ld-ink); }
 
-#fig-nizamabad-tons { --fig-drawing-max: 560px; }
+#fig-nizamabad-tons { --fig-drawing-max: 740px; }
 #fig-nizamabad-tons .mp-land { fill: var(--map-land); stroke: var(--dye-nbp-line); stroke-width: 0.9; }
 #fig-nizamabad-tons .mp-az { fill: var(--map-land); stroke: var(--dye-nbp-line); stroke-width: 1.6; stroke-linejoin: round; }
 #fig-nizamabad-tons .mp-place { fill: url(#fig-nizamabad-tons-hatch); stroke: none; }
@@ -80,8 +81,9 @@
 #fig-ponds-by-use .pd-rail { stroke: var(--dye-nbp-line); stroke-width: 1.4; }
 #fig-ponds-by-use .pd-node { fill: var(--raised); stroke: var(--dye-nbp-line); stroke-width: 1.4; }
 #fig-ponds-by-use .pd-node.paid { fill: var(--madder); stroke: var(--madder); }
-#fig-potters-year { --fig-drawing-max: 520px; }
+#fig-potters-year { --fig-drawing-max: 620px; }
 #fig-potters-year .yr-rain { fill: var(--series-rain); }
+@media (max-width: 639px) { #fig-potters-year .yr-act-lab { display: none; } }
 #fig-potters-year .yr-base { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1; }
 #fig-potters-year .h1 { fill: var(--heat-1); } #fig-potters-year .h2 { fill: var(--heat-2); } #fig-potters-year .h3 { fill: var(--heat-3); } #fig-potters-year .h4 { fill: var(--heat-4); } #fig-potters-year .h5 { fill: var(--heat-5); } #fig-potters-year .h6 { fill: var(--heat-6); }
 #fig-potters-year .ss { fill: var(--rule-strong); }
@@ -340,9 +342,9 @@
 <text class="lab strong" x="19.1" y="129.2" text-anchor="middle">Oct</text>
 <text class="lab strong" x="57.9" y="61.9" text-anchor="middle">Nov</text>
 <text class="lab strong" x="125.2" y="23.1" text-anchor="middle">Dec</text>
-<text class="lab strong ld-halo" x="233" y="156" text-anchor="middle">dig</text><text class="lab strong ld-halo" x="203" y="208" text-anchor="middle">dung</text><text class="lab strong ld-halo" x="158" y="218" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="176" y="111" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="122" y="184" text-anchor="middle">full</text>
+<text class="lab strong ld-halo yr-act-lab" x="233" y="156" text-anchor="middle">dig</text><text class="lab strong ld-halo yr-act-lab" x="203" y="208" text-anchor="middle">dung</text><text class="lab strong ld-halo yr-act-lab" x="158" y="218" text-anchor="middle">slow</text><text class="lab strong ld-halo yr-act-lab" x="176" y="111" text-anchor="middle">slow</text><text class="lab strong ld-halo yr-act-lab" x="122" y="184" text-anchor="middle">full</text>
 <text class="lab strong ld-halo" x="132" y="284" text-anchor="middle">335 mm</text>
-</svg></div>
+</svg>
 <ul class="fig-legend" aria-hidden="true">
 <li><svg viewBox="0 0 22 12"><rect class="yr-rain" width="22" height="12"/></svg>mean rain each month, 1981 to 2025</li>
 <li><svg viewBox="0 0 22 12"><rect class="h1" width="7" height="12"/><rect class="h3" x="7" width="8" height="12"/><rect class="h6" x="15" width="7" height="12"/></svg>mean warmth, 15 to 33 °C</li>
@@ -351,7 +353,7 @@
 <li><svg viewBox="0 0 22 12"><path class="act dung" d="M3 6H19"/></svg>dung cakes bought</li>
 <li><svg viewBox="0 0 22 12"><path class="act halt" d="M3 6H19"/></svg>work slows</li>
 <li><svg viewBox="0 0 22 12"><path class="act full" d="M3 6H19"/></svg>ponds full</li>
-</ul>
+</ul></div>
 <div class="fig-key" role="toolbar" aria-label="Light one part of the potters’ year" hidden><button type="button" aria-pressed="false" data-act="dig">Dig clay</button><button type="button" aria-pressed="false" data-act="dung">Buy dung cakes</button><button type="button" aria-pressed="false" data-act="halt">Work slows</button><button type="button" aria-pressed="false" data-act="full">Ponds full</button></div>
 <p class="ld-sub" aria-hidden="true">One year’s rain, four normals</p>
 <svg viewBox="0 0 328 104" data-fit role="img" aria-labelledby="fig-potters-year-st2 fig-potters-year-sd2"><title id="fig-potters-year-st2">Four annual rain normals for the district</title><desc id="fig-potters-year-sd2">A ruler from 1,000 to 1,200 millimetres a year. The 1989 gazetteer gives 1,021.3 mm; the 2012-13 groundwater brochure 1,031 mm; the agriculture contingency plan 1,103.5 mm; and KalaVigyan’s district record, from CHIRPS, a mean of 1,186.1 mm for 1981 to 2025.</desc>

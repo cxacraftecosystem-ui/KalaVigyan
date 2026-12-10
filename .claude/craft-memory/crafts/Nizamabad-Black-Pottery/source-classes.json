@@ -1761,5 +1761,23 @@
   "apart": false,
   "byline": "Kamaladevi Chattopadhyaya, Allied Publishers, New Delhi",
   "year": 1963
+ },
+ "https://kleijhsbr.researchcommons.org/journal/vol19/iss2/3/": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. P. Babladi, N. S. Nalini and M. S. Vidhya, Indian Journal of Health Sciences and Biomedical Research KLEU",
+  "year": 2026
+ },
+ "https://web.archive.org/web/20260607113902/https://www.metmuseum.org/art/collection/search/736324": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A museum’s object record and its audio guide",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art",
+  "year": 2026
  }
 }
