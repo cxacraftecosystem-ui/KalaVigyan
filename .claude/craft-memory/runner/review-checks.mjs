@@ -1,37 +1,53 @@
 import { blankColumns, fadingStrokes, smallLabels, smallOnTouch, smallTargets, toldTwice } from "./review-check-findings.mjs";
 import { pageColumns } from "./review-column-measure.mjs";
+import { fadingFills } from "./review-fill-findings.mjs";
 import { REFERENCE_VARIANT, WEIGHT_VARIANT } from "./review-gates.mjs";
 import { chapterBox } from "./review-measure.mjs";
+import { pagePaint } from "./review-paint-measure.mjs";
+import { clippedLabels, panelBlanks } from "./review-panel-findings.mjs";
+import { pageLabelClips, pagePanels } from "./review-panel-measure.mjs";
 import { pageFacts, pageLabels, pageRegions, pageTargets } from "./review-region-measure.mjs";
 import { shotAt } from "./review-shots.mjs";
-import { pageStrokes } from "./review-stroke-measure.mjs";
 
 const DARK_VARIANT = "360-dark-reduced";
 const BLANK_RUN_PX = 200;
 const BLANK_WIDTH_PX = 200;
+const PANEL_BLANK_PX = 250;
+const PANEL_ROW_EMPTY_SHARE = 2 / 3;
+const PANEL_DRAWING_MIN_PX = 64;
 const LABEL_MIN_PX = 12;
+const LABEL_CUT_PX = 2;
+const LABEL_CUT_LINE_SHARE = 0.25;
 const TARGET_MIN_PX = 44;
 const STROKE_THIN_PX = 2;
 const STROKE_MIN_CONTRAST = 3;
 const STROKE_SAMPLES = 5;
 const STROKE_FADING_SHARE = 0.4;
+const FILL_MIN_AREA_PX = 400;
+const FILL_RIM_PX = 2;
+const FILL_MIN_CONTRAST = 3;
+const FILL_FADING_SHARE = 0.4;
 const TOLD_EXEMPT = ["reading", "sources"];
 const CHECK_LISTED = 100;
 const MARK = { region: "data-review-region", kind: "data-review-kind", chapter: "data-review-chapter" };
 const CHAPTER = "section.kv-ch";
 const CITATION = "button.kcite";
-const REGIONS = { mark: MARK, chapter: CHAPTER, opener: ".kv-open, .spread", controls: '[role="toolbar"], [role="tablist"], [role="radiogroup"]' };
+const CONTROLS = '[role="toolbar"], [role="tablist"], [role="radiogroup"]';
+const UNPAINTED = "defs, marker, pattern, clipPath, clippath, mask, symbol";
+const REGIONS = { mark: MARK, chapter: CHAPTER, opener: ".kv-open, .spread", controls: CONTROLS };
 const COLLECTORS = {
   columns: [pageColumns, { mark: MARK, excluded: ["#sources", ".kv-credits"], spread: ".spread", shortest: BLANK_RUN_PX }],
+  panels: [pagePanels, { mark: MARK, panel: ".fig-body", drawings: "svg, img, canvas, video", controls: `button, ${CONTROLS}`, smallest: PANEL_DRAWING_MIN_PX }],
   labels: [pageLabels, { mark: MARK, below: LABEL_MIN_PX + 1, citation: CITATION }],
+  clips: [pageLabelClips, { mark: MARK, unpainted: UNPAINTED }],
   targets: [pageTargets, { mark: MARK, targets: 'button, [role="button"], [role="radio"], [role="tab"], input[type="range"], a[href]', citation: CITATION }],
-  strokes: [pageStrokes, { mark: MARK, thinner: STROKE_THIN_PX, samples: STROKE_SAMPLES, shapes: "path, line, polyline, polygon, rect, circle, ellipse", unpainted: "defs, marker, pattern, clipPath, clippath, mask, symbol" }],
+  paint: [pagePaint, { mark: MARK, thinner: STROKE_THIN_PX, samples: STROKE_SAMPLES, shapes: "path, line, polyline, polygon, rect, circle, ellipse", unpainted: UNPAINTED, filled: "path, rect, circle, ellipse, polygon", largest: FILL_MIN_AREA_PX, rim: FILL_RIM_PX, material: { prefix: "--dye-", except: "-line" } }],
   facts: [pageFacts, { mark: MARK, chapter: CHAPTER, sentence: "span.s[data-src]" }]
 };
 const MEASURED_AT = {
-  [REFERENCE_VARIANT]: ["columns", "facts"],
-  [WEIGHT_VARIANT]: ["labels", "targets", "strokes"],
-  [DARK_VARIANT]: ["strokes"]
+  [REFERENCE_VARIANT]: ["columns", "panels", "facts"],
+  [WEIGHT_VARIANT]: ["labels", "clips", "targets", "paint"],
+  [DARK_VARIANT]: ["paint"]
 };
 export const CHECK_VARIANTS = Object.keys(MEASURED_AT);
 
@@ -87,12 +103,12 @@ function check(measures, variant, limits, find, tally = () => ({})) {
   return { measured: true, variant, ...limits, count: findings.length, ...tally(findings), findings: findings.slice(0, CHECK_LISTED) };
 }
 
-function stillSmallOnTouch(findings) {
-  return { smallOnTouch: findings === null ? null : smallOnTouch(findings, TARGET_MIN_PX) };
+function counted(name, keep) {
+  return (findings) => ({ [name]: findings === null ? null : findings.filter(keep).length });
 }
 
-function fadesInDark(findings) {
-  return { fadesInDark: findings === null ? null : findings.filter((finding) => finding.fadesInDark).length };
+function stillSmallOnTouch(findings) {
+  return { smallOnTouch: findings === null ? null : smallOnTouch(findings, TARGET_MIN_PX) };
 }
 
 function measuresAt(renders, key) {
@@ -103,38 +119,16 @@ export function checked(renders, strict) {
   const wide = measuresAt(renders, REFERENCE_VARIANT);
   const phone = measuresAt(renders, WEIGHT_VARIANT);
   const dark = measuresAt(renders, DARK_VARIANT);
-  const usableLight = phone !== null && phone.failed === undefined ? phone.strokes : null;
+  const usableLight = phone !== null && phone.failed === undefined ? phone.paint : null;
   const checks = {
     blankColumns: check(wide, REFERENCE_VARIANT, { runPx: BLANK_RUN_PX, widthPx: BLANK_WIDTH_PX }, (measures, locate) => blankColumns(measures.columns, BLANK_RUN_PX, BLANK_WIDTH_PX).map(locate)),
+    panelBlanks: check(wide, REFERENCE_VARIANT, { blankPx: PANEL_BLANK_PX, rowEmptyShare: PANEL_ROW_EMPTY_SHARE, drawingMinPx: PANEL_DRAWING_MIN_PX }, (measures, locate) => panelBlanks(measures.panels, PANEL_BLANK_PX, PANEL_ROW_EMPTY_SHARE).map(locate), counted("rows", (finding) => finding.kind === "row")),
     smallLabels: check(phone, WEIGHT_VARIANT, { minimumPx: LABEL_MIN_PX }, (measures, locate) => smallLabels(measures.labels, LABEL_MIN_PX).map(locate)),
+    clippedLabels: check(phone, WEIGHT_VARIANT, { cutPx: LABEL_CUT_PX, lineShare: LABEL_CUT_LINE_SHARE }, (measures, locate) => clippedLabels(measures.clips, LABEL_CUT_PX, LABEL_CUT_LINE_SHARE).map(locate)),
     smallTargets: check(phone, WEIGHT_VARIANT, { minimumPx: TARGET_MIN_PX, touchFailed: phone?.touch?.failed ?? null }, (measures, locate) => smallTargets(measures.targets, TARGET_MIN_PX, measures.touch?.targets ?? null).map(locate), stillSmallOnTouch),
-    darkStrokes: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, thinnerThanPx: STROKE_THIN_PX, minimumContrast: STROKE_MIN_CONTRAST }, (measures, locate) => fadingStrokes(measures.strokes, usableLight, STROKE_MIN_CONTRAST, STROKE_FADING_SHARE).map(locate), fadesInDark),
+    darkStrokes: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, thinnerThanPx: STROKE_THIN_PX, minimumContrast: STROKE_MIN_CONTRAST }, (measures, locate) => fadingStrokes(measures.paint, usableLight, STROKE_MIN_CONTRAST, STROKE_FADING_SHARE).map(locate), counted("fadesInDark", (finding) => finding.fadesInDark)),
+    darkFills: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, minimumAreaPx: FILL_MIN_AREA_PX, rimPx: FILL_RIM_PX, minimumContrast: FILL_MIN_CONTRAST }, (measures, locate) => fadingFills(measures.paint, usableLight, FILL_MIN_CONTRAST, FILL_FADING_SHARE).map(locate), counted("inverts", (finding) => finding.kind === "inverts")),
     toldTwice: check(wide, REFERENCE_VARIANT, { exempt: TOLD_EXEMPT }, (measures, locate) => toldTwice(measures.facts, TOLD_EXEMPT).map((finding) => ({ ...finding, places: finding.places.map(locate) })))
   };
   return { advisory: !strict, passed: Object.values(checks).every((one) => one.measured && one.count === 0), ...checks };
-}
-
-const SHOWN_PER_CHECK = 3;
-const DESCRIBED = {
-  blankColumns: [`one-sided blanks of ${BLANK_RUN_PX} px or more at 1440`, (found) => `${found.region}: column ${found.column} of ${found.columns} ${found.edge === "end" ? "ends" : "starts"} ${found.run} px ${found.edge === "end" ? "early" : "late"}`],
-  smallLabels: [`labels under ${LABEL_MIN_PX} px at 360`, (found) => `${found.region}: ${found.size} px "${found.sample}" (${found.texts})`],
-  smallTargets: [`tap targets under ${TARGET_MIN_PX} px at 360`, (found) => `${found.region}: ${found.element} ${found.width} x ${found.height} px${found.touch === null ? "" : `, ${found.touch.width} x ${found.touch.height} on touch`} (${found.controls})`],
-  darkStrokes: [`strokes under ${STROKE_THIN_PX} px and ${STROKE_MIN_CONTRAST}:1 in 360 dark`, (found) => `${found.region}: ${found.element} at ${found.contrast}:1${found.light === null ? "" : `, ${found.light}:1 in light`} (${found.elements})`],
-  toldTwice: ["facts told in more than one chapter", (found) => `${found.fact} in ${found.chapters.join(", ")}`]
-};
-
-function where(found) {
-  const place = found.places?.[0] ?? found;
-  return place.shot ? ` [${place.shot} y ${place.shotY}]` : "";
-}
-
-export function checkLines(checks) {
-  const head = `Checks (${checks.advisory ? "advisory; --strict-checks makes them gates" : "strict"}): ${checks.passed ? "none found" : "see below"}`;
-  const lines = Object.entries(DESCRIBED).flatMap(([name, [title, describe]]) => {
-    const one = checks[name];
-    if (!one.measured) return [`  ${title}: not measured, ${one.reason}`];
-    const extra = { darkStrokes: `, ${one.fadesInDark} of them only in dark`, smallTargets: `, ${one.smallOnTouch} of them still small on touch` }[name] ?? "";
-    return [`  ${title}: ${one.count}${extra}`, ...one.findings.slice(0, SHOWN_PER_CHECK).map((found) => `    ${describe(found)}${where(found)}`)];
-  });
-  return [head, ...lines];
 }

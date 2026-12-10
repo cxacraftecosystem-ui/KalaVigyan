@@ -1,4 +1,4 @@
-export function pageStrokes({ mark, thinner, samples, shapes, unpainted }) {
+export function pagePaint({ mark, thinner, samples, shapes, unpainted, filled, largest, rim, material }) {
   const canvas = document.createElement("canvas");
   canvas.width = 1;
   canvas.height = 1;
@@ -20,6 +20,29 @@ export function pageStrokes({ mark, thinner, samples, shapes, unpainted }) {
     }
     return colours.get(text);
   };
+  const rgbKey = (colour) => colour.slice(0, 3).map(Math.round).join(",");
+  const tokenNames = new Set();
+  const gather = (rules) => {
+    for (const rule of rules) {
+      for (let at = 0; at < (rule.style?.length ?? 0); at += 1) {
+        const name = rule.style.item(at);
+        if (name.startsWith(material.prefix) && !name.endsWith(material.except)) tokenNames.add(name);
+      }
+      if (rule.cssRules) gather(rule.cssRules);
+    }
+  };
+  for (const sheet of document.styleSheets) {
+    let rules = null;
+    try {
+      rules = sheet.cssRules;
+    } catch {
+      rules = null;
+    }
+    if (rules) gather(rules);
+  }
+  const rootStyle = getComputedStyle(document.documentElement);
+  const tokenValues = [...tokenNames].map((name) => rootStyle.getPropertyValue(name).trim()).filter((value) => value && CSS.supports("color", value));
+  const materials = new Set(tokenValues.map((value) => rgbKey(colourOf(value))));
   const named = (element) => `${element.localName}${typeof element.className?.baseVal === "string" && element.className.baseVal.trim() ? `.${element.className.baseVal.trim().split(/\s+/).slice(0, 2).join(".")}` : ""}`;
   const scaleOf = (matrix) => (matrix ? Math.sqrt(Math.abs(matrix.a * matrix.d - matrix.b * matrix.c)) : 1);
   const opacityWithin = (element, root) => {
@@ -75,26 +98,31 @@ export function pageStrokes({ mark, thinner, samples, shapes, unpainted }) {
     const declared = parseFloat(style.strokeWidth);
     if (stroke === null || !(declared > 0) || !element.checkVisibility({ visibilityProperty: true, opacityProperty: true })) return null;
     const width = style.vectorEffect === "non-scaling-stroke" ? declared : declared * scaleOf(element.getScreenCTM());
-    return width < thinner ? { stroke, width: Math.round(width * 100) / 100 } : null;
+    return { stroke, width: Math.round(width * 100) / 100 };
   };
   const svgs = [];
   const strokes = [];
+  const fills = [];
   for (const region of document.querySelectorAll(`[${mark.kind}="figure"]`)) {
     const drawings = [...region.querySelectorAll("svg")].filter((svg) => !svg.parentElement.closest("svg") && svg.closest(`[${mark.region}]`) === region);
     for (const [svgAt, svg] of drawings.entries()) {
       const elements = [...svg.querySelectorAll(shapes)].filter((element) => !element.closest(unpainted));
-      const fills = elements.map((element) => fillOf(element, svg));
+      const layers = elements.map((element) => fillOf(element, svg));
       const svgIndex = svgs.push({ backdrop: backdropOf(svg) }) - 1;
       for (const [shapeAt, element] of elements.entries()) {
-        const thin = strokeOf(element, svg);
-        if (thin === null) continue;
+        const drawn = strokeOf(element, svg);
+        const layer = layers[shapeAt];
+        const thin = drawn !== null && drawn.width < thinner;
+        const large = layer !== null && element.matches(filled) && layer.box.width * layer.box.height >= largest;
+        if (!thin && !large) continue;
         const points = pointsOf(element);
-        const grounds = points.map((point) => fillAt(point, fills, shapeAt));
         const box = element.getBoundingClientRect();
-        const fill = fills[shapeAt]?.colour ?? null;
-        strokes.push({ region: region.getAttribute(mark.region), chapter: region.getAttribute(mark.chapter), key: `${svgAt}:${shapeAt}`, svg: svgIndex, element: named(element), ...thin, fill, grounds, sampled: points.length > 0, x: Math.round(box.left + window.scrollX), y: Math.round(box.top + window.scrollY) });
+        const place = { region: region.getAttribute(mark.region), chapter: region.getAttribute(mark.chapter), key: `${svgAt}:${shapeAt}`, svg: svgIndex, element: named(element) };
+        const sampled = { grounds: points.map((point) => fillAt(point, layers, shapeAt)), sampled: points.length > 0, x: Math.round(box.left + window.scrollX), y: Math.round(box.top + window.scrollY) };
+        if (thin) strokes.push({ ...place, ...drawn, fill: layer?.colour ?? null, ...sampled });
+        if (large) fills.push({ ...place, fill: layer.colour, area: Math.round(layer.box.width * layer.box.height), rim: drawn !== null && drawn.width >= rim ? drawn : null, material: materials.has(rgbKey(layer.colour)), ...sampled });
       }
     }
   }
-  return { svgs, strokes };
+  return { svgs, strokes, fills };
 }

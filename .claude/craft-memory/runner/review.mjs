@@ -3,7 +3,8 @@ import { createRequire } from "node:module";
 import { join } from "node:path";
 
 import { pageDigest } from "./page-digest.mjs";
-import { CHECK_VARIANTS, checkLines, checked } from "./review-checks.mjs";
+import { checkLines } from "./review-check-lines.mjs";
+import { CHECK_VARIANTS, checked } from "./review-checks.mjs";
 import { REFERENCE_VARIANT, judged, verdictOf } from "./review-gates.mjs";
 import { FRONTEND, UsageError, reviewOptions } from "./review-options.mjs";
 import { PAGE_FILE, pageFolder, readText, reviewTargets } from "./review-pages.mjs";

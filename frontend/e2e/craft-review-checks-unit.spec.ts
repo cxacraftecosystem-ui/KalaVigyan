@@ -7,9 +7,18 @@ type Cell = { left: number; right: number; top: number; bottom: number; inkTop: 
 type Container = { region: string; chapter: string; container: string; cells: Cell[] };
 type Stroke = { region: string; chapter: string; key: string; svg: number; element: string; width: number; stroke: Colour; fill: Colour | null; grounds: (Colour | null)[]; sampled: boolean; x: number; y: number };
 type Strokes = { svgs: { backdrop: Colour[] }[]; strokes: Stroke[] };
+type Fill = { region: string; chapter: string; key: string; svg: number; element: string; fill: Colour; area: number; rim: { stroke: Colour; width: number } | null; material: boolean; grounds: (Colour | null)[]; sampled: boolean; x: number; y: number };
+type Paint = { svgs: { backdrop: Colour[] }[]; strokes: Stroke[]; fills: Fill[] };
+type Span = { left: number; right: number; top: number; bottom: number };
+type Grid = Span & { container: string; cells: (Span & { pictured: boolean })[] };
+type Panel = { region: string; chapter: string; panel: Span; drawings: (Span & { element: string })[]; texts: Span[]; grids: Grid[] };
+type Edges = { left: number | null; right: number | null; top: number | null; bottom: number | null };
+type Clip = { region: string; chapter: string; element: string; text: string; box: Edges; clip: Edges; x: number; y: number };
 type Sentence = { facts: string[]; chapter: string | null; region: string | null; text: string; y: number };
 type Finding = Record<string, unknown>;
-type Colours = { contrastRatio: (a: Colour, b: Colour) => number; over: (top: Colour, base: Colour) => Colour; flattened: (layers: Colour[]) => Colour };
+type Colours = { contrastRatio: (a: Colour, b: Colour) => number; over: (top: Colour, base: Colour) => Colour; flattened: (layers: Colour[]) => Colour; MIDDLE_LUMINANCE: number };
+type FillFindings = { fadingFills: (dark: Paint, light: Paint | null, minimum: number, share: number) => Finding[] };
+type PanelFindings = { panelBlanks: (panels: Panel[], widest: number, emptyShare: number) => Finding[]; clippedLabels: (labels: Clip[], slack: number, lineShare: number) => Finding[] };
 type Findings = {
   blankColumns: (containers: Container[], run: number, width: number) => Finding[];
   smallLabels: (labels: Finding[], minimum: number) => Finding[];
@@ -19,7 +28,7 @@ type Findings = {
   toldTwice: (sentences: Sentence[], exempt: string[]) => Finding[];
 };
 type Shots = { shotAt: (y: number, boxes: ({ id: string; top: number; height: number } | null)[]) => { shot: string | null; shotY: number | null } };
-type CheckName = "blankColumns" | "smallLabels" | "smallTargets" | "darkStrokes" | "toldTwice";
+type CheckName = "blankColumns" | "panelBlanks" | "smallLabels" | "clippedLabels" | "smallTargets" | "darkStrokes" | "darkFills" | "toldTwice";
 type Check = { measured: boolean; count: number | null; findings: Finding[]; reason?: string };
 type Checked = { advisory: boolean; passed: boolean } & Record<CheckName, Check>;
 type Checks = { checked: (renders: { variant: string; checks: unknown }[], strict: boolean) => Checked; CHECK_VARIANTS: string[] };
@@ -27,7 +36,7 @@ type Options = { reviewOptions: (argv: string[]) => { quick: boolean; strictChec
 type Pages = { referenceSlugs: (options: { quick?: boolean; gatesOnly?: boolean; slug?: string }, best: string) => string[] };
 
 const RUNNER = join(__dirname, "..", "..", ".claude", "craft-memory", "runner");
-const CHECK_NAMES: CheckName[] = ["blankColumns", "smallLabels", "smallTargets", "darkStrokes", "toldTwice"];
+const CHECK_NAMES: CheckName[] = ["blankColumns", "panelBlanks", "smallLabels", "clippedLabels", "smallTargets", "darkStrokes", "darkFills", "toldTwice"];
 
 async function runner<T>(module: string): Promise<T> {
   return (await import(join(RUNNER, module))) as T;
@@ -48,6 +57,7 @@ test("contrast follows WCAG's relative luminance, and a translucent colour is la
   expect(colour.contrastRatio([51, 51, 51], [20, 20, 20])).toBeCloseTo(1.4581, 3);
   expect(colour.over([0, 0, 0, 0.5], [255, 255, 255])).toEqual([127.5, 127.5, 127.5]);
   expect(colour.flattened([[255, 0, 0, 0.5], [0, 0, 255, 0.5], [255, 255, 255, 1]])).toEqual([191.25, 63.75, 127.5]);
+  expect(colour.MIDDLE_LUMINANCE).toBeCloseTo(0.179129, 5);
 });
 
 test("a column that ends 200 px or more before its neighbour is a one-sided blank, and a shorter or narrow one is not", async () => {
@@ -122,6 +132,58 @@ test("a translucent stroke is laid over its ground before its contrast is taken,
   expect(fadingStrokes(dark, null, 3, 0.4)).toMatchObject([{ region: "fig-b", on: "background, assumed", contrast: 1.2, light: null, fadesInDark: false }]);
 });
 
+test("a large fill under 3:1 on the dark panel is found when it reads in light, unless a 2 px rim or a light card holds it or it is a tint in both themes", async () => {
+  const { fadingFills } = await runner<FillFindings>("review-fill-findings.mjs");
+  const fill = (key: string, element: string, colour: Colour, grounds: (Colour | null)[], rim: Fill["rim"] = null): Fill => ({ region: "fig-pot", chapter: "black", key, svg: 0, element, fill: colour, area: 9600, rim, material: false, grounds, sampled: true, x: 3, y: 4 });
+  const open = [null, null, null, null, null];
+  const card: Colour = [240, 236, 228, 1];
+  const silver = { stroke: [201, 202, 193, 1], width: 2.4 };
+  const shapes = (tint: Colour) => [fill("0:1", "path.pot", [4, 8, 7, 1], open), fill("0:2", "path.rimmed", [4, 8, 7, 1], open, silver), fill("0:3", "path.on-card", [4, 8, 7, 1], [card, card, card, card, null]), fill("0:4", "rect.tint", tint, open)];
+  const dark: Paint = { svgs: [{ backdrop: [[20, 20, 20, 1]] }], strokes: [], fills: shapes([30, 30, 30, 1]) };
+  const light: Paint = { svgs: [{ backdrop: [[255, 255, 255, 1]] }], strokes: [], fills: shapes([240, 240, 240, 1]) };
+  expect(fadingFills(dark, light, 3, 0.4)).toEqual([{ region: "fig-pot", chapter: "black", element: "path.pot", fill: "rgb(4, 8, 7)", kind: "fades", contrast: 1.09, light: 20.13, shown: "rgb(4, 8, 7)", lightShown: "rgb(4, 8, 7)", area: 9600, elements: 1, x: 3, y: 4 }]);
+});
+
+test("a material wash that turns from light to dark between the themes is found as inverted, the same wash with no material token is a tint, and an opaque material only fades", async () => {
+  const { fadingFills } = await runner<FillFindings>("review-fill-findings.mjs");
+  const wash = (key: string, material: boolean): Fill => ({ region: "fig-bucket", chapter: "kabiz", key, svg: 0, element: "rect.clear", fill: [116, 78, 57, 0.35], area: 2000, rim: null, material, grounds: [null], sampled: true, x: 0, y: 9 });
+  const solid: Fill = { ...wash("0:3", true), element: "path.kabiz", fill: [116, 78, 57, 1] };
+  const dark: Paint = { svgs: [{ backdrop: [[20, 20, 20, 1]] }], strokes: [], fills: [wash("0:1", true), wash("0:2", false), solid] };
+  const light: Paint = { svgs: [{ backdrop: [[255, 255, 255, 1]] }], strokes: [], fills: [wash("0:1", false), wash("0:2", false), { ...solid }] };
+  expect(fadingFills(dark, light, 3, 0.4)).toMatchObject([
+    { element: "rect.clear", kind: "inverts", shown: "rgb(54, 40, 33)", lightShown: "rgb(206, 193, 186)", contrast: 1.3, light: 1.75 },
+    { element: "path.kabiz", kind: "fades", contrast: 2.54, light: 7.26 }
+  ]);
+});
+
+test("a drawing with 250 px or more of its panel blank on both sides is found unless text beside it fills a side, and so is a picture grid's last row two thirds empty", async () => {
+  const { panelBlanks } = await runner<PanelFindings>("review-panel-findings.mjs");
+  const span = (left: number, right: number, top: number, bottom: number): Span => ({ left, right, top, bottom });
+  const drawn = (left: number, right: number, top: number, bottom: number, element = "svg.map") => ({ element, ...span(left, right, top, bottom) });
+  const panel = (drawings: (Span & { element: string })[], texts: Span[] = [], grids: Grid[] = []): Panel => ({ region: "fig-map", chapter: "land", panel: span(100, 1100, 0, 900), drawings, texts, grids });
+  const map = drawn(400, 800, 50, 450);
+  expect(panelBlanks([panel([map])], 250, 2 / 3)).toEqual([{ region: "fig-map", chapter: "land", kind: "narrow", element: "svg.map", drawings: 1, panelWidth: 1000, contentWidth: 400, before: 300, after: 300, top: 50, bottom: 450 }]);
+  expect(panelBlanks([panel([map], [span(820, 1090, 100, 120)])], 250, 2 / 3)).toEqual([]);
+  expect(panelBlanks([panel([map], [span(120, 1080, 470, 490)])], 250, 2 / 3)).toHaveLength(1);
+  expect(panelBlanks([panel([drawn(349, 851, 50, 450)])], 250, 2 / 3)).toEqual([]);
+  const photo = (left: number, right: number, top: number) => ({ ...span(left, right, top, top + 200), pictured: true });
+  const kit = (last: (Span & { pictured: boolean })[]): Grid => ({ container: "div.kit", ...span(100, 1100, 500, 920), cells: [photo(100, 430, 500), photo(435, 765, 500), photo(770, 1100, 500), ...last] });
+  const pictures = [drawn(100, 430, 500, 700, "img"), drawn(435, 765, 500, 700, "img"), drawn(770, 1100, 500, 700, "img"), drawn(100, 430, 720, 920, "img")];
+  expect(panelBlanks([panel(pictures, [], [kit([photo(100, 430, 720)])])], 250, 2 / 3)).toEqual([{ region: "fig-map", chapter: "land", kind: "row", element: "div.kit", cells: 1, columns: 3, panelWidth: 1000, contentWidth: 330, top: 720, bottom: 920 }]);
+  expect(panelBlanks([panel(pictures, [], [kit([photo(100, 430, 720), photo(435, 765, 720)])])], 250, 2 / 3)).toEqual([]);
+});
+
+test("an SVG label cut 2 px or more by its drawing's edge is found, with a quarter of its line's height allowed above and below", async () => {
+  const { clippedLabels } = await runner<PanelFindings>("review-panel-findings.mjs");
+  const viewport: Edges = { left: 16, right: 312, top: 100, bottom: 400 };
+  const label = (text: string, [left, right, top, bottom]: [number, number, number, number], clip: Edges = viewport): Clip => ({ region: "fig-stones", chapter: "stones", element: "text.lab", text, box: { left, right, top, bottom }, clip, x: left, y: top });
+  const labels = [label("the forest would", [250, 320, 200, 214]), label("must flow somewhere", [240, 315, 260, 274]), label("just inside", [250, 313.5, 300, 314]), label("high", [20, 60, 97, 111]), label("higher", [20, 70, 94, 108]), label("free", [300, 340, 120, 134], { left: null, right: null, top: 100, bottom: 400 })];
+  expect(clippedLabels(labels, 2, 0.25)).toEqual([
+    { region: "fig-stones", chapter: "stones", element: "text.lab", side: "right", past: 8, texts: 2, sample: "the forest would", x: 250, y: 200 },
+    { region: "fig-stones", chapter: "stones", element: "text.lab", side: "top", past: 6, texts: 1, sample: "higher", x: 20, y: 94 }
+  ]);
+});
+
 test("a fact is told twice only when it is cited in two chapters, the reading tools and the sources aside", async () => {
   const { toldTwice } = await runner<Findings>("review-check-findings.mjs");
   const said = (facts: string[], chapter: string | null, text: string, y: number, region: string | null = null): Sentence => ({ facts, chapter, region, text, y });
@@ -147,7 +209,7 @@ test("the checks are advisory unless strict, and a render that was not measured 
   expect(unmeasured.advisory).toBe(true);
   expect(unmeasured.passed).toBe(false);
   for (const name of CHECK_NAMES) expect(unmeasured[name], name).toMatchObject({ measured: false, count: null, findings: [] });
-  const quiet = { chapters: [], columns: [], facts: [], labels: [], targets: [], strokes: { svgs: [], strokes: [] } };
+  const quiet = { chapters: [], columns: [], panels: [], facts: [], labels: [], clips: [], targets: [], paint: { svgs: [], strokes: [], fills: [] } };
   const clean = checked(CHECK_VARIANTS.map((variant) => ({ variant, checks: quiet })), true);
   expect(clean.advisory).toBe(false);
   expect(clean.passed).toBe(true);

@@ -3,6 +3,7 @@ const FLARE = 0.05;
 const RED_WEIGHT = 0.2126;
 const GREEN_WEIGHT = 0.7152;
 const BLUE_WEIGHT = 0.0722;
+export const MIDDLE_LUMINANCE = Math.sqrt((1 + FLARE) * FLARE) - FLARE;
 
 function channelLuminance(value) {
   const unit = value / 255;

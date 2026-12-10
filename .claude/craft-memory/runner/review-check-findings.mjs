@@ -1,31 +1,5 @@
 import { contrastRatio, flattened, over, rgbText } from "./review-colour.mjs";
-
-const TOUCHING_PX = 1;
-
-function tenths(value) {
-  return Math.round(value * 10) / 10;
-}
-
-function grouped(items, keyOf, start, add) {
-  const groups = new Map();
-  for (const item of items) {
-    const key = keyOf(item);
-    groups.set(key, groups.has(key) ? add(groups.get(key), item) : start(item));
-  }
-  return [...groups.values()];
-}
-
-function stacked(items, startOf, endOf) {
-  const runs = [];
-  for (const item of [...items].sort((a, b) => startOf(a) - startOf(b))) {
-    const run = runs.at(-1);
-    if (run && startOf(item) < run.end - TOUCHING_PX) {
-      run.items.push(item);
-      run.end = Math.max(run.end, endOf(item));
-    } else runs.push({ start: startOf(item), end: endOf(item), items: [item] });
-  }
-  return runs;
-}
+import { grouped, hundredths, stacked, tenths } from "./review-grouping.mjs";
 
 function inkedColumns(band) {
   return stacked(band, (cell) => cell.left, (cell) => cell.right)
@@ -130,7 +104,7 @@ export function fadingStrokes(dark, light, minimum, share) {
     ({ stroke, found, light: inLight }) => ({ region: stroke.region, chapter: stroke.chapter, element: stroke.element, stroke: rgbText(stroke.stroke), on: found.on, width: stroke.width, contrast: found.contrast, light: inLight, elements: 1, x: stroke.x, y: stroke.y }),
     (group, { stroke, found, light: inLight }) => ({ ...group, width: Math.min(group.width, stroke.width), contrast: Math.min(group.contrast, found.contrast), light: group.light === null || inLight === null ? null : Math.min(group.light, inLight), elements: group.elements + 1 })
   );
-  const findings = groups.map((group) => ({ ...group, contrast: Math.round(group.contrast * 100) / 100, light: group.light === null ? null : Math.round(group.light * 100) / 100, fadesInDark: group.light !== null && group.light >= minimum }));
+  const findings = groups.map((group) => ({ ...group, contrast: hundredths(group.contrast), light: group.light === null ? null : hundredths(group.light), fadesInDark: group.light !== null && group.light >= minimum }));
   return findings.sort((a, b) => Number(b.fadesInDark) - Number(a.fadesInDark) || a.contrast - b.contrast);
 }
 

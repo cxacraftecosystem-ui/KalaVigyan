@@ -9,7 +9,7 @@ type Gate = { pass: boolean } & Record<string, unknown>;
 type GateName = "figures" | "citations" | "console" | "overflow" | "accessibility" | "weight";
 type CheckFinding = Record<string, unknown>;
 type Check = { measured: boolean; count: number | null; findings: CheckFinding[] };
-type Checks = { advisory: boolean; passed: boolean; blankColumns: Check; smallLabels: Check; smallTargets: Check; darkStrokes: Check; toldTwice: Check };
+type Checks = { advisory: boolean; passed: boolean; blankColumns: Check; panelBlanks: Check; smallLabels: Check; clippedLabels: Check; smallTargets: Check; darkStrokes: Check; darkFills: Check; toldTwice: Check };
 type Gates = { passed: boolean; page: string; quick: boolean; gates: Record<GateName, Gate>; checks: Checks; verdict: { pass: boolean; reason: string } | null };
 type Reviewed = { status: number | null; gates: Gates | null; out: string; output: string };
 type Fixture = { chapters?: string[]; extra?: string; cites?: Record<string, unknown> };
@@ -39,6 +39,11 @@ const CHECKED_EXTRA = [
   '<line x1="10" y1="50" x2="190" y2="50" stroke="#333333" stroke-width="1"></line><text x="10" y="20" font-size="9" fill="currentColor">tiny</text></svg>',
   '<style>.grow{box-sizing:border-box;min-width:60px;min-height:34px}@media (pointer: coarse){.grow{min-height:44px}}</style>',
   '<button type="button" style="box-sizing:border-box;width:30px;height:30px;padding:0">A</button><button type="button" class="grow">B</button></figure>',
+  '<figure id="fig-fill"><style>:root{--dye-test-kabiz:#744E39}.wash{fill:var(--dye-test-kabiz);fill-opacity:0.35}</style>',
+  '<svg width="200" height="120" viewBox="0 0 200 120" role="img" aria-label="A black pot and a wash of slip"><rect class="wash" x="0" y="0" width="40" height="40"></rect><rect x="60" y="20" width="120" height="80" fill="#040807"></rect></svg></figure>',
+  '<figure id="fig-narrow"><div class="fig-body" style="padding:16px"><svg width="300" height="200" viewBox="0 0 300 200" style="margin:0 auto" role="img" aria-label="A narrow drawing">',
+  '<rect width="300" height="200" fill="#2b4c7e"></rect></svg></div></figure>',
+  '<figure id="fig-cut"><svg width="200" height="60" viewBox="0 0 200 60" role="img" aria-label="A label past the edge"><text x="150" y="30" font-size="14" fill="currentColor">cut off here</text></svg></figure>',
   `<section class="kv-ch" id="told-one"><p><span class="s" data-src="f-twice f-once">Told once here.${CITE}</span></p></section>`,
   `<section class="kv-ch" id="told-two"><p><span class="s" data-src="f-twice">Told again here.${CITE}</span></p></section>`,
   `<section class="kv-ch" id="reading"><p><span class="s" data-src="f-once">Cited again by the reading tools.${CITE}</span></p></section>`
@@ -166,6 +171,10 @@ test.describe("the self-review renderer", () => {
     expect(checks?.smallTargets.findings, JSON.stringify(checks?.smallTargets)).toContainEqual(expect.objectContaining({ region: "fig-small", element: "button.grow", width: 60, height: 34, touch: { width: 60, height: 44 } }));
     expect(checks?.darkStrokes.findings, JSON.stringify(checks?.darkStrokes)).toContainEqual(expect.objectContaining({ region: "fig-small", element: "line", on: "background", fadesInDark: true }));
     expect(checks?.toldTwice.findings, JSON.stringify(checks?.toldTwice)).toEqual([expect.objectContaining({ fact: "f-twice", chapters: ["told-one", "told-two"] })]);
+    expect(checks?.panelBlanks.findings, JSON.stringify(checks?.panelBlanks)).toContainEqual(expect.objectContaining({ region: "fig-narrow", kind: "narrow", contentWidth: 300 }));
+    expect(checks?.clippedLabels.findings, JSON.stringify(checks?.clippedLabels)).toContainEqual(expect.objectContaining({ region: "fig-cut", side: "right", sample: "cut off here" }));
+    expect(checks?.darkFills.findings, JSON.stringify(checks?.darkFills)).toContainEqual(expect.objectContaining({ region: "fig-fill", element: "rect", kind: "fades" }));
+    expect(checks?.darkFills.findings, JSON.stringify(checks?.darkFills)).toContainEqual(expect.objectContaining({ region: "fig-fill", element: "rect.wash", kind: "inverts" }));
     expect(run.output).toContain("Checks (advisory");
     const strict = reviewed(root, "Checked-Craft", "--quick", "--gates-only", "--strict-checks");
     expect(strict.status, strict.output).toBe(1);
