@@ -10,7 +10,7 @@ Owns `masthead-lede.html`, `masthead-picture.html`, `02-work` to `07-nakkashi` a
 | D9, Fig. 26 | The four stations fill the panel at 1440 (four columns), two a row on a phone. |
 | D21 | The masthead is the same stall photograph cropped from the full-size original to the two inlaid vases (920 × 1200, portrait): no bag, no cloth, the vases large at 360. |
 | D7 (Fig. 30) | The band's silver lines are drawn at the width of their grooves: inside a corridor of 1.1 units round each of round 1's hand-traced centrelines (1.5 at the rosette), the full-size original's bright lines were found with a top-hat filter, cleaned, and drawn as filled shapes, so every line keeps the width and the ragged edge of its groove and the rosette its lobed petals and ringed centre. No line was added that round 1's hand tracing did not choose, and nothing outside its corridors was taken. The centrelines in `traced-vase.json` stay the page's vase for every other figure. |
-| D3 (Fig. 29) | The two lenses are a light card in both themes (#F2EFE8, a 2 px rim of #857D6E); the kalaam, the metal point, the slip and the clay are fixed material colours. |
+| D3 (Fig. 29) | The two lenses are a light card in both themes (#F2EFE8, a 2 px rim of #857D6E); the kalaam (black with a 1 px rim of #857D6E), the metal point, the slip and the clay are fixed material colours. |
 | D27 (Fig. 32) | The note "Black and silver" (`f12eb825`, the masthead's) is cut. |
 | D34 (Fig. 2) | The plain vase, the round pot and the flower vase have their mouths drawn as a dark opening with a silver rim, and a foot line traced from their photographs; every feature line on the pieces is silver at 1.5 px (it was a grey 1 px that vanished at 136 px tall). |
 | D28 (Fig. 3) | The shelf photograph spans its card. |
@@ -19,12 +19,12 @@ Owns `masthead-lede.html`, `masthead-picture.html`, `02-work` to `07-nakkashi` a
 | D16 (Fig. 15) | "×10 by mass" sits above and left of its lens; "areas in proportion to mass" is under the heaps, clear of the leaders; the leaf heaps are about 21 px wide at 1440. |
 | D15 (Fig. 16) | One plate a row below 640 px, each at most 260 px wide. |
 | D12 (Fig. 13) | "dark with water" wraps to two lines inside the frame; "white: dry" set at the same x. |
-| D13 (Fig. 12) | see "What remains" until the render confirms it |
-| D33 (ch. 7) | Stays: chapter 7 is the carving chapter and opens on the carving; the review's own fix moves chapter 15's opener to another step's hands, which is the tail lane's. |
+| D13 (Fig. 12) | The step 1 film was read at 30-second frames end to end: it shows only the throwing at the wheel and the talk, no pit, cloth, pug mill or pinda, so there is no still for any station. Each of the seven stations is drawn 1.7 times larger in the wide layout (about 90 px each at 1440), each still under its numbered marker and label. |
+| D33 (ch. 7) | Chapter 7 keeps the carving, its own subject; after merging tail2, chapter 15 opens on hands loading the matka, so the two openers no longer share a film. |
 
 ## Research added
 
-See `research-fix2-wheel.md`. Published: `df79e53e`, `db064339`, `cb7f6040`, `880777a0`, `2f360a3e` (Sharmin and Okada 2012); `0eb566f6`, `a77a353a`, `d08fd6c2` (Ancient India No. 1, 1946); `ff3601f1` (Perryman 2000); `75397de7`, `83639da9` (Mukharji 1895). Refused for NOVELTY: 005, 007, 011; for DUPLICATE: 015 (held as Watt's `860ceac4`).
+See `research-fix2-wheel.md`. Published: `7b09f3bd`, `2897eb63` (Perryman 2000, chapter 7: an umbrella spoke sharpened to a point; freehand, the engraver's own floral motifs); `df79e53e`, `db064339`, `cb7f6040`, `880777a0`, `2f360a3e` (Sharmin and Okada 2012); `0eb566f6`, `a77a353a`, `d08fd6c2` (Ancient India No. 1, 1946); `ff3601f1` (Perryman 2000); `75397de7`, `83639da9` (Mukharji 1895). Refused for NOVELTY: 005, 007, 011; for DUPLICATE: 015 (held as Watt's `860ceac4`).
 
 ## Sources for the lead
 
@@ -67,6 +67,7 @@ The site grades all three new works C at the addresses read (a Wayback copy and 
 
 | Run | Commit | Gates | Checks on my chapters |
 |---|---|---|---|
+| 48499991784 | 65fcbaa7 | all pass (110 figures, 826/826 citations, 144 sources, console 0, overflow none, accessibility clean, first load 1,532,154 bytes) | blank columns 1 (Fig. 26's stone column ended early: captioned since), small labels 0, small targets 0, thin dark strokes 13 (12 in chapters 3, 4, 6 and 7, all under 2 px on fills of the same contrast in both themes, plus Fig. 29's tool edge: each thickened to 2 px or recoloured since), told twice 6 (the masthead's sanctioned retellings) |
 
 ## Chapter counts (stitched page, before → after)
 
@@ -77,7 +78,7 @@ The site grades all three new works C at the addresses read (a Wayback copy and 
 | 4, kabiz | 41 → 42 | 16 → 17 | 34 |
 | 5, wheel and kharad | 33 → 33 | 18 → 18 | 30 |
 | 6, ghont and oil | 20 → 30 | 15 → 19 | 24 |
-| 7, nakkashi | 28 → 27 | 18 → 18 | 28 |
+| 7, nakkashi | 28 → 29 | 18 → 19 | 28 |
 
 ## What remains, and why
 
