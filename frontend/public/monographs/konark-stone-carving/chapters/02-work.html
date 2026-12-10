@@ -3,7 +3,7 @@
 #work .fig-body svg { display: block; width: 100%; height: auto; margin-inline: auto; }
 #work .ld { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2.4; }
 #work .tr-stone { fill: var(--dye-ksc-khondalite); stroke: var(--dye-lamp-black); stroke-width: 1.3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#work .tr-sh1 { fill: none; stroke: var(--dye-lamp-black); stroke-opacity: 0.6; stroke-width: 0.8px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#work .tr-sh1 { fill: none; stroke: var(--dye-lamp-black); stroke-opacity: 0.9; stroke-width: 0.8px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #work .tr-sh2 { fill: var(--dye-lamp-black); fill-opacity: 0.12; stroke: var(--dye-lamp-black); stroke-opacity: 0.75; stroke-width: 0.9px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #work .tr.khadi .tr-stone { fill: var(--dye-ksc-khadi); }
 #work .tr.muguni .tr-stone { fill: var(--dye-ksc-muguni); stroke: var(--dye-ksc-line); stroke-width: 2px; }
@@ -28,7 +28,7 @@
 #work .tr-rib { fill: none; stroke: var(--dye-lamp-black); stroke-width: 0.7; stroke-opacity: 0.9; }
 #work svg[data-fit] .lab.sub { fill: var(--ink-2); }
 #fig-replicas { --fig-drawing-max: 560px; }
-#fig-replicas .rp-join { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2; stroke-dasharray: 4 3; }
+#fig-replicas .rp-join { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2; stroke-dasharray: 4 3; }
 #fig-replicas svg + svg { margin-top: var(--space-5); }
 #fig-replicas .rp-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-5); }
 #fig-replicas .rp-pair > * { min-width: 0; }
@@ -73,7 +73,7 @@
 #fig-wheel .pl-hs { fill: var(--chart-series); }
 #fig-wheel .pl-hs.dz { fill: url(#fig-wheel-d); stroke: var(--chart-differ); stroke-width: 1; }
 @media (min-width: 1200px) { #work .fig-dn.dn-side { display: block; columns: 2; column-gap: var(--space-6); column-rule: 1px solid var(--rule); } #work .fig-dn.dn-side > .fig-drawing { max-width: none; width: 100%; margin: 0 0 var(--space-5); break-inside: avoid; } #work .fig-dn.dn-side > .fig-notes { display: contents; } }
-@media (min-width: 1200px) { #fig-replicas .fig-drawing { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-replicas .fig-drawing > * { min-width: 0; margin-top: 0; } #fig-replicas .fig-drawing { grid-template-rows: auto 1fr; grid-auto-flow: column; } }
+@media (min-width: 1200px) { #fig-replicas .fig-drawing { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-replicas .fig-drawing > * { min-width: 0; margin-top: 0; } #fig-replicas .fig-drawing { grid-template-rows: auto 1fr; grid-auto-flow: column; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); } }
 </style>
 <div class="kv-wrap kv-chapter">
 
