@@ -44,9 +44,17 @@
 #fig-mirror-crafts .leader { fill: none; stroke: var(--dye-nbp-line); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
 #fig-mirror-crafts .sec-svg { max-width: 640px; margin: var(--space-5) auto 0; }
 #fig-mirror-crafts .sec-svg svg { display: block; width: 100%; height: auto; }
-#fig-black-wares .bw-line svg { display: block; width: 100%; max-width: 560px; height: auto; margin-inline: auto; }
+#fig-black-wares .bw-line svg[data-fit] { display: block; width: 100%; height: auto; margin-inline: auto; }
+#fig-black-wares .bw-narrow { max-width: 440px; }
+#fig-black-wares .bw-wide { display: none; }
+#fig-black-wares .bw-span { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-span.red { fill: var(--raised); stroke: var(--madder); stroke-width: 1.6px; }
+#fig-black-wares .bw-break { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-lead { stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-undated { margin-top: var(--space-2); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+@media (min-width: 1024px) { #fig-black-wares .bw-wide { display: block; } #fig-black-wares .bw-narrow { display: none; } }
 #fig-black-wares .bw-rail { stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-black-wares .bw-dot { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-black-wares .bw-dot { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-dot.red { fill: var(--raised); stroke: var(--madder); stroke-width: 1.6px; }
 #fig-black-wares .bw-cards { columns: 1; column-gap: var(--space-4); margin: var(--space-5) 0 0; padding: 0; list-style: none; }
 #fig-black-wares .bw-cards > li { break-inside: avoid; margin-bottom: var(--space-4); padding: var(--space-4); border: 1px solid var(--rule); border-radius: var(--radius-card); background: var(--raised); }
@@ -80,7 +88,7 @@
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="kin-h">Kin: a metal that is its mirror, and black wares made other ways</h2>
 <p class="t-lede"><span class="s" data-src="53b899c0 c96ffd62">Bidriware is a metal craft of Bidar in which designs engraved on a cast zinc-copper alloy are inlaid with silver, its black ground in striking contrast to the lustrous silver.</span></p>
-<p class="kn-d">Nizamabad’s pots look like bidri and are made the other way round. Then eight wares of India and the Americas, most of them black, each for its own reason, and the questions Nizamabad shares with the clay pages of this site.</p>
+<p class="kn-d">Nizamabad’s pots look like bidri and are made the other way round. Then seven wares of India and the Americas, most of them black, each for its own reason, and the questions Nizamabad shares with the clay pages of this site.</p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -127,22 +135,62 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-black-wares" data-facts="18bd4218 91c75d1d 863a6180 deb5e090 96ce1810 6518e8fa f1dca849 d4a74781" aria-labelledby="fig-black-wares-t">
+<figure class="kv-fig wide" id="fig-black-wares" data-facts="aa475e12 863a6180 deb5e090 96ce1810 d4a74781" aria-labelledby="fig-black-wares-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-black-wares-t">Eight wares of India and the Americas, each black, or not, for its own reason</h3>
+<h3 class="chart-title" id="fig-black-wares-t">Seven wares of India and the Americas, each black, or not, for its own reason</h3>
 <p class="chart-dek">The line puts in order the one date each source gives; it is spaced by order, not by years. Below, each ware with how its colour is made and the thing it shares with Nizamabad. Where no open picture was found, none is shown.</p>
 </figcaption>
 <div class="fig-body">
 <div class="bw-line">
-<svg viewBox="0 0 328 268" data-fit role="img" aria-labelledby="fig-black-wares-st fig-black-wares-sd"><title id="fig-black-wares-st">The wares in the order of the dates their sources give</title><desc id="fig-black-wares-sd">In order: proto-Northern Black Polished Ware, 12th to 8th centuries BCE; Northern Black Polished Ware, about 700 to 200 BCE; Keeladi’s Black-and-Red Ware, 6th century BCE; Nani Rayan’s black-on-red ware in Khavda taluka, Kutch, 1st century; Meghalaya’s black pottery carried to Tyrshang in the 19th century; San Ildefonso’s black-on-black, from 1910, perfected by 1918; Oaxaca’s barro negro polished black in the 1950s; Gorakhpur’s red terracotta, a GI in 2020. Dates are placed in order, evenly spaced.</desc><line class="bw-rail" x1="20" y1="14" x2="20" y2="256"/><circle class="bw-dot" cx="20" cy="20" r="5"/><text class="lab strong" x="34" y="24">12th–8th c. BCE</text><text class="lab" x="160" y="24">proto-NBPW</text><circle class="bw-dot" cx="20" cy="52" r="5"/><text class="lab strong" x="34" y="56">c. 700–200 BCE</text><text class="lab" x="160" y="56">NBPW, Ganga plain</text><circle class="bw-dot red" cx="20" cy="84" r="5"/><text class="lab strong" x="34" y="88">6th c. BCE</text><text class="lab" x="160" y="88">Keeladi, Tamil Nadu</text><circle class="bw-dot red" cx="20" cy="116" r="5"/><text class="lab strong" x="34" y="120">1st century</text><text class="lab" x="160" y="120">Nani Rayan, Kutch</text><circle class="bw-dot" cx="20" cy="148" r="5"/><text class="lab strong" x="34" y="152">19th century</text><text class="lab" x="160" y="152">Larnai to Tyrshang</text><circle class="bw-dot" cx="20" cy="180" r="5"/><text class="lab strong" x="34" y="184">1910, 1918</text><text class="lab" x="160" y="184">San Ildefonso</text><circle class="bw-dot" cx="20" cy="212" r="5"/><text class="lab strong" x="34" y="216">1950s</text><text class="lab" x="160" y="216">barro negro, Oaxaca</text><circle class="bw-dot red" cx="20" cy="244" r="5"/><text class="lab strong" x="34" y="248">2020</text><text class="lab" x="160" y="248">Gorakhpur, its GI</text></svg>
-<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot" cx="11" cy="6" r="4.5"/></svg>A black ware</li><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot red" cx="11" cy="6" r="4.5"/></svg>A red ware, black only as paint or not at all</li></ul>
+<svg class="bw-wide" viewBox="0 0 928 190" data-fit role="img" aria-labelledby="fig-black-wares-wt fig-black-wares-wd"><title id="fig-black-wares-wt">The dated wares on a time scale</title><desc id="fig-black-wares-wd">On a time scale broken between 200 and 1750 CE: Keeladi’s Black-and-Red Ware, 6th century BCE; Northern Black Polished Ware, placed at 400 BCE by one conference paper; Nani Rayan’s black-on-red ware in Khavda taluka, Kutch, 1st century; Meghalaya’s black pottery carried from Larnai to Tyrshang in the 19th century; Gorakhpur’s red terracotta, a GI in 2020. Longpi, San Ildefonso and Khavda’s pottery today carry no date in their sources and are not placed.</desc>
+<line class="bw-rail" x1="40" y1="100" x2="566" y2="100"/><line class="bw-rail" x1="594" y1="100" x2="904" y2="100"/><path class="bw-break" d="M566 108 L574 92 M586 108 L594 92"/>
+<line class="bw-rail" x1="97.8" y1="100" x2="97.8" y2="106"/><text class="ax" x="97.8" y="122" text-anchor="middle">600 BCE</text>
+<line class="bw-rail" x1="213.3" y1="100" x2="213.3" y2="106"/><text class="ax" x="213.3" y="122" text-anchor="middle">400 BCE</text>
+<line class="bw-rail" x1="328.9" y1="100" x2="328.9" y2="106"/><text class="ax" x="328.9" y="122" text-anchor="middle">200 BCE</text>
+<line class="bw-rail" x1="445.0" y1="100" x2="445.0" y2="106"/><text class="ax" x="445.0" y="122" text-anchor="middle">1 CE</text>
+<line class="bw-rail" x1="560.0" y1="100" x2="560.0" y2="106"/><text class="ax" x="560.0" y="122" text-anchor="middle">200 CE</text>
+<line class="bw-rail" x1="650.0" y1="100" x2="650.0" y2="106"/><text class="ax" x="650.0" y="122" text-anchor="middle">1800</text>
+<line class="bw-rail" x1="750.0" y1="100" x2="750.0" y2="106"/><text class="ax" x="750.0" y="122" text-anchor="middle">1900</text>
+<line class="bw-rail" x1="850.0" y1="100" x2="850.0" y2="106"/><text class="ax" x="850.0" y="122" text-anchor="middle">2000</text>
+<rect class="bw-span red" x="97.8" y="94" width="57.8" height="12" rx="6"/>
+<line class="bw-lead" x1="126.7" y1="58" x2="126.7" y2="90"/><text class="lab strong" x="126.7" y="34" text-anchor="middle">6th c. BCE</text><text class="lab" x="126.7" y="50" text-anchor="middle">Keeladi, Black-and-Red Ware</text>
+<circle class="bw-dot" cx="213.3" cy="100" r="6"/>
+<line class="bw-lead" x1="213.3" y1="110" x2="213.3" y2="140"/><text class="lab strong" x="213.3" y="156" text-anchor="middle">400 BCE</text><text class="lab" x="213.3" y="172" text-anchor="middle">NBPW, by one paper</text>
+<rect class="bw-span red" x="445.0" y="94" width="57.2" height="12" rx="6"/>
+<line class="bw-lead" x1="473.6" y1="58" x2="473.6" y2="90"/><text class="lab strong" x="473.6" y="34" text-anchor="middle">1st century</text><text class="lab" x="473.6" y="50" text-anchor="middle">Nani Rayan, Kutch</text>
+<rect class="bw-span" x="650.0" y="94" width="100.0" height="12" rx="6"/>
+<line class="bw-lead" x1="700.0" y1="110" x2="700.0" y2="140"/><text class="lab strong" x="700.0" y="156" text-anchor="middle">19th century</text><text class="lab" x="700.0" y="172" text-anchor="middle">Larnai to Tyrshang</text>
+<circle class="bw-dot red" cx="870.0" cy="100" r="6"/>
+<line class="bw-lead" x1="870.0" y1="58" x2="870.0" y2="90"/><text class="lab strong" x="876.0" y="34" text-anchor="end">2020</text><text class="lab" x="876.0" y="50" text-anchor="end">Gorakhpur, its GI</text>
+</svg>
+<svg class="bw-narrow" viewBox="0 0 328 312" data-fit role="img" aria-labelledby="fig-black-wares-nt fig-black-wares-nd"><title id="fig-black-wares-nt">The dated wares on a time scale</title><desc id="fig-black-wares-nd">On a time scale broken between 200 and 1750 CE: Keeladi’s Black-and-Red Ware, 6th century BCE; Northern Black Polished Ware, placed at 400 BCE by one conference paper; Nani Rayan’s black-on-red ware in Khavda taluka, Kutch, 1st century; Meghalaya’s black pottery carried from Larnai to Tyrshang in the 19th century; Gorakhpur’s red terracotta, a GI in 2020. Longpi, San Ildefonso and Khavda’s pottery today carry no date in their sources and are not placed.</desc>
+<line class="bw-rail" x1="80" y1="14" x2="80" y2="194"/><line class="bw-rail" x1="80" y1="206" x2="80" y2="304"/><path class="bw-break" d="M72 194 L88 198 M72 202 L88 206"/>
+<line class="bw-rail" x1="74" y1="38.9" x2="80" y2="38.9"/><text class="ax" x="70" y="42.9" text-anchor="end">600 BCE</text>
+<line class="bw-rail" x1="74" y1="76.7" x2="80" y2="76.7"/><text class="ax" x="70" y="80.7" text-anchor="end">400 BCE</text>
+<line class="bw-rail" x1="74" y1="114.4" x2="80" y2="114.4"/><text class="ax" x="70" y="118.4" text-anchor="end">200 BCE</text>
+<line class="bw-rail" x1="74" y1="152.4" x2="80" y2="152.4"/><text class="ax" x="70" y="156.4" text-anchor="end">1 CE</text>
+<line class="bw-rail" x1="74" y1="190.0" x2="80" y2="190.0"/><text class="ax" x="70" y="194.0" text-anchor="end">200 CE</text>
+<line class="bw-rail" x1="74" y1="225.0" x2="80" y2="225.0"/><text class="ax" x="70" y="229.0" text-anchor="end">1800</text>
+<line class="bw-rail" x1="74" y1="255.0" x2="80" y2="255.0"/><text class="ax" x="70" y="259.0" text-anchor="end">1900</text>
+<line class="bw-rail" x1="74" y1="285.0" x2="80" y2="285.0"/><text class="ax" x="70" y="289.0" text-anchor="end">2000</text>
+<rect class="bw-span red" x="74" y="38.9" width="12" height="18.9" rx="6"/>
+<text class="lab" x="96" y="52.3"><tspan class="strong">6th c. BCE</tspan> · Keeladi, Black-and-Red Ware</text>
+<circle class="bw-dot" cx="80" cy="76.7" r="6"/>
+<text class="lab" x="96" y="80.7"><tspan class="strong">400 BCE</tspan> · NBPW, by one paper</text>
+<rect class="bw-span red" x="74" y="152.4" width="12" height="18.7" rx="6"/>
+<text class="lab" x="96" y="165.8"><tspan class="strong">1st century</tspan> · Nani Rayan, Kutch</text>
+<rect class="bw-span" x="74" y="225.0" width="12" height="30.0" rx="6"/>
+<text class="lab" x="96" y="244.0"><tspan class="strong">19th century</tspan> · Larnai to Tyrshang</text>
+<circle class="bw-dot red" cx="80" cy="291.0" r="6"/>
+<text class="lab" x="96" y="295.0"><tspan class="strong">2020</tspan> · Gorakhpur, its GI</text>
+</svg>
+<ul class="fig-legend"><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot" cx="11" cy="6" r="4.5"/></svg>A black ware</li><li><svg viewBox="0 0 22 12" aria-hidden="true"><circle class="bw-dot red" cx="11" cy="6" r="4.5"/></svg>A red ware, black only as paint or not at all</li><li><svg viewBox="0 0 22 12" aria-hidden="true"><path class="bw-break" d="M4 10 L8 2 M12 10 L16 2"/></svg>The scale breaks between 200 and 1750</li></ul>
+<p class="bw-undated">No date in their sources, so not placed: Longpi, San Ildefonso, and Khavda’s pottery today.</p>
 </div>
 <ul class="bw-cards">
 <li><p class="bw-h">Northern Black Polished Ware</p><p class="bw-where">The Ganga plain, Uttar Pradesh among it</p><span class="bw-how">Black and burnished</span>
 <figure class="plate" id="pic-kin-nbpw"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-500.jpg 500w, /monographs/nizamabad-black-pottery/img/nbpw-fragments-kausambi-rajghat-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="963" alt="Glossy black sherds of Northern Black Polished Ware laid out in a museum case." loading="lazy" decoding="async"></div><figcaption><p class="cap">Fragments from Kausambi and Rajghat, Uttar Pradesh, about 500 to 400 BC, in the British Museum.</p><p class="credit" data-credit="nbpw-fragments-kausambi-rajghat"></p></figcaption></figure>
-<p class="bw-s"><span class="s" data-src="91c75d1d">Northern Black Polished Ware, a luxury burnished pottery used by elites, names an urban Iron Age culture of the Indian subcontinent of about 700 to 200 BCE.</span></p>
-<p class="bw-s"><span class="s" data-src="18bd4218">Its forerunner, of the 12th to 8th centuries BCE, has a lustrous black surface with red spots, from evident problems in a high-temperature firing.</span></p>
 <p class="bw-s"><span class="s" data-src="aa475e12">A conference paper on Nizamabad’s pottery places it in the Mauryan period, 400 BCE.</span></p>
 <p class="bw-s"><span class="s" data-src="f4eb81f7">The Times of India cites Hari C. Bhardwaj’s Aspects of Ancient Indian Technology of 1979: the town’s black pottery bears an uncanny resemblance to it.</span></p>
 <p class="bw-s"><span class="s" data-src="59b39a01">Lal held that its black gloss came after the firing, the kiln-hot pots coated with an organic liquid, a 2014 study reports.</span> <span class="s" data-src="c79a0b5f">The study itself judges a mineral change at high temperature the most probable cause, though the finish still needs revision.</span></p>
@@ -154,42 +202,32 @@
 <li><p class="bw-h">Khavda pottery</p><p class="bw-where">Khavda, Kutch, Gujarat</p><span class="bw-how">Red, painted black</span>
 <figure class="plate" id="pic-kin-khavda"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-500.jpg 500w, /monographs/nizamabad-black-pottery/img/khavda-pottery-ludia-kutch-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="720" alt="Red clay plates, pots and cups painted with dark patterns, stacked on shelves." loading="lazy" decoding="async"></div><figcaption><p class="cap">Khavda pottery from Ludia village, Kutch: red, with painted patterns.</p><p class="credit" data-credit="khavda-pottery-ludia-kutch"></p></figcaption></figure>
 <p class="bw-s"><span class="s" data-src="a06fc5a0 1a226428">Gaatha traces Khavda pottery to the Indus Valley, whose black painted ware had a red base painted over with black geometric designs.</span></p>
-<p class="bw-s"><span class="s" data-src="91804b3b">Its potters dig their clay, rann ki mitti, from a nearby lake, most often in the dry seasons.</span> <span class="s" data-src="e89a6afe">With the change in climate, Gaatha reports, that clay has turned more saline.</span></p>
-<p class="bw-s"><span class="s" data-src="deb5e090">Gaatha notes early historic pottery from Nani Rayan in Khavda taluka, of the 1st century, mostly coarse red ware and painted black-on-red ware.</span> <span class="s" data-src="74074a10">Some Khavda pots are beaten into shape with a wooden paddle, phaglo, a stone anvil, kunehra, and wood ash, which helps them bear heat for cooking.</span></p>
-<p class="bw-s"><span class="s" data-src="c705d182">The men make the pots and the women paint them with clay-based paints.</span> <span class="s" data-src="c8320557">The potters suffer as people prefer steel and brass vessels to earthenware.</span></p>
+<p class="bw-s"><span class="s" data-src="deb5e090">Gaatha notes early historic pottery from Nani Rayan in Khavda taluka, of the 1st century, mostly coarse red ware and painted black-on-red ware.</span></p>
 <p class="bw-mirror">Kutch is where Nizamabad’s potters are said to have come from, in <a class="kv-figref inline" href="#fig-from-kutch" data-fig-ref></a>.</p></li>
 <li><p class="bw-h">Longpi Ham-Pai</p><p class="bw-where">Longpi, Ukhrul, Manipur</p><span class="bw-how">Red-hot, under dry leaves</span>
 <figure class="plate" id="pic-kin-longpi"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-500.jpg 500w, /monographs/nizamabad-black-pottery/img/longpi-pottery-manipur-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="924" alt="A round black Longpi cooking pot with a lid and cane handles." loading="lazy" decoding="async"></div><figcaption><p class="cap">A black Longpi pot with its lid, from Manipur.</p><p class="credit" data-credit="longpi-pottery-manipur"></p></figcaption></figure>
-<p class="bw-s"><span class="s" data-src="f86c7d2f">Longpi’s potters, in two villages of Ukhrul district, make their Ham-Pai without the potter’s wheel.</span> <span class="s" data-src="3c76ec63">It is a paste of ground black serpentine stone and a brown clay the villagers say is found only there.</span> <span class="s" data-src="1748b974">In November 2026 the Indira Gandhi Rashtriya Manav Sangrahalaya’s Mysuru centre exhibited it as a craft practised for generations, mostly by men, by the Tangkhul Naga community of Longpi village.</span></p>
-<p class="bw-s"><span class="s" data-src="7d65a700">The pots are heated in a bonfire until red, then covered with dried leaves to turn them black, and rubbed with leaves of Machi Ni.</span> <span class="s" data-src="7e9402bd">They are polished three times, with a bamboo stick called Ham Lel, bones, stone and beeswax.</span></p>
-<p class="bw-s"><span class="s" data-src="369768b2">The serpentine gives the strength and the brown clay binds, mixed 3:2 when the clay comes from the pit and 3:3 from the surface.</span> <span class="s" data-src="112bbc55">It is believed to have been the main cooking ware of neighbouring Naga tribes before aluminium and steel came.</span></p>
-<p class="bw-s"><span class="s" data-src="303eb2f4">All engraving is done before the paste is dry.</span> <span class="s" data-src="6c4b5bcf">In the dry season the wind cracks the pots, so they are kept under wet cloths to dry slower.</span></p>
-<p class="bw-mirror">Nizamabad’s potters also stop a pot drying too fast, in <a class="kv-figref inline" href="#fig-slip-faults" data-fig-ref></a>.</p></li>
+<p class="bw-s"><span class="s" data-src="f86c7d2f">Longpi’s potters, in two villages of Ukhrul district, make their Ham-Pai without the potter’s wheel.</span> <span class="s" data-src="3c76ec63">It is a paste of ground black serpentine stone and a brown clay the villagers say is found only there.</span></p>
+<p class="bw-s"><span class="s" data-src="7d65a700">The pots are heated in a bonfire until red, then covered with dried leaves to turn them black, and rubbed with leaves of Machi Ni.</span></p>
+<p class="bw-mirror">Black from a fire left open, then smothered under leaves; Nizamabad seals the fire instead, in <a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a>. How the dry wind cracks Longpi’s pots is beside Nizamabad’s rule in <a class="kv-figref inline" href="#fig-what-if-undried" data-fig-ref></a>.</p></li>
 <li><p class="bw-h">Khiew larnai</p><p class="bw-where">Larnai and Tyrshang, West Jaintia Hills, Meghalaya</p><span class="bw-how">Fired, then dipped in bark</span>
-<p class="bw-s"><span class="s" data-src="b907e7c6">In Larnai and Tyrshang, women have long made a black pottery called khiew larnai or khiew ranei.</span> <span class="s" data-src="96ce1810">It began in Larnai, and the Shylla clan carried it to Tyrshang in the 19th century, where it passes from mother to daughter.</span></p>
-<p class="bw-s"><span class="s" data-src="1cb27454">Its black clay comes from 40 to 50 feet deep in the Sung Valley, mixed with crushed serpentine for strength.</span> <span class="s" data-src="f2506de1">The pots are hand-moulded, dried in shade, burnished and burnt in an open wood fire.</span></p>
-<p class="bw-s"><span class="s" data-src="4e61d596">They are not blackened in a kiln: the fired pots are dipped in a milky solution of crushed Sohlia bark, which turns them a permanent black.</span> <span class="s" data-src="66afdcd4">A 2025 survey counted 86 artisans in the two villages, from 49 families.</span> <span class="s" data-src="5b3601eb">The women make the pots and the men gather the raw materials.</span></p>
+<p class="bw-s"><span class="s" data-src="b907e7c6">In Larnai and Tyrshang, women have long made a black pottery called khiew larnai or khiew ranei.</span></p>
+<p class="bw-s"><span class="s" data-src="4e61d596">They are not blackened in a kiln: the fired pots are dipped in a milky solution of crushed Sohlia bark, which turns them a permanent black.</span></p>
 <p class="bw-mirror">Bark blackens here after the fire; at Nizamabad bark goes into the slip before it, in <a class="kv-figref inline" href="#fig-three-plants" data-fig-ref></a>.</p></li>
 <li><p class="bw-h">Gorakhpur terracotta</p><p class="bw-where">Aurangabad, Bhathat block, Gorakhpur, Uttar Pradesh</p><span class="bw-how">Fired red, orange or brown</span>
 <p class="bw-s"><span class="s" data-src="ab278c48">A 2024 study found Gorakhpur’s terracotta makers mainly in Aurangabad village, about 200 households making idols, bells, diyas, vases and elephants and horses.</span> <span class="s" data-src="9ca2cd70">The firing gives their terracotta an orange, red, yellow or brown colour.</span></p>
-<p class="bw-s"><span class="s" data-src="bc8b7dc1">It uses two clays, a porous clay and a kabis clay, from the ponds of Aurangabad, Bharwalia and Budhadih.</span> <span class="s" data-src="387632cc">The clay can be had only in May and June, the ponds being full of water the rest of the year.</span></p>
-<p class="bw-s"><span class="s" data-src="c67157c3">Cow-dung cakes, once free in the village, must now be bought.</span> <span class="s" data-src="d4a74781">The craft joined Uttar Pradesh’s One District One Product scheme in 2018 and won its GI on 20 April 2020.</span> <span class="s" data-src="cf0468df">Its potters pay Rs. 2500 a trolley to have clay dug and brought, a 2024 study reports.</span></p>
-<p class="bw-mirror">A pond clay, a kabis, and dung bought for the fire, as at Nizamabad, in <a class="kv-figref inline" href="#fig-pond-lives" data-fig-ref></a>.</p></li>
+<p class="bw-s"><span class="s" data-src="bc8b7dc1">It uses two clays, a porous clay and a kabis clay, from the ponds of Aurangabad, Bharwalia and Budhadih.</span></p>
+<p class="bw-s"> <span class="s" data-src="d4a74781">The craft joined Uttar Pradesh’s One District One Product scheme in 2018 and won its GI on 20 April 2020.</span></p>
+<p class="bw-mirror">A pond clay and a kabis, as at Nizamabad, in <a class="kv-figref inline" href="#fig-pond-lives" data-fig-ref></a>; its ponds, its clay and its dung, beside Nizamabad’s rules, in <a class="kv-figref inline" href="#fig-what-if-fish-pond" data-fig-ref></a>.</p></li>
 <li><p class="bw-h">Black-on-black</p><p class="bw-where">San Ildefonso Pueblo, New Mexico</p><span class="bw-how">Smothered with dung</span>
-<figure class="plate" id="pic-kin-san-ildefonso"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg 500w, /monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="720" alt="A shallow black bowl with a polished black body and matte black painted designs." loading="lazy" decoding="async"></div><figcaption><p class="cap">A black-on-black bowl by Maria Martinez and Popovi Da, at the Field Museum.</p><p class="credit" data-credit="san-ildefonso-black-on-black-bowl"></p></figcaption></figure>
-<p class="bw-s"><span class="s" data-src="6518e8fa">María and Julián Martinez are credited with a polished-black on matte-black ware in 1910, fired in a cow-dung fire and perfected by 1918.</span></p>
-<p class="bw-s"><span class="s" data-src="811519d4">Its polish gives the clay a silver-black, light-reflecting lustre.</span> <span class="s" data-src="5613f325">Popovi Da perfected a gunmetal black by knowing exactly when to cut the oxidation.</span></p>
-<p class="bw-mirror">The same smothering keeps air from Nizamabad’s pots, in <a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a>.</p></li>
-<li><p class="bw-h">Barro negro</p><p class="bw-where">San Bartolo Coyotepec, Oaxaca, Mexico</p><span class="bw-how">Polished before the fire</span>
-<p class="bw-s"><span class="s" data-src="f1dca849">Barro negro had only a greyish matte finish until, in the 1950s, Doña Rosa polished it before firing to give a black metallic sheen.</span></p>
-<p class="bw-s"><span class="s" data-src="50673553">Pieces polished with a quartz stone just before they are dry, then fired a little lower, come out shiny black, not dull grey, but more breakable.</span> <span class="s" data-src="52ccf957">Cleaning its earth can take a month, and each piece about twenty days.</span></p>
-<p class="bw-mirror">Nizamabad’s pots are rubbed before the fire too, in <a class="kv-figref inline" href="#fig-ghont-particles" data-fig-ref></a>.</p></li>
+<figure class="plate" id="pic-kin-san-ildefonso"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-500.jpg 500w, /monographs/nizamabad-black-pottery/img/san-ildefonso-black-on-black-bowl-960.jpg 960w" sizes="(min-width: 1200px) 300px, (min-width: 640px) 45vw, 100vw" width="960" height="720" alt="A shallow black bowl with a polished black body and matte black painted designs." loading="lazy" decoding="async"></div><figcaption><p class="cap">A black-on-black bowl from San Ildefonso Pueblo, at the Field Museum.</p><p class="credit" data-credit="san-ildefonso-black-on-black-bowl"></p></figcaption></figure>
+<p class="bw-s"><span class="s" data-src="8251d5ed">The Smithsonian American Women’s History Museum says the Martinez black-on-black designs were made by laying the same clay slip over a polished slip surface, which turned glossy in the fire around the matte design.</span> <span class="s" data-src="6bacf82e">Iowa State University’s museums say the blackware vessels were traditionally used for water and food storage.</span></p>
+<p class="bw-mirror">How a smothered fire turns their pots black, not red, is set beside Nizamabad’s open lid in <a class="kv-figref inline" href="#fig-what-if-open" data-fig-ref></a>.</p></li>
 </ul>
 </div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<p class="fig-cap">No open picture of Keeladi’s, Meghalaya’s, Gorakhpur’s or Oaxaca’s ware was found for this page, so their cards carry words only.</p>
+<p class="fig-cap">No open picture of Keeladi’s, Meghalaya’s or Gorakhpur’s ware was found for this page, so their cards carry words only.</p>
 </div>
 </figure>
 </div>

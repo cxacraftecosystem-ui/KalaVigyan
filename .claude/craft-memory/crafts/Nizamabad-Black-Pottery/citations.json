@@ -352,6 +352,28 @@
         }
       ]
     },
+    "a3844e6c-0a97-4cba-8aab-578fc7c25f23": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said an artisan learns only by making and practising: he first learns to make a few products and earns his living by them, and new designs come with continued practice.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6b297ee8-de15-5c13-aba7-abac4e85f0e5",
+          "quote": "Similarly, an artisan will learn to make a few products. Fine, then he gets an idea. His livelihood goes on.",
+          "locator": "6:25–6:54"
+        },
+        {
+          "sourceId": "6b297ee8-de15-5c13-aba7-abac4e85f0e5",
+          "quote": "look, in whatever field it may be, one learns only by making and practicing.",
+          "locator": "6:25–6:54"
+        },
+        {
+          "sourceId": "6b297ee8-de15-5c13-aba7-abac4e85f0e5",
+          "quote": "Then after that, new designs come through continuous practice; all this depends on practice.",
+          "locator": "6:25–6:54"
+        }
+      ]
+    },
     "b71d3a7a-ed86-4b61-b47c-b061f3c6063f": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said buyers at the stall like a piece but ask what it is for, such as whether a tumbler is for drinking water or milk.",
       "field": "OVERVIEW",
@@ -673,6 +695,18 @@
         }
       ]
     },
+    "54019d70-ae56-456d-a5f8-265cbbfd5a83": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said that at the exhibitions, charges begin to be levied once sales go a little well, and asked for some relief from them.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "ead0228e-a8ec-5001-b480-3c739d07b848",
+          "quote": "Right now, in this exhibition, when sales are a little good, charges start getting levied, so we would like some [relief] in that.",
+          "locator": "1:13–1:24"
+        }
+      ]
+    },
     "fe76dcd3-0090-464b-9690-58aa7a9346cf": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said the highest cost in the work is the raw material, clay and upla, and that large orders using the metal cost more.",
       "field": "OVERVIEW",
@@ -704,6 +738,23 @@
           "sourceId": "654994f0-ddb5-509b-8dc1-e7ebcf3dbe49",
           "quote": "No, these things, I mean, we only use them for decorative parts.",
           "locator": "1:40–1:43"
+        }
+      ]
+    },
+    "fca77f32-f165-43ef-ba3e-6d8c66198296": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said the potters have put their number on Google and post on Facebook now and then, buyers ask on Instagram where a piece was made, and at exhibitions the potters hand out their WhatsApp number and visiting cards.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "f12c54d4-0d3d-5511-90c2-bc4c0b6eb471",
+          "quote": "Sometimes we post on Facebook. On Instagram they ask in the comments, 'Where was this made?' They ask for contact numbers, so people occasionally get in touch from there too, and when we go to exhibitions, we give our WhatsApp number, give visiting cards, and contact is maintained through that.",
+          "locator": "2:39–2:53"
+        },
+        {
+          "sourceId": "f12c54d4-0d3d-5511-90c2-bc4c0b6eb471",
+          "quote": "It comes from Google and all. We have put up our number and details on Google.",
+          "locator": "2:37–2:39"
         }
       ]
     },
@@ -911,6 +962,18 @@
         }
       ]
     },
+    "1f6fa00a-5213-4ca9-95a7-36b7b816f1ac": {
+      "text": "A Nizamabad black potter said the potters came to the Centre's 2026 workshop to watch craftspeople of other regions, so as to learn from them and develop something new in their own craft.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5220cff2-2ee5-5422-86a5-249f860d9b97",
+          "quote": "That is precisely why we have come here, to observe karigars from other regions as well, so that if we can learn something from them, by learning that and implementing it in our work, we can develop some new craft.",
+          "locator": "1:10–1:27"
+        }
+      ]
+    },
     "67f4b0c5-e297-4413-8fc2-7b49b5d08b45": {
       "text": "A Nizamabad potter told Hint of Tradition he took training at CGCRI in Khurja and learned techniques at BHU in Varanasi, and he went to Trivandrum to learn to build a special kiln for black pottery.",
       "field": "OVERVIEW",
@@ -1073,6 +1136,38 @@
           "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
           "quote": "The total annual exports however are valued at only Rs. 600, and the trade is said to he declining.",
           "locator": "chapter on trade, paragraph 1265"
+        }
+      ]
+    },
+    "758cc637-2617-424c-b377-4a1f96f6643b": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says the village potter always dug his clay from a tank or the common waste lands without charge, supplying the landlords with household vessels in return, while town potters in most districts had to pay for theirs.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "By the village potter the clay is always dug out of a tank or from",
+          "locator": "Chapter III, Section II, Cost of clay, paragraph 375"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "as the potter in return supplies the landlords with household vessels for nothing.",
+          "locator": "Chapter III, Section II, paragraph 380"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "the common waste lands, where there are well-known",
+          "locator": "Chapter III, Section II, paragraph 376"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "Town potters however have in most districts to pay for their clay,",
+          "locator": "Chapter III, Section II, paragraph 381"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "In the case of village potters no charge is made for this",
+          "locator": "Chapter III, Section II, paragraph 379"
         }
       ]
     },
@@ -1565,6 +1660,18 @@
         }
       ]
     },
+    "8a3ad1b2-dbb7-45a3-8165-a7348b67a8b3": {
+      "text": "In both potting communities of the Uttar Pradesh village studied, the throwing of pots is traditionally done by men only.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "same village in the Bulandshar district of the northern India state of Uttar Pradesh. In both communities, the throwing of the pots is traditionally performed by men only.",
+          "locator": "Discussion, lines 403-404"
+        }
+      ]
+    },
     "84b7861d-9a0f-4c5a-9aae-e619cac97703": {
       "text": "In olden days only men made Longpi pottery; now both men and women make it in Loree Kaju village, while in Lori Seiri only men do.",
       "field": "OVERVIEW",
@@ -1579,6 +1686,18 @@
           "sourceId": "1c60cdcb-79ac-5a1d-9861-e9fe2c2103c0",
           "quote": "In olden days the craft is practised by men only.",
           "locator": "line 171"
+        }
+      ]
+    },
+    "3c13c6e5-be58-4fcb-acf8-9609626a38cc": {
+      "text": "In the Nizamabad potters' household Perryman documented, the wheel and the engraving were men's work, while the slip making and applying, the polishing and the inlay were women's.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "The wheel and engraving work is carried out solely by men here and the slip making, slip application, polishing and inlay work by women.",
+          "locator": "p. 69, Uttar Pradesh: Nizamabad"
         }
       ]
     },
@@ -1774,6 +1893,23 @@
           "sourceId": "1c60cdcb-79ac-5a1d-9861-e9fe2c2103c0",
           "quote": "People from all over the Tangkhul areas came to Loree Kaju village and had their commodities exchanged with Loree earthen potteries.",
           "locator": "lines 250-251"
+        }
+      ]
+    },
+    "bd3ef631-6b1e-43ac-b6cd-49552ff0ded4": {
+      "text": "Perryman reports that a Nizamabad woman who did the inlay believed that adding some water to the lead, zinc and mercury mixture would remove any risk of poisoning.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "believes that by adding some water to the mixture any potential risks of poisoning will be eradicated",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "once the metal was silver but is now a mixture of lead, zinc and mercury",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
         }
       ]
     },
@@ -2333,6 +2469,23 @@
         }
       ]
     },
+    "d0f32d6e-e053-42e4-adfb-be1af6eb5131": {
+      "text": "The Wealth of India of the Council of Scientific and Industrial Research calls Nizamabad pottery famous for its lightness and shining black base, polished so that the fired ware shines without any glazing.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "36bde993-e935-51c6-9937-6d2ba5e991ae",
+          "quote": "Nizamabad pottery is famous for its lightness and shining black base.",
+          "locator": "p. 83, Ceramics"
+        },
+        {
+          "sourceId": "36bde993-e935-51c6-9937-6d2ba5e991ae",
+          "quote": "polished that the fired ware shines without any glazing",
+          "locator": "p. 83"
+        }
+      ]
+    },
     "a679f0c6-325c-4525-83b0-1bf6a652b93f": {
       "text": "The Wire found both women and men making utensils in Nizamabad's potters' locality, where red clay pots, lotas meant for Karva Chauth and diyas have largely replaced the silvery black utensils.",
       "field": "OVERVIEW",
@@ -2682,6 +2835,18 @@
       "page": "Nizamabad-Black-Pottery",
       "citations": []
     },
+    "7f7dabee-4cd2-43cc-ba54-19178ad91830": {
+      "text": "A 2024 study of Longpi pottery says its potters must keep other impurities out of the paste as they mix it, since impurities make the pots explode during firing.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1c60cdcb-79ac-5a1d-9861-e9fe2c2103c0",
+          "quote": "At the time of mixing the materials the potters had to cautiously check the entering of other impurities into the paste as it causes the pots to explode during firing.",
+          "locator": "abstract, lines 21-23"
+        }
+      ]
+    },
     "68a5ec0e-a39d-4e9a-8df2-0746471f22f7": {
       "text": "A Hindi news report says that after the firing the craftsmen carve many kinds of designs on the pots with pointed tools, then fill them with a special mixture of zinc and mercury.",
       "field": "PROCESS",
@@ -2735,6 +2900,23 @@
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "After it settles, we strain it through a net, through a cloth",
           "locator": "13:23–15:12"
+        }
+      ]
+    },
+    "ae0bae41-1f81-49bb-a2d2-00d7252aad6b": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said a pot set out in the sun is held and looked at to check whether it is ready for the next step, and then whether it is ready for the coating and for the firing.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "We put it out in the sun, then we check it—we hold it in our hands, look at it, and check whether it is ready for our next step or not.",
+          "locator": "3:37–4:24"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "After that we see and check whether it is ready for coating by applying [unclear] or not, whether it is ready for firing or not, seeing all that.",
+          "locator": "3:37–4:24"
         }
       ]
     },
@@ -2903,6 +3085,18 @@
         }
       ]
     },
+    "3b1e16ad-8631-42fd-9298-fdddb979bf2f": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said the pond clay is stocked in one place for the whole year's use, then spread out until it dries completely and beaten until it turns evenly to powder.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "This clay, we store it together in one place in stock for year-round use. Then we spread that clay out. It dries completely. We beat it until it turns evenly into powder.",
+          "locator": "0:49–2:51"
+        }
+      ]
+    },
     "d9159deb-18e2-434b-91b3-e178ff7408b9": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said the potters have no way to measure the bhatti's temperature, and open it again and again to see whether more cow-dung cakes are needed.",
       "field": "PROCESS",
@@ -3005,6 +3199,94 @@
         }
       ]
     },
+    "da0185de-16c4-4a6f-9e43-3b2b5990f54b": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says sifting and kneading the clay takes about three days as a rule, after which it is made into round balls of seven to twelve seers and left at least three days to lose some of its superfluous moisture before it is ready for the wheel.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "for at least three days until it has lost some of its superfluous moisture, when it is ready for the wheel.",
+          "locator": "Chapter III, Section III, paragraphs 468-469"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "up into round balls weighing from seven to twelve seers called variously",
+          "locator": "Chapter III, Section III, paragraph 465"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "This sifting and kneading of the clay takes as a rule about three days, though",
+          "locator": "Chapter III, Section III, paragraph 462"
+        }
+      ]
+    },
+    "e2387223-88b9-427f-99f2-0a00bd81a86f": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says that in all districts wood or cow-dung ashes are added to the clay, while kneading and after the vessel is shaped, to keep it from sticking to the hand and the tools.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "In all districts wood ashes or cow-dung ashes are added to the clay both",
+          "locator": "Chapter III, Section III, paragraph 439"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "at the kneading stage and after the vessel has been shaped. This is done to prevent",
+          "locator": "Chapter III, Section III, paragraph 440"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "the clay sticking to the hand or the various instruments used in shaping it.",
+          "locator": "Chapter III, Section III, paragraph 441"
+        }
+      ]
+    },
+    "b12fe711-f19b-49f9-a5b2-abc81f54f4fb": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says the clay is kept in heaps outside the potter's door for two or three days, black and yellow clay apart, and when thoroughly dry is pounded with a heavy wooden mallet.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "black clay is kept in one heap and the yellow clayin another. When it is thoroughly dry it is pounded with a heavy wooden mallet",
+          "locator": "Chapter III, Section III, paragraph 421"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "The clay is usually kept in heaps outside the potter's door for two",
+          "locator": "Chapter III, Section III, paragraph 419"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "or three days before he prepares it for use.",
+          "locator": "Chapter III, Section III, paragraph 420"
+        }
+      ]
+    },
+    "adf40c23-3f62-4ebf-b358-75aa39131524": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says yellow clay is usually mixed with black clay in varying proportions during kneading, because black clay alone is apt to be brittle, and that the proper mixture is sometimes found by making test vessels.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "sometimes discovered by making test vessels",
+          "locator": "Chapter III, Section III, paragraph 438"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "Usually yellow clay is mixed with black clay at this stage in",
+          "locator": "Chapter III, Section III, paragraph 436"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "varying proportions, as black clay alone is apt to be brittle. The proper admixture is",
+          "locator": "Chapter III, Section III, paragraph 437"
+        }
+      ]
+    },
     "d7e5806b-cf4d-5d54-8910-17b7df387427": {
       "text": "After shaping, the items are baked in fire; unfired clay is called kachcha, uncooked, and fired clay becomes pakka, cooked.",
       "field": "PROCESS",
@@ -3038,6 +3320,28 @@
           "sourceId": "47d596aa-d832-5c4a-8e93-2eb2aca51722",
           "quote": "After following these procedures, the clay wares are then set to smoke firing which gives them the black luster. After creating the objects, the items are rubbed with oil and then baked once again.",
           "locator": "p. 8, F) Description of the Goods, lines 156-158"
+        }
+      ]
+    },
+    "b9a38981-da65-4ac7-bab3-95c80970e371": {
+      "text": "After two and a quarter hours of firing in Perryman's account, the lid is lifted and dried goat dung thrown in to enhance the blackening, and the chamber is finally covered with ash and left until the next morning.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Finally the chamber is covered completely with ash again and left until the next morning.",
+          "locator": "p. 72"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "After two and a quarter hours",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "throwing some dried goat dung into the kiln to enhance the blackening",
+          "locator": "p. 72"
         }
       ]
     },
@@ -3334,6 +3638,45 @@
         }
       ]
     },
+    "96f6e770-482b-419e-8819-9d58ce11122e": {
+      "text": "In Perryman's account packing the chamber takes an hour, and after firing it is left covered with ash until the next morning.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Finally the chamber is covered completely with ash again and left until the next morning.",
+          "locator": "p. 72"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "and the packing has taken an hour",
+          "locator": "p. 71, Uttar Pradesh: Nizamabad"
+        }
+      ]
+    },
+    "f5bbc4c6-c3c8-4d31-90b6-95b643e401eb": {
+      "text": "In Perryman's account the chamber is set in a pit dug into the thick ash of earlier firings, fuelled with buffalo-dung cakes aged for a year to give the most heat.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "the shed is packed with a thick layer of ash from previous firings",
+          "locator": "p. 71, Uttar Pradesh: Nizamabad"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "then aged for a year to generate maximum heat",
+          "locator": "p. 71"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Fuel is buffalo dung which is bought and formed into",
+          "locator": "p. 71"
+        }
+      ]
+    },
     "baa77538-fc76-4214-8b2d-fa911d4fca72": {
       "text": "In Perryman's account the lead and zinc powder is mixed with a few drops of mercury on the palm of the hand and pressed into the engraved lines with the thumb.",
       "field": "PROCESS",
@@ -3380,6 +3723,33 @@
         }
       ]
     },
+    "380f20f7-4fd1-4c29-af79-6cd7d0d49cfb": {
+      "text": "In a field study of two potting communities in one Uttar Pradesh village, the Prajapati potters threw on a hand-operated, high-inertia stick-wheel and the Multani Kumhar potters on a foot-operated, low-inertia kick-wheel, both using the same soft grey clay.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "region of Uttar Pradesh. In this region the pottery handicraft is a traditional activity",
+          "locator": "Introduction, line 127"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "The Prajapati potters used a hand-operated, highinertia stick-wheel, while the Multani Kumhar potters used a foot-operated, low-inertia kickwheel.",
+          "locator": "Introduction, line 129"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "The field experiment allowing to address these issues took place in the northern India",
+          "locator": "Introduction, line 126"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "Both communities used the same soft grey clay to produce a similar repertoire of traditional vessel types for a common market.",
+          "locator": "Introduction, line 129"
+        }
+      ]
+    },
     "9495bd52-e9bf-4aaf-afd3-59f4c27b766a": {
       "text": "In one account of Nizamabad's firing, a pit about one metre across and deep is covered with cow dung, and the saggar or chamber, the Kunda, is 40 cm in diameter and 70 cm deep.",
       "field": "PROCESS",
@@ -3416,6 +3786,28 @@
         }
       ]
     },
+    "730f79e9-1704-4c02-b32a-64f3c8e5a4c7": {
+      "text": "In the United Provinces' Commercial Directory the oiled black wares are fired in firing boxes filled with straw and husk, which char during the firing and give off plenty of smoke.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "the wares are generally smeared with mustard or linseed oil",
+          "locator": "p. 74, Nizamabad pottery, district Azamgarh"
+        },
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "(firing boxes) filled in with straw and husk",
+          "locator": "p. 74"
+        },
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "During firing the straw and the husk get charred and plenty of smoke is produced.",
+          "locator": "p. 74"
+        }
+      ]
+    },
     "4bfbda0e-75fd-4423-b530-acfe55819162": {
       "text": "In the paper's account of the saggar firing, cow-dung chunks go into the chamber with the pots, which is closed with a metal lid, covered with cow dung and topped with a ceramic fiber blanket.",
       "field": "PROCESS",
@@ -3442,6 +3834,33 @@
           "sourceId": "dc8782f4-f312-502c-8783-2ec50cc830e4",
           "quote": "Their units have small pits into which the clay is filtered, mixed with water and left for some days. When it thickens, the clay is kneaded by feet or using machines to make it lump-free.",
           "locator": "line 10"
+        }
+      ]
+    },
+    "e89b105b-99c6-486e-9957-160151a00383": {
+      "text": "In the same study a money-bank took from 5 or 6 shaping gestures for one potter to 8 to 12 for another, larger money-banks taking more gestures.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "region of Uttar Pradesh. In this region the pottery handicraft is a traditional activity",
+          "locator": "Introduction, line 127"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "varying from 5 or 6 for Prajapati potter AR to 10 or 11 for Multani potter YA and 8 to 12 for",
+          "locator": "Results, line 196"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "the number of fashioning gestures deployed",
+          "locator": "Results, line 195"
+        },
+        {
+          "sourceId": "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4",
+          "quote": "Prajapati potter BA.",
+          "locator": "Results, line 197"
         }
       ]
     },
@@ -3556,6 +3975,28 @@
           "sourceId": "6bbc8c25-ef0a-5ddc-a01f-f89c358c727c",
           "quote": "A fuel-intensive method, which involves baking the clay pieces for about 15 days in the furnace or kiln or, aawan, as it is locally called, produces about 300 pieces.",
           "locator": "line 7"
+        }
+      ]
+    },
+    "10f7a6bc-9766-4c50-abc0-6f5c3069ac05": {
+      "text": "Perryman saw Nizamabad's blackware fired in egg-shaped chambers about 90 cm high, made from large water or grain pots with enlarged openings and ringed with thick metal wire at the bottom, middle and top.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "these are the firing chambers for his blackware",
+          "locator": "p. 71"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Several egg-shaped containers about 90cm (3ft) high are lined up against the wall",
+          "locator": "p. 71, Uttar Pradesh: Nizamabad"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "They were originally large pots (mutka) for containing water or grain, with enlarged openings and reinforced by three thick metal wires placed in rings around the diameters of the bottom, middle and top.",
+          "locator": "p. 71"
         }
       ]
     },
@@ -4093,6 +4534,18 @@
         }
       ]
     },
+    "722acf3d-bdd8-4559-901a-a8d003d4acf7": {
+      "text": "The Khadi and Village Industries Commission's Pottery Profile says that in Nizamabad-type wares the engraved designs are filled after firing with a mercury amalgam of fine powder, rubbed in.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "77d9c6ea-0798-5334-a766-a240db5e7952",
+          "quote": "After firing, the engraved designs are filled with mercury amalgam of fine powder by rubbing in Nizamabad type pottery wares.",
+          "locator": "caption of Fig. No. 52"
+        }
+      ]
+    },
     "371e56a4-53b5-40bc-89ad-58007ab95ee7": {
       "text": "The ODOP portal's Hindi description of Azamgarh's black pottery says that after the closed, low-oxygen firing, the surface is finished with a lacquer shine and metallic colour filled into the carved designs.",
       "field": "PROCESS",
@@ -4107,6 +4560,28 @@
           "sourceId": "ad1c5503-19ca-54bd-b33a-953ce9f4fc24",
           "quote": "इसके बाद सतह पर लाख की चमक और नक्काशीदार डिजाइनों में धात्विक रंग भरकर फिनिशिंग की जाती है।",
           "locator": "ODOP Products, Black Pottery, Hindi description, sentence 4"
+        }
+      ]
+    },
+    "42ca3bc6-e847-4527-ad49-f02b2238e55d": {
+      "text": "The United Provinces' Commercial Directory says Nizamabad's red-brown pottery is fired in the ordinary way, while its black pottery is first smeared with mustard or linseed oil and fired in firing boxes of straw and husk.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "(firing boxes) filled in with straw and husk",
+          "locator": "p. 74"
+        },
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "In the case of red brown pottery it is fired in the ordinary",
+          "locator": "p. 74, Nizamabad pottery, district Azamgarh"
+        },
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "But in the case of black pottery the wares are generally smeared with mustard or linseed oil",
+          "locator": "p. 74"
         }
       ]
     },
@@ -4382,6 +4857,43 @@
         }
       ]
     },
+    "ec7ac6a8-a8e4-403c-83dc-381babd6591d": {
+      "text": "The study of Uttar Pradesh potters divides throwing into a pre-forming phase, in which the potter centres the mass of clay on the wheel and opens it, and a forming phase, in which pulling thins the clay as the vessel rises and the final shaping gives its form.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "(Uttar Pradesh). We recorded the rotation velocity of a low-inertia kick-wheel which requires",
+          "locator": "Introduction, line 233"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "the final shaping. These two fashioning phases involve different pressure forces in terms of",
+          "locator": "Introduction, line 161"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "centered lump of clay . During the forming phase, thinning the clay (known as \"pulling\") brings",
+          "locator": "Introduction, line 159"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "process begins with a pre-forming phase in which the potter centers the mass of clay on the",
+          "locator": "Introduction, line 157"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "wheel and sets the stage for the subsequent forming process by opening (i.e., hollowing) the",
+          "locator": "Introduction, line 158"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "out the initial form as the vessel rises from its base, while the ultimate form is attained during",
+          "locator": "Introduction, line 160"
+        }
+      ]
+    },
     "e9b6352d-b929-4b00-8485-7da9f368bf74": {
       "text": "The study suggests its northern black polished sherds were most probably made on fast-rotating wheels, with some leather-like material used for the finishing touch on the outer surface.",
       "field": "PROCESS",
@@ -4408,6 +4920,43 @@
           "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
           "quote": "The potters of Nizambad (Uttar Pradesh) and Patan (Gujarat) make highly polished red or black pottery. The pot is first treated with kabis slip, and when dry, its surface is annointed with mustard oil and thoroughly rubbed by a piece of woollen cloth.",
           "locator": "p. 68, lines 2542-2549"
+        }
+      ]
+    },
+    "9761cd13-0bfd-4490-97af-6752660a4ee6": {
+      "text": "The survey says crisp patterns can be cut into the pot's wall with sharp, pointed engraving tools when it is leather-hard, and that dried pots are sometimes fixed on the wheel and turned while the tool is held to the wall, cutting deep furrows in a second.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "wall of the pot when it is leather-hard. The dried pots are",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2629"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "pointed engraving tools (Fig.",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2626"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "The pointed tool is directed on",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2632"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "made on the green ware with",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2624"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "the wheel and rotated smoothly.",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2631"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "second's time deep furrows",
+          "locator": "Finishing and decoration, Engraving, p. 70, line 2634"
         }
       ]
     },
@@ -4803,6 +5352,43 @@
         }
       ]
     },
+    "a343d703-991f-4b33-bb2b-7807f9945555": {
+      "text": "A field study of expert potters in Uttar Pradesh measured equivalent top speeds while shaping on northern India's two non-electric wheels: 222 rpm on the Prajapati potters' high-inertia stick-wheel and 230 rpm on the Multani potters' low-inertia kick-wheel.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "(Uttar Pradesh). We recorded the rotation velocity of a low-inertia kick-wheel which requires",
+          "locator": "Introduction, line 233"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "we set up a field experiment with expert potters in northern India",
+          "locator": "Introduction, line 232"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "Two kinds of non-electrical wheels in use in northern India.",
+          "locator": "Fig. 2 caption, line 198"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "wheel used by the Multani Muslim potters. We have measured equivalent maximal rotation",
+          "locator": "Fig. 2 caption, line 200"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "inertia stick-wheel used by the Prajapati Hindu potters",
+          "locator": "Fig. 2 caption, line 199"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "velocities during fashioning in these two wheels: 222 and 230 rpm for the stick-wheel and kick",
+          "locator": "Fig. 2 caption, line 201"
+        }
+      ]
+    },
     "1b919d43-5cd5-4d9d-9830-a08856e1d15d": {
       "text": "A review of Nizamabad's black pottery business says the pots get their black colour not from any coating but from firing in an airtight Aanva or kiln at around 600 °C.",
       "field": "CHEMISTRY",
@@ -4936,6 +5522,50 @@
           "sourceId": "5ab21b93-5cf1-54f3-b8b0-cd2e92c1990d",
           "quote": "defects to which its fine black color, obtained by baking it with mustard oilseed cake, gives the greater prominence.",
           "locator": "Part II, Pottery"
+        }
+      ]
+    },
+    "6053e60d-38df-4ccb-8144-7ba8f0142db1": {
+      "text": "Bose writes that Nizamabad pottery, unlike Chunar's and Khurja's, is coated with no glaze, its surface made so smooth in the making that it shines after firing.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "051f39d5-8d3e-52fc-9d62-1a86b75be56f",
+          "quote": "it shines after firing even though not coated with any special glaze",
+          "locator": "p. 5"
+        },
+        {
+          "sourceId": "051f39d5-8d3e-52fc-9d62-1a86b75be56f",
+          "quote": "The Nizamabad pottery differs from the other two types as it is not coated with any glaze.",
+          "locator": "p. 5, History and classification of pottery"
+        }
+      ]
+    },
+    "00d89d8a-2e2e-4092-a4dd-4211c9d3f010": {
+      "text": "By the measurements of the study of Uttar Pradesh potters, a wheel must turn at about 120 rpm in the pre-forming phase for throwing to be possible, a value it offers as a reference for telling the fast wheel apart.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "wheel-throwing to be possible, with fast enough meaning approximately 120 rpm according to",
+          "locator": "Discussion, line 649"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "value of 120 rpm can thus be used as a reference to distinguish the (fast-)wheel from the other",
+          "locator": "Discussion, line 651"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "the rotation device should rotate sufficiently fast enough during the pre-forming phase for",
+          "locator": "Discussion, line 648"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "(Uttar Pradesh). We recorded the rotation velocity of a low-inertia kick-wheel which requires",
+          "locator": "Introduction, line 233"
         }
       ]
     },
@@ -5198,6 +5828,18 @@
         }
       ]
     },
+    "e2ff646a-2b4c-43e4-809e-1107c6d6d518": {
+      "text": "Iowa State University's museums say the Martinez family gets its black by a reduction firing that limits oxygen in the kiln and smothers the fire, often with cow or horse dung, to carbonize the pottery.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1d045089-b6f3-59a9-9d24-642b5933e43d",
+          "quote": "The Martinez family achieves the distinctive black color through a fire reduction method that limits oxygen in the kiln and smothers the fire, often with cow or horse dung, to carbonize the pottery.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
     "7687cf86-9ccf-5fcc-9cd0-85f76c30a8dc": {
       "text": "Kaolinite begins to lose its hydroxyl water at 550–600 °C, forming disordered metakaolin; hydroxyl loss continues up to 900 °C.",
       "field": "CHEMISTRY",
@@ -5239,6 +5881,18 @@
           "sourceId": "24574688-0898-5d6a-bda3-6abe8794eeae",
           "quote": "This takes 2-3 days and the temperature in the pit can go up to 900°C.",
           "locator": "paragraph 32"
+        }
+      ]
+    },
+    "6ef0ff79-63c9-45ce-9b35-aa9698349104": {
+      "text": "Perryman found that pots rarely break or crack in Nizamabad's sealed blackware firing.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "it is very rare for any breakages or cracks to occur",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
         }
       ]
     },
@@ -5325,6 +5979,38 @@
         }
       ]
     },
+    "fde01886-ca13-4459-bc45-8f01ba196da0": {
+      "text": "Pottery Techniques in Peasant India says that in places in Andhra Pradesh and Maharashtra a graphite-bearing powder, bhing or bingam, is put on slipped pots that are to be fired black, and that the powder and burnishing give the pot a shining black colour when it is fired under reduction.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "The application of this graphite bearing powder and burnishing",
+          "locator": "Finishing and decoration, Polishing, p. 68, line 2530"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "gives shining black colour to the pot when fired under reduction",
+          "locator": "Finishing and decoration, Polishing, p. 68, line 2531"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "In various places in Andhra Pradesh and Maharashtra, a",
+          "locator": "Finishing and decoration, Polishing, p. 68, line 2525"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "It is applied to those pots which are to be fired black.",
+          "locator": "Finishing and decoration, Polishing, p. 68, line 2529"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "graphite bearing powder called bhing or bingam is applied on the",
+          "locator": "Finishing and decoration, Polishing, p. 68, line 2526"
+        }
+      ]
+    },
     "18bd4218-36ee-43cd-a96e-84421b06c386": {
       "text": "Proto-Northern Black Polished Ware, dated between the 12th and 8th centuries BCE, has a lustrous black surface with red spots, due to evident problems in the high temperature firing.",
       "field": "CHEMISTRY",
@@ -5356,6 +6042,55 @@
           "sourceId": "caa6c22b-46ba-5908-846f-6f07f1c7b6c8",
           "quote": "When the baking starts, the combustibles give out smoke which is trapped inside the earthen pot in which it is baked. This smoke imparts a jet black colour to the objects inside.",
           "locator": "Process of making, line 14"
+        }
+      ]
+    },
+    "4e4a45a1-594e-428f-a88e-1d4d1557bc85": {
+      "text": "The 1883 statistical account of Azamgarh describes kabsa as a whitish or yellowish grey soil with an apparently injurious excess of saline matters, among them compounds of sodium and probably a soluble salt of iron.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "apparently contains an injurious excess of certain saline matters",
+          "locator": "Part I, Soils, paragraph 668"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "NORTE-WESTERN FROVINCES AND OUDE GOVERNMENT PRESS, 1883,",
+          "locator": "title page, paragraphs 9-10"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "matters are compounds of sodium and probably a soluble salt of an oxide or other compound of",
+          "locator": "Part I, Soils, footnote, paragraph 689"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "kabsa, a whitish or yellowish grey soil, which",
+          "locator": "Part I, Soils, paragraph 667"
+        }
+      ]
+    },
+    "7a64a465-965d-4a1c-ad26-498f0f5b4806": {
+      "text": "The 2020 Azamgarh soil study says the moderately to extremely alkaline pH of the district's soils might be due to the hydrolysis of sodium carbonate.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "alkaline to extremely alkaline might be due to the hydrolysis of sodium carbonate",
+          "locator": "Discussion, lines 427-428"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "The pH value of the studied area ranged from moderate",
+          "locator": "Discussion, line 426"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
         }
       ]
     },
@@ -5480,6 +6215,18 @@
         }
       ]
     },
+    "6bcdcb85-accd-4b1d-bcac-732cc4730229": {
+      "text": "The Smithsonian American Women's History Museum says Maria and Julian Martinez of San Ildefonso Pueblo learned by experiment that smothering the fire and reducing the oxygen escaping from the fire pit turned the pottery black instead of the pueblo's usual red.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "f4b2b6f1-84cf-5275-8f88-581197951f2e",
+          "quote": "Through experimentation, Maria and Julian learned that smothering the fire and reducing the amount of oxygen escaping from the fire pit turned the pottery surface black instead of the usual red known at San Ildefonso Pueblo.",
+          "locator": "paragraph 4"
+        }
+      ]
+    },
     "eae71def-e200-43d0-9711-dc33625661b5": {
       "text": "The Times of India reports that Nizamabad's pots are put into ovens all night, at very high temperatures and with no supply of oxygen, to ensure their distinct shiny black colour.",
       "field": "CHEMISTRY",
@@ -5499,6 +6246,23 @@
           "sourceId": "6fe81851-1fc3-55db-8f36-0d44ee33b15e",
           "quote": "Like this pot which will now burn all night in a furnace unless it turns pitch black.",
           "locator": "paragraph 1"
+        }
+      ]
+    },
+    "a9e5e2a7-b0db-48e7-be75-85ebed4b852a": {
+      "text": "The United Provinces' Commercial Directory of 1941 classes Nizamabad's as artistic black pottery, baked in a reducing or smoky fire during the final stages of firing and then decorated with metallic amalgams.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "Artistic black pottery which is baked, in special manner by producing, reducing or smoky condition of the fire during the final stages of firing.",
+          "locator": "p. 73, Pottery industry"
+        },
+        {
+          "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
+          "quote": "amalgams e.g. Nizamabad pottery",
+          "locator": "p. 73"
         }
       ]
     },
@@ -5650,6 +6414,43 @@
         }
       ]
     },
+    "895b7b04-723b-4831-a0d1-0d1e9671892c": {
+      "text": "The same study of northern India's wheels explains that a stick-wheel makes the potter stop shaping to speed it up with a hand-held stick, so it has a large moment of inertia to keep its slowing small, while a foot-operated kick-wheel lets the potter add energy by kicking.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "wheel requires the potter to interrupt the fashioning process to accelerate the wheel with the",
+          "locator": "Introduction, line 185"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "Two kinds of non-electrical wheels in use in northern India.",
+          "locator": "Fig. 2 caption, line 198"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "help of a hand-held stick. Because of this process-disrupting characteristic, a stick-wheel",
+          "locator": "Introduction, line 186"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "by modulating the frequency and/or intensity of kicking, allowing the fashioning activity to",
+          "locator": "Introduction, line 189"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "A foot-operated kick-wheel, on the other hand, allows the potter to insert energy",
+          "locator": "Introduction, line 188"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "typically has a large moment of inertia allowing minimization of the deceleration caused by the",
+          "locator": "Introduction, line 187"
+        }
+      ]
+    },
     "c79a0b5f-e335-468f-a5c0-d5d5f2ab59a3": {
       "text": "The study judges mineral transformation due to high temperature the most probable cause of northern black polished ware's glossy layer, though its distinctive glossy finish still needs revision.",
       "field": "CHEMISTRY",
@@ -5710,6 +6511,38 @@
           "sourceId": "76fb3309-c3ba-56e5-8cf5-7a7c496464e7",
           "quote": "Lal13 hypothesized that the black gloss of NBPW was due to some sort of post-firing treatment in which kiln-hot pottery was coated with some organic liquid of vegetable or animal origin",
           "locator": "p. 429, the colouring agent of the black coating"
+        }
+      ]
+    },
+    "b42b6bc5-36a5-4045-8973-5daf2759bb17": {
+      "text": "The study says large pressure is needed at first to force the clay into a centred lump, and that as the walls thin towards the final shaping, the pressure the potter can safely apply falls.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "magnitude and orientation. In the pre-forming phase large pressure forces are required to",
+          "locator": "Introduction, line 162"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "constrain the mass of clay into a centered lump.",
+          "locator": "Introduction, line 163"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "the thickness of the vessel walls decreases",
+          "locator": "Introduction, line 174"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "(Uttar Pradesh). We recorded the rotation velocity of a low-inertia kick-wheel which requires",
+          "locator": "Introduction, line 233"
+        },
+        {
+          "sourceId": "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12",
+          "quote": "progressively, reducing the magnitude of the pressure forces the potter can safely apply.",
+          "locator": "Introduction, line 175"
         }
       ]
     },
@@ -6316,6 +7149,55 @@
         }
       ]
     },
+    "1bd2675c-e599-4ecb-b751-7ff33fbee3ac": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says a dark grey clay, sometimes nearly black, found at the bottom of every village tank or pond, bakes by itself to a dull red and makes a very strong earthenware.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "district, The first is of a dark grey colour sometimes",
+          "locator": "Chapter III, Section I, paragraph 335"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "nearly black, found at the bottom of every village",
+          "locator": "Chapter III, Section I, paragraph 336"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "of a dull red colour and produces a very strong earthenware.",
+          "locator": "Chapter III, Section I, paragraph 338"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "tank or poud. This clay when baked by itself is",
+          "locator": "Chapter III, Section I, paragraph 337"
+        }
+      ]
+    },
+    "ee218162-de38-43a2-a6be-879ec292af84": {
+      "text": "A monograph on the pottery of the North-Western Provinces and Oudh says the commonest earth smeared over vessels in most districts to give them a brighter colour is a rust-coloured clay found in small pockets, generally on barren land.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "In most districts coloured earths are smeared over even the rudest vessels to give",
+          "locator": "Chapter III, Section I, paragraph 367"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "them a brighter colour. The commonest earth so used is a rust-coloured clay which is",
+          "locator": "Chapter III, Section I, paragraph 368"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "found in every district in small pockets generally on mar or barren land.",
+          "locator": "Chapter III, Section I, paragraph 369"
+        }
+      ]
+    },
     "26593d09-0a3e-456e-a681-a328d3367d84": {
       "text": "AIACA's craft note on Azamgarh pottery of Nizamabad lists local alluvial clay, a red ochre or geru slip, mustard or til oil for sheen, and paddy husk, sawdust and dried leaves for smoke-firing.",
       "field": "MATERIALS",
@@ -6452,6 +7334,18 @@
           "sourceId": "6b686dae-ce9a-5791-8b90-d4f4fc36cd1f",
           "quote": "In Gorakhpur, the craftsmen are mainly spread in the village of Aurangabad in Bhathat block.",
           "locator": "line 32, Introduction"
+        }
+      ]
+    },
+    "4eaf5a4e-ef44-4ba2-b0c8-5e072e94f59f": {
+      "text": "H. N. Bose's Modern Pottery Manufacture (1942) says Nizamabad wares are often decorated with designs engraved on the surface and then filled with an amalgam of mercury with tin or lead.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "051f39d5-8d3e-52fc-9d62-1a86b75be56f",
+          "quote": "These wares are often decorated with designs engraved on the surface and then filled with an amalgam of mercury with tin or lead.",
+          "locator": "p. 5, History and classification of pottery"
         }
       ]
     },
@@ -6748,6 +7642,33 @@
         }
       ]
     },
+    "8ab4fbf0-1420-428e-a9db-9dbfc810be37": {
+      "text": "Pottery Techniques in Peasant India says that in parts of Assam catechu is mixed with red ochre and the ingredients are boiled with water in an earthen pot for about 45 minutes to an hour to make a slip.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "water and boiled in an earthen receptacle for about 45 minutes",
+          "locator": "p. 66, Slipping, paragraph 2486"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The above ingredients are diluted in the required quantity of",
+          "locator": "p. 66, Slipping, paragraph 2485"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "Assam also, catechu is mixed with the red ochre in the following",
+          "locator": "p. 66, Slipping, paragraph 2480"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "to one hour. Sometimes, brown slip is obtained by dissolving the",
+          "locator": "p. 66, Slipping, paragraph 2487"
+        }
+      ]
+    },
     "d03a8a34-c418-4d2d-8858-81af0eb10e45": {
       "text": "Pottery Techniques in Peasant India says that, excepting some alluvial clay, there is hardly any other type of clay which can be used straightaway for pottery.",
       "field": "MATERIALS",
@@ -6835,6 +7756,99 @@
           "sourceId": "caa6c22b-46ba-5908-846f-6f07f1c7b6c8",
           "quote": "Engraving is done freehand by the women with a paste of mercury, lead and zinc.",
           "locator": "Process of making, line 15"
+        }
+      ]
+    },
+    "089a097e-a128-4488-985c-3a456a27adff": {
+      "text": "The 1883 statistical account of Azamgarh says the clean clays matiyar and karail yield the best rice, but karail is so sticky that planting out the crop in it is a somewhat arduous operation.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "yield the best crops, but the stickiness of one of them",
+          "locator": "Part I, Soils, paragraph 715"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "(karail) makes the planting out of the crop a somewhat arduous operation.",
+          "locator": "Part I, Soils, paragraph 716"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "NORTE-WESTERN FROVINCES AND OUDE GOVERNMENT PRESS, 1883,",
+          "locator": "title page, paragraphs 9-10"
+        }
+      ]
+    },
+    "8f163f9f-2065-46db-9242-a7e464e523b7": {
+      "text": "The 1883 statistical account of Azamgarh says the district's clay soils, once softened, are plastic and, when saturated, sticky, yield up their moisture slowly, and shrink and crack as they become dry.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "and, as they become dry, shrink and crack.",
+          "locator": "Part I, Soils, paragraph 683"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "they are plastic, and when saturated sticky; they yield up their moisture slowly",
+          "locator": "Part I, Soils, paragraph 682"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "NORTE-WESTERN FROVINCES AND OUDE GOVERNMENT PRESS, 1883,",
+          "locator": "title page, paragraphs 9-10"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "The clay soils of Azamgarh have the characteristics of clay soils all the",
+          "locator": "Part I, Soils, paragraph 679"
+        }
+      ]
+    },
+    "d636c777-39c8-4749-b0ea-6022ac200f19": {
+      "text": "The 1911 Azamgarh district gazetteer says kabsa, the soil lighter in texture and colour near the raised waste tracts, dries soon and cracks but little, whereas karail shrinks greatly in drought.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "tracts, the soil is lighter both in texture and in colour and is called",
+          "locator": "Chapter I, Soils, paragraph 396"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "under the influence of drought.",
+          "locator": "Chapter I, Soils, paragraph 400"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "by the Newal Kishore, Press, Luoknow, 1911",
+          "locator": "title page, lines 11-14"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "dries soon and cracks but little, whereas karail shrinks greatly",
+          "locator": "Chapter I, Soils, paragraph 399"
+        }
+      ]
+    },
+    "095a79cc-cf5c-4749-a7de-10f9ec262e55": {
+      "text": "The 1998 study of Nizamabad's common clays set out to determine their suitability for making high-strength black pottery.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "62b4f2db-0829-5553-b7e9-33c33696aa17",
+          "quote": "Prasad, C S and Maiti, Kedar Nath (1998) Physico-chemical characterisation of some common clays of Nizamabad",
+          "locator": "paragraph 1"
+        },
+        {
+          "sourceId": "62b4f2db-0829-5553-b7e9-33c33696aa17",
+          "quote": "Physico-chemical characteristics of some common clays of Nizamabad were studied with the objective of determining their suitability in the manufacture of high strength black pottery.",
+          "locator": "Abstract, paragraph 4"
         }
       ]
     },
@@ -7052,6 +8066,28 @@
         }
       ]
     },
+    "7c5779d0-0802-425a-9e1a-7d1bf5948283": {
+      "text": "The same monograph says the second common clay, light red or dark yellow, lies on the surface or a few feet below it, and is more easily worked than the grey pond clay but more brittle and porous.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "more brittle and porous.",
+          "locator": "Chapter III, Section I, paragraph 346"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "The second clay is light red or dark yellow and is to be obtained",
+          "locator": "Chapter III, Section I, paragraph 345"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "either on the surface of the ground or a few feet below it. It is more easily manipulated than the grey clay",
+          "locator": "Chapter III, Section I, paragraph 346"
+        }
+      ]
+    },
     "3fc3c8da-dac0-4a4e-9bfd-45759fb6d318": {
       "text": "The same survey glosses the Nizamabad slip's plant parts: aam ka chal is the bark of the mango tree, bans ka patta the green leaf of bamboo, and arsa a wild plant whose leaves are used.",
       "field": "MATERIALS",
@@ -7180,6 +8216,28 @@
           "sourceId": "f20a73fb-ef30-5bea-9e17-b0925c87b0e8",
           "quote": "Black pottery is made at Azimgarh, which owes its colour to the organic matter present in the clay.",
           "locator": "Vol. II, p. 366, Clay, 5th, N.-W. Provinces"
+        }
+      ]
+    },
+    "da38b164-6fde-4860-9644-3f70af7352a4": {
+      "text": "Watt's Dictionary of the Economic Products of India says mango bark and leaves yield a yellow dye, and that in Lohardaga the bark is used with the barks of several other trees to obtain a permanent black.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "26ec39f2-fbe2-575c-b7b9-4777229e2380",
+          "quote": "Lohardaga it is used in combination with the barks of several other trees in",
+          "locator": "Mangifera indica, Dye, Tan, and Mordant, paragraph 9700"
+        },
+        {
+          "sourceId": "26ec39f2-fbe2-575c-b7b9-4777229e2380",
+          "quote": "obtaining a permanent black.",
+          "locator": "Mangifera indica, Dye, Tan, and Mordant, paragraph 9701"
+        },
+        {
+          "sourceId": "26ec39f2-fbe2-575c-b7b9-4777229e2380",
+          "quote": "Dye, Tan, and Mordant. — The bark and leaves yield a yellow dye which",
+          "locator": "Mangifera indica, Dye, Tan, and Mordant, paragraph 9697"
         }
       ]
     },
@@ -7323,6 +8381,57 @@
         }
       ]
     },
+    "a342f2f6-fbc6-4c56-b6ae-1162e9fdbe40": {
+      "text": "A 2016 study of sodic waste land says most of the waste land available in Uttar Pradesh is salt-affected, about 80% of it sodic, the state holding about 1.23 million hectares of sodic soils.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "c028251b-6ed2-508f-9d3d-55ec150ec19e",
+          "quote": "International Journal of Plant and Environment Vol. 2, No. 1-2 (2016), 29-35",
+          "locator": "running head, lines 95-97"
+        },
+        {
+          "sourceId": "c028251b-6ed2-508f-9d3d-55ec150ec19e",
+          "quote": "Most of the waste land available in U.P. is salt affected, consisting of about 80% sodic soils. Of this, UP alone constitutes about 1.23 m ha sodic soils.",
+          "locator": "Introduction, lines 59-61"
+        }
+      ]
+    },
+    "0be9fe17-d8bb-4a6f-b2c6-ea4516f0b3db": {
+      "text": "A 2020 study of 77 field soils sampled across Azamgarh district at 0 to 20 cm in February 2016 found clay in 28, sandy clay loam in 16, sandy loam in 14, clay loam in 8, sandy clay in 5, loam in 2, silt clay loam in 2, silt clay in 1 and silt loam in 1.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "Sampling was done during February 2016. A total of seventy-seven (77) soil samples were collected from different locations of the study area from 0 to 20 cm depth.",
+          "locator": "Materials and methods, lines 119-121"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "clay soil was found in 28 samples, sandy clay loam in 16, sandy loam in 14, clay loam in 8, sandy clay in 5, loam in 2, silt clay loam in 2, silt clay in 1, and silt loam in 1-sample.",
+          "locator": "Results, Soil texture, lines 182-184"
+        }
+      ]
+    },
+    "5894402d-d706-4636-9aec-4e1654ae9f59": {
+      "text": "A 2024 study of Gorakhpur's terracotta potters says the pond of Aurangabad village is being polluted by dirty water drained into it from nearby homes, so the quality of their clay is degrading.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6b686dae-ce9a-5791-8b90-d4f4fc36cd1f",
+          "quote": "The pond which is in the Aurangabad village is being polluted as the dirty water from the homes nearby is drained out in that pond as a result of which the quality of the clay, the main raw material is degrading.",
+          "locator": "section 5, lines 128-130"
+        }
+      ]
+    },
     "22dcd293-baa7-497d-96a2-9eded90c05eb": {
       "text": "A 2025 review of Nizamabad's black pottery business places the small town of Nizamabad 25 km from the Azamgarh district.",
       "field": "GEOGRAPHY",
@@ -7337,6 +8446,23 @@
           "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
           "quote": "International Journal of Arts, Humanities and Social Studies 2025; 7(1): 188-191",
           "locator": "p. 189, line 69"
+        }
+      ]
+    },
+    "dbd3aeeb-df5b-4b87-9958-9fe995b373d5": {
+      "text": "A 2025 study of Nizamabad's black pottery business says the potters dig their clay from local ponds in summer, but that with the growth of population, and in the name of development, many ponds have been converted into residential properties.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
+          "quote": "Impact Factor: RJIF 8 IJAHSS 2025; 7(1): 188-191",
+          "locator": "lines 4-5"
+        },
+        {
+          "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
+          "quote": "potters dig the clay from local ponds during the summer season. But with the increase in population and in the name of development many ponds are converted into residential properties.",
+          "locator": "Challenges, lines 113-116"
         }
       ]
     },
@@ -7683,6 +8809,38 @@
         }
       ]
     },
+    "330363bc-9814-4d06-830c-9675a1c7885e": {
+      "text": "In the 2020 Azamgarh soil study, 30 of the samples had a sodium adsorption ratio above 13, and the exchangeable sodium reached 67% at Surhan.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "that 30 samples were having SAR greater than the higher",
+          "locator": "Results, SAR and ESP, line 277"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "value (SAR = 13), whereas 47 samples showed a value of SAR less",
+          "locator": "Results, SAR and ESP, line 278"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "collected from location Surhan (S30), while the minimum (0.89%)",
+          "locator": "Results, SAR and ESP, line 281"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "The maximum value of ESP (67%) was estimated in the sample",
+          "locator": "Results, SAR and ESP, line 280"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        }
+      ]
+    },
     "6c4b5bcf-7b1d-4376-a371-a279040ad03e": {
       "text": "In the dry season the dry wind dries Longpi pots so quickly that they crack, so finished pots are kept covered with wet clothes to lengthen their drying.",
       "field": "GEOGRAPHY",
@@ -7763,6 +8921,28 @@
         }
       ]
     },
+    "8dc2340e-11ff-4466-91b5-0957fffbafbd": {
+      "text": "Of Azamgarh's 77 field soils, the 2020 study found 16 not affected by salinity, 26 slightly saline, 15 moderately saline, 10 strongly saline and 10 extremely saline, above 16 dS/m.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "16 samples were not affected by salinity (EC < 2 dS/m), whereas 26 samples were classified as slightly saline (EC 2-4 dS/m), 15 samples as moderately saline (EC 4-8 dS/m), and 10 samples as strongly saline while remaining 10 samples exhibited extreme salinity (> 16 dS/m).",
+          "locator": "Results, Soil electrical conductivity, lines 266-270"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "total of seventy-seven (77) soil samples were collected from",
+          "locator": "Materials and methods, line 120"
+        }
+      ]
+    },
     "513ddee5-38ef-5924-a5c0-bb02c51cd5df": {
       "text": "Rashmi Pratap describes Nizamabad as a village in Azamgarh, about 80 km from Varanasi.",
       "field": "GEOGRAPHY",
@@ -7772,6 +8952,65 @@
           "sourceId": "dc8782f4-f312-502c-8783-2ec50cc830e4",
           "quote": "Nizamabad, a village in Uttar Pradesh's Azamgarh, about 80 km from Varanasi",
           "locator": "line 1"
+        }
+      ]
+    },
+    "6476c274-7117-40c2-bd78-4f4c74cf3272": {
+      "text": "The 1883 statistical account of Azamgarh says that in the north of the district, where the prevailing soil is a loam chiefly of sand, clay soils and rice lands are met with in and near the swamps and lakes.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "But clay soils and ricelands are found also in the northern section, although in smaller areas.",
+          "locator": "Part I, Soils, paragraph 699"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "In the northern section of the district the prevailing soil is loam, a mixture",
+          "locator": "Part I, Soils, paragraph 696"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "last are met with in and near the swamps and lakes.",
+          "locator": "Part I, Soils, paragraph 700"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "NORTE-WESTERN FROVINCES AND OUDE GOVERNMENT PRESS, 1883,",
+          "locator": "title page, paragraphs 9-10"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "of clay and sand, but chiefly sand.",
+          "locator": "Part I, Soils, paragraph 697"
+        }
+      ]
+    },
+    "85c17b1f-597c-47b7-a8cb-7c9f88977872": {
+      "text": "The 1883 statistical account of Azamgarh says the district's waste tracts lie generally on comparatively high ground, and in the dry months the saline efflorescence called reh covers the ground there with a puffy crust of brownish dust.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "NORTE-WESTERN FROVINCES AND OUDE GOVERNMENT PRESS, 1883,",
+          "locator": "title page, paragraphs 9-10"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "level, and during the dry months the saline efflorescence called reh covers the",
+          "locator": "Part I, Barren waste, paragraph 748"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "These waste tracts are generally on a comparatively high",
+          "locator": "Part I, Barren waste, paragraph 747"
+        },
+        {
+          "sourceId": "b4fd7cda-bb77-5f85-b874-e7c68d22ac30",
+          "quote": "ground with a puffy crust of brownish dust.",
+          "locator": "Part I, Barren waste, paragraph 749"
         }
       ]
     },
@@ -7936,6 +9175,33 @@
         }
       ]
     },
+    "26d7830c-2223-4cc9-9aa2-3bd67e120b51": {
+      "text": "The 1911 Azamgarh district gazetteer says that in the district's upland tract clay is found in the narrow depressions where the drainage channels begin, with isolated patches of clay and usar.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "cases even sandy. Clay is found in the narrow depressions",
+          "locator": "Chapter I, General features, paragraph 326"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "in which the various drainage channels originate, and there",
+          "locator": "Chapter I, General features, paragraph 327"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "by the Newal Kishore, Press, Luoknow, 1911",
+          "locator": "title page, lines 11-14"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "are isolated patches of clay and usar resembling those found",
+          "locator": "Chapter I, General features, paragraph 328"
+        }
+      ]
+    },
     "861ffe97-2061-4ae1-ba85-a6f2cf58c625": {
       "text": "The 1911 Azamgarh district gazetteer says the district's geology is nothing beyond the ordinary Gangetic alluvium, its few minerals being saline earths yielding saltpetre and salt, brick-earth and kankar.",
       "field": "GEOGRAPHY",
@@ -8004,6 +9270,33 @@
           "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
           "quote": "garh has seldom been visited by famines of any great intensity,",
           "locator": "Chapter II, Famines, paragraph 1971"
+        }
+      ]
+    },
+    "bee6173c-c41a-4639-8fcf-8cf2013d7774": {
+      "text": "The 1911 Azamgarh district gazetteer says the north of the district abounds with long, narrow lakes that are really sections of old water courses, the largest being those of Salona, Pakri-Pewa and Narja.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "abounds with long narrow lakes which are really only sections",
+          "locator": "Chapter I, General features, paragraph 384"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "by the Newal Kishore, Press, Luoknow, 1911",
+          "locator": "title page, lines 11-14"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "of old water courses, the best known and largest of these",
+          "locator": "Chapter I, General features, paragraph 385"
+        },
+        {
+          "sourceId": "1214dc12-2fe9-5f17-8719-6cf827f1bed4",
+          "quote": "being those of Salona, Pakri-Pewa and Narja.",
+          "locator": "Chapter I, General features, paragraph 386"
         }
       ]
     },
@@ -8457,6 +9750,50 @@
         }
       ]
     },
+    "e9debd41-fff9-4bda-8906-1679543f07c5": {
+      "text": "The 2020 Azamgarh soil study suggests that excess salinity at some locations might be due to clay-textured soils, which have more empty pores that can hold salt and moisture.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "excess salinity at some locations might be due to clay textured soils that have more empty pores that can hold salt and moisture",
+          "locator": "Discussion, lines 431-433"
+        }
+      ]
+    },
+    "83f2d8ec-6c71-47b8-b52d-52c57660ec3b": {
+      "text": "The 2020 study found the pH of Azamgarh's 77 field soils between 7.6 and 10.1, slightly to extremely alkaline, with 54% of the samples above 8.5.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "total of seventy-seven (77) soil samples were collected from",
+          "locator": "Materials and methods, line 120"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "however, 54% of soil samples showed a pH greater than 8.5.",
+          "locator": "Results, Soil pH, lines 261-262"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "from 7.6 to 10.1 indicating that the soils were slightly alkaline to extremely alkaline",
+          "locator": "Results, Soil pH, lines 187-188"
+        }
+      ]
+    },
     "5525188e-5e84-4c7e-a8f9-064413351755": {
       "text": "The Centre's written process for its 2026 workshop places Nizamabad village in Azamgarh district, 13 km from the main district centre.",
       "field": "GEOGRAPHY",
@@ -8590,6 +9927,28 @@
           "sourceId": "6b686dae-ce9a-5791-8b90-d4f4fc36cd1f",
           "quote": "In Gorakhpur, the craftsmen are mainly spread in the village of Aurangabad in Bhathat block.",
           "locator": "line 32, Introduction"
+        }
+      ]
+    },
+    "567daab1-da13-4bd2-b2be-137dec96511e": {
+      "text": "Though clay dominated Azamgarh's soils, the 2020 study found that most of the samples with higher salinity were sandy loam and sandy clay loam.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "How to cite this article: Singh, A., & Prasad, V. (2020). Assessment",
+          "locator": "line 63"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "the studied area is dominated by clay textured soil in spite of",
+          "locator": "Discussion, line 420"
+        },
+        {
+          "sourceId": "5f76e248-3902-532f-ac1b-128271baa4f5",
+          "quote": "most of the soil samples that showed higher soil salinity were dominated by sandy loam and sandy clay loam texture",
+          "locator": "Discussion, lines 421-422"
         }
       ]
     },
@@ -9548,6 +10907,23 @@
         }
       ]
     },
+    "71afb8cc-3d7c-4418-bf41-a47a5a0bee01": {
+      "text": "The 2025 study says the government had so far taken no action to ensure a stable clay supply for Nizamabad's artisans, who rely on it for a solution.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
+          "quote": "Impact Factor: RJIF 8 IJAHSS 2025; 7(1): 188-191",
+          "locator": "lines 4-5"
+        },
+        {
+          "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
+          "quote": "There is no action from the Govt. till now to ensure a stable clay supply for the artisans. Potter's are relying on the Govt. to provide a solution for this challenge",
+          "locator": "Challenges, lines 116-118"
+        }
+      ]
+    },
     "892cee60-71fb-44ef-af0f-1790c42a274b": {
       "text": "The Centre's written process for its 2026 workshop gives the tradition's age as over 600 years.",
       "field": "HISTORY",
@@ -10489,6 +11865,23 @@
         }
       ]
     },
+    "1535038e-b6c9-4adf-beb4-335a39c9571a": {
+      "text": "A Mysore report of 1911 on the Allahabad Exhibition found Nizamabad's silver designs durable, the floral designs standing out in pleasant relief against the black ground.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "06759b5a-ffa4-5871-9e33-2419eab8bee5",
+          "quote": "The designs in silver are durable",
+          "locator": "Report on the Allahabad Exhibition, Pottery"
+        },
+        {
+          "sourceId": "06759b5a-ffa4-5871-9e33-2419eab8bee5",
+          "quote": "The floral designs stand out in a pleasant relief against the black ground",
+          "locator": "Report on the Allahabad Exhibition, Pottery"
+        }
+      ]
+    },
     "d60f8f18-a556-4077-a0bb-c8d9bc450966": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said nakashi is central and takes time to learn, and the engraving must be exact so that the filling goes in properly and attracts the customer.",
       "field": "DESIGN",
@@ -10564,6 +11957,28 @@
           "sourceId": "ca3dd91e-f201-573b-ab11-064ed98115ef",
           "quote": "For the rest, we maintain the old patterned system.",
           "locator": "1:57–2:07"
+        }
+      ]
+    },
+    "1fa19938-1400-4e10-a0a6-99f6f065a542": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said the potters sometimes type their designs into ChatGPT to ask for suggestions, which help about seven times in ten, though their designs are made by hand.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "ca3dd91e-f201-573b-ab11-064ed98115ef",
+          "quote": "Regarding the use of AI, we occasionally use ChatGPT mainly. Sometimes we put in our design.",
+          "locator": "0:49–0:56"
+        },
+        {
+          "sourceId": "ca3dd91e-f201-573b-ab11-064ed98115ef",
+          "quote": "Because our design is done by hand.",
+          "locator": "2:33–2:45"
+        },
+        {
+          "sourceId": "ca3dd91e-f201-573b-ab11-064ed98115ef",
+          "quote": "I mean, it helps occasionally. 7 out of 10 times it seems to work.",
+          "locator": "0:59–1:08"
         }
       ]
     },
@@ -10783,6 +12198,18 @@
         }
       ]
     },
+    "6bacf82e-2a05-4b43-9889-c9179ff5d3af": {
+      "text": "Iowa State University's museums say the Martinez blackware vessels, with glossy and matte designs, were traditionally used for water and food storage.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "1d045089-b6f3-59a9-9d24-642b5933e43d",
+          "quote": "Blackware vessels, featuring glossy and matte designs like stylized feathers, were traditionally used for water and food storage.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
     "303eb2f4-eda3-40b2-95d0-7cad0078a493": {
       "text": "Longpi potters engrave designs such as a buffalo's head, a spear and a necklace on the Tam-Ha wine pot, and all engraving must be done before the paste is dry.",
       "field": "DESIGN",
@@ -10853,6 +12280,28 @@
         }
       ]
     },
+    "39808a0b-1397-4136-a151-3bc743325c40": {
+      "text": "Pottery Techniques in Peasant India says simple furrowed engraving is done in various parts of India, but the potters of Nizamabad and of Patan in Gujarat are famous for their skill in it.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "Patan (Gujarat) are famous for their skill.",
+          "locator": "Finishing and decoration, Engraving, p. 73, line 2652"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "Simple engraving with furrowed designs is done in various",
+          "locator": "Finishing and decoration, Engraving, p. 73, line 2650"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "parts of India, but the potters of Nizambad (Uttar Pradesh) and",
+          "locator": "Finishing and decoration, Engraving, p. 73, line 2651"
+        }
+      ]
+    },
     "38e30e83-f1de-4373-9a99-8b79717724ce": {
       "text": "Rashmi Pratap reported that a Nizamabad potter received a big order from China for black pottery tea lights and aroma lamps just before the Coronavirus lockdown.",
       "field": "DESIGN",
@@ -10891,6 +12340,23 @@
           "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
           "quote": "It is faithfully described by Sir George Birdwood in the following words",
           "locator": "Section II, Nizamabad pottery (Azamgarh), paragraphs 875-878"
+        }
+      ]
+    },
+    "a407aef1-2537-4581-9c59-0b04617bed4a": {
+      "text": "T. N. Mukharji's Hand-book of Indian Products of 1883 describes Azamgarh pottery as jugs, plates and cups on a black or red ground ornamented with a white silvery paint.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "2c5f3973-6fcd-57c3-b4d5-17cbd1bcfe0b",
+          "quote": "ornamented with a white silvery paint",
+          "locator": "p. 93"
+        },
+        {
+          "sourceId": "2c5f3973-6fcd-57c3-b4d5-17cbd1bcfe0b",
+          "quote": "The Azamgarh pottery which consists of jugs, plates, cups",
+          "locator": "p. 93, Pottery"
         }
       ]
     },
@@ -11019,6 +12485,18 @@
           "sourceId": "24574688-0898-5d6a-bda3-6abe8794eeae",
           "quote": "Even though plain pottery was more plentiful than painted pottery, the latter bears resemblance to the present-day craft of Khavda pottery. Known as black painted ware, the red base of pottery was painted over with black to make beautiful geometric designs, shapes and patterns.",
           "locator": "paragraph 14"
+        }
+      ]
+    },
+    "8251d5ed-6baa-4de4-a63f-fa3e4507b3db": {
+      "text": "The Smithsonian American Women's History Museum says the Martinez black-on-black designs were made by applying the same clay slip over a polished slip surface, which turned glossy in the fire around the matte design.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "f4b2b6f1-84cf-5275-8f88-581197951f2e",
+          "quote": "The contrasting matte and glossy designs were created by applying the same clay slip on top of a polished slip surface. When fired, the polished surface became glossy and highlighted the matte design.",
+          "locator": "paragraph 4"
         }
       ]
     },
@@ -22775,6 +24253,28 @@
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
+    "5f76e248-3902-532f-ac1b-128271baa4f5": {
+      "title": "Assessment of Salinity in the Field Soils of Azamgarh and its Relation to their Physico-chemical Properties",
+      "authors": [],
+      "publisher": null,
+      "year": 2021,
+      "url": "https://ijplantenviro.com/index.php/IJPE/article/download/1283/739",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "cd50576c-cbd9-5002-a366-81058791eaf1": {
+      "title": "An analysis of challenges and future prospect of Nizamabad's black pottery business",
+      "authors": [
+        "Dinesh Kumar Tiwari"
+      ],
+      "publisher": null,
+      "year": 2026,
+      "url": "https://www.socialstudiesjournal.com/archives/2025/vol7issue1/PartC/7-1-45-102.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8": {
       "title": "Field interview, Shristi O Anusandhan 3rd Toolkit Workshop for Mud Craft Tradition, 19 September 2026",
       "authors": [
@@ -22982,18 +24482,6 @@
       "publisher": null,
       "year": 2021,
       "url": "https://journals.ansfoundation.org/index.php/jans/article/download/2535/1995",
-      "kind": "PAPER",
-      "reliability": "A",
-      "page": "Nizamabad-Black-Pottery"
-    },
-    "cd50576c-cbd9-5002-a366-81058791eaf1": {
-      "title": "An analysis of challenges and future prospect of Nizamabad's black pottery business",
-      "authors": [
-        "Dinesh Kumar Tiwari"
-      ],
-      "publisher": null,
-      "year": 2026,
-      "url": "https://www.socialstudiesjournal.com/archives/2025/vol7issue1/PartC/7-1-45-102.pdf",
       "kind": "PAPER",
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
@@ -23412,6 +24900,18 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "5e3b227b-5d7c-5a02-959a-5c3e013b2cb4": {
+      "title": "Traditional craftspeople are not copycats: Potter idiosyncrasies in vessel morphogenesis",
+      "authors": [
+        "Enora Gandon, Tetsushi Nonaka, John A. Endler, Thelma Coyle, Reinoud J. Bootsma"
+      ],
+      "publisher": null,
+      "year": 2020,
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0239362&type=printable",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "1c60cdcb-79ac-5a1d-9861-e9fe2c2103c0": {
       "title": "The Traditional Ingenuity of Pottery Moulding in Longpi Kajui Village",
       "authors": [
@@ -23421,6 +24921,18 @@
       "year": 2024,
       "url": "https://www.ijsdr.org/papers/IJSDR2406092.pdf",
       "kind": "OTHER",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "435a4aae-53e5-544b-abd7-4f7b5a206fcb": {
+      "title": "Traditional Pottery of India",
+      "authors": [
+        "Jane Perryman"
+      ],
+      "publisher": null,
+      "year": 2000,
+      "url": "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt",
+      "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
@@ -23590,6 +25102,18 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "36bde993-e935-51c6-9937-6d2ba5e991ae": {
+      "title": "Wealth Of India Pt. 2",
+      "authors": [
+        "B. N. Sastri"
+      ],
+      "publisher": null,
+      "year": 1944,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "c97aaa5e-aa1a-5879-a785-16ef33351fc7": {
       "title": "Makers of Azamgarh's Famous Black Clayware Are Having to Let Go of Their Craft",
       "authors": [
@@ -23682,14 +25206,14 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
-    "435a4aae-53e5-544b-abd7-4f7b5a206fcb": {
-      "title": "Traditional Pottery of India",
+    "4b45c12f-00f2-5c70-a5c6-1722f7dd0073": {
+      "title": "Commercial Directory (Department of Industries and Commerce, United Provinces, 1941)",
       "authors": [
-        "Jane Perryman"
+        "Department Of Indutries And Commer United Provinces"
       ],
       "publisher": null,
-      "year": 2000,
-      "url": "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt",
+      "year": 1941,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.351631/2015.351631.Commercial-Directory_djvu.txt",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
@@ -23739,6 +25263,30 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "77d9c6ea-0798-5334-a766-a240db5e7952": {
+      "title": "Pottery Profile (T. S. Bharde, Directorate of Village Pottery Industry, Khadi and Village Industries Commission, Bombay)",
+      "authors": [
+        "T.S.Bharde"
+      ],
+      "publisher": "Khadi & Villagr Industries Commission",
+      "year": null,
+      "url": "https://archive.org/stream/sochara.potteryprofile0000tsbh_f8x5/sochara.potteryprofile0000tsbh_f8x5_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "48aa8f3d-a2cf-5bf7-96fc-e2e783042e12": {
+      "title": "A preliminary study of rotation velocity regulation in pottery wheel-throwing: Fieldwork with Indian potters using the low-inertia kick-wheel",
+      "authors": [
+        "Enora Gandon, Thelma Coyle, Frédéric Pous, Franck Buloup, Reinoud J. Bootsma"
+      ],
+      "publisher": null,
+      "year": 2026,
+      "url": "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "76fb3309-c3ba-56e5-8cf5-7a7c496464e7": {
       "title": "Geochemical Studies of the Ancient Indian Glazed Ware",
       "authors": [
@@ -23751,6 +25299,18 @@
       "year": 2014,
       "url": "https://www.currentscience.ac.in/Volumes/106/03/0428.pdf",
       "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "e3d2b655-214c-5856-87d0-bf894182e2cf": {
+      "title": "Pottery Techniques In Peasant India",
+      "authors": [
+        "Baidyanath Saraswati"
+      ],
+      "publisher": "Anthropological Survey Of India Government Of India",
+      "year": 1966,
+      "url": "https://ia600105.us.archive.org/10/items/tribal.potterytechnique0000baid/tribal.potterytechnique0000baid_djvu.txt",
+      "kind": "BOOK",
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
@@ -23786,6 +25346,18 @@
       "url": "https://dn790006.ca.archive.org/0/items/industrialartsof00birduoft/industrialartsof00birduoft_djvu.txt",
       "kind": "WEB_PAGE",
       "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "051f39d5-8d3e-52fc-9d62-1a86b75be56f": {
+      "title": "Modern Pottery Manufacture",
+      "authors": [
+        "Bose H. N."
+      ],
+      "publisher": "Ceramic Publishing House 1, Church Road, Bhagalpur",
+      "year": 1942,
+      "url": "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
     "f0f7003a-327c-5aa5-bb0e-92fd94e5e960": {
@@ -23856,6 +25428,16 @@
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
+    "1d045089-b6f3-59a9-9d24-642b5933e43d": {
+      "title": "Blackware Pottery by Maria Martinez",
+      "authors": [],
+      "publisher": "museums.iastate.edu",
+      "year": 2020,
+      "url": "https://museums.iastate.edu/news/blackware-pottery-maria-martinez",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "7fdeb9ad-7f2f-5481-9583-3976b3d15d39": {
       "title": "Kaolinite",
       "authors": [
@@ -23868,18 +25450,6 @@
       "reliability": "B",
       "page": "Nizamabad-Black-Pottery"
     },
-    "e3d2b655-214c-5856-87d0-bf894182e2cf": {
-      "title": "Pottery Techniques In Peasant India",
-      "authors": [
-        "Baidyanath Saraswati"
-      ],
-      "publisher": "Anthropological Survey Of India Government Of India",
-      "year": 1966,
-      "url": "https://ia600105.us.archive.org/10/items/tribal.potterytechnique0000baid/tribal.potterytechnique0000baid_djvu.txt",
-      "kind": "BOOK",
-      "reliability": "A",
-      "page": "Nizamabad-Black-Pottery"
-    },
     "6794755f-1d98-55ad-b469-85332ebd864e": {
       "title": "Northern Black Polished Ware - Wikipedia",
       "authors": [],
@@ -23888,6 +25458,16 @@
       "url": "https://en.wikipedia.org/wiki/Northern_Black_Polished_Ware",
       "kind": "WEB_PAGE",
       "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "f4b2b6f1-84cf-5275-8f88-581197951f2e": {
+      "title": "Fragments of Ancient Pottery Inspired Maria Martinez",
+      "authors": [],
+      "publisher": "Smithsonian American Women's History Museum",
+      "year": 2025,
+      "url": "https://web.archive.org/web/20260303184044/https://womenshistory.si.edu/blog/fragments-ancient-pottery-inspired-maria-martinez",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
       "page": "Nizamabad-Black-Pottery"
     },
     "bb28f7fe-5661-5530-a63d-f7c5974c56ab": {
@@ -24111,6 +25691,16 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "c028251b-6ed2-508f-9d3d-55ec150ec19e": {
+      "title": "Rehabilitation of Sodic Waste Land through Agro-Forestry System",
+      "authors": [],
+      "publisher": null,
+      "year": null,
+      "url": "https://ijplantenviro.com/index.php/IJPE/article/download/1158/643",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "319aefc2-ff8e-54c6-b8b2-d275c8d6f4f8": {
       "title": "Bottle (huqqa base), accession number 436-1852",
       "authors": [],
@@ -24181,6 +25771,30 @@
       "url": "https://archive.org/details/in.ernet.dli.2015.32153",
       "kind": "GOVERNMENT_REPORT",
       "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "06759b5a-ffa4-5871-9e33-2419eab8bee5": {
+      "title": "Report on the Allahabad Exhibition of December 1910 (Education Department file 435, 1911, Karnataka State Archives)",
+      "authors": [
+        "Karnataka State Archives"
+      ],
+      "publisher": null,
+      "year": 1911,
+      "url": "https://archive.org/stream/karnataka-state-archives-RGVlcGFrMTA5NTIy-RGVlcGFrMQ/1911_RKQ112EDBOXNO59Fl4351911Sl15MUL_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "2c5f3973-6fcd-57c3-b4d5-17cbd1bcfe0b": {
+      "title": "A hand-book of indian products; : art manufactures and raw materials",
+      "authors": [
+        "T. N Mukharji"
+      ],
+      "publisher": "J. Patterson, Calcutta",
+      "year": 1883,
+      "url": "https://archive.org/stream/dli.ministry.02472/9367.E15332_A_Hand_Book_of_Indian_Products_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
     "d1223350-fc9a-5886-be9c-7e9ff18dc523": {
