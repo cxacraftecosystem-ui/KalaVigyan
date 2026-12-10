@@ -158,7 +158,7 @@ Step 1 loads slipped pots and a steel bowl into an electric muffle kiln (its pla
 
 ### P1: the Detailed Small Pot with its inlaid band (Fig. 32; traced for Figs. 1, 30)
 
-- **`workshop-decorative-pot-inlaid-band-vikash-prajapati`** (`-500.jpg` 500×664, 14 KB; `-960.jpg` 960×1275, 35 KB). A black pot with a band of silver flowers and leaves around its shoulder, on a green sheet, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-decorative-pot-inlaid-band`** (`-500.jpg` 500×664, 14 KB; `-960.jpg` 960×1275, 35 KB). A black pot with a band of silver flowers and leaves around its shoulder, on a green sheet, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Field Repository twin: `field-a5ab3c524a6e` ("Detailed Small Pot").
 
@@ -177,8 +177,8 @@ Field Repository twin: `field-677e3cf55875`. A second plain pot is held: `worksh
 
 ### P4 and P9: the cone vase (the prakriti cup) and the Shivling (Fig. 2, traced)
 
-- **`workshop-prakriti-cup-vikash-prajapati`** (`-500.jpg` 500×664, 17 KB; `-960.jpg` 960×1275, 42 KB). A black cone-shaped vessel with ribbed bands at its mouth and base (the file's "prakriti cup"), 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
-- **`workshop-shivling-vikash-prajapati`** (`-500.jpg` 500×664, 16 KB; `-960.jpg` 960×1275, 40 KB). A black Shivling on a footed base, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-prakriti-cup`** (`-500.jpg` 500×664, 17 KB; `-960.jpg` 960×1275, 42 KB). A black cone-shaped vessel with ribbed bands at its mouth and base (the file's "prakriti cup"), 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-shivling`** (`-500.jpg` 500×664, 16 KB; `-960.jpg` 960×1275, 40 KB). A black Shivling on a footed base, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 The storyboard's "cone vase (field `35e28d86`)" is the Drive's `prakriti cup_vIKASH Prajapati.jpg`: one picture for both P4 and P9's cup. No Field Repository twin of the Shivling.
 
@@ -190,32 +190,32 @@ Sample the dried-body colour from the pots in shade, not the sunlit wall. A clos
 
 ### P6: the Ganesh money bank (Fig. 2, traced)
 
-- **`workshop-ganesh-money-bank-vivek-prajapati`** (`-500.jpg` 500×664, 23 KB; `-960.jpg` 960×1275, 67 KB). A black Ganesh figure, its head on a rounded egg-shaped body, front view, 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-ganesh-money-bank`** (`-500.jpg` 500×664, 23 KB; `-960.jpg` 960×1275, 67 KB). A black Ganesh figure, its head on a rounded egg-shaped body, front view, 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Its back, with the coin slot, is held: `workshop-ganesh-money-bank-back-slot` (twin `field-145a0fa43a19`). The front view in the Field Repository (`field-845bb7920dd3`) is the Drive's `IMG_20260917_164359520.jpg`, a second front view not taken.
 
 ### P7: the elephant (Fig. 6)
 
-- **`workshop-elephant-vivek-prajapati`** (`-500.jpg` 500×376, 15 KB; `-960.jpg` 960×723, 36 KB). A black elephant figure, its trappings modelled in relief, three-quarter view, 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-elephant`** (`-500.jpg` 500×376, 15 KB; `-960.jpg` 960×723, 36 KB). A black elephant figure, its trappings modelled in relief, three-quarter view, 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Field Repository twin: `field-4a55c2fae120`. A side view is held for Fig. 2's outline: `workshop-elephant-side-view` (twin `field-98bd975d2f50`). The rear and top views (`field-0f8f59a45a26`, `field-ee790576249a`) were not taken.
 
 ### P8: the snake-charmer (Fig. 2, traced)
 
-- **`workshop-snake-charmer-vivek-prajapati`** (`-500.jpg` 500×664, 24 KB; `-960.jpg` 960×1275, 66 KB). A black seated figure in a turban and earrings playing a pipe (the file's "saperu or snake charmer"), 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-snake-charmer`** (`-500.jpg` 500×664, 24 KB; `-960.jpg` 960×1275, 66 KB). A black seated figure in a turban and earrings playing a pipe (the file's "saperu or snake charmer"), 17 September 2026. Piece by Vivek Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Field Repository twin: `field-9cea55ed7d2b`. Its side and back views (`field-9bcd5a5a6094`, `field-00d2b2b039b0`) were not taken.
 
 ### P10: the flower vase (Fig. 2, traced)
 
-- **`workshop-flower-vase-vikash-prajapati`** (`-500.jpg` 500×664, 15 KB; `-960.jpg` 960×1275, 38 KB). A plain black flower vase, conical below a narrow neck, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-flower-vase`** (`-500.jpg` 500×664, 15 KB; `-960.jpg` 960×1275, 38 KB). A plain black flower vase, conical below a narrow neck, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Field Repository twin: `field-a1e73da46dd0`.
 
 ### P11, P12: the painted owl and the painted vase (Fig. 5)
 
-- **`workshop-owl-figurine-painted-vikash-prajapati`** (`-500.jpg` 500×664, 30 KB; `-960.jpg` 960×1275, 77 KB). A black owl figure painted with orange eyes and a yellow belly with a black spiral, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
-- **`workshop-painted-vase-vikash-prajapati`** (`-500.jpg` 500×664, 29 KB; `-960.jpg` 960×1275, 76 KB). A black bottle-vase with a painted yellow and orange arch framing a small figure, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-owl-figurine-painted`** (`-500.jpg` 500×664, 30 KB; `-960.jpg` 960×1275, 77 KB). A black owl figure painted with orange eyes and a yellow belly with a black spiral, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
+- **`workshop-painted-vase`** (`-500.jpg` 500×664, 29 KB; `-960.jpg` 960×1275, 76 KB). A black bottle-vase with a painted yellow and orange arch framing a small figure, 17 September 2026. Piece by Vikash Prajapati; Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 
 Field Repository twins: `field-245cd25f4148`, `field-4530cb0a2412`. A painted round money bank is held: `workshop-round-money-bank-painted-face` (twin `field-7ca321c311e0`).
 

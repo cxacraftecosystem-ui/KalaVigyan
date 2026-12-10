@@ -391,5 +391,17 @@
   "title": "A Dictionary of the Economic Products of India, vol. V (Linum to Oyster)",
   "byline": "George Watt",
   "year": 1891
+ },
+ "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {
+  "title": "A preliminary study of rotation velocity regulation in pottery wheel-throwing: fieldwork with Indian potters using the low-inertia kick-wheel",
+  "byline": "Gandon, Coyle, Pous, Buloup and Bootsma, Journal of Archaeological Science: Reports",
+  "year": 2021,
+  "href": "https://doi.org/10.1016/j.jasrep.2021.102987"
+ },
+ "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0239362&type=printable": {
+  "title": "Traditional craftspeople are not copycats: potter idiosyncrasies in vessel morphogenesis",
+  "byline": "Gandon, Nonaka, Endler, Coyle and Bootsma, PLOS ONE",
+  "year": 2020,
+  "href": "https://doi.org/10.1371/journal.pone.0239362"
  }
 }

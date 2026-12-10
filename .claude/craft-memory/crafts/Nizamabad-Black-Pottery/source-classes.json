@@ -1595,5 +1595,23 @@
   "apart": false,
   "byline": "George Watt, Government of India",
   "year": 1891
+ },
+ "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Journals and theses",
+  "reason": "Peer-reviewed journal article (DOI 10.1016/j.jasrep.2021.102987), read at its author copy",
+  "apart": false,
+  "byline": "Enora Gandon, Thelma Coyle, Frédéric Pous, Franck Buloup and Reinoud J. Bootsma, Journal of Archaeological Science: Reports",
+  "year": 2021
+ },
+ "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0239362&type=printable": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Journals and theses",
+  "reason": "Peer-reviewed journal article, CC BY",
+  "apart": false,
+  "byline": "Enora Gandon, Tetsushi Nonaka, John A. Endler, Thelma Coyle and Reinoud J. Bootsma, PLOS ONE",
+  "year": 2020
  }
 }
