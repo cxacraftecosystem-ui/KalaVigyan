@@ -389,3 +389,13 @@ All 187 image files in `img/` were opened whole in both sizes; 94 pictures remai
 - `workshop-plain-round-pot`, `-prakriti-cup`, `-shivling`, `-flower-vase`, `-plain-black-vase`: each kept blurred shapes under the far table that may be people's legs.
 
 `workshop-film-unfired-pot-in-cloth` is deleted with its credit; Fig. 25's Touch is drawn. `.claude/craft-memory/crafts/Nizamabad-Black-Pottery/build-fix4.md` lists every picture with its check.
+
+### The lead, after review round 5 (2026-12-10)
+Round 5 found five files that kept a sliver of a person at one edge, in both sizes. The lead trimmed each from the copy before the cut, at the edge the review named, with a margin. Both sizes come from one cut, and each credit's `changes` line says what the trim leaves out.
+- `workshop-stall-pieces`: top 36 px of the `-960` (a trouser leg).
+- `workshop-film-rubbing-inlay-into-vase`: top 24 px (a toe).
+- `workshop-film-turned-bottle-in-hands`: bottom 56 px (a hem, a sandal strap and a foot).
+- `workshop-film-digging-furnace-pit`: top 18 px (toe tips).
+- `workshop-film-dropper-bottle-and-metal-on-plate`: top 20 px (a lap).
+
+The eight `field-*-960.jpg` tool-grid files were never loaded, since Fig. 23's SVG draws the `-500` files. They are deleted, and their credits list the `-500` only. Fig. 50's black ground has a fixed silver rim of 2 px, so its edge shows at 360 dark.
