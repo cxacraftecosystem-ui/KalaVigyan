@@ -17,4 +17,4 @@ No figure redrawn, no picture added, no person named but the authors of books (K
 
 ## The quick render
 
-See the end of this file.
+- **48513378692** on `3bd4aac8` (page `281b53df68646d7b`): every hard gate passes: 109 figures, 862 of 862 sentences cited, 153 sources (122 of its own), no console error, no overflow, accessibility clean at 360 light, 360 dark and 1440 light, first load 1.54 MB. Checks as they were on wheel2's last render (48502464520): blank columns 0, small labels 0, small targets 0, thin dark strokes 0, told twice 5 (the same five masthead retellings, `d21e6e77`, `c3e06062`, `98c4bb03`, `ab7b2a60`, `56c5ab09`).
