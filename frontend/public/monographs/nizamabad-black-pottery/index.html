@@ -1922,7 +1922,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #clay svg[data-fit] .cl-on .lab.strong { fill: var(--cl-ink); }
 #clay .cl-mk circle { r: calc(10px * var(--k, 1)); fill: var(--cl-ink); stroke: var(--cl-card); stroke-width: calc(1.5px * var(--k, 1)); }
 #clay svg[data-fit] .cl-mk .lab, #clay svg[data-fit] .cl-mk .lab.strong { fill: var(--cl-card); }
-#clay .cl-edge { fill: none; stroke: var(--cl-ink); stroke-width: 1.2; stroke-linejoin: round; }
+#clay .cl-edge { fill: none; stroke: var(--cl-ink); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #clay .cl-leader { fill: none; stroke: var(--cl-ink); stroke-width: 1; }
 #clay .cl-grey { fill: var(--cl-grey); }
 #clay .cl-dark { fill: var(--cl-dark); }
@@ -1933,7 +1933,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #clay .cl-water { fill: var(--cl-water); }
 #clay .cl-grain { fill: var(--cl-ink); }
 #clay .cl-kankar { fill: var(--cl-pale); stroke: var(--cl-ink); stroke-width: 0.8; }
-#clay .cl-crack { fill: none; stroke: var(--cl-ink); stroke-width: 1.4; stroke-linecap: round; }
+#clay .cl-crack { fill: none; stroke: var(--cl-ink); stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #clay .cl-net { fill: none; stroke: var(--cl-ink); stroke-width: 1; stroke-dasharray: 3 2; }
 #clay .cl-pole { fill: none; stroke: var(--cl-ink); stroke-width: 2.2; stroke-linecap: round; }
 #clay .cl-animal { fill: var(--cl-dark); stroke: var(--cl-ink); stroke-width: 0.8; }
@@ -1998,7 +1998,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-water-ladder .cl-matiara { fill: var(--cl-grey); }
 #fig-water-ladder .cl-karail { fill: var(--cl-dark); }
 #fig-water-ladder .cl-kabsa { fill: var(--cl-yellow); }
-#fig-water-ladder .cl-wetsheen { fill: none; stroke: var(--cl-card); stroke-width: 1.4; stroke-linecap: round; opacity: 0.8; }
+#fig-water-ladder .cl-wetsheen { fill: none; stroke: var(--cl-card); stroke-width: 2px; stroke-linecap: round; opacity: 0.8; vector-effect: non-scaling-stroke; }
 #fig-water-ladder .cl-drawing .plate { margin-top: var(--space-5); }
 #fig-water-ladder .cl-drawing .plate .ph { max-width: 460px; margin-inline: auto; }
 #clay .cl-sub { margin-top: var(--space-5); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
@@ -2057,7 +2057,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-three-plants .kb-inner { fill: var(--dye-nbp-kabiz); }
 #fig-three-plants .kb-leaf { fill: var(--kb-leaf); }
 #fig-three-plants .kb-leaf2 { fill: var(--kb-leaf2); }
-#fig-three-plants .kb-vein { fill: none; stroke: var(--kb-ink); stroke-width: 0.8; }
+#fig-three-plants .kb-vein { fill: none; stroke: var(--kb-ink); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-three-plants .kb-soil { fill: var(--dye-nbp-kabiz); }
 #fig-three-plants .kb-soda { fill: var(--kb-card); stroke: var(--kb-ink); stroke-width: 0.9; }
 #fig-three-plants .kb-arrow { fill: none; stroke: var(--kb-ink); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
@@ -2113,7 +2113,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-settling-bucket .mark { fill: var(--kb-card); stroke: var(--kb-ink); stroke-width: 1.4; }
 #fig-settling-bucket[data-state="stirred"] [data-show="settled"], #fig-settling-bucket[data-state="settled"] [data-show="stirred"] { display: none; }
 #fig-cake-to-dip { --fig-drawing-max: 780px; }
-#fig-cake-to-dip .cake { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 1.2; }
+#fig-cake-to-dip .cake { fill: var(--dye-nbp-kabiz); stroke: var(--dye-nbp-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-cake-to-dip .stn { fill: var(--raised); stroke: var(--kb-edge); stroke-width: 1.4; }
 #fig-cake-to-dip .ring { fill: none; stroke: var(--rule-strong); stroke-width: 2; }
 #fig-slip-faults { --fig-drawing-max: 560px; }
@@ -2122,7 +2122,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-slip-faults .cell { fill: var(--kb-card); stroke: var(--dye-nbp-line); stroke-width: 1; }
 #fig-slip-faults svg[data-fit] .lab { fill: var(--kb-ink); }
 #fig-slip-faults .cell.on { stroke: var(--indigo); stroke-width: 2.5; }
-#fig-slip-faults .vb { stroke: var(--kb-ink); stroke-width: 1.4; }
+#fig-slip-faults .vb { stroke: var(--kb-ink); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-slip-faults .black { fill: var(--dye-nbp-black); }
 #fig-slip-faults .vunder { fill: var(--dye-nbp-black); }
 #fig-slip-faults .vunder ~ .vl, #fig-slip-faults .vunder ~ .vm { display: none; }
@@ -2252,14 +2252,14 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-ghont-particles .gp-tick { fill: none; stroke: #3A2E25; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-ghont-particles .gp-stone { fill: #E4DDCE; stroke: #3A2E25; stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
 #fig-ghont-particles .gp-side { fill: none; stroke: #6E6556; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-ghont-particles .gp-face { fill: none; stroke: #8E8676; stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-face { fill: none; stroke: #6E6556; stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #fig-ghont-particles .gp-hi { fill: #FBFAF6; stroke: none; }
 #fig-ghont-particles svg[data-fit] .lab { fill: #1C1A17; }
 #fig-ghont-particles .gp-clay { fill: #A78C71; stroke: #3A2E25; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-ghont-particles .gp-slip { fill: #744E39; stroke: #2A1C14; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-ghont-particles .gp-oil { fill: #C9C4B4; fill-opacity: 0.9; stroke: none; }
 #fig-ghont-particles .gp-sheen { fill: none; stroke: #FFFFFF; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-ghont-particles .gp-sheen.s1 { stroke-width: 1px; stroke-opacity: 0.7; }
+#fig-ghont-particles .gp-sheen.s1 { stroke-width: 2px; stroke-opacity: 0.7; }
 #fig-ghont-particles .gp-sheen.s2 { stroke-width: 2px; stroke-opacity: 0.9; }
 #fig-ghont-particles .gp-sheen.s3 { stroke-width: 3px; }
 #fig-ghont-particles[data-st] .gp-st { opacity: 0.35; }
@@ -2312,7 +2312,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-sheen-survives .ss-grey { fill: url(#fig-sheen-survives-body); stroke: #3A2E25; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-sheen-survives .ss-body-line { stroke: #8E8676; stroke-width: 1px; }
 #fig-sheen-survives .ss-fused { fill: #3A3836; stroke: none; }
-#fig-sheen-survives .ss-top { fill: url(#fig-sheen-survives-again); stroke: #1C1A17; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-top { fill: url(#fig-sheen-survives-again); stroke: #1C1A17; stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-sheen-survives .ss-shine { fill: none; stroke: #F4F1EA; stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 @media (min-width: 768px) {
 #fig-mustard-oil .mo-pics { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: center; }
@@ -2352,7 +2352,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 #fig-four-tools .ft-wrap > * { min-width: 0; }
 #fig-four-tools svg { display: block; width: 100%; max-width: 520px; height: auto; margin-inline: auto; }
 #fig-four-tools .plate { max-width: 220px; margin: 0 auto; }
-#fig-four-tools .ft-tool { fill: #1C1A17; stroke: #1C1A17; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-four-tools .ft-tool { fill: #1C1A17; stroke: #857D6E; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-four-tools .ft-twig { fill: #744E39; stroke: #2A1C14; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-four-tools .ft-metal { fill: #5E5A55; stroke: #1C1A17; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-four-tools .ft-lens { fill: #F2EFE8; stroke: #857D6E; stroke-width: 2px; vector-effect: non-scaling-stroke; }
@@ -4622,7 +4622,7 @@ body.kv-has-player #toasts { bottom: 112px; }
 <p class="gp-word">The clay as the scraper leaves it.</p>
 </li>
 <li class="gp-st" data-st="2">
-<svg class="gp-tile" viewBox="0 0 200 200" data-fit role="img" aria-labelledby="fig-ghont-particles-s2t fig-ghont-particles-s2d"><title id="fig-ghont-particles-s2t">The soft stone from the potters’ toolkit, traced from its grid photograph</title><desc id="fig-ghont-particles-s2d">A rounded, flattish pebble about 1.3 inches by 1.3 inches, traced on its one-inch grid: a smooth top face, a thicker side along its right and lower edge, and a bright worn end at its lower left.</desc><rect class="gp-card" x="0" y="0" width="200" height="200" rx="4"/><path class="gp-grid" d="M40 10 V188 M140 10 V188 M14 37.5 H192 M14 137.5 H192"/><g transform="translate(40 22)"><path class="gp-stone" d="M2.1 48.8 C4.6 44.2 9.2 38.5 13.1 33.7 C17 28.9 21.3 24.1 25.4 19.9 C29.6 15.8 33.7 11.8 37.8 8.9 C41.9 6.1 45.8 4.4 50.2 2.9 C54.5 1.4 59.1 0.6 63.9 0.1 C68.7 -0.3 74.2 -0.1 79 0.1 C83.8 0.4 88.6 0.9 92.8 1.8 C97 2.7 100.9 4.1 104.3 5.6 C107.8 7.2 110.7 8.9 113.4 11.1 C116.1 13.3 118.4 16 120.3 18.8 C122.2 21.7 123.5 24.7 124.7 28.2 C125.9 31.7 126.9 35.7 127.4 39.7 C127.9 43.8 128.1 48.2 127.7 52.4 C127.3 56.5 126.3 60.6 124.9 64.5 C123.6 68.3 121.8 71.8 119.7 75.5 C117.7 79.1 115.1 83 112.6 86.5 C110 89.9 107.3 93.2 104.3 96.4 C101.4 99.6 98.3 103 95 105.7 C91.7 108.5 88.1 110.7 84.5 112.9 C81 115.1 77.3 117.3 73.5 118.9 C69.8 120.5 65.9 121.7 62 122.7 C58.1 123.8 54 124.4 50.2 124.9 C46.4 125.5 42.8 126.3 39.2 126 C35.5 125.8 31.6 124.6 28.2 123.3 C24.7 122 21.5 120.3 18.6 118.1 C15.6 115.9 12.9 113.4 10.3 110.1 C7.7 106.8 5.3 102.4 3.2 98.3 C1.1 94.2 -1.1 89.5 -2.3 85.4 C-3.6 81.2 -4.3 77.6 -4.3 73.5 C-4.3 69.5 -3.4 65.3 -2.3 61.2 C-1.3 57 -0.5 53.4 2.1 48.8 Z"/><path class="gp-face" d="M2.6 63.9 C3 67.1 3.4 77.4 4.8 83.2 C6.2 88.9 7.9 94.1 10.9 98.3 C13.8 102.5 18 105.6 22.7 108.5 C27.4 111.3 33.4 114 39.2 115.6 C44.9 117.2 51.1 118 57 117.8 C63 117.6 69.4 116.2 74.9 114.5 C80.4 112.8 87.5 108.5 90 107.4"/><path class="gp-side" d="M124.7 28.2 C124.4 30.9 123.8 39.2 123 44.7 C122.2 50.2 121.1 56.6 119.7 61.2 C118.4 65.8 116.7 68.6 114.8 72.2 C112.8 75.7 110.5 79.2 107.9 82.6 C105.3 86 102.4 89.6 99.4 92.8 C96.4 96 93.2 99.2 90 101.9 C86.9 104.5 83.7 106.5 80.4 108.5 C77.1 110.4 71.9 112.6 70.2 113.4"/><path class="gp-hi" d="M10.3 96.9 C11.4 97.4 13.2 101.5 15.3 103.8 C17.3 106.1 21.9 109.1 22.7 110.7 C23.5 112.2 21.5 113.4 19.9 112.9 C18.3 112.3 14.9 109.3 13.1 107.4 C11.2 105.4 9.4 102.8 8.9 101 C8.5 99.3 9.3 96.4 10.3 96.9 Z"/></g><path class="gp-tick" d="M40 168 V182 M140 168 V182 M40 175 H140"/><text class="lab" x="90" y="196" text-anchor="middle">1 inch</text></svg>
+<figure class="plate"><div class="ph"><svg class="gp-tile" viewBox="0 0 200 200" data-fit role="img" aria-labelledby="fig-ghont-particles-s2t fig-ghont-particles-s2d"><title id="fig-ghont-particles-s2t">The soft stone from the potters’ toolkit, traced from its grid photograph</title><desc id="fig-ghont-particles-s2d">A rounded, flattish pebble about 1.3 inches by 1.3 inches, traced on its one-inch grid: a smooth top face, a thicker side along its right and lower edge, and a bright worn end at its lower left.</desc><rect class="gp-card" x="0" y="0" width="200" height="200" rx="4"/><path class="gp-grid" d="M40 10 V188 M140 10 V188 M14 37.5 H192 M14 137.5 H192"/><g transform="translate(40 22)"><path class="gp-stone" d="M2.1 48.8 C4.6 44.2 9.2 38.5 13.1 33.7 C17 28.9 21.3 24.1 25.4 19.9 C29.6 15.8 33.7 11.8 37.8 8.9 C41.9 6.1 45.8 4.4 50.2 2.9 C54.5 1.4 59.1 0.6 63.9 0.1 C68.7 -0.3 74.2 -0.1 79 0.1 C83.8 0.4 88.6 0.9 92.8 1.8 C97 2.7 100.9 4.1 104.3 5.6 C107.8 7.2 110.7 8.9 113.4 11.1 C116.1 13.3 118.4 16 120.3 18.8 C122.2 21.7 123.5 24.7 124.7 28.2 C125.9 31.7 126.9 35.7 127.4 39.7 C127.9 43.8 128.1 48.2 127.7 52.4 C127.3 56.5 126.3 60.6 124.9 64.5 C123.6 68.3 121.8 71.8 119.7 75.5 C117.7 79.1 115.1 83 112.6 86.5 C110 89.9 107.3 93.2 104.3 96.4 C101.4 99.6 98.3 103 95 105.7 C91.7 108.5 88.1 110.7 84.5 112.9 C81 115.1 77.3 117.3 73.5 118.9 C69.8 120.5 65.9 121.7 62 122.7 C58.1 123.8 54 124.4 50.2 124.9 C46.4 125.5 42.8 126.3 39.2 126 C35.5 125.8 31.6 124.6 28.2 123.3 C24.7 122 21.5 120.3 18.6 118.1 C15.6 115.9 12.9 113.4 10.3 110.1 C7.7 106.8 5.3 102.4 3.2 98.3 C1.1 94.2 -1.1 89.5 -2.3 85.4 C-3.6 81.2 -4.3 77.6 -4.3 73.5 C-4.3 69.5 -3.4 65.3 -2.3 61.2 C-1.3 57 -0.5 53.4 2.1 48.8 Z"/><path class="gp-face" d="M2.6 63.9 C3 67.1 3.4 77.4 4.8 83.2 C6.2 88.9 7.9 94.1 10.9 98.3 C13.8 102.5 18 105.6 22.7 108.5 C27.4 111.3 33.4 114 39.2 115.6 C44.9 117.2 51.1 118 57 117.8 C63 117.6 69.4 116.2 74.9 114.5 C80.4 112.8 87.5 108.5 90 107.4"/><path class="gp-side" d="M124.7 28.2 C124.4 30.9 123.8 39.2 123 44.7 C122.2 50.2 121.1 56.6 119.7 61.2 C118.4 65.8 116.7 68.6 114.8 72.2 C112.8 75.7 110.5 79.2 107.9 82.6 C105.3 86 102.4 89.6 99.4 92.8 C96.4 96 93.2 99.2 90 101.9 C86.9 104.5 83.7 106.5 80.4 108.5 C77.1 110.4 71.9 112.6 70.2 113.4"/><path class="gp-hi" d="M10.3 96.9 C11.4 97.4 13.2 101.5 15.3 103.8 C17.3 106.1 21.9 109.1 22.7 110.7 C23.5 112.2 21.5 113.4 19.9 112.9 C18.3 112.3 14.9 109.3 13.1 107.4 C11.2 105.4 9.4 102.8 8.9 101 C8.5 99.3 9.3 96.4 10.3 96.9 Z"/></g><path class="gp-tick" d="M40 168 V182 M140 168 V182 M40 175 H140"/><text class="lab" x="90" y="196" text-anchor="middle">1 inch</text></svg></div><figcaption><p class="cap">The soft stone of the potters’ toolkit, traced from its grid photograph.</p></figcaption></figure>
 <p class="gp-name"><b>2</b>Pressed with a smooth stone on the turning pot</p>
 <svg class="gp-sec" viewBox="0 0 200 80" role="img" aria-labelledby="fig-ghont-particles-s2st"><title id="fig-ghont-particles-s2st">The wall cut through after the stone: its surface smoothed, a first line of shine</title><rect class="gp-card" x="0" y="0" width="200" height="80" rx="4"/><path class="gp-clay" d="M8.0 33.9 L11.7 34.8 L15.4 34.3 L19.0 33.1 L22.7 34.0 L26.4 33.7 L30.1 33.5 L33.8 33.9 L37.4 34.7 L41.1 34.9 L44.8 33.6 L48.5 34.2 L52.2 34.5 L55.8 33.7 L59.5 33.1 L63.2 34.3 L66.9 35.0 L70.6 33.9 L74.2 34.1 L77.9 34.2 L81.6 34.5 L85.3 33.5 L89.0 34.0 L92.6 34.6 L96.3 33.7 L100.0 33.5 L103.7 34.6 L107.4 34.4 L111.0 33.9 L114.7 33.2 L118.4 33.7 L122.1 33.6 L125.8 33.6 L129.4 33.4 L133.1 34.5 L136.8 34.3 L140.5 34.1 L144.2 33.7 L147.8 34.3 L151.5 33.6 L155.2 33.6 L158.9 34.5 L162.6 34.9 L166.2 33.6 L169.9 33.9 L173.6 34.6 L177.3 34.6 L181.0 33.7 L184.6 33.3 L188.3 34.0 L192.0 33.6 L192.0 74 L8.0 74 Z"/><path class="gp-sheen s1" d="M14 32.4 H186"/></svg>
 <p class="gp-word">Smoothed; the stone at its true size above.</p>
