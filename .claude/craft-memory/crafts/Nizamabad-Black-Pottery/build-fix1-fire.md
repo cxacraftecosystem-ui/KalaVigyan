@@ -23,7 +23,7 @@ Lane fire owns the masthead, chapters 1 (the answer), 8 (the sealed fire), 9 (wh
 | D86 | Fig. 41's barro negro (Wikipedia) and three of NBPW's four sentences cut; Fig. 44's microscopy trimmed to the British Museum line; Fig. 42's Pueblo smudging (Wikipedia) cut; Fig. 43 retitled "six ways". |
 | D8 dark mode | Every black fill of mine carries a fixed 2–2.4 px rim in `--dye-nbp-silver` (Figs. 1, 33–40, 41's vases, 44, 45, 46, 47, 52, 53); material colours are fixed tokens in both themes. To be checked by eye at 360 dark in the render. |
 | D9 | The wheel lane's traced vase copied (`d` only) into every vase of chapters 8, 9 and 11 (32 + 7 + 2 groups; motif where the scale is 0.5 or more), Fig. 45's overlays, Fig. 35's two pots, Fig. 40's two new panels, Fig. 53. The traced band (both borders and the motif) replaces the auto-threshold band in Fig. 50. |
-| D13 ch. 10 research | 21 → 29 cited sentences; 19 → 23 works. New: Perryman (the paste beaten, pounded and mixed on the palm; once silver; the inlay women's work), Bose 1942, KVIC's Pottery Profile, the Mysore 1911 report, the GI journal's washing, and three bidri mirror lines from the kin page. Still 5 short of 34: Kamaladevi 1963, the Industrial Conference 1905 and two Commercial Directory lines were refused by NOVELTY or DUPLICATE. |
+| D13 ch. 10 research | 21 → 32 cited sentences; 19 → 25 works. New: Perryman (the paste beaten, pounded and mixed on the palm; once silver; the inlay women's work), Bose 1942, KVIC's Pottery Profile, the Mysore 1911 report, the GI journal's washing, and three bidri mirror lines from the kin page. Still 2 short of 34: Kamaladevi 1963, the Industrial Conference 1905 and two Commercial Directory lines were refused by NOVELTY or DUPLICATE. |
 | D47 Fig. 49 | Rebuilt on a craft source: Perryman's four steps (bought, beaten into tinfoil strips, pounded in equal portions, wetted with mercury on the palm), drawn as such. "Soft, for the groove" is gone; CAMEO stays one note. |
 | D48 Fig. 51 at 360 | The "1 kg" labels left the weights for the headings; "now, Rs 14,000" moved right of the post. |
 | D49 | The dek's bidri claim is now a cited sentence (Bidriware's `f9bd4998`). |
@@ -46,7 +46,7 @@ Lane fire owns the masthead, chapters 1 (the answer), 8 (the sealed fire), 9 (wh
 | 1 The answer | 6 → 8 | 9 → 10 | 6 / 8 |
 | 8 The sealed fire | 44 → 39 | 31 → 25 | 45 / 17 |
 | 9 Why black | 39 → 33 | 20 → 20 | 36 / 19 |
-| 10 Silver without silver | 21 → 29 | 19 → 23 | 34 / 18 |
+| 10 Silver without silver | 21 → 32 | 19 → 25 | 34 / 18 |
 | 11 Metal on the shelf | 38 → 21 | 28 → 15 | 34 / 18 |
 
 Chapters 8, 9 and 11 lost sentences to the cuts the review asked for (general science, kin side research, Wikipedia, general toxicology). Chapter 11's works are now the craft's own or India's standard; it is short of its 34 and 18, and no further Nizamabad-specific health source was found (searched: mercury or lead and Nizamabad or Azamgarh artisans, Indian potters' musculoskeletal studies naming Uttar Pradesh, archive.org full text for Nizamabad with health or mercury).
@@ -99,3 +99,8 @@ New works of the page's own, published and cited: Jane Perryman, *Traditional Po
 - `citations.json` was refreshed by `--fetch` in my worktree but not committed (the build brief keeps it the lead's); stitch with `--fetch` after merging.
 - The figure `fig-mast-act` (Save, Cite this answer) is an unnumbered `figure.kv-actions`, as on Bamboo's page.
 - `figures/fig-low-stool.js` is deleted (Fig. 55 has no control now).
+
+## Quick renders
+
+- **48476549998** on e65bcbd0: all six gates pass (first load 1.20 MB). Checks: blank columns 1 (Fig. 49's drawing column beside its two stacked stills); labels 0; targets 0; thin dark strokes 14, all mine (outlines and veins in the line token on a clay or skin fill, Fig. 54's marks on the newly pale thumb, Fig. 37's mid line); told twice 7, all the masthead's sanctioned retelling. Seen by eye at 1440 light and 360 dark: Fig. 1's red-ochre hatch reads as the reddish brown; black vases keep a pale rim in dark mode; Fig. 46's "recycled" sat on its arrow; Fig. 48's tiles crowded at four columns; Fig. 55's hands read as blobs in mud brown; an ash dot sat on Fig. 56's label.
+- **48477832195** on a72190d4: every one of those fixed (fixed dark inks on materials, Fig. 49's stills under the drawing side by side, Fig. 48 back to three columns with the last card spanning two, hands in skin with black outline, the dot moved, the label moved).
