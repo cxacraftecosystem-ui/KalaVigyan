@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://kalavigyan.vercel.app",
-  "read": "2026-12-09",
+  "read": "2026-12-10",
   "pages": [
     {
       "slug": "Nizamabad-Black-Pottery",
@@ -2578,6 +2578,23 @@
         }
       ]
     },
+    "8af155fa-1597-4d02-8160-1925e48a51f1": {
+      "text": "Wikipedia says the matka, South Asia's earthen water-storage pot, cools its water as water evaporates from its mini-pores, taking heat from the water inside, so it is used only during summer and not in winter.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "76adddc7-22a1-5f45-b8d5-bedbb6e28108",
+          "quote": "in South Asia is an earthen pot used as a home \"water storage cooler\".",
+          "locator": "paragraph 5"
+        },
+        {
+          "sourceId": "76adddc7-22a1-5f45-b8d5-bedbb6e28108",
+          "quote": "Capillary action causes water to evaporate from the mini-pores in the pot, taking the heat from the water inside, thus making the water inside cooler than the outside temperature. Hence it is used only during summer and not in winter.",
+          "locator": "paragraph 8"
+        }
+      ]
+    },
     "e05cdc7d-afe5-5c4a-b8da-6c23a7e8a104": {
       "text": "Differential drying makes some parts shrink before others; the resulting stresses cause warping or cracking, especially at rims, handles and joins.",
       "field": "OVERVIEW",
@@ -3535,6 +3552,28 @@
         }
       ]
     },
+    "73ae328a-de09-46ce-b186-ec0bbae92958": {
+      "text": "Pottery Techniques in Peasant India describes a firing, widely prevalent in Madhya Pradesh, in which a slow fire at the start is gradually developed, slow firing continuing an hour or two before several hours of intense firing.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "This method of firing is widely prevalent in Madhya Pradesh, and parts of Rajasthan and Gujarat.",
+          "locator": "Techniques of firing, paragraphs 3648-3651"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The slow fire made in the beginning is gradually developed, and when pushed forward with a poker, the fire creeps in smoothly due to good circulation of air inside.",
+          "locator": "Techniques of firing, paragraphs 3640-3643"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "Slow firing continues for an hour or two, and intense firing goes on for several hours till the potter is ensured of proper combustion of fuel and even baking of the pots piled therein.",
+          "locator": "Techniques of firing, paragraphs 3643-3646"
+        }
+      ]
+    },
     "5f1756a2-bb7c-4bf7-b5e4-e72907b2f78b": {
       "text": "Pottery Techniques in Peasant India says Nizamabad potters made a very good slip by souring kabis with leaves, bark and reh water for about a fortnight, then drying, pulverising and sifting it.",
       "field": "PROCESS",
@@ -3554,6 +3593,50 @@
           "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
           "quote": "All these leaves, bark and yellow levigated ochre are thoroughly mixed with the decanted water. The fluid is allowed to sour for about a fortnight or so and then dried in the sun. When fully desiccated, it is pulverised and sifted.",
           "locator": "p. 66, lines 2459-2466"
+        }
+      ]
+    },
+    "74a88adb-10f0-46a1-9a62-6cc48f9c70c5": {
+      "text": "Pottery Techniques in Peasant India says a potter adding temper needs an idea of proportion: too much makes the clay short, losing its adhesiveness, and too little leaves enough chance that the pots crack.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "If temper is added more than in the necessary proportion, the clay becomes ‘short’ and loses its adhesiveness. If the temper is added too little, there is enough chance that the pots would crack.",
+          "locator": "p. 44, Mixing, paragraphs 1612-1615"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "An idea of proportion is absolutely necessary for the potter who wants to improve his clay by adding temper.",
+          "locator": "p. 44, Mixing, paragraphs 1609-1612"
+        }
+      ]
+    },
+    "b796d455-c9f6-4826-93f7-a6bc2182f605": {
+      "text": "Pottery Techniques in Peasant India says a thrown pot is beaten when leather-hard, neither very hard nor very wet; in dry weather pots harden in 4 to 6 hours, and most Northern Indian potters throw in the evening and beat next morning.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "When the pot is leather-hard, it is taken out for beating.",
+          "locator": "p. 56, paragraph 2041"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "Most of the potters of Northern India throw the pots in the evening and start beating them next morning.",
+          "locator": "p. 56, paragraphs 2037-2040"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "In dry weather, the pots are hardened wihin 4 to 6 hours after throwing.",
+          "locator": "p. 56, paragraphs 2035-2038"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The pot should not be very hard, nor should it be very wet; either of the conditions may cause spoilage of the pot during beating.",
+          "locator": "p. 56, paragraphs 2032-2035"
         }
       ]
     },
@@ -3591,6 +3674,23 @@
         }
       ]
     },
+    "6cbaf4f0-cfd8-4b24-828b-7b3bb4d6ce4d": {
+      "text": "Pottery Techniques in Peasant India says that when a thrown pot hardens in the sun the potter must be very careful that it hardens uniformly, as all clays cannot stand the sun, but pots can safely harden in shade.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "When the pot is kept under the sun, the potter has to be very careful about the uniform hardening of the pot. All types of clay cannot stand the sun. But pots can safely be hardened in the shade.",
+          "locator": "pp. 55-56, North-western technique, paragraphs 2025-2028"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The unfinished pot which has been thrown on the wheel is left for a little hardening.",
+          "locator": "pp. 55-56, North-western technique, paragraphs 2020-2023"
+        }
+      ]
+    },
     "ee5c4a30-608a-494c-b46f-feb1a8e6ace0": {
       "text": "Pottery Techniques in Peasant India says the potter's wheel made of a clay disk fitted with a stone socket at its centre is extensively found in Uttar Pradesh.",
       "field": "PROCESS",
@@ -3605,6 +3705,35 @@
           "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
           "quote": "This type of wheel is extensively found in Uttar Pradesh.",
           "locator": "p. 12, line 746"
+        }
+      ]
+    },
+    "5c44c93c-ada4-49d5-842f-bcebff2df7f2": {
+      "text": "Pottery Techniques in Peasant India's glossary defines dunting as the cracking of a pot in the process of firing, caused by the cold draught of air.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "DUNTING: The cracking of pot in the process of firing, caused by the cold draught of air.",
+          "locator": "Appendix I, Technical terms used, paragraphs 6499-6502"
+        }
+      ]
+    },
+    "87082ed9-7f28-49e5-a553-b5dbc92f72cc": {
+      "text": "Pottery Techniques in Peasant India's glossary says pots warp in drying and in firing from approximately the same cause, unequal heating and consequent shrinkage, and that clays vary in their contraction during drying.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "WARPING: of pots both whilst drying and firing takes place from approximately the same cause, namely, unequal heating and consequent shrinkage.",
+          "locator": "Appendix I, Technical terms used, paragraphs 6637-6640"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "SHRINKAGE: During the process of drying, clays vary in their contraction.",
+          "locator": "Appendix I, Technical terms used, paragraphs 6601-6604"
         }
       ]
     },
@@ -4468,6 +4597,28 @@
         }
       ]
     },
+    "0c7fe120-9046-440c-a609-c79b2d1a5393": {
+      "text": "A 2026 study of pottery technology focused on India says that as chemically bound water is expelled, kaolinite transforms into amorphous metakaolinite and the clay becomes permanently non-recyclable.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "This study traces the global development of pottery, focusing on India and its northeastern region.",
+          "locator": "Abstract, lines 18-21"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "chemically bound water is expelled, kaolinite transforms into amorphous metakaolinite, and the clay becomes permanently non-recyclable.",
+          "locator": "6. Chemistry of Pottery Technology, lines 604-607"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "History of science and technology, 2026, vol. 16, issue 2",
+          "locator": "running head, line 2"
+        }
+      ]
+    },
     "06382062-83fd-4fac-befc-776a3e6ad0b3": {
       "text": "A Current Science study of northern black polished ware reports Sanaullah's finding that its black coating has about 13% Fe2O3, responsible for the black shade, and is not a siliceous glaze.",
       "field": "CHEMISTRY",
@@ -4904,6 +5055,28 @@
         }
       ]
     },
+    "0cb8288b-2792-487c-a653-5dca3e7ba838": {
+      "text": "In a thermal study of 6th-century BCE pottery from Keeladi, Tamil Nadu, all samples showed endothermic peaks at 553-557°C, read as kaolinite dehydroxylation, the most intense in the Black-and-Red Ware.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "The endothermic peaks at 553-557°C in all samples correspond to kaolinite dehydroxylation (Al2Si2O5(OH)4 → Al2Si2O7 + 2H2O).",
+          "locator": "3.3 Medium-Temperature Transformation, lines 97-98"
+        },
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "Ancient pottery samples from Keeladi, Tamil Nadu, dated to the 6th century BCE, were analyzed using",
+          "locator": "abstract, line 22"
+        },
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "The most intense dehydroxylation event was recorded for the Blackand-Red Ware (KLD-3) with 55.3 mW.",
+          "locator": "3.3 Medium-Temperature Transformation, line 98"
+        }
+      ]
+    },
     "94330581-e049-4a01-b83b-9f3995158db2": {
       "text": "In smudging, a Pueblo way of blackening clay, the pots are surrounded with sheets of metal to reduce oxygen and smothered with damp manure, whose smoke impregnates the clay with carbon.",
       "field": "CHEMISTRY",
@@ -4942,6 +5115,23 @@
           "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
           "quote": "Samples such as Red Ware (KLD-2) and Black-and-Red Ware (KLD-3) exhibit higher early weight loss (3.3-3.9%). It suggests greater porosity and water retention,",
           "locator": "3.2 Low-Temperature Region, lines 90-91"
+        }
+      ]
+    },
+    "5ade142b-aa89-4c41-affc-8f825b95c585": {
+      "text": "In the Keeladi study, the Red Slipped Ware gained slight weight at 600-800°C, possibly from ferrous iron oxidising to Fe2O3, the hematite pigment of its red slip.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "Red Slipped Ware (KLD-1) develops minor weight gain (600-800°C) possibly due to the oxidation of ferrous iron (Fe2+ → Fe3+) to form Fe2O3, the hematite pigment for the red slip.",
+          "locator": "3.4 High-Temperature Phase Formation, lines 108-109"
+        },
+        {
+          "sourceId": "75287ae6-f409-5655-9872-f4e1ca541207",
+          "quote": "Ancient pottery samples from Keeladi, Tamil Nadu, dated to the 6th century BCE, were analyzed using",
+          "locator": "abstract, line 22"
         }
       ]
     },
@@ -5076,6 +5266,33 @@
           "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
           "quote": "The polishing is done in the same way as in the case of the shoe and continues till the surface of the pot becomes glossy.",
           "locator": "p. 68, lines 2542-2547"
+        }
+      ]
+    },
+    "ee571570-5d10-4bf8-b529-ac427e140f4c": {
+      "text": "Pottery Techniques in Peasant India says complete combustion amply supplied with oxygen gives metals in clay their oxide colours and grey or red pots, while smoky, incomplete combustion leaves carbon that reduces the oxides, and the pots become black.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "There is another method of firing in which the pots become black.",
+          "locator": "p. 128, paragraphs 4343-4346"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "the firing is done in such a manner that combustion is complete, and in consequence the burning gases are amply supplied with oxygen which causes metals in clay to give their oxide colours.",
+          "locator": "p. 128, Firing under reduction atmosphere, paragraphs 4340-4343"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "combustion is incomplete or smokey, the carbon present having the effect of reducing the oxides to their respective metal forms.",
+          "locator": "p. 128, paragraphs 4346-4349"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "Under this type of firing, the pots become grey or red depending upon the type of slip used in the making.",
+          "locator": "p. 128, paragraphs 4342-4345"
         }
       ]
     },
@@ -5523,6 +5740,28 @@
         }
       ]
     },
+    "288f2a9a-5ac6-4ba8-8ce2-2cce8a2f100b": {
+      "text": "University of Lucknow lecture notes on Black-and-Red Ware say the parts of a pot that received no air in the kiln turned black in its reducing condition, while the parts exposed to air turned red in the oxidizing condition.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "bb28f7fe-5661-5530-a63d-f7c5974c56ab",
+          "quote": "Pots of BRW contain two colours i.e. Black in whole interior and exterior top of it and Red on the exterior body only.",
+          "locator": "lines 13-15"
+        },
+        {
+          "sourceId": "bb28f7fe-5661-5530-a63d-f7c5974c56ab",
+          "quote": "The portions which did not receive any air in the kiln, i.e. the top (exterior) and interior, turned black in the reducing condition of the kiln and the part exposed to air, i.e. exterior body, turned red in the oxidizing condition.",
+          "locator": "lines 18-21"
+        },
+        {
+          "sourceId": "bb28f7fe-5661-5530-a63d-f7c5974c56ab",
+          "quote": "Ancient Indian History and Archaeology University of Lucknow",
+          "locator": "lines 4-7"
+        }
+      ]
+    },
     "1e87b848-3901-49b5-93b5-e729c21bd083": {
       "text": "Watt's Dictionary of the Economic Products of India says the black pottery made at Azimgarh owes its colour to organic matter in the clay itself, enough to make it burn black.",
       "field": "CHEMISTRY",
@@ -5809,6 +6048,55 @@
           "sourceId": "6c8a1240-62f5-5137-80b5-e4e680709712",
           "quote": "Meghalaya black pottery stands out from other black pottery crafts in India due to its unique clay and manufacturing process.",
           "locator": "line 55"
+        }
+      ]
+    },
+    "bee459ec-7d02-438d-a525-6176a0299abd": {
+      "text": "A 2026 study of pottery technology focused on India calls kaolinite the principal pottery clay, its silicon- and aluminium-based oxide layers held by hydrogen bonds giving clay its plasticity and shrinkage behaviour during drying.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "History of science and technology, 2026, vol. 16, issue 2",
+          "locator": "running head, line 2"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "This study traces the global development of pottery, focusing on India and its northeastern region.",
+          "locator": "Abstract, lines 18-21"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Kaolinite, the principal pottery clay, is a mineral with a 1:1 ratio of silicon- to aluminium-based oxide layers, which are held together by hydrogen bonds, giving clay its plasticity and shrinkage behaviour during drying",
+          "locator": "6. Chemistry of Pottery Technology, lines 602-605"
+        }
+      ]
+    },
+    "d5f0a034-0934-4f72-ad07-bffd0df3ff6b": {
+      "text": "A 2026 study of pottery technology focused on India says the first major firing typically produces porous biscuit ware that can subsequently be glazed.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "History of science and technology, 2026, vol. 16, issue 2",
+          "locator": "running head, line 2"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "This study traces the global development of pottery, focusing on India and its northeastern region.",
+          "locator": "Abstract, lines 18-21"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "Typically, the first major firing is carried out at approximately",
+          "locator": "6. Chemistry of Pottery Technology, line 608"
+        },
+        {
+          "sourceId": "bad6eeb4-f1fa-5243-8e9c-8409d318fd58",
+          "quote": "producing porous biscuit ware that can subsequently be glazed",
+          "locator": "6. Chemistry of Pottery Technology, lines 606-609"
         }
       ]
     },
@@ -6394,6 +6682,52 @@
           "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
           "quote": "The potters of Nizambad (Uttar Pradesh) are famous for their inlay work. They prepare a white powder by mixing mercury and lead which is applied only on the fired pots.",
           "locator": "pp. 69-70, lines 2609-2614"
+        }
+      ]
+    },
+    "d03a8a34-c418-4d2d-8858-81af0eb10e45": {
+      "text": "Pottery Techniques in Peasant India says that, excepting some alluvial clay, there is hardly any other type of clay which can be used straightaway for pottery.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "Excepting some alluvial clay, there is hardly any other type of clay which can straightway be used for pottery.",
+          "locator": "p. 43, Mixing, paragraph 1600"
+        }
+      ]
+    },
+    "8fbfe574-0a49-4496-947c-82bfd25c9cb7": {
+      "text": "Pottery Techniques in Peasant India says the quality of clay is improved by adding tempering materials like ash, sand and cattle-dung, which counteract excessive shrinkage, warping or splitting in sun drying and firing.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "The quality of the clay is also improved by adding tempering materials like ash, sand and cattle-dung. The temper counteracts excessive shrinkage, warping or splitting that may occur in sun drying and firing.",
+          "locator": "p. 44, Mixing, paragraphs 1607-1610"
+        }
+      ]
+    },
+    "f98acf63-089e-4625-8169-c638044963e7": {
+      "text": "Pottery Techniques in Peasant India's glossary calls fat clay highly plastic and lean clay not very plastic, and the survey says clay gains plasticity by souring and kneading.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "FAT CLAY: Highly plastic clay.",
+          "locator": "Appendix I, Technical terms used, paragraph 6505"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "LEAN CLAY: Opposed to fat clay ; not very plastic.",
+          "locator": "Appendix I, Technical terms used, paragraph 6534"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "By souring and kneading the clay gains plasticity.",
+          "locator": "p. 43, Cleaning, paragraphs 1593-1596"
         }
       ]
     },
@@ -23188,6 +23522,16 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "76adddc7-22a1-5f45-b8d5-bedbb6e28108": {
+      "title": "Matki (earthen pot) - Wikipedia",
+      "authors": [],
+      "publisher": "en.wikipedia.org",
+      "year": 2018,
+      "url": "https://en.wikipedia.org/wiki/Matki_(earthen_pot)",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "810da2c4-f2ef-5c58-833a-69efbf6b2397": {
       "title": "Rye, O. S. Pottery Technology: Principles and Reconstruction. Taraxacum, 1981.",
       "authors": [],
@@ -23452,6 +23796,16 @@
       "url": "https://en.wikipedia.org/wiki/Northern_Black_Polished_Ware",
       "kind": "WEB_PAGE",
       "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "bb28f7fe-5661-5530-a63d-f7c5974c56ab": {
+      "title": "Black and Red Ware (lecture notes, Dr. Anil Kumar, Ancient Indian History and Archaeology, University of Lucknow)",
+      "authors": [],
+      "publisher": null,
+      "year": 2020,
+      "url": "https://www.lkouniv.ac.in/site/writereaddata/siteContent/202004120808039318anil_kumar_Black_and_Red_Ware_3.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
       "page": "Nizamabad-Black-Pottery"
     },
     "f20a73fb-ef30-5bea-9e17-b0925c87b0e8": {
