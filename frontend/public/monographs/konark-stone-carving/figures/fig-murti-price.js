@@ -7,13 +7,14 @@ BP.figure('fig-murti-price', function (fig, kit) {
   var first = fill.querySelector('.ps-day');
   var base = parseFloat(first.getAttribute('y')) + parseFloat(first.getAttribute('height'));
   var k = parseFloat(first.getAttribute('height')) / 1000;
+  var left = first.getAttribute('x'), wide = first.getAttribute('width');
   var days = 8, rate = 1000;
   function rect(cls, y0, y1) {
     var r = document.createElementNS(NS, 'rect');
     r.setAttribute('class', cls);
-    r.setAttribute('x', '0');
+    r.setAttribute('x', left);
     r.setAttribute('y', y0.toFixed(2));
-    r.setAttribute('width', '328');
+    r.setAttribute('width', wide);
     r.setAttribute('height', (y1 - y0).toFixed(2));
     return r;
   }
