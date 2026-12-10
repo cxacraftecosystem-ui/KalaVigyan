@@ -2,17 +2,17 @@ BP.figure('fig-toolkit-grids', function (fig, kit) {
   'use strict';
   var bar = fig.querySelector('.tk-keys');
   var keys = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
-  var marked = Array.prototype.slice.call(fig.querySelectorAll('.tk-row[data-tool], .tk-cards > li[data-tool]'));
+  var marked = Array.prototype.slice.call(fig.querySelectorAll('.tk-row[data-tool]'));
   if (!keys.length) return;
   var words = {
-    whetstone: 'Whetstone: about 6.0 by 2.1 inches, measured from the Centre’s grid photograph. No source gives its use.',
-    kalaam: 'Kalaam: about 4.9 inches. It is the nakkashi’s needle; its photograph is with the four tools of the cut.',
-    blades: 'Blades: about 7.9 inches from blade to wooden end. No source gives their use.',
-    cutting: 'Cutting tool: a strip about 7.8 inches, its thread trailing to about 15. No source gives its use.',
-    stone: 'Soft stone: about 1.2 by 0.9 inches; its photograph is with the ghont, the burnishing stone.',
-    sutuha: 'Sutuha: one ring about 2.0 inches across. A potter names the sutuwa among the tools that scrape and turn the pot.',
-    hooked: 'Hooked scraper: about 6.5 inches. No source gives its use.',
-    triangle: 'Triangular blade, filed as a scraper: about 6.6 inches. No source gives its use.'
+    blades: 'Blades: about 7.9 inches from blade to wooden end, measured on the Centre’s grid. No source gives their use.',
+    cutting: 'Cutting tool: a wooden strip about 8.3 inches, its thread trailing to about 15. No source gives its use.',
+    triangle: 'Triangular blade, filed as a scraper: about 6.7 inches. No source gives its use.',
+    hooked: 'Hooked scraper: about 7.0 inches. No source gives its use.',
+    kalaam: 'Kalaam: about 5.0 inches, the nakkashi’s needle.',
+    whetstone: 'Whetstone: about 6.7 by 2.1 inches. No source gives its use.',
+    sutuha: 'Sutuha: one ring about 2.1 inches across. A potter names the sutuwa among the tools that scrape and turn the pot.',
+    stone: 'Soft stone: about 1.3 by 1.3 inches, a smooth pebble.'
   };
   var current = '';
   function show(tool) {

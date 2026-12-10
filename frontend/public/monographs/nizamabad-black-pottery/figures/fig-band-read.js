@@ -4,10 +4,10 @@ BP.figure('fig-band-read', function (fig, kit) {
   var keys = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
   if (!keys.length) return;
   var words = {
-    border: 'Border lines: the traced zigzag above the band and the one below it, lit on the photograph.',
-    flower: 'The flower: a rosette of petals around rings, at the front of the band.',
-    leaf: 'Leaves and the flower: the traced foliage lit on the photograph.',
-    black: 'Bare black: the fired body below the band, with no inlay.'
+    border: 'Borders: the zigzag line above the band and the one below it.',
+    flower: 'Rosettes: the one of rounded petals at the front, and the one seen almost edge-on at the left.',
+    leaf: 'Leaves and bud: a ladder-ribbed leaf, a leaf netted with veins, and a curved bud on its stem.',
+    black: 'Bare black: the fired body below the motifs, with no inlay.'
   };
   var current = '';
   function show(v) {
@@ -15,7 +15,7 @@ BP.figure('fig-band-read', function (fig, kit) {
     keys.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-part') === current)); });
     if (current) fig.setAttribute('data-part', current);
     else fig.removeAttribute('data-part');
-    kit.say(current ? words[current] : 'No part outlined.');
+    kit.say(current ? words[current] : 'All four parts outlined.');
   }
   function roving(target) { keys.forEach(function (b) { b.tabIndex = b === target ? 0 : -1; }); }
   keys.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute('data-part')); roving(b); }); });

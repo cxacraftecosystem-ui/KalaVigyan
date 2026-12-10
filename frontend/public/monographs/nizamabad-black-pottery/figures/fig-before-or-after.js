@@ -4,7 +4,7 @@ BP.figure('fig-before-or-after', function (fig, kit) {
   var buttons = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
   if (!buttons.length) return;
   var words = {
-    before: 'Cut before the fire: the groove goes through the brown slip, and the sealed fire then blackens its walls with the rest of the skin. The film, Ram Jatan and the Notes give this order.',
+    before: 'Cut before the fire: the groove goes through the brown slip, and the sealed fire then blackens its walls with the rest of the skin. The film, a Nizamabad potter’s account and the Notes give this order.',
     after: 'Cut after the fire: the groove goes through the black skin, and no source says what colour its walls show. The GI journal, Kamaladevi Chattopadhyay and a Hindi report give this order.'
   };
   var current = '';
