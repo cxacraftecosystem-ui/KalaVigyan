@@ -944,5 +944,21 @@
   "reason": "News report on Odisha's sculptors at Ayodhya",
   "apart": false,
   "byline": "The Times of India"
+ },
+ "https://nhrc.nic.in/assets/uploads/activity_events/Background%20Note%20on%20Silicosis.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The National Human Rights Commission's background note for its national conference on silicosis",
+  "apart": false,
+  "byline": "National Human Rights Commission, India"
+ },
+ "https://labour.odisha.gov.in/sites/default/files/2021-07/1003_0.pdf": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Odisha Gazette's notification of the draft Occupational Safety, Health and Working Conditions Rules",
+  "apart": false,
+  "byline": "Labour & E.S.I. Department, Government of Odisha"
  }
 }

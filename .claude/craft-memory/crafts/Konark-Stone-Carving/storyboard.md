@@ -107,7 +107,7 @@ The order follows a block: what the craft makes, which stones, what is inside th
 | 15 | The carvers (People) | Who carves, in whose words, and who will next? | 4 |
 | 16 | What if (What if) | Change one thing about one murti: what goes wrong? | 8 |
 | 17 | Kin (Kin) | Who else carves stone, and how is theirs different? | 2 |
-| 18 | Reading tools (Reading) | How to read, hear, test and cite the page, in English, Odia and Hindi | 8 |
+| 18 | Reading tools (Reading) | How to read, hear, test and cite the page, in English and Odia (Hindi dropped by the lead, fix round 1) | 8 |
 | 19 | Sources (Sources) | Where the sources differ, and every source numbered once | 3 |
 | | **All** | | **96** |
 
@@ -1141,7 +1141,7 @@ Figs. 86 to 93, the site's own:
 - Fig. 87, listen;
 - Fig. 88, check yourself: at least 24 questions, each a blank from a cited sentence, among them "Which stone do the carvers call khadi?", "Why does water show a stone's colour?", "How much of a kilo is left in the murti?", "Which stone is seized on the road, raw or carved?";
 - Fig. 89, ask next;
-- Fig. 90, the language switch: English, Odia and Hindi; **the first page in Odia**, with the label the Telugu and Bengali pages carry (machine translation checked by a second reading, not yet by a person who reads the language); the stone and tool names in Odia script from a reviewed source (G06);
+- Fig. 90, the language switch: English and Odia (Hindi dropped by the lead in fix round 1, D40); **the first page in Odia**, with the label the Telugu and Bengali pages carry (machine translation checked by a second reading, not yet by a person who reads the language); the stone and tool names in Odia script from a reviewed source (G06);
 - Fig. 91, the student version, with the glossary of the ambiguous terms above; each tool's thumbnail cropped from its grid photograph;
 - Fig. 92, cite this page;
 - Fig. 93, the story panels: one block's road from a Keonjhar hill to a Puri shelf, in eight panels, until the team draws them with Gemini or ChatGPT (ground rule 6), as film stills and traced figures, never clip art.
@@ -1366,7 +1366,7 @@ Ajrakh as live; Bamboo Root Carving as it passed in round 5 (the best page live)
 | 15 | **The carvers.** Lines in their languages; Pathuria Sahi's houses; counts kept apart; why the young leave | A dot chart and the Khatris' words | A road to the bench, in their words | Each voice once, in Odia or Hindi beside its English. |
 | 16 | **What if.** One murti, seven changes | A lab, three toggles | One head, seven changes | Level in form; every change is a carver's own warning. |
 | 17 | **Kin.** Five stones of the Centre's workshop | Kin cards, concept atlas | Bamboo roots carved elsewhere | The workshop's own five traditions, each linked to its page. |
-| 18 | **Reading.** English, Odia, Hindi; 24 questions | Hindi and Urdu | Bengali | The first page in Odia. |
+| 18 | **Reading.** English and Odia; 24 questions | Hindi and Urdu | Bengali | The first page in Odia. |
 | 19 | **Sources.** 15 or more disputes opening on khadi | "Experts differ" | 37 disputes | Must reach 125 or more works of its own. |
 | | **Research** | 68 sources, 348 sentences | 133 sources, 669 sentences | **Starts at 110 facts and 18 works of the Centre's own.** About 435 more accepted facts and 90 works needed. |
 
