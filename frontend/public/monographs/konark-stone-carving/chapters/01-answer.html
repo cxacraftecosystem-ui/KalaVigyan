@@ -46,12 +46,16 @@
 #fig-one-blow .ob-woodgrain { fill: none; stroke: var(--dye-kut); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-handle { fill: color-mix(in srgb, var(--dye-mud-wet) 65%, var(--dye-kut)); stroke: none; }
 #fig-one-blow .ob-ironhead { fill: var(--dye-bidri-black); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #fig-one-blow .ob-ironhead { fill: #808185; } :root:not([data-theme="light"]) #fig-one-blow .ob-handle { fill: #8C6B4E; } :root:not([data-theme="light"]) #fig-one-blow .ob-muguni { fill: #737376; } }
+:root[data-theme="dark"] #fig-one-blow .ob-ironhead { fill: #808185; } :root[data-theme="dark"] #fig-one-blow .ob-handle { fill: #8C6B4E; } :root[data-theme="dark"] #fig-one-blow .ob-muguni { fill: #737376; }
 #fig-one-blow .ob-bevel { fill: none; stroke: var(--dye-bidri-silver); stroke-width: 0.8px; opacity: 0.6; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-speck { fill: var(--dye-bidri-silver); opacity: 0.75; }
 #fig-one-blow .ob-tool-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-groove { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 2.2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-groove { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 3.6px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-dust { r: 1.8px; }
+#fig-one-blow .ob-flake { stroke-width: 1.6px; }
 #fig-one-blow .ob-groove-k { stroke: var(--dye-ksc-khadi); }
-#fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.8px; stroke-linecap: round; stroke-dasharray: 0.5 3.2; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2.2px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-dust { fill: var(--dye-ksc-line); }
 #fig-one-blow .ob-flake, #fig-one-blow .ob-chip, #fig-one-blow .ob-chunk { stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-notch, #fig-one-blow .ob-crater { fill: var(--dye-lime); opacity: 0.6; stroke: none; }
@@ -77,16 +81,7 @@
 #fig-one-blow .ob-cell.is-on .ob-pick { stroke: var(--chart-emph); stroke-width: 2px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-bar { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; justify-content: center; margin-top: var(--space-4); }
 #fig-one-blow .ob-bar .seg button, #fig-one-blow .ob-strike { min-height: var(--target); }
-#fig-one-blow .ob-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin: var(--space-6) 0 0; padding: var(--space-5) 0 0; border-top: 1px solid var(--rule); }
-@media (min-width: 1200px) { #fig-one-blow .ob-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-#fig-one-blow .ob-ph { min-width: 0; text-align: center; }
-#fig-one-blow .ob-ph img { display: block; width: 100%; max-width: 128px; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin-inline: auto; box-shadow: 0 0 0 2px var(--dye-ksc-line); }
-#fig-one-blow .ob-ph-k { margin-top: var(--space-3); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
-#fig-one-blow .ob-ph-c { margin-top: 4px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
-#fig-one-blow .ob-ph-h { grid-column: 1 / -1; font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); text-align: start; }
-#fig-one-blow .ob-credits { grid-column: 1 / -1; display: grid; gap: 2px; text-align: start; }
 #fig-one-blow .fig-tracing { margin-top: var(--space-2); font: italic 400 var(--text-caption)/1.5 var(--font-reading); color: var(--ink-2); }
-#fig-one-blow .ob-credits .credit { font: 400 var(--text-caption)/1.45 var(--font-ui); color: var(--ink-3); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -94,7 +89,7 @@
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="answer-h">A chisel scrapes the soft stones and breaks the hard ones</h2>
-<p class="t-lede"><span class="s" data-src="edb33abe">D’source’s record of Bhubaneswar’s carving says soft soapstone allows gentle, intricate carving, while sandstone, a fragile rock of fine flattened grains in layers, breaks easily and has to be touched with extreme care.</span></p>
+<p class="t-lede"><span class="s" data-src="4202c465">Odisha’s stone policy sorts the carvers’ stones into three kinds: granite (muguni) hard, khondolite (sahana pathar) and khadiakanda semi-hard, and kochila, khadi and nalikhadi soft.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
@@ -103,7 +98,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-one-blow-t">One blow, four stones: two are scraped, two are chiselled out</h3>
-<p class="chart-dek"><span class="s" data-src="4202c465">Odisha’s stone policy sorts the carvers’ stones into three kinds: granite (muguni) hard, khondolite (sahana pathar) and khadiakanda semi-hard, and kochila, khadi and nalikhadi soft.</span></p>
+<p class="chart-dek"><span class="s" data-src="17301c64">Odisha Tourism writes that the harder stones are worked by chiselling out the extra material, the softer ones by scraping it out with a sharp, flat-edged iron tool.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
@@ -513,20 +508,12 @@
 <div class="seg" role="group" aria-label="Stone"><button type="button" data-pick="khadi" aria-pressed="true">Khadi</button><button type="button" data-pick="kochila" aria-pressed="false">Kochila</button><button type="button" data-pick="sahana" aria-pressed="false">Sahana</button><button type="button" data-pick="muguni" aria-pressed="false">Muguni</button></div>
 <button class="kv-btn sm ob-strike" type="button" data-strike>Strike</button>
 </div>
-<div class="ob-photos">
-<p class="ob-ph-h">The stones themselves, close</p>
-<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-pale-block-260.jpg" width="260" height="260" alt="A pale cut stone face, close: chisel marks across it and a weathered brown rind at one edge." loading="lazy" decoding="async"><p class="ob-ph-k">Khadi’s colour</p><p class="ob-ph-c">A pale block at the workshop; the record does not name its stone.</p></div>
-<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-chlorite-200.jpg" width="200" height="200" alt="Polished grey stone, close: a smooth upright face with a dark shadow beside it." loading="lazy" decoding="async"><p class="ob-ph-k">Chlorite, kochila’s rock</p><p class="ob-ph-c">Konark’s south niche, whose Surya is carved from chlorite.</p></div>
-<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-khondalite-260.jpg" width="260" height="260" alt="Weathered grey-brown stone, close, its surface grainy and streaked." loading="lazy" decoding="async"><p class="ob-ph-k">Khondalite, sahana’s rock</p><p class="ob-ph-c">A Konark image in khondalite, Indian Museum, Kolkata.</p></div>
-<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-khiching-stone-260.jpg" width="260" height="260" alt="Dark grey dressed stone blocks, close, a crack running across them." loading="lazy" decoding="async"><p class="ob-ph-k">Khiching’s stone</p><p class="ob-ph-c">A carver names Khiching as a source of muguni: <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>.</p></div>
-<div class="ob-credits"><p class="credit" data-credit="ksc-lens-pale-block"></p><p class="credit" data-credit="ksc-lens-konark-chlorite"></p><p class="credit" data-credit="ksc-lens-konark-khondalite"></p><p class="credit" data-credit="ksc-lens-khiching-stone"></p></div>
-</div>
 </div>
 <div class="fig-notes">
-<div class="keep"><h4>Scraped, or chiselled out</h4><p><span class="s" data-src="17301c64">Odisha Tourism writes that the harder stones are worked by chiselling out the extra material, the softer ones by scraping it out with a sharp, flat-edged iron tool.</span></p></div>
+<div class="keep"><h4>Gentle on soapstone</h4><p><span class="s" data-src="edb33abe">D’source’s record of Bhubaneswar’s carving says soft soapstone allows gentle, intricate carving, while sandstone, a fragile rock of fine flattened grains in layers, breaks easily and has to be touched with extreme care.</span></p></div>
 <div class="keep"><h4>Struck to know</h4><p><span class="s" data-src="7687427a">A carver at the Centre’s workshop said they splash a little water on a stone to see its colour, red, green or black, and that whether it is hard or soft becomes known the moment it is struck with a tool.</span></p></div>
 <div class="keep"><h4>Broken, not scraped</h4><p><span class="s" data-src="7e4e9aa0">Hard stone fractures easily upon impact and chips away, another carver said, so that although carvers work it accordingly, its natural expression diminishes.</span> <span class="s" data-src="6165cb9b">The diagnostic study of Bhubaneswar’s cluster puts soft stone’s advantage the other way round: finer carving can be done on it with hand tools, which brings out the best in the craftsman.</span></p></div>
-<div class="keep"><h4>The lenses</h4><p><span class="s" data-src="4800f2a2">The wear science Agra’s page cites names the two ways a hard edge takes material off: a groove ploughed by plastic deformation, or brittle fracture, cracks running beneath the groove and lifting chips.</span> The lenses draw the groove in the sheets of the soft stones and the chip among the hard grains; the hardness of each grain against steel is <a class="kv-figref inline" href="#fig-micrographs" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>The lenses</h4><p><span class="s" data-src="4800f2a2">The wear science Agra’s page cites names the two ways a hard edge takes material off: a groove ploughed by plastic deformation, or brittle fracture, cracks running beneath the groove and lifting chips.</span> The lenses draw the groove in the sheets of the soft stones and the chip among the hard grains; the hardness of each grain against steel is <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>.</p></div>
 <div class="keep"><h4>The strikers</h4><p>Mallet, hammer and chisel are traced from the carvers’ own photographs on one-inch grids, <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>, and drawn at one scale with each other. Which striker goes on which stone is <a class="kv-figref inline" href="#fig-mallet-hammer" data-fig-ref></a>; the order of the four stones and their names, <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>.</p></div>
 </div>
 </div></div>

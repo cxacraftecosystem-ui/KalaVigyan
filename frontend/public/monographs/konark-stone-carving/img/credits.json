@@ -617,58 +617,6 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
-    "ksc-lens-khiching-stone": {
-      "files": [
-        "ksc-lens-khiching-stone-260.jpg"
-      ],
-      "shows": "Plain dark stone blocks of the Kichakeswari temple, Khiching, Mayurbhanj, Odisha, close, a crack across them",
-      "author": "R Ashwani Banjan Murmu",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Stone_Craft_Work_Kichakeswari_temple.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-10",
-      "changes": "cropped to plain blocks"
-    },
-    "ksc-lens-konark-chlorite": {
-      "files": [
-        "ksc-lens-konark-chlorite-200.jpg"
-      ],
-      "shows": "The polished stone of the south niche of the Konark Sun Temple’s sanctuary, beside its Surya, which is carved from chlorite, close, 2005",
-      "author": "G41rn8",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Konark_ei2-26.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-10",
-      "changes": "cropped to the stone"
-    },
-    "ksc-lens-konark-khondalite": {
-      "files": [
-        "ksc-lens-konark-khondalite-260.jpg"
-      ],
-      "shows": "The weathered khondalite of a 13th-century composite image of Surya and Shiva from Konark, Indian Museum, Kolkata, close",
-      "author": "SpeakingArch",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Composite_image_of_Surya_and_Shiva,_Konark,_13th_century_CE,_Khondalite,_Indian_Museum,_Kolkata.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-10",
-      "changes": "cropped to the stone"
-    },
-    "ksc-lens-pale-block": {
-      "files": [
-        "ksc-lens-pale-block-260.jpg"
-      ],
-      "shows": "A pale stone block at the Centre's 2026 workshop, its cut face close, cropped clear of the hands from a still of the film; the record does not name the block's stone",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-10",
-      "changes": "frame at 0:53.875; cropped to the stone alone"
-    },
     "museum-bm-konarak-navagraha-surya-soma-mangala": {
       "files": [
         "museum-bm-konarak-navagraha-surya-soma-mangala-500.jpg",
@@ -1145,19 +1093,19 @@
       "retrieved": "2026-12-10",
       "changes": "resized"
     },
-    "workshop-buddha-head-alone-on-carpet": {
+    "workshop-buddha-head-cut-out": {
       "files": [
-        "workshop-buddha-head-alone-on-carpet-500.jpg",
-        "workshop-buddha-head-alone-on-carpet-960.jpg"
+        "workshop-buddha-head-cut-out-500.webp",
+        "workshop-buddha-head-cut-out-960.webp"
       ],
-      "shows": "A carved stone Buddha head on its stepped base, standing alone on a patterned carpet at the workshop, 18 November 2026",
+      "shows": "A carved stone Buddha head on its stepped base, made at the Centre's workshop, 18 November 2026",
       "author": "the Centre, IIT Kharagpur, 2026",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1-ketOa3CBSv0c_xv6ilfF8dMt7n8WACv/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
-      "changes": "cropped to the piece; resized"
+      "changes": "cut out from its background, its rough lower block left out; resized"
     }
   }
 }
