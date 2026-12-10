@@ -336,7 +336,7 @@ Not filled. Commons (Gorakhpur terracotta, terracotta horse Gorakhpur, Aurangaba
 
 ## Held, for figures without a slot
 
-- **`azamgarh-wheat-harvest-field`** (`-500.jpg` 500×857, 28 KB; `-960.jpg` 700×1200, 46 KB). Sheaves in a harvested wheat field in Azamgarh district at dusk, 12 June 2010. Pralhad258; CC BY-SA 3.0, via Wikimedia Commons. Changes: cropped to the field, leaving out the people; resized.
+- **`azamgarh-wheat-harvest-field`** (removed from the page in fix round 1 and its files deleted). Sheaves in a harvested wheat field in Azamgarh district at dusk, 12 June 2010. Pralhad258; CC BY-SA 3.0, via Wikimedia Commons. Changes: cropped to the field, leaving out the people; resized.
 - **`workshop-elephant-side-view`** (`-500.jpg` 500×376, 16 KB; `-960.jpg` 960×723, 41 KB). A black elephant figure with modelled trappings, side view, 17 September 2026. Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 - **`workshop-ganesh-money-bank-back-slot`** (`-500.jpg` 500×664, 23 KB; `-960.jpg` 960×1275, 59 KB). The black Ganesh figure from behind, a coin slot cut in the back of its head, 17 September 2026. Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
 - **`workshop-plain-round-pot`** (`-500.jpg` 500×664, 14 KB; `-960.jpg` 960×1275, 36 KB). A plain round black pot with a short neck, 17 September 2026. Photo: the Centre, IIT Kharagpur, 2026; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: resized.
@@ -365,3 +365,9 @@ Not filled. Commons (Gorakhpur terracotta, terracotta horse Gorakhpur, Aurangaba
   - Deepak Prajapati is named in the two films whose Drive file names name him: the mustard oil, and the lead–zinc–mercury fill. The file name is the Centre's own record.
   - No one is named from a poster on a wall.
 - **The masthead.** Use the Centre's own photograph of the makers' vases, not the Commons picture. A page opens on the craft's own work, as Bamboo Root Carving's does.
+
+## The lead's decisions (2026-12-10, fix round 1)
+
+- **No maker named but one.** Deepak Prajapati is named in two film captions only: the mustard oil (Fig. 26) and the silvered money bank (chapter 10). Every piece photograph is credited "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter", never by a name from the Drive's file names, since one named maker may be the person at the electric wheel whose age is unrecorded. Tool and grid photographs are credited to the Centre's field team.
+- **The person at the electric wheel** (white shirt, navy trousers, lanyard) is shown nowhere but as hands: chapter 15's opener, Fig. 21 and Fig. 55 were recut or redrawn.
+- **Makers' words** are never credited to a named person, even from a published interview; awards are stated without names.
