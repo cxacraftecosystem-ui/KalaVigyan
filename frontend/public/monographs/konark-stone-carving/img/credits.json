@@ -799,20 +799,6 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
-    "workshop-draupadi-gedi-seated-carving": {
-      "files": [
-        "workshop-draupadi-gedi-seated-carving-500.jpg",
-        "workshop-draupadi-gedi-seated-carving-960.jpg"
-      ],
-      "shows": "Draupadi Gedi, seated cross-legged, raises a wooden mallet over a chisel set in a grey stone relief, 16 November 2026",
-      "author": "the Centre, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
     "workshop-film-black-stone-openwork-figure": {
       "files": [
         "workshop-film-black-stone-openwork-figure-500.jpg",
@@ -1064,6 +1050,20 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "frame at 2:34.125; cropped to the piece"
+    },
+    "workshop-draupadi-gedi-hands-mallet-relief": {
+      "files": [
+        "workshop-draupadi-gedi-hands-mallet-relief-500.jpg",
+        "workshop-draupadi-gedi-hands-mallet-relief-960.jpg"
+      ],
+      "shows": "Draupadi Gedi's hands raise a wooden mallet over a chisel set in the grey stone relief she is carving, 16 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the hands, the mallet and the relief, leaving out the face; resized"
     }
   }
 }
