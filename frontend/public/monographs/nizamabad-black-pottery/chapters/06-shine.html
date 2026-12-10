@@ -1,0 +1,234 @@
+<section class="kv-ch" id="shine" data-label="Ghont and oil" data-rail="Shine" aria-labelledby="shine-h">
+<style>
+#shine .sh-open { max-width: 420px; margin: var(--space-5) 0 0; }
+#fig-ghont-particles .gp-keys[hidden] { display: none; }
+#fig-ghont-particles .gp-keys { margin: 0 0 var(--space-4); }
+#fig-ghont-particles .gp-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin: 0; padding: 0; list-style: none; counter-reset: gp; }
+#fig-ghont-particles .gp-st { min-width: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+#fig-ghont-particles .gp-st .plate { margin: 0; }
+#fig-ghont-particles .gp-tile { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 4px; object-fit: cover; }
+#fig-ghont-particles .gp-name { margin: 0; font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-1); }
+#fig-ghont-particles .gp-name b { display: inline-block; min-width: 1.4em; height: 1.4em; margin-inline-end: 6px; border-radius: 50%; background: var(--indigo); color: var(--on-indigo); font: 700 12px/1.4em var(--font-ui); text-align: center; }
+#fig-ghont-particles .gp-sec { display: block; width: 100%; height: auto; }
+#fig-ghont-particles .gp-word { margin: 0; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-ghont-particles .gp-credit { margin: 0 0 4px; padding: 0; border: 0; font: 400 var(--text-caption)/1.4 var(--font-ui); color: var(--ink-3); }
+#fig-ghont-particles .gp-scale { margin: var(--space-4) 0 0; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); max-width: 66ch; }
+#fig-ghont-particles .gp-card { fill: #F2EFE8; }
+#fig-ghont-particles .gp-grid { fill: none; stroke: #8E8676; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-tick { fill: none; stroke: #3A2E25; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-stone { fill: #E4DDCE; stroke: #3A2E25; stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-side { fill: none; stroke: #6E6556; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-face { fill: none; stroke: #6E6556; stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-hi { fill: #FBFAF6; stroke: none; }
+#fig-ghont-particles svg[data-fit] .lab { fill: #1C1A17; }
+#fig-ghont-particles .gp-clay { fill: #A78C71; stroke: #3A2E25; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-slip { fill: #744E39; stroke: #2A1C14; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-oil { fill: #C9C4B4; fill-opacity: 0.9; stroke: none; }
+#fig-ghont-particles .gp-sheen { fill: none; stroke: #FFFFFF; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-ghont-particles .gp-sheen.s1 { stroke-width: 2px; stroke-opacity: 0.7; }
+#fig-ghont-particles .gp-sheen.s2 { stroke-width: 2px; stroke-opacity: 0.9; }
+#fig-ghont-particles .gp-sheen.s3 { stroke-width: 3px; }
+#fig-ghont-particles[data-st] .gp-st { opacity: 0.35; }
+#fig-ghont-particles[data-st="1"] .gp-st[data-st="1"], #fig-ghont-particles[data-st="2"] .gp-st[data-st="2"], #fig-ghont-particles[data-st="3"] .gp-st[data-st="3"], #fig-ghont-particles[data-st="4"] .gp-st[data-st="4"] { opacity: 1; }
+#fig-mustard-oil .mo-pics { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+#fig-mustard-oil .mo-pics > * { min-width: 0; }
+#fig-mustard-oil .plate { margin: 0; }
+#pic-nbp-oil-rubbing { max-width: 300px; margin-inline: auto; }
+#fig-mustard-oil .mo-keys[hidden] { display: none; }
+#fig-mustard-oil .mo-keys { margin-bottom: var(--space-3); }
+#fig-mustard-oil svg { display: block; width: 100%; height: auto; }
+#fig-mustard-oil .mo-card { fill: #F2EFE8; }
+#fig-mustard-oil .mo-body { fill: #A78C71; stroke: #3A2E25; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-mustard-oil .mo-slip { fill: #744E39; stroke: #2A1C14; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-mustard-oil .mo-oil { fill: #C9C4B4; fill-opacity: 0.92; stroke: none; }
+#fig-mustard-oil .mo-sheen { fill: none; stroke: #FFFFFF; stroke-width: 2.5px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-mustard-oil .mo-scratch { fill: none; stroke: #F2EFE8; stroke-width: 1.6px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-mustard-oil .mo-lead { fill: none; stroke: #3A2E25; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-mustard-oil svg[data-fit] .lab { fill: #1C1A17; }
+#fig-mustard-oil[data-oil="off"] .mo-on, #fig-mustard-oil[data-oil="on"] .mo-off { display: none; }
+#fig-sheen-survives { --fig-drawing-max: 640px; }
+#fig-sheen-survives svg { display: block; width: 100%; height: auto; }
+#fig-sheen-survives .ss-ctl { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); max-width: 560px; margin: 0 auto var(--space-3); }
+#fig-sheen-survives .ss-ctl[hidden] { display: none; }
+#fig-sheen-survives .ss-ctl label { font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-sheen-survives .ss-ctl input { width: 100%; min-height: var(--target); accent-color: var(--indigo); }
+#fig-sheen-survives[data-at="0"] .ss-st:not([data-at="0"]), #fig-sheen-survives[data-at="1"] .ss-st:not([data-at="1"]), #fig-sheen-survives[data-at="2"] .ss-st:not([data-at="2"]) { opacity: 0.3; }
+#fig-sheen-survives .ss-card { fill: #ECEAE3; }
+#fig-sheen-survives .ss-track, #fig-sheen-survives .ss-divide { fill: none; stroke: #3A2E25; stroke-width: 1.5px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-divide { stroke-dasharray: 4 4; }
+#fig-sheen-survives .ss-kabiz { fill: var(--dye-nbp-kabiz); stroke: #2A1C14; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-black { fill: var(--dye-nbp-black); stroke: #3A2E25; stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-lip { fill: none; stroke: var(--dye-nbp-sheen); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-mouth { fill: #1C1A17; stroke: var(--dye-nbp-sheen); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-hi { fill: #F4F1EA; fill-opacity: 0.85; }
+#fig-sheen-survives .ss-again { fill: url(#fig-sheen-survives-again); stroke: #F4F1EA; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-again-line { stroke: #F4F1EA; stroke-width: 1.5px; }
+#fig-sheen-survives .ss-dot { fill: #3A2E25; }
+#fig-sheen-survives svg[data-fit] .lab { fill: #1C1A17; }
+#fig-sheen-survives .ss-key { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-5); margin: var(--space-3) 0 0; padding: 0; list-style: none; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-1); }
+#fig-sheen-survives .ss-k { display: inline-block; width: 14px; height: 14px; margin-inline-end: 6px; vertical-align: -2px; border: 1px solid #3A2E25; border-radius: 3px; }
+#fig-sheen-survives .ss-k1 { background: #1C1A17; box-shadow: inset 4px 0 0 #F4F1EA; }
+#fig-sheen-survives .ss-k2 { background: repeating-linear-gradient(45deg, #1C1A17 0 3px, #F4F1EA 3px 5px); }
+#fig-sheen-survives .ss-old { margin: var(--space-6) 0 0; }
+#fig-sheen-survives .ss-old-h { margin: 0 0 var(--space-3); font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-1); }
+#fig-sheen-survives .ss-old ol { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+#fig-sheen-survives .ss-old li { min-width: 0; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: var(--space-3); align-items: start; }
+#fig-sheen-survives .ss-old svg { width: 96px; }
+#fig-sheen-survives .ss-old p { margin: 0; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-1); }
+#fig-sheen-survives .ss-old p b { display: block; font-weight: 600; }
+#fig-sheen-survives .ss-grey { fill: url(#fig-sheen-survives-body); stroke: #3A2E25; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-body-line { stroke: #8E8676; stroke-width: 1px; }
+#fig-sheen-survives .ss-fused { fill: #3A3836; stroke: none; }
+#fig-sheen-survives .ss-top { fill: url(#fig-sheen-survives-again); stroke: #1C1A17; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-sheen-survives .ss-shine { fill: none; stroke: #F4F1EA; stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+@media (min-width: 768px) {
+#fig-mustard-oil .mo-pics { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); align-items: center; }
+#fig-ghont-particles .gp-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#fig-sheen-survives .ss-old ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#fig-sheen-survives .ss-old li { grid-template-columns: minmax(0, 1fr); }
+#fig-sheen-survives .ss-old svg { width: 100%; max-width: 180px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+:root:not([data-reduced-motion="true"]) #fig-sheen-survives .ss-st, :root:not([data-reduced-motion="true"]) #fig-ghont-particles .gp-st { transition: opacity var(--dur-state) var(--ease-out); }
+}
+</style>
+<div class="kv-wrap kv-chapter">
+
+<div class="spread">
+<div class="rail"><span class="numeral" data-ch-no></span></div>
+<div class="main">
+<p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
+<h2 class="t-h2" id="shine-h">A stone, a cloth and mustard oil put the shine on before the fire</h2>
+<p class="t-lede"><span class="s" data-src="ca3c9e28">In IICD’s account, the forms are thrown on the potter’s wheel, turned in the semi-dried stage to remove excess clay, burnished with a smooth stone, rubbed with muslin and dried in the sun.</span></p>
+<figure class="plate sh-open" id="pic-nbp-oil-rubbed"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-oiled-pots-set-out-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-oiled-pots-set-out-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-oiled-pots-set-out-960.jpg 960w" sizes="(min-width: 768px) 420px, 100vw" width="960" height="586" alt="A hand lays an oiled brown dish among oiled bottles, vases and cups set out on a cloth." loading="lazy" decoding="async"></div><figcaption><p class="cap">The oiled pots set out on a cloth, a hand laying a dish among them: step 5 of the Centre’s film.</p><p class="credit" data-credit="workshop-film-oiled-pots-set-out"></p></figcaption></figure>
+</div>
+<aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-ghont-particles" data-script="/monographs/nizamabad-black-pottery/figures/fig-ghont-particles.js" aria-labelledby="fig-ghont-particles-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-ghont-particles-t">Scraper, stone, cloth, oil: the surface after each pass</h3>
+<p class="chart-dek"><span class="s" data-src="bcd07913">Handmade in India, as quoted in Ceramics Technical, says thrown pots are dried and smoothed with ghont, a quartz river stone.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="seg gp-keys" role="toolbar" aria-label="Light one pass" hidden><button type="button" aria-pressed="false" data-st="1">Scraped</button><button type="button" aria-pressed="false" data-st="2">Stone</button><button type="button" aria-pressed="false" data-st="3">Cloth</button><button type="button" aria-pressed="false" data-st="4">Oil</button></div>
+<ol class="gp-strip">
+<li class="gp-st" data-st="1">
+<figure class="plate"><div class="ph"><img class="gp-tile" src="/monographs/nizamabad-black-pottery/img/workshop-film-turned-pots-close-500.jpg" width="500" height="500" alt="Turned, unfired grey pots on a green sheet, their walls smooth and even." loading="lazy" decoding="async"></div><figcaption><p class="cap">Turned pots, unfired: step 2 of the Centre’s film.</p></figcaption></figure>
+<p class="gp-name"><b>1</b>Turned and scraped on the wheel</p>
+<svg class="gp-sec" viewBox="0 0 200 80" role="img" aria-labelledby="fig-ghont-particles-s1t"><title id="fig-ghont-particles-s1t">The wall cut through after the scraping: its surface uneven, no shine</title><rect class="gp-card" x="0" y="0" width="200" height="80" rx="4"/><path class="gp-clay" d="M8.0 32.7 L11.7 35.5 L15.4 36.2 L19.0 29.6 L22.7 34.2 L26.4 35.5 L30.1 29.3 L33.8 32.9 L37.4 36.1 L41.1 33.8 L44.8 32.1 L48.5 34.6 L52.2 33.5 L55.8 33.9 L59.5 32.0 L63.2 31.6 L66.9 35.9 L70.6 36.7 L74.2 32.4 L77.9 35.7 L81.6 37.9 L85.3 29.1 L89.0 33.6 L92.6 35.7 L96.3 31.1 L100.0 31.7 L103.7 36.3 L107.4 35.7 L111.0 32.8 L114.7 34.3 L118.4 33.1 L122.1 33.7 L125.8 33.7 L129.4 30.4 L133.1 34.9 L136.8 36.0 L140.5 32.1 L144.2 34.2 L147.8 36.2 L151.5 31.2 L155.2 31.5 L158.9 35.5 L162.6 34.7 L166.2 34.2 L169.9 34.9 L173.6 34.7 L177.3 34.6 L181.0 34.5 L184.6 32.0 L188.3 34.2 L192.0 36.5 L192.0 74 L8.0 74 Z"/></svg>
+<p class="gp-word">The clay as the scraper leaves it.</p>
+</li>
+<li class="gp-st" data-st="2">
+<figure class="plate"><div class="ph"><svg class="gp-tile" viewBox="0 0 200 200" data-fit role="img" aria-labelledby="fig-ghont-particles-s2t fig-ghont-particles-s2d"><title id="fig-ghont-particles-s2t">The soft stone from the potters’ toolkit, traced from its grid photograph</title><desc id="fig-ghont-particles-s2d">A rounded, flattish pebble about 1.3 inches by 1.3 inches, traced on its one-inch grid: a smooth top face, a thicker side along its right and lower edge, and a bright worn end at its lower left.</desc><rect class="gp-card" x="0" y="0" width="200" height="200" rx="4"/><path class="gp-grid" d="M40 10 V188 M140 10 V188 M14 37.5 H192 M14 137.5 H192"/><g transform="translate(40 22)"><path class="gp-stone" d="M2.1 48.8 C4.6 44.2 9.2 38.5 13.1 33.7 C17 28.9 21.3 24.1 25.4 19.9 C29.6 15.8 33.7 11.8 37.8 8.9 C41.9 6.1 45.8 4.4 50.2 2.9 C54.5 1.4 59.1 0.6 63.9 0.1 C68.7 -0.3 74.2 -0.1 79 0.1 C83.8 0.4 88.6 0.9 92.8 1.8 C97 2.7 100.9 4.1 104.3 5.6 C107.8 7.2 110.7 8.9 113.4 11.1 C116.1 13.3 118.4 16 120.3 18.8 C122.2 21.7 123.5 24.7 124.7 28.2 C125.9 31.7 126.9 35.7 127.4 39.7 C127.9 43.8 128.1 48.2 127.7 52.4 C127.3 56.5 126.3 60.6 124.9 64.5 C123.6 68.3 121.8 71.8 119.7 75.5 C117.7 79.1 115.1 83 112.6 86.5 C110 89.9 107.3 93.2 104.3 96.4 C101.4 99.6 98.3 103 95 105.7 C91.7 108.5 88.1 110.7 84.5 112.9 C81 115.1 77.3 117.3 73.5 118.9 C69.8 120.5 65.9 121.7 62 122.7 C58.1 123.8 54 124.4 50.2 124.9 C46.4 125.5 42.8 126.3 39.2 126 C35.5 125.8 31.6 124.6 28.2 123.3 C24.7 122 21.5 120.3 18.6 118.1 C15.6 115.9 12.9 113.4 10.3 110.1 C7.7 106.8 5.3 102.4 3.2 98.3 C1.1 94.2 -1.1 89.5 -2.3 85.4 C-3.6 81.2 -4.3 77.6 -4.3 73.5 C-4.3 69.5 -3.4 65.3 -2.3 61.2 C-1.3 57 -0.5 53.4 2.1 48.8 Z"/><path class="gp-face" d="M2.6 63.9 C3 67.1 3.4 77.4 4.8 83.2 C6.2 88.9 7.9 94.1 10.9 98.3 C13.8 102.5 18 105.6 22.7 108.5 C27.4 111.3 33.4 114 39.2 115.6 C44.9 117.2 51.1 118 57 117.8 C63 117.6 69.4 116.2 74.9 114.5 C80.4 112.8 87.5 108.5 90 107.4"/><path class="gp-side" d="M124.7 28.2 C124.4 30.9 123.8 39.2 123 44.7 C122.2 50.2 121.1 56.6 119.7 61.2 C118.4 65.8 116.7 68.6 114.8 72.2 C112.8 75.7 110.5 79.2 107.9 82.6 C105.3 86 102.4 89.6 99.4 92.8 C96.4 96 93.2 99.2 90 101.9 C86.9 104.5 83.7 106.5 80.4 108.5 C77.1 110.4 71.9 112.6 70.2 113.4"/><path class="gp-hi" d="M10.3 96.9 C11.4 97.4 13.2 101.5 15.3 103.8 C17.3 106.1 21.9 109.1 22.7 110.7 C23.5 112.2 21.5 113.4 19.9 112.9 C18.3 112.3 14.9 109.3 13.1 107.4 C11.2 105.4 9.4 102.8 8.9 101 C8.5 99.3 9.3 96.4 10.3 96.9 Z"/></g><path class="gp-tick" d="M40 168 V182 M140 168 V182 M40 175 H140"/><text class="lab" x="90" y="196" text-anchor="middle">1 inch</text></svg></div><figcaption><p class="cap">The soft stone of the potters’ toolkit, traced from its grid photograph.</p></figcaption></figure>
+<p class="gp-name"><b>2</b>Pressed with a smooth stone on the turning pot</p>
+<svg class="gp-sec" viewBox="0 0 200 80" role="img" aria-labelledby="fig-ghont-particles-s2st"><title id="fig-ghont-particles-s2st">The wall cut through after the stone: its surface smoothed, a first line of shine</title><rect class="gp-card" x="0" y="0" width="200" height="80" rx="4"/><path class="gp-clay" d="M8.0 33.9 L11.7 34.8 L15.4 34.3 L19.0 33.1 L22.7 34.0 L26.4 33.7 L30.1 33.5 L33.8 33.9 L37.4 34.7 L41.1 34.9 L44.8 33.6 L48.5 34.2 L52.2 34.5 L55.8 33.7 L59.5 33.1 L63.2 34.3 L66.9 35.0 L70.6 33.9 L74.2 34.1 L77.9 34.2 L81.6 34.5 L85.3 33.5 L89.0 34.0 L92.6 34.6 L96.3 33.7 L100.0 33.5 L103.7 34.6 L107.4 34.4 L111.0 33.9 L114.7 33.2 L118.4 33.7 L122.1 33.6 L125.8 33.6 L129.4 33.4 L133.1 34.5 L136.8 34.3 L140.5 34.1 L144.2 33.7 L147.8 34.3 L151.5 33.6 L155.2 33.6 L158.9 34.5 L162.6 34.9 L166.2 33.6 L169.9 33.9 L173.6 34.6 L177.3 34.6 L181.0 33.7 L184.6 33.3 L188.3 34.0 L192.0 33.6 L192.0 74 L8.0 74 Z"/><path class="gp-sheen s1" d="M14 32.4 H186"/></svg>
+<p class="gp-word">Smoothed; the stone at its true size above.</p>
+</li>
+<li class="gp-st" data-st="3">
+<figure class="plate"><div class="ph"><img class="gp-tile" src="/monographs/nizamabad-black-pottery/img/workshop-film-pot-rubbed-in-cloth-hands-500.jpg" width="165" height="195" alt="Clay-grey hands rub a small unfired pot held in a white cloth." loading="lazy" decoding="async"></div><figcaption><p class="cap">An unfired pot rubbed in a cloth: step 2 of the Centre’s film.</p></figcaption></figure>
+<p class="gp-name"><b>3</b>Rubbed with cloth until almost silken</p>
+<svg class="gp-sec" viewBox="0 0 200 80" role="img" aria-labelledby="fig-ghont-particles-s3t"><title id="fig-ghont-particles-s3t">The wall cut through after the cloth: smoother still, a broader shine</title><rect class="gp-card" x="0" y="0" width="200" height="80" rx="4"/><path class="gp-clay" d="M8.0 34.0 L11.7 34.4 L15.4 34.1 L19.0 33.7 L22.7 33.8 L26.4 34.0 L30.1 33.7 L33.8 33.9 L37.4 34.4 L41.1 34.3 L44.8 33.9 L48.5 34.1 L52.2 34.3 L55.8 33.7 L59.5 33.8 L63.2 34.1 L66.9 34.4 L70.6 34.1 L74.2 33.9 L77.9 34.2 L81.6 34.0 L85.3 33.8 L89.0 33.6 L92.6 33.9 L96.3 33.8 L100.0 33.7 L103.7 34.1 L107.4 34.2 L111.0 33.8 L114.7 33.6 L118.4 33.9 L122.1 34.0 L125.8 33.5 L129.4 34.0 L133.1 34.3 L136.8 34.0 L140.5 33.8 L144.2 34.0 L147.8 34.1 L151.5 33.6 L155.2 33.8 L158.9 34.3 L162.6 34.2 L166.2 33.9 L169.9 33.8 L173.6 34.1 L177.3 34.0 L181.0 33.6 L184.6 34.0 L188.3 34.0 L192.0 33.7 L192.0 74 L8.0 74 Z"/><path class="gp-sheen s2" d="M12 32.6 H188"/></svg>
+<p class="gp-word">Almost silken.</p>
+</li>
+<li class="gp-st" data-st="4">
+<figure class="plate"><div class="ph"><img class="gp-tile" src="/monographs/nizamabad-black-pottery/img/workshop-film-oiled-bottles-close-500.jpg" width="420" height="420" alt="Oiled brown bottles, a vase and cups set out on a cloth." loading="lazy" decoding="async"></div><figcaption><p class="cap">Slipped pots after the oil, in the film of the mustard oil.</p></figcaption></figure>
+<p class="gp-name"><b>4</b>Slipped, then oiled and rubbed to a gloss</p>
+<svg class="gp-sec" viewBox="0 0 200 80" role="img" aria-labelledby="fig-ghont-particles-s4t"><title id="fig-ghont-particles-s4t">The wall cut through after the slip and the oil: the brown slip over the clay, a film of oil over it, the brightest shine</title><rect class="gp-card" x="0" y="0" width="200" height="80" rx="4"/><path class="gp-clay" d="M8 44 H192 V74 H8 Z"/><path class="gp-slip" d="M8.0 34.6 L11.7 34.7 L15.4 33.8 L19.0 33.6 L22.7 33.6 L26.4 34.1 L30.1 33.9 L33.8 34.0 L37.4 34.7 L41.1 34.2 L44.8 33.7 L48.5 33.8 L52.2 34.6 L55.8 33.7 L59.5 33.5 L63.2 33.9 L66.9 34.2 L70.6 34.2 L74.2 34.3 L77.9 34.8 L81.6 34.5 L85.3 33.7 L89.0 33.8 L92.6 34.0 L96.3 33.9 L100.0 33.5 L103.7 34.0 L107.4 34.3 L111.0 33.8 L114.7 33.4 L118.4 34.2 L122.1 34.4 L125.8 33.4 L129.4 34.1 L133.1 35.0 L136.8 34.7 L140.5 33.7 L144.2 33.9 L147.8 34.1 L151.5 33.4 L155.2 33.1 L158.9 34.2 L162.6 34.7 L166.2 34.2 L169.9 34.0 L173.6 34.7 L177.3 34.4 L181.0 33.0 L184.6 33.8 L188.3 34.6 L192.0 34.1 L192.0 44 L8.0 44 Z"/><path class="gp-oil" d="M8 31 H192 V34.1 L188.3 34.6 L184.6 33.8 L181.0 33.0 L177.3 34.4 L173.6 34.7 L169.9 34.0 L166.2 34.2 L162.6 34.7 L158.9 34.2 L155.2 33.1 L151.5 33.4 L147.8 34.1 L144.2 33.9 L140.5 33.7 L136.8 34.7 L133.1 35.0 L129.4 34.1 L125.8 33.4 L122.1 34.4 L118.4 34.2 L114.7 33.4 L111.0 33.8 L107.4 34.3 L103.7 34.0 L100.0 33.5 L96.3 33.9 L92.6 34.0 L89.0 33.8 L85.3 33.7 L81.6 34.5 L77.9 34.8 L74.2 34.3 L70.6 34.2 L66.9 34.2 L63.2 33.9 L59.5 33.5 L55.8 33.7 L52.2 34.6 L48.5 33.8 L44.8 33.7 L41.1 34.2 L37.4 34.7 L33.8 34.0 L30.1 33.9 L26.4 34.1 L22.7 33.6 L19.0 33.6 L15.4 33.8 L11.7 34.7 L8.0 34.6 Z"/><path class="gp-sheen s3" d="M10 31 H190"/></svg>
+<p class="gp-word">Glossy: oil over the brown slip, in <a class="kv-figref inline" href="#fig-mustard-oil" data-fig-ref></a>.</p>
+</li>
+</ol>
+<p class="gp-scale">Each section is the same wall, cut through and drawn to no scale: the sources say the surface grows smoother and shinier pass by pass, and none measures by how much. No frame of the Centre’s film shows the stone in use, so its pass is drawn from the stone itself.</p>
+</div>
+<div class="fig-notes">
+<div><h4>On the turning wheel</h4><p><span class="s" data-src="80b1995b">Dobbs’s monograph on the pottery of the North-Western Provinces and Oudh says that, after the scraping, the final polish is given by pressing a stone called ghont, a shell, a peeled stick or a piece of cloth against the revolving vessel.</span> <span class="s" data-src="fd6a6178">The same monograph says pipes, bowls, goglets and a few other articles are scraped and polished before baking, once they have dried for a few hours, fixed a second time on the wheel, which serves as a turning lathe.</span></p></div>
+<div><h4>Stone, then cloth</h4><p><span class="s" data-src="a7fab460">The dried piece is smoothed with a cutter and a burnished stone, then rubbed with an old piece of pure cotton cloth until it feels almost silken.</span> <span class="s" data-src="73a732a5">Pottery Techniques in Peasant India adds that, instead of anointing the pot, the Nizamabad and Patan potters sometimes besmear their polishing tool of pebble or glass beads with oil.</span></p></div>
+<div><h4>What shines is the smooth coat</h4><p><span class="s" data-src="2f360a3e">Under the scanning electron microscope, the parts of northern black polished sherds that reflected most were a plain, smooth coating, with rough body clay visible below it.</span> <span class="s" data-src="e9b6352d">A geochemical study suggests that northern black polished sherds of the region were most probably made on fast-rotating wheels, with some leather-like material used for the finishing touch on the outer surface.</span> Whether flat grains of mica lying parallel give such a surface its gloss is disputed for the old black ware in <a class="kv-figref inline" href="#fig-mica" data-fig-ref></a>, so no grains are drawn here. The stone sits on the toolkit’s ruler with the other tools in <a class="kv-figref inline" href="#fig-toolkit-grids" data-fig-ref></a>.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="credit gp-credit" data-credit="workshop-film-turned-pots-close"></p><p class="credit gp-credit" data-credit="workshop-film-pot-rubbed-in-cloth-hands"></p><p class="credit gp-credit" data-credit="workshop-film-oiled-bottles-close"></p><p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-mustard-oil" data-oil="on" data-script="/monographs/nizamabad-black-pottery/figures/fig-mustard-oil.js" aria-labelledby="fig-mustard-oil-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-mustard-oil-t">Mustard oil on the slipped pot, rubbed in as a shoe is polished</h3>
+<p class="chart-dek"><span class="s" data-src="33ca3bf8">Mustard oil is rubbed on the pottery before firing to make it shinier and smoother and to protect its surface from scratches.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="mo-pics">
+<figure class="plate" id="pic-nbp-oil-rubbing"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-oiled-bottle-set-down-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-oiled-bottle-set-down-500.jpg 320w" sizes="(min-width: 768px) 300px, 100vw" width="320" height="440" alt="A hand sets an oiled brown bottle down by its neck, against a white wall." loading="lazy" decoding="async"></div><figcaption><p class="cap">Deepak Prajapati sets an oiled bottle down by its neck, in the Centre’s film of the mustard oil.</p><p class="credit" data-credit="workshop-film-oiled-bottle-set-down"></p></figcaption></figure>
+<div>
+<div class="seg mo-keys" role="toolbar" aria-label="The surface with or without oil" hidden><button type="button" aria-pressed="true" data-oil="on">Oiled</button><button type="button" aria-pressed="false" data-oil="off">No oil</button></div>
+<svg viewBox="0 0 328 220" data-fit role="img" aria-labelledby="fig-mustard-oil-st fig-mustard-oil-sd"><title id="fig-mustard-oil-st">The pot’s skin cut through, with and without the oil</title><desc id="fig-mustard-oil-sd">A section of the pot’s wall on a pale card: the clay body below, the brown slip above it with a slightly uneven top. Oiled, a film of oil fills the hollows of the slip’s top and lies over it in one smooth line that carries the shine. Without oil, the slip’s uneven top is open and carries small scratches. Drawn to no scale.</desc><rect class="mo-card" x="0" y="0" width="328" height="220" rx="6"/>
+<path class="mo-body" d="M16 116 H212 V196 H16 Z"/>
+<path class="mo-slip" d="M16 82 L24 83.6 L32 81.2 L40 84 L48 82.4 L56 80.6 L64 83.2 L72 84.4 L80 81.6 L88 82.8 L96 84.2 L104 81 L112 82.6 L120 84 L128 81.8 L136 80.8 L144 83.4 L152 84.2 L160 82 L168 81.2 L176 83.6 L184 82.4 L192 80.8 L200 83.4 L212 82.2 V116 H16 Z"/>
+<g class="mo-on"><path class="mo-oil" d="M16 74 H212 V82.2 L200 83.4 L192 80.8 L184 82.4 L176 83.6 L168 81.2 L160 82 L152 84.2 L144 83.4 L136 80.8 L128 81.8 L120 84 L112 82.6 L104 81 L96 84.2 L88 82.8 L80 81.6 L72 84.4 L64 83.2 L56 80.6 L48 82.4 L40 84 L32 81.2 L24 83.6 L16 82 Z"/><path class="mo-sheen" d="M20 74 H208"/><path class="mo-lead" d="M212 74 H222"/><text class="lab" x="226" y="70">a film of oil,</text><text class="lab" x="226" y="86">smooth on top</text></g>
+<g class="mo-off"><path class="mo-scratch" d="M38 84 l12 6 M84 83 l9 7 M128 82 l14 5 M176 84 l8 7"/><path class="mo-lead" d="M212 84 H222"/><text class="lab" x="226" y="80">scratches,</text><text class="lab" x="226" y="96">the top open</text></g>
+<path class="mo-lead" d="M212 100 H222"/><text class="lab" x="226" y="112">the brown slip</text>
+<path class="mo-lead" d="M212 156 H222"/><text class="lab" x="226" y="160">the clay body</text>
+<text class="lab" x="16" y="212">drawn to no scale</text>
+</svg>
+</div>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>How it is rubbed</h4><p><span class="s" data-src="f9f19f01">Pottery Techniques in Peasant India says Nizamabad potters anoint the dried kabis-slipped pot with mustard oil and rub it with woollen cloth, as a shoe is polished, until its surface becomes glossy.</span> <span class="s" data-src="feba4eae">The washed surface of the pottery is then burnished with mustard oil.</span> <span class="s" data-src="ff3601f1">In Perryman’s account of Nizamabad the slipped pots are kept in baskets lined with soft material while mustard oil is applied and they are polished with soft cloth, and fingers must not touch them, to keep the high shine unblemished.</span></p></div>
+<div><h4>Before a second turn</h4><p><span class="s" data-src="6d8f2cc9">Two travel accounts say a piece sun-dried for several days off the wheel is given a layer of mustard oil to strengthen it and give it lustre, before a second round on the wheel removes anomalies in its shape.</span></p></div>
+<div><h4>What the oil does in the fire is argued</h4><p><span class="s" data-src="4107053e">Dobbs’s monograph of 1895 says that, to make an oily substance permeate the clay for this black, the vessels to be baked are commonly smeared with mustard or linseed oil.</span> <span class="s" data-src="880777a0">In a study’s own test toward northern black polished ware, oil mixed with pine tar put over a clay slip and fired at 800 °C burned out without carbonising, so an organic coating applied before the firing did not remain after it.</span> No source tests the oil in the sealed matka of <a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a>.</p></div>
+<div><h4>Costly, so kept for show</h4><p><span class="s" data-src="97446e86">Pottery Techniques in Peasant India says polishing with cooking oil gives the best result but is laborious and expensive, so it is limited to decorative pots, in the passage before its account of Nizamabad’s highly polished ware.</span></p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-sheen-survives" data-script="/monographs/nizamabad-black-pottery/figures/fig-sheen-survives.js" aria-labelledby="fig-sheen-survives-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-sheen-survives-t">Rubbed smooth before the fire, it shines after it with no glaze</h3>
+<p class="chart-dek"><span class="s" data-src="6053e60d">Bose writes that Nizamabad pottery, unlike Chunar’s and Khurja’s, is coated with no glaze, its surface made so smooth in the making that it shines after firing.</span></p>
+</figcaption>
+<div class="fig-body"><div class="fig-dn">
+<div class="fig-drawing">
+<div class="ss-ctl" hidden><label for="fig-sheen-survives-at">Move along the track</label><input type="range" id="fig-sheen-survives-at" min="0" max="2" step="1" value="1"></div>
+<svg viewBox="0 0 328 232" data-fit role="img" aria-labelledby="fig-sheen-survives-st fig-sheen-survives-sd"><title id="fig-sheen-survives-st">One vase three times: rubbed before the fire, out of the sealed fire, and oiled again after it</title><desc id="fig-sheen-survives-sd">The vase traced from the Centre’s photograph, three times on a pale card. First, rubbed and oiled before the fire, brown with a highlight. Second, out of the sealed fire, black with the same highlight: the sources say the surface made smooth before firing shines after it, with no glaze. Third, after the smoke firing, oiled and baked again, black with its highlight and a second, hatched highlight for the shine put on again. A track below names each stage; the firing’s heat is in another figure.</desc><defs><pattern id="fig-sheen-survives-body" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line class="ss-body-line" x1="0" y1="0" x2="0" y2="6"/></pattern><pattern id="fig-sheen-survives-again" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line class="ss-again-line" x1="0" y1="0" x2="0" y2="5"/></pattern></defs><rect class="ss-card" x="0" y="0" width="328" height="232" rx="6"/><g class="ss-st" data-at="0"><g transform="translate(58 14) scale(0.8)"><path class="ss-kabiz" d="M0 0 C3.2 0 6.7 0 9.7 0.4 C12.8 0.8 16.2 1.5 18.3 2.5 C20.4 3.6 21.7 5.2 22.4 6.8 C23.2 8.4 23.1 10.6 22.7 12.1 C22.4 13.6 21.1 14.9 20.4 15.9 C19.7 16.8 18.8 17.6 18.5 17.9 C18.9 18.4 19.8 19.5 21.1 20.8 C22.5 22 24.7 23.6 26.5 25.5 C28.4 27.5 30.3 30 32.1 32.5 C33.9 35 35.7 37.7 37.3 40.6 C39 43.6 40.6 47 41.8 50.2 C43 53.3 43.8 57 44.4 59.7 C44.9 62.3 45.1 63.4 45.1 66 C45.1 68.7 44.8 72.4 44.5 75.6 C44.2 78.7 43.9 81.9 43.3 85.1 C42.8 88.3 42 91.4 41.2 94.6 C40.4 97.8 39.7 101 38.7 104.1 C37.8 107.3 36.7 110.5 35.4 113.7 C34.2 116.8 32.7 120 31.2 123.2 C29.6 126.4 27.8 129.4 26.1 132.7 C24.4 136 22.8 140.3 21.1 143 C19.5 145.8 18.2 147.7 16.1 149.2 C13.9 150.7 11.1 151.5 8.4 152 C5.8 152.6 2.8 152.5 0 152.5 C-2.8 152.5 -5.8 152.6 -8.4 152 C-11.1 151.5 -13.9 150.7 -16.1 149.2 C-18.2 147.7 -19.5 145.8 -21.1 143 C-22.8 140.3 -24.4 136 -26.1 132.7 C-27.8 129.4 -29.6 126.4 -31.2 123.2 C-32.7 120 -34.2 116.8 -35.4 113.7 C-36.7 110.5 -37.8 107.3 -38.7 104.1 C-39.7 101 -40.4 97.8 -41.2 94.6 C-42 91.4 -42.8 88.3 -43.3 85.1 C-43.9 81.9 -44.2 78.7 -44.5 75.6 C-44.8 72.4 -45.1 68.7 -45.1 66 C-45.1 63.4 -44.9 62.3 -44.4 59.7 C-43.8 57 -43 53.3 -41.8 50.2 C-40.6 47 -39 43.6 -37.3 40.6 C-35.7 37.7 -33.9 35 -32.1 32.5 C-30.3 30 -28.4 27.5 -26.5 25.5 C-24.7 23.6 -22.5 22 -21.1 20.8 C-19.8 19.5 -18.9 18.4 -18.5 17.9 C-18.8 17.6 -19.7 16.8 -20.4 15.9 C-21.1 14.9 -22.4 13.6 -22.7 12.1 C-23.1 10.6 -23.2 8.4 -22.4 6.8 C-21.7 5.2 -20.4 3.6 -18.3 2.5 C-16.2 1.5 -12.8 0.8 -9.7 0.4 C-6.7 0 -3.2 0 0 0Z"/><path class="ss-lip" d="M-18.5 17.9Q0 20.6 18.5 17.9"/><path class="ss-mouth" d="M-11.4 2.5A11.4 1.9 0 1 0 11.4 2.5A11.4 1.9 0 1 0 -11.4 2.5Z"/><path class="ss-hi" d="M-30 52 C-36 70 -36 92 -30 112 C-27 104 -26 72 -30 52 Z"/></g></g><g class="ss-st" data-at="1"><g transform="translate(164 14) scale(0.8)"><path class="ss-black" d="M0 0 C3.2 0 6.7 0 9.7 0.4 C12.8 0.8 16.2 1.5 18.3 2.5 C20.4 3.6 21.7 5.2 22.4 6.8 C23.2 8.4 23.1 10.6 22.7 12.1 C22.4 13.6 21.1 14.9 20.4 15.9 C19.7 16.8 18.8 17.6 18.5 17.9 C18.9 18.4 19.8 19.5 21.1 20.8 C22.5 22 24.7 23.6 26.5 25.5 C28.4 27.5 30.3 30 32.1 32.5 C33.9 35 35.7 37.7 37.3 40.6 C39 43.6 40.6 47 41.8 50.2 C43 53.3 43.8 57 44.4 59.7 C44.9 62.3 45.1 63.4 45.1 66 C45.1 68.7 44.8 72.4 44.5 75.6 C44.2 78.7 43.9 81.9 43.3 85.1 C42.8 88.3 42 91.4 41.2 94.6 C40.4 97.8 39.7 101 38.7 104.1 C37.8 107.3 36.7 110.5 35.4 113.7 C34.2 116.8 32.7 120 31.2 123.2 C29.6 126.4 27.8 129.4 26.1 132.7 C24.4 136 22.8 140.3 21.1 143 C19.5 145.8 18.2 147.7 16.1 149.2 C13.9 150.7 11.1 151.5 8.4 152 C5.8 152.6 2.8 152.5 0 152.5 C-2.8 152.5 -5.8 152.6 -8.4 152 C-11.1 151.5 -13.9 150.7 -16.1 149.2 C-18.2 147.7 -19.5 145.8 -21.1 143 C-22.8 140.3 -24.4 136 -26.1 132.7 C-27.8 129.4 -29.6 126.4 -31.2 123.2 C-32.7 120 -34.2 116.8 -35.4 113.7 C-36.7 110.5 -37.8 107.3 -38.7 104.1 C-39.7 101 -40.4 97.8 -41.2 94.6 C-42 91.4 -42.8 88.3 -43.3 85.1 C-43.9 81.9 -44.2 78.7 -44.5 75.6 C-44.8 72.4 -45.1 68.7 -45.1 66 C-45.1 63.4 -44.9 62.3 -44.4 59.7 C-43.8 57 -43 53.3 -41.8 50.2 C-40.6 47 -39 43.6 -37.3 40.6 C-35.7 37.7 -33.9 35 -32.1 32.5 C-30.3 30 -28.4 27.5 -26.5 25.5 C-24.7 23.6 -22.5 22 -21.1 20.8 C-19.8 19.5 -18.9 18.4 -18.5 17.9 C-18.8 17.6 -19.7 16.8 -20.4 15.9 C-21.1 14.9 -22.4 13.6 -22.7 12.1 C-23.1 10.6 -23.2 8.4 -22.4 6.8 C-21.7 5.2 -20.4 3.6 -18.3 2.5 C-16.2 1.5 -12.8 0.8 -9.7 0.4 C-6.7 0 -3.2 0 0 0Z"/><path class="ss-lip" d="M-18.5 17.9Q0 20.6 18.5 17.9"/><path class="ss-mouth" d="M-11.4 2.5A11.4 1.9 0 1 0 11.4 2.5A11.4 1.9 0 1 0 -11.4 2.5Z"/><path class="ss-hi" d="M-30 52 C-36 70 -36 92 -30 112 C-27 104 -26 72 -30 52 Z"/></g></g><g class="ss-st" data-at="2"><g transform="translate(270 14) scale(0.8)"><path class="ss-black" d="M0 0 C3.2 0 6.7 0 9.7 0.4 C12.8 0.8 16.2 1.5 18.3 2.5 C20.4 3.6 21.7 5.2 22.4 6.8 C23.2 8.4 23.1 10.6 22.7 12.1 C22.4 13.6 21.1 14.9 20.4 15.9 C19.7 16.8 18.8 17.6 18.5 17.9 C18.9 18.4 19.8 19.5 21.1 20.8 C22.5 22 24.7 23.6 26.5 25.5 C28.4 27.5 30.3 30 32.1 32.5 C33.9 35 35.7 37.7 37.3 40.6 C39 43.6 40.6 47 41.8 50.2 C43 53.3 43.8 57 44.4 59.7 C44.9 62.3 45.1 63.4 45.1 66 C45.1 68.7 44.8 72.4 44.5 75.6 C44.2 78.7 43.9 81.9 43.3 85.1 C42.8 88.3 42 91.4 41.2 94.6 C40.4 97.8 39.7 101 38.7 104.1 C37.8 107.3 36.7 110.5 35.4 113.7 C34.2 116.8 32.7 120 31.2 123.2 C29.6 126.4 27.8 129.4 26.1 132.7 C24.4 136 22.8 140.3 21.1 143 C19.5 145.8 18.2 147.7 16.1 149.2 C13.9 150.7 11.1 151.5 8.4 152 C5.8 152.6 2.8 152.5 0 152.5 C-2.8 152.5 -5.8 152.6 -8.4 152 C-11.1 151.5 -13.9 150.7 -16.1 149.2 C-18.2 147.7 -19.5 145.8 -21.1 143 C-22.8 140.3 -24.4 136 -26.1 132.7 C-27.8 129.4 -29.6 126.4 -31.2 123.2 C-32.7 120 -34.2 116.8 -35.4 113.7 C-36.7 110.5 -37.8 107.3 -38.7 104.1 C-39.7 101 -40.4 97.8 -41.2 94.6 C-42 91.4 -42.8 88.3 -43.3 85.1 C-43.9 81.9 -44.2 78.7 -44.5 75.6 C-44.8 72.4 -45.1 68.7 -45.1 66 C-45.1 63.4 -44.9 62.3 -44.4 59.7 C-43.8 57 -43 53.3 -41.8 50.2 C-40.6 47 -39 43.6 -37.3 40.6 C-35.7 37.7 -33.9 35 -32.1 32.5 C-30.3 30 -28.4 27.5 -26.5 25.5 C-24.7 23.6 -22.5 22 -21.1 20.8 C-19.8 19.5 -18.9 18.4 -18.5 17.9 C-18.8 17.6 -19.7 16.8 -20.4 15.9 C-21.1 14.9 -22.4 13.6 -22.7 12.1 C-23.1 10.6 -23.2 8.4 -22.4 6.8 C-21.7 5.2 -20.4 3.6 -18.3 2.5 C-16.2 1.5 -12.8 0.8 -9.7 0.4 C-6.7 0 -3.2 0 0 0Z"/><path class="ss-lip" d="M-18.5 17.9Q0 20.6 18.5 17.9"/><path class="ss-mouth" d="M-11.4 2.5A11.4 1.9 0 1 0 11.4 2.5A11.4 1.9 0 1 0 -11.4 2.5Z"/><path class="ss-hi" d="M-30 52 C-36 70 -36 92 -30 112 C-27 104 -26 72 -30 52 Z"/><path class="ss-again" d="M24 50 C32 70 33 96 26 116 C22 106 21 74 24 50 Z"/></g></g><path class="ss-divide" d="M217 10 V160"/><path class="ss-track" d="M24 178 H304"/><circle class="ss-dot" cx="58" cy="178" r="5"/><circle class="ss-dot" cx="164" cy="178" r="5"/><circle class="ss-dot" cx="270" cy="178" r="5"/><text class="lab ss-lab" x="58" y="198" text-anchor="middle">rubbed, oiled</text><text class="lab ss-lab" x="58" y="214" text-anchor="middle">before the fire</text><text class="lab ss-lab" x="164" y="198" text-anchor="middle">out of the</text><text class="lab ss-lab" x="164" y="214" text-anchor="middle">sealed fire</text><text class="lab ss-lab" x="270" y="198" text-anchor="middle">oiled and</text><text class="lab ss-lab" x="270" y="214" text-anchor="middle">baked again</text></svg>
+<ul class="ss-key"><li><span class="ss-k ss-k1" aria-hidden="true"></span>the shine the sources describe</li><li><span class="ss-k ss-k2" aria-hidden="true"></span>shine put on again after the fire</li></ul>
+<div class="ss-old">
+<p class="ss-old-h"><span class="s" data-src="0eb566f6">The Archaeological Survey’s chemist, reporting on northern black polished ware, wrote that its polishing might have been done before or after the firing.</span></p>
+<ol>
+<li><svg viewBox="0 0 120 64" role="img" aria-labelledby="fig-sheen-survives-o1"><title id="fig-sheen-survives-o1">The old ware’s wall: a black slip over a grey body, a line of polish on top</title><rect class="ss-card" x="0" y="0" width="120" height="64" rx="4"/><path class="ss-grey" d="M6 30 H114 V58 H6 Z"/><path class="ss-black" d="M6 22 H114 V30 H6 Z"/><path class="ss-shine" d="M10 22 H110"/></svg><p><b>A burnished slip</b><span class="s" data-src="d08fd6c2">Krishna Deva and Wheeler described the old ware as having a brilliantly burnished slip of the quality of a glaze, ranging in colour from jet-black to grey and a metallic steel-blue.</span></p></li>
+<li><svg viewBox="0 0 120 64" role="img" aria-labelledby="fig-sheen-survives-o2"><title id="fig-sheen-survives-o2">The same wall with its black film fused in the firing, the shine on the fused film</title><rect class="ss-card" x="0" y="0" width="120" height="64" rx="4"/><path class="ss-grey" d="M6 30 H114 V58 H6 Z"/><path class="ss-black" d="M6 22 H114 V30 H6 Z"/><path class="ss-fused" d="M6 22 H114 V25 H6 Z"/><path class="ss-shine" d="M10 22 H110"/></svg><p><b>A film fused in the firing</b><span class="s" data-src="a77a353a">He held that iron-lime and iron-magnesia silicates of low fusibility, probably formed in the firing, fuse the ware’s black film and should account for the high polish and hardness of some sherds.</span></p></li>
+<li><svg viewBox="0 0 120 64" role="img" aria-labelledby="fig-sheen-survives-o3"><title id="fig-sheen-survives-o3">The same wall with a thin hatched coat laid over the black after the firing</title><rect class="ss-card" x="0" y="0" width="120" height="64" rx="4"/><path class="ss-grey" d="M6 30 H114 V58 H6 Z"/><path class="ss-black" d="M6 22 H114 V30 H6 Z"/><path class="ss-top" d="M6 18 H114 V22 H6 Z"/></svg><p><b>A coat put on after the firing</b>Lal’s reading, an organic liquid on the kiln-hot pots, stands with the old ware’s other readings in <a class="kv-figref inline" href="#fig-black-wares" data-fig-ref></a>.</p></li>
+</ol>
+</div>
+</div>
+<div class="fig-notes">
+<div><h4>Shining, and unglazed</h4><p><span class="s" data-src="d0f32d6e">The Wealth of India of the Council of Scientific and Industrial Research calls Nizamabad pottery famous for its lightness and shining black base, polished so that the fired ware shines without any glazing.</span> The heat and the hours of the sealed fire, about 750 °C in one account, are in <a class="kv-figref inline" href="#fig-four-clocks" data-fig-ref></a>.</p></div>
+<div><h4>Made like the old ware</h4><p><span class="s" data-src="df79e53e">A study of northern black polished ware’s coating lists practical experiments regarding that ancient ware made at Nizamabad, in Azamgarh, as others were made at Kangra and at Baroda.</span> <span class="s" data-src="db064339">It says that in the Nizamabad technique the kabiz is coated on the sun-dried pot, then mustard oil is applied and the pot polished with a dry cloth, and that the technique gives lustrous black polished pots similar to northern black polished ware.</span></p></div>
+<div><h4>In other Indian black wares</h4><p><span class="s" data-src="cb7f6040">The same study says that in Kangra’s black pottery the slip, burnishing with cloth, firing in a sealed iron barrel with heartwood of resinous chir pine, and the reducing atmosphere together give the pottery its lustre.</span> <span class="s" data-src="fde01886">Pottery Techniques in Peasant India says that in places in Andhra Pradesh and Maharashtra a graphite-bearing powder, bhing or bingam, is put on slipped pots that are to be fired black, and that the powder and burnishing give the pot a shining black colour when it is fired under reduction.</span> <span class="s" data-src="a603ff5a">A Current Science study reads burnishing as giving ancient black slipped ware a smooth, shining surface, and organic material in its slip as adding lustre.</span> <span class="s" data-src="83639da9">Mukharji’s monograph on Bengal’s pottery praises an unornamented black pottery of Khanja, in Khulna, for its high polish and elegant shapes.</span></p></div>
+<div><h4>Put on again after the fire</h4><p><span class="s" data-src="194d0a81">After the smoke firing, the items are rubbed with oil and baked once again.</span> <span class="s" data-src="371e56a4">The ODOP portal’s Hindi description says that after the closed, low-oxygen firing the surface is finished with a lacquer shine, and metallic colour is filled into the carved designs.</span> <span class="s" data-src="d6c2bbc9">Some vessels are coated with lacquer while still hot from the kiln, which gives them a glossy look and enhances their lustre.</span> So part of the shine on a finished pot is put on after the fire, and no source measures how much of it is the rubbing’s.</p></div>
+</div>
+</div></div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+
+</div>
+</section>

@@ -1,0 +1,598 @@
+<section class="kv-part kv-ch-part" id="differ" data-label="Where the sources differ" data-rail="Differ" aria-labelledby="differ-h">
+<style>
+#fig-differ .fig-key { margin-bottom: var(--space-5); }
+#fig-differ .fig-key button { min-height: var(--target); padding: 8px 14px; line-height: 1.25; text-align: start; }
+#fig-differ .fig-scroll { overflow-x: auto; background: linear-gradient(to right, var(--raised) 30%, transparent) left center / 32px 100% no-repeat local, linear-gradient(to left, var(--raised) 30%, transparent) right center / 32px 100% no-repeat local, radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--ink-1) 22%, transparent), transparent) left center / 12px 100% no-repeat scroll, radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--ink-1) 22%, transparent), transparent) right center / 12px 100% no-repeat scroll; }
+#fig-differ .dr-board { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-differ .dr-board > * { min-width: 0; }
+#fig-differ .dr-card { min-width: 0; padding: var(--space-5) var(--space-4) var(--space-4); border: 1px solid var(--rule); border-inline-start: 2px solid var(--madder); border-radius: var(--radius-card); background: var(--raised); }
+#fig-differ .dr-card[hidden] { display: none; }
+#fig-differ .dr-card:first-child { border-top: 2px solid var(--madder); }
+#fig-differ .dr-q { font: 500 var(--text-h4)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-differ .dr-s { margin-top: var(--space-2); font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); }
+#fig-differ .dr-reads { display: grid; gap: 0; margin: var(--space-4) 0 0; padding: 0; list-style: none; }
+#fig-differ .dr-read { min-width: 0; }
+#fig-differ .dr-read + .dr-read::before, #fig-differ .dr-rest .dr-read:first-child::before { content: ""; display: block; height: 8px; margin-block: var(--space-3); background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); }
+#fig-differ .dr-v { font: 400 1.125rem/1.3 var(--font-headline); color: var(--ink-1); }
+#fig-differ .dr-quote { margin: 4px 0 0; font: italic 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-1); overflow-wrap: anywhere; }
+#fig-differ .dr-quote p + p { margin-top: 4px; }
+#fig-differ .dr-quote p::before { content: "\201C"; }
+#fig-differ .dr-quote p::after { content: "\201D"; }
+#fig-differ .dr-t { width: 100%; margin-top: 6px; border-collapse: collapse; font: normal 400 var(--text-label)/1.35 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; color: var(--ink-1); }
+#fig-differ .dr-t caption { caption-side: top; text-align: start; padding-bottom: 4px; font: italic 400 var(--text-label)/1.35 var(--font-ui); color: var(--ink-2); }
+#fig-differ .dr-t th, #fig-differ .dr-t td { padding: 4px 8px 4px 0; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: bottom; }
+#fig-differ .dr-t thead th { font-weight: 500; color: var(--ink-2); }
+#fig-differ .dr-t tbody th { font-weight: 400; white-space: normal; min-width: 4.5em; }
+#fig-differ .dr-t td { white-space: nowrap; }
+#fig-differ .dr-t { overflow-wrap: normal; }
+#fig-differ .dr-ref { margin: 4px 0 0; font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); color: var(--ink-2); }
+#fig-differ .dr-ref a { color: var(--indigo); text-underline-offset: 3px; }
+#fig-differ .dr-by { margin-top: 4px; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-3); overflow-wrap: anywhere; }
+#fig-differ .dr-fig { margin-top: var(--space-4); padding-top: var(--space-3); border-top: 1px solid var(--rule); font: 500 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-differ .dr-rest { margin-top: 0; }
+#fig-differ .dr-more { margin-top: var(--space-3); }
+#fig-differ .dr-more > summary { display: flex; align-items: center; gap: var(--space-2); min-height: 44px; padding-block: var(--space-2); border-top: 1px solid var(--rule); font: 500 var(--text-ui)/1.3 var(--font-ui); color: var(--indigo); cursor: pointer; list-style: none; }
+#fig-differ .dr-more > summary::-webkit-details-marker { display: none; }
+#fig-differ .dr-more > summary::before { content: ""; flex: none; width: 8px; height: 8px; border-inline-end: 1.5px solid currentColor; border-block-end: 1.5px solid currentColor; transform: rotate(-45deg); }
+#fig-differ .dr-more[open] > summary::before { transform: rotate(45deg); }
+#fig-differ .dr-more > summary:hover { color: var(--indigo-hover); }
+#fig-differ .dr-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: var(--space-5) 0 0; padding: 0; list-style: none; font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-differ .dr-also { margin-top: var(--space-3); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-differ .dr-legend li { display: block; position: relative; padding-inline-start: 30px; }
+#fig-differ .dr-legend i { position: absolute; inset-inline-start: 0; top: 0.3em; width: 22px; height: 12px; background: repeating-linear-gradient(135deg, var(--chart-differ) 0 1.25px, transparent 1.25px 6px); border: 1px solid var(--rule-strong); }
+#differ { margin-top: var(--space-8); }
+#differ .df-lead { max-width: 62ch; margin-top: var(--space-3); font: 400 var(--text-body)/var(--lh-body) var(--font-reading); color: var(--ink-1); }
+#differ .df-h { padding-top: var(--space-6); border-top: 1px solid var(--ink-1); font: 500 var(--text-h3)/var(--lh-h3) var(--font-reading); letter-spacing: var(--track-h3); color: var(--ink-1); }
+@media (min-width: 640px) { #fig-differ .dr-t tbody th { white-space: nowrap; } }
+@media (min-width: 1024px) { #fig-differ .dr-board { display: block; column-count: 2; column-gap: var(--space-5); } #fig-differ .dr-card { break-inside: avoid; margin-bottom: var(--space-5); } #fig-differ .dr-board.dr-mason { display: grid; column-count: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-auto-rows: 1px; column-gap: var(--space-5); row-gap: 0; align-items: start; } #fig-differ .dr-mason .dr-card { margin-bottom: 0; } }
+@supports selector(::details-content) { @media (min-width: 1024px) { #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } } }
+@media print { #fig-differ .dr-board.dr-mason { display: block; } #fig-differ .dr-mason .dr-card { margin-bottom: var(--space-5); } #fig-differ .fig-key { display: none; } #fig-differ .dr-more > summary { display: none; } #fig-differ .dr-more::details-content { content-visibility: visible; display: block; } #fig-differ .dr-card[hidden] { display: block; } #fig-differ .dr-board { display: grid; column-count: auto; } }
+</style>
+<div class="spread">
+<div class="main">
+<h3 class="df-h" id="differ-h">Where the sources differ</h3>
+<p class="df-lead">Forty times on this page, two or more published sources give different readings of one thing: a metal, a heat, a name, an age, a count or an order of work. Each card sets the readings out in their sources’ own words and settles none, and links the figure that draws the question. The board opens on the question the inlay turns on: is the pattern cut before the fire, or after it? Where a scanned page misreads a word, the word is set right in square brackets; where a quote names a maker, the name is left out in brackets.</p>
+</div>
+</div>
+
+<div class="spread">
+<figure class="kv-fig wide" id="fig-differ" data-script="/monographs/nizamabad-black-pottery/figures/fig-differ.js" data-facts="e61a3fda a391580b cd2b686a dc5ba9bc b7524b0d a20cc988 73e23ae3 a088336f 68a5ec0e 1ac893cb 17e2257a fb2d41a3 50a5fa07 34c338fd f18a7240 a585e608 2b7069f4 2ee99268 bb1acd85 d21e6e77 bbed20ae db1bae5a 45317475 860ceac4 8ca69c5e 8a5a89f2 c0cd7c6d 419d5ce8 e96ab13e 20f45055 4cb3f61e d01365f2 1b919d43 5db31663 4f815768 e939a6b5 2e99f4ea 52e66306 9a1ab849 d9159deb cca7886a abb5d206 64c9b010 882b97a4 032106bc 9495bd52 4bfbda0e db3b6553 b88239b9 4a922ee0 9a542636 bdb177bb 71285429 0e33358e 6210c2c8 b0de1b0e 33ca3bf8 d6c2bbc9 371e56a4 9eb6ff16 da05d1c5 8b9b0612 fc4e26b3 4bbbc3fd 4680bd67 206a3f4f eb87a8c7 a929bba6 3ee7271a 1ba42c99 d76c9e2c 5181f406 6b55224c 3510bb68 37bff7ad 59812010 a71d4e0a 9d30b437 b6b3d53a 5f1756a2 5ddc089d 91c88c32 e3a4862f 1026a363 100e057e a030f8a2 ca3c9e28 6d8f2cc9 f9f19f01 73a732a5 566c2f4a b65e3c7c 07f109a8 c3e06062 3f5a7d50 00673f83 9755895b 84bd0fe3 3bc59afb 8c52eb17 64db6067 7b44e898 79ab0bb4 776d34f0 d7554d59 bbe921a2 c1dd7847 53d78664 bcbf0d3e 55fb59c4 a79aef3a 4f10a3e4 8aed2193 99a257d1 5b632077 316f02a7 18004cf6 9cb6a1f8 98c4bb03 8af3eaeb dea28c1c 432245d9 5772f319 3f73e0b7 8d23cc8e f4edc177 513ddee5 5525188e 7c7efffd b0dd1dc8 22dcd293 2bfb5521 3d68be5f 31ca07dc 9ee85fdf b454d96b fc64075a 1780a6d1 56a167a7 fe76dcd3 44a6ed44 92e5b638 714459ce badab257 1045e28a c5a4ba72 a679f0c6 33502360 9c653824 ee5c4a30 82caf32a" aria-labelledby="fig-differ-t">
+<figcaption>
+<p class="fig-no">Fig. <b data-fig-no></b></p>
+<h3 class="chart-title" id="fig-differ-t">40 questions on which the sources disagree, in four groups</h3>
+<p class="chart-dek">Choose a part of the page to see only its disagreements. Each reading is quoted in its source’s own words, with where it sits in the source.</p>
+</figcaption>
+<div class="fig-body">
+<div class="fig-key" role="toolbar" aria-label="Show the disagreements of one part of the page" aria-controls="fig-differ-board"><button type="button" aria-pressed="true" data-group="all">All <b>40</b></button><button type="button" aria-pressed="false" data-group="silver">The silver <b>7</b></button><button type="button" aria-pressed="false" data-group="fire">Fire and black <b>8</b></button><button type="button" aria-pressed="false" data-group="making">Clay, slip and hand <b>13</b></button><button type="button" aria-pressed="false" data-group="record">Age, place, people and law <b>12</b></button></div>
+<div class="dr-board" id="fig-differ-board">
+<article class="dr-card" data-group="silver" id="fig-differ-before-after" aria-labelledby="fig-differ-before-after-h">
+<h4 class="dr-q" id="fig-differ-before-after-h">Is the pattern cut before the fire, or after it?</h4>
+<p class="dr-s"><span class="s" data-src="dc5ba9bc b7524b0d">In a Nizamabad potter’s account to Ceramics Technical the pots are engraved before they are baked in the kiln, but the GI journal says the pottery is incised after the firing that creates its black.</span> <span class="s" data-src="a20cc988 73e23ae3">Pottery Techniques in Peasant India applies the white powder only to fired pots, while the 1911 gazetteer has the lines etched on the unbaked ware and filled after the baking.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Engraved, then baked</p><blockquote class="dr-quote"><p>After this starts the process of etching or engraving images on it.</p><p>The pot is now ready to be baked in the kiln.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 13; Process of making, line 14</p></li>
+</ol>
+<details class="dr-more"><summary>6 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Incised after the firing</p><blockquote class="dr-quote"><p>Silver ornamentation is done on the baked surface which features a shiny black surface with engraved silver patterns.</p><p>After this the dried pottery is polished with a vegetable matter, when fired, creates a black oxide, which gives the glowing black polished surface. It is then incised and tin is rubbed into the incised sections, creative silvery patterns.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 7, D) Specification, lines 133-134; p. 9, J) Uniqueness, lines 231-233</p></li>
+<li class="dr-read"><p class="dr-v">Incised after baking</p><blockquote class="dr-quote"><p>scintillating silvery ornamentation is done by incising the pattern on the surface after baking and rubbing in mercury and tin</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 11</p></li>
+<li class="dr-read"><p class="dr-v">Carved after the firing</p><blockquote class="dr-quote"><p>पकने के बाद कारीगर नुकीले औजारों से बर्तनों पर तरह-तरह की सुंदर नक्काशी करते हैं। फिर इनमें जिंक और पारे का विशेष मिश्रण भरा जाता है</p></blockquote><p class="dr-by">Azamgarh News: ब्लैक पाटरी को नया आयाम दे रहीं निजामाबाद की…, 2026, paragraph 5</p></li>
+<li class="dr-read"><p class="dr-v">Etched unbaked, filled after</p><blockquote class="dr-quote"><p>After the baking, silver foil or an amalgam of mercury and tin is rubbed with the thumb nail into lines etched with a sharp instrument on the unbaked ware.</p></blockquote><p class="dr-by">Azamgarh: a gazetteer being volume XXXIII of the district…, 1911, Chapter II, Pottery, lines 2625-2628</p></li>
+<li class="dr-read"><p class="dr-v">Let in before the kiln</p><blockquote class="dr-quote"><p>ornamentation in [white] lines is effected with silver foil or more</p><p>commonly with an amalgam of mercury and tin let into [the] vessels before they are [placed] in the kiln.</p></blockquote><p class="dr-by">Notes on the industries of the United provinces, 1908, p. 147, para. 208, line 6555; p. 147, para. 208, lines 6555-6556</p></li>
+<li class="dr-read"><p class="dr-v">Only on fired pots</p><blockquote class="dr-quote"><p>The potters of Nizambad (Uttar Pradesh) are famous for their inlay work. They prepare a white powder by mixing mercury and lead which is applied only on the fired pots.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, pp. 69-70, lines 2609-2614</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-before-or-after" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-metals" aria-labelledby="fig-differ-metals-h">
+<h4 class="dr-q" id="fig-differ-metals-h">What is the “silver” made of?</h4>
+<p class="dr-s"><span class="s" data-src="17e2257a fb2d41a3 50a5fa07">Several accounts give lead, zinc and mercury, Ceramics Technical gives glass, zinc and mercury, and the GI journal gives tin.</span> <span class="s" data-src="34c338fd f18a7240">The Times of India names zinc and mercury, and Mehta tin and zinc.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Lead, zinc and mercury</p><blockquote class="dr-quote"><p>silvery paint made of crushed lead, zinc, and mercury is used to fill in the grooves of the patterns</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, line 7</p></li>
+</ol>
+<details class="dr-more"><summary>5 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Glass, zinc and mercury</p><blockquote class="dr-quote"><p>A mixture of glass, zinc and mercury (used by goldsmiths) is taken and mixed. This is filled by hand and rubbed with the nail into the etchings made earlier.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 14</p></li>
+<li class="dr-read"><p class="dr-v">Tin</p><blockquote class="dr-quote"><p>It is then incised and tin is rubbed into the incised sections of design, creative silvery patterns.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 9, I) Method of Production, lines 207-208</p></li>
+<li class="dr-read"><p class="dr-v">Zinc and mercury</p><blockquote class="dr-quote"><p>Designs are etched on the dry surface, which is then filled with silver paint that is made from zinc and mercury.</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 9</p></li>
+<li class="dr-read"><p class="dr-v">Tin and zinc</p><blockquote class="dr-quote"><p>The fine black or the black and silvery pottery of Azamgarh has already been mentioned.</p><p>A silvery-black colour is obtained by the addition of tin and zinc.</p></blockquote><p class="dr-by">The Handicrafts and Industrial Arts of India, Pottery chapter, lines 8565-8568; Pottery chapter, lines 8592-8595</p></li>
+<li class="dr-read"><p class="dr-v">Mercury and lead</p><p class="dr-ref">Quoted under <a href="#fig-differ-before-after">Is the pattern cut before the fire, or after it?</a></p><p class="dr-by">Pottery Techniques in Peasant India, 1966, pp. 69-70, lines 2609-2614</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-lead" aria-labelledby="fig-differ-lead-h">
+<h4 class="dr-q" id="fig-differ-lead-h">Is lead still in the paste?</h4>
+<p class="dr-s"><span class="s" data-src="a585e608 2b7069f4">One potter at the Centre’s workshop said lead was used before but has been removed, while another there spoke of preparing the paste of lead, zinc and mercury.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Removed</p><blockquote class="dr-quote"><p>It is not entirely poisonous as such. As explained earlier in the concept, lead was used previously, but that was removed.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 1:26–1:36</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Lead, zinc and mercury, by practice</p><blockquote class="dr-quote"><p>And when doing nakashi, it also comes through practice to know how to carve so that the powder we make fills in properly.</p><p>In designing, preparing the paste of our metals—lead, zinc, and mercury—requires practice as well, to know what proportion to add so that our paste turns out right and fills into it properly.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 7:44–8:23; 7:44–8:23</p></li>
+<li class="dr-read"><p class="dr-v">The metals lead, zinc and mercury</p><blockquote class="dr-quote"><p>Lead zinc mercury, lead zinc mercury metal होता है ये भी use होता है raw material में।</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 0:56–1:01</p></li>
+<li class="dr-read"><p class="dr-v">Some customers hesitate over the lead</p><blockquote class="dr-quote"><p>Like sometimes there is lead, people feel a bit hesitant, thinking, 'No, this is not good.'</p><p>And when we tell customers about the properties of the pot, some feel very strange, saying, 'This contains that? Yuck, yuck, yuck, we will not buy it.'</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 10:05–10:09; 10:09–10:27</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-nail" aria-labelledby="fig-differ-nail-h">
+<h4 class="dr-q" id="fig-differ-nail-h">Nail or thumb?</h4>
+<p class="dr-s"><span class="s" data-src="fb2d41a3 d21e6e77">Ceramics Technical has the inlay rubbed in with the nail, and the Centre’s written process has it rubbed into the grooves with the thumbs.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">With the nail</p><p class="dr-ref">Quoted under <a href="#fig-differ-metals">What is the “silver” made of?</a></p><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 14</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">With the thumb nail</p><p class="dr-ref">Quoted under <a href="#fig-differ-before-after">Is the pattern cut before the fire, or after it?</a></p><p class="dr-by">Azamgarh: a gazetteer being volume XXXIII of the district…, 1911, Chapter II, Pottery, lines 2625-2628</p></li>
+<li class="dr-read"><p class="dr-v">With the thumbs</p><blockquote class="dr-quote"><p>The silver-colored alloy settles into the design indentations, producing the signature contrasting silver-on-black Nizamabad pottery finish.</p><p>A metallic paste mixture (zinc and mercury / lead-mercury blend) is rubbed into the carved grooves using thumbs.</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 2, step 10, Silver Inlay Work; p. 2, step 10, Silver Inlay Work</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-real-silver" aria-labelledby="fig-differ-real-silver-h">
+<h4 class="dr-q" id="fig-differ-real-silver-h">Was the silver ever silver?</h4>
+<p class="dr-s"><span class="s" data-src="bbed20ae db1bae5a">The 1911 gazetteer describes the ware as ornamented with designs in silver foil, and a potter told a 2023 craft report that silver, chandi, replaced mercury for one pot made for the prime minister.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Silver foil</p><p class="dr-ref">Quoted under <a href="#fig-differ-red">Black, or black and red?</a></p><p class="dr-by">Azamgarh: a gazetteer being volume XXXIII of the district…, 1911, Chapter II, Pottery, lines 2616-2619</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Silver foil or, more commonly, an amalgam</p><p class="dr-ref">Quoted under <a href="#fig-differ-before-after">Is the pattern cut before the fire, or after it?</a></p><p class="dr-by">Notes on the industries of the United provinces, 1908, p. 147, para. 208, line 6555; p. 147, para. 208, lines 6555-6556</p></li>
+<li class="dr-read"><p class="dr-v">Chandi, once, for the prime minister</p><blockquote class="dr-quote"><p>when we were making a pot for the prime minister, we used “chandi” instead of mercury as the fillings.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad: Research Report, 2023, Primary research, lines 353-356</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-bidri" aria-labelledby="fig-differ-bidri-h">
+<h4 class="dr-q" id="fig-differ-bidri-h">Bidri’s child, its imitation, or only its look?</h4>
+<p class="dr-s"><span class="s" data-src="45317475 860ceac4">The GI application says the inlay developed through the influence of bidri metalwork, and Watt’s Dictionary calls it a preparation rubbed in in imitation of bidri-ware.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Bidri’s influence</p><blockquote class="dr-quote"><p>The [highly] decorative silver inlay incorporated into the pottery here has developed through the influence of bidri metalwork brought in by the Muslims from Hyderabad.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, H) Proof of Origin, lines 182-184</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">In imitation of bidri</p><blockquote class="dr-quote"><p>Black pottery is, for example, often etched, and a preparation of tin and mercury rubbed into the patterns in imitation of metal bidri-ware.</p></blockquote><p class="dr-by">A Dictionary of the Economic Products of India, Vol. II…, 1889, Vol. II, p. 367, Clay, VI. Materials used for glazing or painting pottery in India</p></li>
+<li class="dr-read"><p class="dr-v">The look of bidri</p><blockquote class="dr-quote"><p>In the North-Western Provinces, the pottery made at Azamgarh has already been mentioned.</p><p>are generally jet black in colour with silvery floral patterns, which give them an appearance of Bidri-[ware]. The process of manufacture is a family secret,</p></blockquote><p class="dr-by">Art-Manufactures of India, 2016, Pottery, p. 284, paragraphs 9359-9362; Pottery, p. 284, paragraphs 9362-9365</p></li>
+<li class="dr-read"><p class="dr-v">Called Bidri work</p><blockquote class="dr-quote"><p>It is also colloquially known as Bidri Work.</p><p>This technique draws inspiration from Bidri craft.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, paragraph 2, line 3; paragraph 2, line 3</p></li>
+<li class="dr-read"><p class="dr-v">Called Bindri, made otherwise</p><blockquote class="dr-quote"><p>Nizamabad's method of pottery making is different from Bidar, but the silver work here is interestingly called 'Bindri'.</p></blockquote><p class="dr-by">Forget the pot and kettle, black is the calling in Nizamabad, 2024, paragraph 15</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-mirror-crafts" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="silver" id="fig-differ-safe" aria-labelledby="fig-differ-safe-h">
+<h4 class="dr-q" id="fig-differ-safe-h">Can one eat from it?</h4>
+<p class="dr-s"><span class="s" data-src="419d5ce8 e96ab13e">IICD says black pottery is as safe for cooking as red earthenware, but Kamaladevi Chattopadhyay wrote that the ware, fired low, is brittle and cannot hold any liquid.</span> <span class="s" data-src="20f45055 bb1acd85">A potter at the Centre’s workshop said the metals go only on pieces for display, and another that some customers refuse a pot once told it holds lead.</span> <span class="s" data-src="4cb3f61e">A 2021 review of Indian cooking practices says earthen cookware has been shown not to leach toxic trace elements into food.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">As safe as red earthenware, but not with nakashi</p><blockquote class="dr-quote"><p>Although, It is suggested not to use black pottery with Nakashi as the engraved patterns are filled with lead, zinc, and mercury which can be harmful.</p><p>The myth about black pottery that it is not safe for cooking as the surface is black. However, it is as safe as the red earthenware used for cooking.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 27; paragraph 27</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Cannot hold any liquid</p><blockquote class="dr-quote"><p>The use of this type of wares is however limited, for as the clay is fired at low temperature, it becomes brittle and cannot hold any liquid.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 11</p></li>
+<li class="dr-read"><p class="dr-v">Metal only on pieces for display</p><blockquote class="dr-quote"><p>For decorative items meant for display, we use it; but for functional items like cups, plates, glasses, or large pots made for cooking, we do black firing, but we will not use that metal process on them</p><p>No, these things, I mean, we only use them for decorative parts.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 1:43–2:04; 1:40–1:43</p></li>
+<li class="dr-read"><p class="dr-v">Earthen cookware does not leach</p><blockquote class="dr-quote"><p>It has been shown that earthen, copper, iron, and soapstone cookwares do not leach toxic trace elements into the food and enhance the sensory qualities without decreasing the food nutrients.</p><p>Saxena, S. et al. (2021). Assessment of Indian cooking practices and cookwares on nutritional security: A review.</p></blockquote><p class="dr-by">Assessment of Indian cooking practices and cookwares on…, 2021, lines 51-52, Abstract; line 59, How to Cite</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-table-shelf" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-temperature" aria-labelledby="fig-differ-temperature-h">
+<h4 class="dr-q" id="fig-differ-temperature-h">How hot is the firing?</h4>
+<p class="dr-s"><span class="s" data-src="d01365f2 1b919d43">Ceramics Technical gives the baking as 750 °C for six to eight hours, while a 2026 review puts the airtight firing at around 600 °C.</span> <span class="s" data-src="5db31663 4f815768">IICD puts the goat dung in when the pit reaches 700 to 800 °C, and a paper’s gas kiln reached 770 °C in 5 hours.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">750 °C</p><blockquote class="dr-quote"><p>It is baked at 750[degrees]C for six to eight hours time.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 14</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Around 600 °C</p><blockquote class="dr-quote"><p>The black pottery of Nizamabad gets the black colour not by any coating, but by going through a special process of firing, where the pots are kept in an airtight Aanva or kiln at a temperature of around 600 °C.</p></blockquote><p class="dr-by">An analysis of challenges and future prospect of…, 2026, p. 188, lines 62-64</p></li>
+<li class="dr-read"><p class="dr-v">700 to 800 °C, then the goat dung</p><blockquote class="dr-quote"><p>When the temperature of the pit reaches 700-800 degrees Celsius, ceramic wool is removed and the lid of the earthen pot is opened. Dried goat dung is put in the earthen pot and the lid is closed again.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 22, The Reduction</p></li>
+<li class="dr-read"><p class="dr-v">770 °C in 5 hours, in a gas kiln</p><blockquote class="dr-quote"><p>We fire the kiln for 5 hours and reach to 770oC. We could make both black and saggar ware as well</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, line 142, The result of our Black Pottery in The Gas Kiln</p></li>
+<li class="dr-read"><p class="dr-v">About 850 °C, in a study</p><blockquote class="dr-quote"><p>The products developed also possessed the highest fired strength of about 400 kg.cm-2 at the firing temperature of about 850°C.</p></blockquote><p class="dr-by">Physico-chemical characterisation of some common clays of…, 1998, abstract, line 4</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-clay-events" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-length" aria-labelledby="fig-differ-length-h">
+<h4 class="dr-q" id="fig-differ-length-h">How long does a firing take?</h4>
+<p class="dr-s">From noon to about 8 p.m. in one account, about 15 days in another: the four accounts stand on one clock in <a class="kv-figref inline" href="#fig-four-clocks" data-fig-ref></a>.</p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Noon to about 8 p.m.</p><blockquote class="dr-quote"><p>Fired at noon; allowed to cool over 6 hours until temperature drops to ~100–200°C by evening (around 8:00 PM).</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 2, step 9, Firing Process</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Cooled after 10 to 12 hours</p><blockquote class="dr-quote"><p>The oven cools down after 10 to 12 hours and then pottery is removed.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 13</p></li>
+<li class="dr-read"><p class="dr-v">Out the next day</p><blockquote class="dr-quote"><p>The product is taken out the next day when the temperature becomes normal.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 22, The Reduction</p></li>
+<li class="dr-read"><p class="dr-v">About 15 days</p><blockquote class="dr-quote"><p>A fuel-intensive method, which involves baking the clay pieces for about 15 days in the furnace or kiln or, aawan, as it is locally called, produces about 300 pieces.</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, line 7</p></li>
+<li class="dr-read"><p class="dr-v">Opened again and again</p><blockquote class="dr-quote"><p>Second thing, when we set up the bhatti (traditional kiln), we have no system to measure the temperature.</p><p>We open and look at it repeatedly to see what we have to put in now. Whether any upla (cow dung cake) is falling short or not. If it is falling short, then we will add more, something like that.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 5:27–5:56; 5:59–6:08</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-four-clocks" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-fuel" aria-labelledby="fig-differ-fuel-h">
+<h4 class="dr-q" id="fig-differ-fuel-h">What burns around the pots?</h4>
+<p class="dr-s"><span class="s" data-src="cca7886a abb5d206 64c9b010">The Centre’s written process packs goat-dung cakes, siai, round the pots; the GI journal names cow dung; and the Times of India names rice husks.</span> <span class="s" data-src="882b97a4 032106bc">Ceramics Technical packs the earthen pot with wood, cow dung and sawdust, and the 1903 Delhi catalogue fires the closed jar beside damp straw and cow-dung or oil cake.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Goat-dung cakes, siai</p><blockquote class="dr-quote"><p>Engraved pots are placed inside a large clay pot furnace.</p><p>Siai (goat dung) generates dense smoke inside the sealed environment, turning the pottery deep black.</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 2, step 9, Firing Process; p. 2, step 9, Firing Process</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Cow dung</p><blockquote class="dr-quote"><p>Designs are etched or painted, and the objects fired in ovens fuelled with cow dung.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 9, I) Method of Production, line 194</p></li>
+<li class="dr-read"><p class="dr-v">Rice husks</p><blockquote class="dr-quote"><p>the articles are fired in enclosed kiln with rice husks</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 9</p></li>
+<li class="dr-read"><p class="dr-v">Wood, cow dung and sawdust</p><blockquote class="dr-quote"><p>The pieces to be baked are stacked in an earthen pot and filled with wooden pieces, cow dung and saw dust in the empty spaces. The mouth of the pot is then sealed. This is then lowered into the woodfired kiln and allowed to bake.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 14</p></li>
+<li class="dr-read"><p class="dr-v">Damp straw and cow-dung or oil cake</p><blockquote class="dr-quote"><p>In the finer work of Sewan and Azamgarh, the articles are fired within a closed jar so as to prevent contact with the flame, the jar being placed within the kiln. Alongside of the articles that are to be blackened is usually placed some damp straw and cow-dung or oil cake.</p></blockquote><p class="dr-by">Indian Art at Delhi, 1903: the official catalogue of the…, 1903, p. 85, Black Pottery</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-kiln" aria-labelledby="fig-differ-kiln-h">
+<h4 class="dr-q" id="fig-differ-kiln-h">What is the kiln?</h4>
+<p class="dr-s"><span class="s" data-src="9495bd52 4bfbda0e">One account sets the pots in a saggar called the Kunda inside a pit covered with cow dung, and a paper closes such a chamber with a metal lid under a ceramic fibre blanket.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">A pit and its Kunda</p><blockquote class="dr-quote"><p>For making this kiln, dig the ground, about one meter in diameter, and one meter in depth, cover it with cow dung. The saggar or chamber(Kunda), is 40 cm in diameter and 70 cm in depth.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 77-78, Baking Process, Using Saggar</p></li>
+</ol>
+<details class="dr-more"><summary>5 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A chamber under a metal lid</p><blockquote class="dr-quote"><p>Inside the chamber put, cow dung chunks along with the pots. Then cover the saggar with a metal lid, again cover the entire kiln with cow dung. On the top, one layer of ceramic fiber blanket is put.</p><p>They fire the cow dung outside the chamber</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 78-80, Baking Process, Using Saggar; line 80, Baking Process, Using Saggar</p></li>
+<li class="dr-read"><p class="dr-v">A closed jar within the kiln</p><p class="dr-ref">Quoted under <a href="#fig-differ-fuel">What burns around the pots?</a></p><p class="dr-by">Indian Art at Delhi, 1903: the official catalogue of the…, 1903, p. 85, Black Pottery</p></li>
+<li class="dr-read"><p class="dr-v">An airtight Aanva</p><p class="dr-ref">Quoted under <a href="#fig-differ-temperature">How hot is the firing?</a></p><p class="dr-by">An analysis of challenges and future prospect of…, 2026, p. 188, lines 62-64</p></li>
+<li class="dr-read"><p class="dr-v">A sealed iron vessel</p><blockquote class="dr-quote"><p>It is then fired in a sealed iron vessel along with cow dung, straw, and wood chips.</p></blockquote><p class="dr-by">NIT Rourkela’s new green technology to revive India’s…, 2025, paragraph 14</p></li>
+<li class="dr-read"><p class="dr-v">A jar for small articles only</p><blockquote class="dr-quote"><p>The potters of North-western India know a slightly different method when they have to make black polished ornamental wares.</p><p>When the pot cools down, the articles are removed. They will be shining jet black. Obviously, only small articles can be fired by this method.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 129, Firing under reduction atmosphere</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-five-fires" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-black" aria-labelledby="fig-differ-black-h">
+<h4 class="dr-q" id="fig-differ-black-h">What makes the black?</h4>
+<p class="dr-s">Smoke, a black oxide, oilseed cake, carbon or reduced iron: the sources’ explanations, each sent to the chemistry it names, are in <a class="kv-figref inline" href="#fig-four-explanations" data-fig-ref></a>, and the two blacks themselves in <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a>.</p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Trapped smoke</p><blockquote class="dr-quote"><p>The smoke that is generated in the process imparts the black colour.</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 9</p></li>
+</ol>
+<details class="dr-more"><summary>5 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A black oxide</p><blockquote class="dr-quote"><p>After this the dried pottery is polished with a vegetable matter, when fired, creates a black oxide, which gives the glowing black polished surface.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 9, J) Uniqueness, lines 231-232</p></li>
+<li class="dr-read"><p class="dr-v">Mustard oilseed cake</p><blockquote class="dr-quote"><p>the black and silvery pottery of Azimghar in the North-Western Provinces,</p><p>is generally feeble and rickety in form, and insipid and meretricious in decoration, defects to which its fine black color, obtained by baking it with mustard oilseed cake, gives the greater prominence.</p></blockquote><p class="dr-by">The Industrial Arts of India, 1884, Part II, Pottery, p. 388, lines 5180-5183; Part II, Pottery, p. 388, lines 5190-5193</p></li>
+<li class="dr-read"><p class="dr-v">Carbon stuck to the surface</p><blockquote class="dr-quote"><p>Dried goat dung is put in the earthen pot and the lid is closed again. The oxygen supply diminishes and carbon created in the earthen pots sticks to the product's surface.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 22, The Reduction</p></li>
+<li class="dr-read"><p class="dr-v">Iron as Fe₃O₄</p><blockquote class="dr-quote"><p>In oxidation, iron in slip and clay is present in the form of Fe2O3 (Ferric Oxide), and the color of the surface of the wares is red, but, in a reduction environment, the iron changes to Iron (III) Oxide or Ferroso ferric oxide (Fe3O4).</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 84-86, Reduction Atmosphere</p></li>
+<li class="dr-read"><p class="dr-v">Ground black pebbles</p><blockquote class="dr-quote"><p>The black colour is produced by grinding up black pebbles in a hand-mill, mixing the powder with gum or paste, and applying it to the unbaked vessel with a brush. The mixture is dark-brown before baking and turns black under the action of the fire.</p></blockquote><p class="dr-by">Azamgarh: a gazetteer being volume XXXIII of the district…, 1911, Chapter II, Pottery, lines 2619-2622</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-four-explanations" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-goat" aria-labelledby="fig-differ-goat-h">
+<h4 class="dr-q" id="fig-differ-goat-h">Goat dung: in the clay, or around it?</h4>
+<p class="dr-s"><span class="s" data-src="0e33358e cca7886a">The GI journal says the clay is mixed with goat excreta, while the Centre’s written process puts goat-dung cakes beneath and around the pots in the fire.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Mixed into the clay</p><blockquote class="dr-quote"><p>and mixed with widely available local product goat excreta.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 9, I) Method of Production, line 192</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Small enough to reach the small pots</p><blockquote class="dr-quote"><p>So that is why we use this goat dung. We can use it; we can use kanda too.</p><p>We use kanda. We use kanda, but kanda is large. If it needs to reach all the way down around our pots, it won't be able to reach. This is small in size, so it goes all the way down.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 11:10–11:14; 11:01–11:09</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-red" aria-labelledby="fig-differ-red-h">
+<h4 class="dr-q" id="fig-differ-red-h">Black, or black and red?</h4>
+<p class="dr-s"><span class="s" data-src="bbed20ae b0de1b0e">The 1911 gazetteer calls the ware black or reddish brown, and Pottery Techniques in Peasant India says the same slip comes out red after oxidation and black under reduction.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Black or reddish brown</p><blockquote class="dr-quote"><p>The pottery is a black or reddish brown ware, ornamented with designs in silver foil.</p></blockquote><p class="dr-by">Azamgarh: a gazetteer being volume XXXIII of the district…, 1911, Chapter II, Pottery, lines 2616-2619</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Red in oxidation, black in reduction</p><blockquote class="dr-quote"><p>The application of this slip is the secret of the highly lustrous red and black pottery of Nizambad potters for which they are famous all over northern India.</p><p>When the slipped pots are fired, they get highly lustrous red or black according to the condition of firing. After oxidation, the pot comes out red, and under reduction temperature firing the same slip may give a shining black colour to the pot.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 66, lines 2467-2470; p. 67, lines 2502-2505</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-close-the-lid" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="fire" id="fig-differ-finish" aria-labelledby="fig-differ-finish-h">
+<h4 class="dr-q" id="fig-differ-finish-h">Oil before the fire, or lacquer after it?</h4>
+<p class="dr-s"><span class="s" data-src="33ca3bf8 d6c2bbc9">Mustard oil is rubbed on before the firing, one account says, while another coats some vessels with lacquer while they are still hot from the kiln.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Mustard oil, before the fire</p><blockquote class="dr-quote"><p>Mustard oil is then rubbed on it to make it shinier.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 11</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Lacquer, hot from the kiln</p><blockquote class="dr-quote"><p>To lend a glossy look to the products, some vessels are coated with lacquer when still hot.</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 9</p></li>
+<li class="dr-read"><p class="dr-v">A lacquer shine after the firing</p><blockquote class="dr-quote"><p>फिर नक्काशी के बाद इसे बंद एवं कम-ऑक्सीजन वाले वातावरण में भट्ठी में पकाया जाता है,</p><p>इसके बाद सतह पर लाख की चमक और नक्काशीदार डिजाइनों में धात्विक रंग भरकर फिनिशिंग की जाती है।</p></blockquote><p class="dr-by">Azamgarh - Black Pottery | ODOP Portal, 2026, ODOP Products, Black Pottery, Hindi description, sentence 3; ODOP Products, Black Pottery, Hindi description, sentence 4</p></li>
+<li class="dr-read"><p class="dr-v">Oiled and baked again</p><blockquote class="dr-quote"><p>After following these procedures, the clay wares are then set to smoke firing which gives them the black luster. After creating the objects, the items are rubbed with oil and then baked once again. The grooves of the design are then fill ed in by hand with a fine silvery powder.</p><p>After the clay moul d is given a desired shape, the items are baked in fire and then are washed with powered vegetable matter. The surface is then burnished with mustard oil after which a sh arp twig is used fo r decoration.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, F) Description of the Goods, lines 156-159; p. 8, F) Description of the Goods, lines 153-155</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-mustard-oil" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-slip-name" aria-labelledby="fig-differ-slip-name-h">
+<h4 class="dr-q" id="fig-differ-slip-name-h">Kabiz, kavish, kavis or kabeez?</h4>
+<p class="dr-s"><span class="s" data-src="da05d1c5 8b9b0612 fc4e26b3">Handmade in India calls the slip kabiz, a potter at the Centre’s workshop calls it kavish, and another potter kavis.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Kabiz</p><blockquote class="dr-quote"><p>The kabiz (clay slip) contains, among other things, mango bark, bamboo leaves and adusath leaves</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 15</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Kavish, काविश</p><blockquote class="dr-quote"><p>In this, there is mango bark, bamboo leaves, araus leaves, and soda. We mix this. After mixing, we soak it.</p><p>इसको काविश काविश नाम है। इसमें आम की छाल होती है, बांस की पत्ती होती है, अड़हौस की पत्ती होती है और सोडा होता है।</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 13:23–15:12; 13:23–15:12</p></li>
+<li class="dr-read"><p class="dr-v">Kavis</p><blockquote class="dr-quote"><p>Kavis, a colour made using clay and water, is applied and the pottery is then left to dry.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 11</p></li>
+<li class="dr-read"><p class="dr-v">Kabeez, as mango bark</p><blockquote class="dr-quote"><p>washed with a mud slip made of Kabeez or mango bark</p></blockquote><p class="dr-by">Nizamabad Black Pottery, line 3</p></li>
+<li class="dr-read"><p class="dr-v">Kabbish</p><blockquote class="dr-quote"><p>Kabbish is applied by dipping or pouring the piece. After the application, the piece is kept in the Sun for drying. This ensures a smooth layer is formed on the surface of the product.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 14, The Luster</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-cake-to-dip" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-slip-colour" aria-labelledby="fig-differ-slip-colour-h">
+<h4 class="dr-q" id="fig-differ-slip-colour-h">Is the slip’s soil red or yellow?</h4>
+<p class="dr-s"><span class="s" data-src="206a3f4f eb87a8c7 a929bba6">The Centre’s written process calls the kabiz a lustrous red soil, while a potter there finds it at dawn by a yellow shine, and Ceramics Technical calls it a yellow mud, peeli mithi.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">A lustrous red soil</p><blockquote class="dr-quote"><p>A special lustrous red soil called Kabiz is harvested from a local temple site (Avantika Dham / Kotila).</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, step 6, Application of Kabiz Coating</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">It shines in the dark, a little red</p><blockquote class="dr-quote"><p>What happens in the dark? In the dark it shines, it shines a bit red.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 4:21–4:24</p></li>
+<li class="dr-read"><p class="dr-v">A yellow shine at dawn</p><blockquote class="dr-quote"><p>When we go at 4:00 in the morning at dawn, that yellow shine, like it looks different from the other clay.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 6:07–6:16</p></li>
+<li class="dr-read"><p class="dr-v">A yellow mud</p><blockquote class="dr-quote"><p>The solution is made using a local peeli mithi or yellow mud which is similar to fueller's earth. To the solution apart from the peeli mithi, proportions of mango bark, natural leaves and caustic soda are added.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 12</p></li>
+<li class="dr-read"><p class="dr-v">A yellow levigated ochre</p><blockquote class="dr-quote"><p>Kabis is a yellow levigated ochre.. It is powdered and sifted before other ingredients are mixed.</p><p>The preparation of bani and kabis is little different. They are yellow levigatal ochre and sometimes available in a tank bed.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 65, lines 2453-2454; p. 65, lines 2440-2442</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-before-dawn" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-slip-recipe" aria-labelledby="fig-differ-slip-recipe-h">
+<h4 class="dr-q" id="fig-differ-slip-recipe-h">What goes into the slip?</h4>
+<p class="dr-s"><span class="s" data-src="d76c9e2c 5181f406 6b55224c">A potter at the Centre’s workshop adds mango bark, bamboo and araus leaves and soda to each sack, a paper weighs out yellow clay and mango bark, and an 1895 monograph names reh, mango bark or catechu and babul gum.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">By the sack</p><blockquote class="dr-quote"><p>3 kg Amkar (dry mango tree bark).</p><p>Recipe (per bag of Kabiz soil):</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, step 6, Recipe; p. 1, step 6, Recipe</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">By the kilogram</p><blockquote class="dr-quote"><p>The materials for this slip are 30 kilograms of yellow clay, 5 kilograms of the bark of mango tree, 1 kilogram each of bamboo and Aarush leaves, and 350 grams of Khar soda</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 64-65, Appling The Slip</p></li>
+<li class="dr-read"><p class="dr-v">Reh, mango bark or catechu, babul gum</p><blockquote class="dr-quote"><p>The coloured earth called kabiz is prepared for application by admixture with the saline earth called reh, pounded mango bark or catechu and babul gum.</p><p>These are all pounded in a mortar mixed with rain water or pond water, never with well water, and left to ferment in a pot for three days.</p></blockquote><p class="dr-by">Monograph on the Pottery and Glass Industries of the…, 1895, chapter on clays, paragraphs 468-471; chapter on clays, paragraphs 471-474</p></li>
+<li class="dr-read"><p class="dr-v">Fine clay, bark, bamboo and adhatoda leaf</p><blockquote class="dr-quote"><p>This slip was made of organic material like very fine clay, mango tree bark, bamboo leaf, leaf of Ahhatoda zeglanica medic and natural soda called reh.</p><p>It is a pre-fired slip or kabiz of black ware of modern times from Nizamabad (Azamgarh, Uttar Pradesh).</p></blockquote><p class="dr-by">Analysing the Black Polished Pottery of…, 2018, p. 2377, sample no. 10 (continued); p. 2376, sample no. 10</p></li>
+<li class="dr-read"><p class="dr-v">Bark, bamboo leaves, terracotta clay, soda</p><blockquote class="dr-quote"><p>Kabbish is a clay slip, prepared from locally available ingredients – mango bark, bamboo leaves, and fine local terracotta clay. All the ingredients are soaked in water with some soda. After some days it is beaten with mortar and pestle until it becomes fine.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 13, The Luster</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-sack-recipe" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-soda" aria-labelledby="fig-differ-soda-h">
+<h4 class="dr-q" id="fig-differ-soda-h">Reh, or soda?</h4>
+<p class="dr-s"><span class="s" data-src="59812010 a71d4e0a">A potter at the Centre’s workshop said reh water was once added and soda is used now, while the Current Science study names the soda in the kabiz as a natural soda called reh.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Reh once, soda now</p><blockquote class="dr-quote"><p>So that same washing soda now, so we use it with soda. Now reh is not even available.</p><p>Where land becomes barren and all, in fields where whatever you sow, scatter, where grain and all does not grow, bringing reh from there, we used its water. Now that is not available.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 8:53–8:59; 8:22–8:52</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Soda powder, a detergent</p><blockquote class="dr-quote"><p>Soda powder (detergent powder) to extract leaf and bark resins.</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, step 6, Recipe</p></li>
+<li class="dr-read"><p class="dr-v">Natural soda, reh</p><p class="dr-ref">Quoted under <a href="#fig-differ-slip-recipe">What goes into the slip?</a></p><p class="dr-by">Analysing the Black Polished Pottery of…, 2018, p. 2377, sample no. 10 (continued); p. 2376, sample no. 10</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-reh-to-soda" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-slip-time" aria-labelledby="fig-differ-slip-time-h">
+<h4 class="dr-q" id="fig-differ-slip-time-h">Hours, days or a fortnight for the slip?</h4>
+<p class="dr-s"><span class="s" data-src="b6b3d53a 5f1756a2">A potter at the Centre’s workshop leaves the dissolved kavish seven or eight hours, while Pottery Techniques in Peasant India soured the kabis for about a fortnight.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Seven or eight hours</p><blockquote class="dr-quote"><p>Taking that, we do the coating by dipping.</p><p>We keep it for 8 hours, 7 hours. The main part, its colour, remains on top. The rest, which is not of use to us, goes down and settles, it accumulates.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 13:23–15:12; 13:23–15:12</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About a fortnight</p><blockquote class="dr-quote"><p>The potters of Nizambad (Uttar Pradesh) prepare a very good quality of slip by souring the following ingredients</p><p>All these leaves, bark and yellow levigated ochre are thoroughly mixed with the decanted water. The fluid is allowed to sour for about a fortnight or so and then dried in the sun. When fully desiccated, it is pulverised and sifted.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 65, lines 2446-2447; p. 66, lines 2459-2466</p></li>
+<li class="dr-read"><p class="dr-v">After some days</p><p class="dr-ref">Quoted under <a href="#fig-differ-slip-recipe">What goes into the slip?</a></p><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 13, The Luster</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-settling-bucket" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-clay-rest" aria-labelledby="fig-differ-clay-rest-h">
+<h4 class="dr-q" id="fig-differ-clay-rest-h">How long does the filtered clay rest?</h4>
+<p class="dr-s"><span class="s" data-src="5ddc089d 91c88c32">A potter at the Centre’s workshop leaves the filtered clay about a week, and another said that in very hot weather it is ready in 3 to 4 days.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">About a week</p><blockquote class="dr-quote"><p>Now we leave it for a week. When about 50% of its water dries up, it becomes workable for us. It becomes fit for shaping on the chakka (potter's wheel).</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 0:49–2:51</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">3 to 4 days in heat</p><blockquote class="dr-quote"><p>It depends on the weather. If it is very hot, our clay gets ready in 3 to 4 days.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 11:50–12:53</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-lump-to-pinda" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-kharad" aria-labelledby="fig-differ-kharad-h">
+<h4 class="dr-q" id="fig-differ-kharad-h">How dry before kharad?</h4>
+<p class="dr-s"><span class="s" data-src="e3a4862f 1026a363">The Centre’s written process rests the shaped pot 25 minutes before kharad, while another account dries it partly in the sun first.</span> <span class="s" data-src="100e057e a030f8a2">A craft report dries the pots in the sun at least 4 days before the wheel scrapes them, and Folkartopedia leaves the pot a day to firm.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">25 minutes in a room</p><blockquote class="dr-quote"><p>Placed in a room for 25 minutes to allow initial moisture loss.</p><p>Undergoes Kharad (turning/scraping) using tools and stones to smooth uneven surfaces.</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, step 4, Trimming &amp; Surface Smoothing (Kharad); p. 1, step 4, Trimming &amp; Surface Smoothing (Kharad)</p></li>
+</ol>
+<details class="dr-more"><summary>5 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Partly sun-dried</p><blockquote class="dr-quote"><p>A second round on the potter's wheel ensures removal, via scraping, of any anomalies in the shape</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, line 6</p></li>
+<li class="dr-read"><p class="dr-v">Turned when semi-dried</p><blockquote class="dr-quote"><p>In the black pottery of Azamgarh, the potter's wheel is used to build a product. When the forms are in the semi-dried stage, a process of turning is done to remove the excess clay and then it is burnished with a smooth stone.</p><p>After burnishing the forms are finished and rubbed with a muslin cloth and kept in the Sun for drying.</p></blockquote><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 9, The Making; paragraph 10, The Making</p></li>
+<li class="dr-read"><p class="dr-v">At least 4 days in the sun</p><blockquote class="dr-quote"><p>The drying process lasts for at least 4 days After drying sufficiently, the potter's wheel is pulled back out to scrape off any uneven. or unwanted layer.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad: Research Report, 2023, From earth to art, lines 211-216</p></li>
+<li class="dr-read"><p class="dr-v">Left for a day</p><blockquote class="dr-quote"><p>After giving the final shape on the wheel, the pot is left for a day to dry and gain a firm shape.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad-Azamgarh, Uttar Pradesh, 2021, paragraph 5</p></li>
+<li class="dr-read"><p class="dr-v">Several days, then oiled, then turned</p><blockquote class="dr-quote"><p>A second round on the potter's wheel ensures removal, via scraping, of any anomalies in the shape, etc.</p><p>Once the product is taken off the potter's wheel, it is sun-dried for several days, and then a layer of mustard oil is applied to strengthen it and create lustre.</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, paragraph 6; paragraph 6</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-kharad" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-polish" aria-labelledby="fig-differ-polish-h">
+<h4 class="dr-q" id="fig-differ-polish-h">What polishes the pot?</h4>
+<p class="dr-s"><span class="s" data-src="f9f19f01 73a732a5">Pottery Techniques in Peasant India has the oiled pot rubbed with woollen cloth, and adds that potters sometimes oil a polishing tool of pebble or glass beads instead.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Woollen cloth, like a shoe</p><blockquote class="dr-quote"><p>The potters of Nizambad (Uttar Pradesh) and Patan (Gujarat) make highly polished red or black pottery. The pot is first treated with kabis slip, and when dry, its surface is annointed with mustard oil and thoroughly rubbed by a piece of woollen cloth.</p><p>The polishing is done in the same way as in the case of the shoe and continues till the surface of the pot becomes glossy.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 68, lines 2542-2547; p. 68, lines 2542-2547</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Pebble or glass beads</p><blockquote class="dr-quote"><p>Instead of anointing the surface of the pot, sometimes the polishing tool of pebble or glass beads is besmeared with oil.</p><p>The potters of Nizambad (Uttar Pradesh) and Patan (Gujarat) make highly polished red or black pottery. The pot is first treated with kabis slip, and when dry, its surface is annointed with mustard oil and thoroughly rubbed by a piece of woollen cloth.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 68, lines 2542-2549; p. 68, lines 2542-2549</p></li>
+<li class="dr-read"><p class="dr-v">A smooth stone, then muslin</p><p class="dr-ref">Quoted under <a href="#fig-differ-kharad">How dry before kharad?</a></p><p class="dr-by">Insights on Black Pottery by Master Craftsperson at IICD, 2020, paragraph 9, The Making; paragraph 10, The Making</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-ghont-particles" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-tool" aria-labelledby="fig-differ-tool-h">
+<h4 class="dr-q" id="fig-differ-tool-h">Needle, twig or kalam?</h4>
+<p class="dr-s"><span class="s" data-src="566c2f4a b65e3c7c 07f109a8">One account draws the patterns with a fine iron needle, another incises them with a sharp twig, and a third names the long, thin metal needle Kalam.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">A fine iron needle</p><blockquote class="dr-quote"><p>using a fine needle, carve the patterns on the dried clay</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, line 6</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A sharp twig</p><blockquote class="dr-quote"><p>Black clay pottery from Uttar Pradesh is made in Nizamabad, in the Azamgarh area. Sharp twigs are used to make floral-patterned geometric grooves.</p></blockquote><p class="dr-by">Traditional Knowledge of Pottery Technology: An…, p. 594, lines 263-264</p></li>
+<li class="dr-read"><p class="dr-v">The Kalam</p><blockquote class="dr-quote"><p>Potters scratch the surface of the slip with the help of a long and thin metal needle (Kalam) and make different motifs and patterns. It is the Sgraffito technique, which is called Nakashi among the potters</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 73-74, Making patterns</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-four-tools" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-designs" aria-labelledby="fig-differ-designs-h">
+<h4 class="dr-q" id="fig-differ-designs-h">Where do the designs come from?</h4>
+<p class="dr-s"><span class="s" data-src="c3e06062 3f5a7d50 00673f83">The designs are mostly drawn freehand, Handmade in India derives the motifs from nature, and one potter takes his from the internet, films and customers.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Freehand</p><blockquote class="dr-quote"><p>A sharp tool is commonly used for engraving on the pot. This is commonly referred to as naqqashi. The designs used vary but mostly are done freehand sans any tracing.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 13</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">From nature</p><blockquote class="dr-quote"><p>The motifs are derived from nature.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 15</p></li>
+<li class="dr-read"><p class="dr-v">From the internet, films, customers</p><blockquote class="dr-quote"><p>For design, he takes inspiration from the Internet, movies, and the customers.</p></blockquote><p class="dr-by">People Behind Black Pottery of Nizamabad, 2021, paragraph 19</p></li>
+<li class="dr-read"><p class="dr-v">Gujarat’s designs, then a Grecian style</p><blockquote class="dr-quote"><p>The case of this pottery is nearly as hopeless as that of Chunar. The potters, who retained until the beginning of the century the traditional designs which they brought with them from Gujarat, have now been taught a Grecian style from which they cannot free themselves.</p></blockquote><p class="dr-by">Monograph on the Pottery and Glass Industries of the…, 1895, Section II, Nizamabad pottery (Azamgarh), paragraphs 874-877</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-fifty-designs" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-months" aria-labelledby="fig-differ-months-h">
+<h4 class="dr-q" id="fig-differ-months-h">Which months is the clay dug?</h4>
+<p class="dr-s"><span class="s" data-src="84bd0fe3 3bc59afb">One account digs the pond clay in April and May, and a potter at the Centre’s workshop in March and April.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">April and May</p><blockquote class="dr-quote"><p>In Nizamabad, potters dig out clay from ponds during the dry months of April and May and store it inside their houses for use throughout the year.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 10</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">March and April</p><blockquote class="dr-quote"><p>It will be available during summer, March-April. At this time, the water in the pond will be dried up, only then do we take out 10 trolleys, 5 trolleys, as much as anyone requires, and get it dumped at some place.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 9:07–10:14</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-potters-year" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-age" aria-labelledby="fig-differ-age-h">
+<h4 class="dr-q" id="fig-differ-age-h">How old is the craft?</h4>
+<p class="dr-s"><span class="s" data-src="8c52eb17 64db6067 7b44e898">It is usually said to be more than 500 years old, an artisan told News18 about 700, and the GI application dates the potters’ arrival to early in the 19th century.</span> <span class="s" data-src="79ab0bb4 776d34f0">A potter told the Times of India the potters migrated over 300 years ago, under Aurangzeb, and Handmade in India puts it 400 years ago.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">More than 500 years</p><blockquote class="dr-quote"><p>It is usually said that the craft is more than 500 years old.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, paragraph 5, line 6</p></li>
+</ol>
+<details class="dr-more"><summary>5 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About 700 years</p><blockquote class="dr-quote"><p>[एक कारीगर लोकल 18 से बताते हैं कि] ब्लैक पॉटरी के बर्तन बनाने की परंपरा पूर्वजों के समय से चली आ रही है. यह कला लगभग 700 साल पुरानी है.</p></blockquote><p class="dr-by">मिट्टी को खास धुएं से देते हैं काला रंग, विदेशों तक पहुंच…, 2026, paragraph 6</p></li>
+<li class="dr-read"><p class="dr-v">Over 300 years, under Aurangzeb</p><blockquote class="dr-quote"><p>Over 300 years ago during the reign of Mughal Emperor Aurangzeb, some clay potters from Kutch (Gujarat) had migrated to Azamgarh and settled at Nizamabad to earn living.</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 4</p></li>
+<li class="dr-read"><p class="dr-v">400 years</p><blockquote class="dr-quote"><p>According to historical accounts the art of black pottery came from Gujarat. The ancestors of the potters had accompanied Abdul Farah Nizamabadi to the village during the reign of Emperor Alamgarh, 400 years ago.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, paragraph 5, line 6</p></li>
+<li class="dr-read"><p class="dr-v">About 500 years</p><blockquote class="dr-quote"><p>[His] ancestors came from Gujarat, he says, about 500 years back and settled in what is now Uttar Pradesh.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 2</p></li>
+<li class="dr-read"><p class="dr-v">Early in the 19th century</p><blockquote class="dr-quote"><p>Early in the 19th century one of its feudal rulers invited potters from Gujarat to come and live here in exchange for land.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, H) Proof of Origin, lines 177-179</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-six-ages" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-who-brought" aria-labelledby="fig-differ-who-brought-h">
+<h4 class="dr-q" id="fig-differ-who-brought-h">Who brought the craft from Gujarat?</h4>
+<p class="dr-s"><span class="s" data-src="bbe921a2 c1dd7847 53d78664">The Centre’s written process traces it to three potters who migrated from Kutch, a book quoted by The Wire to Abdul Farah, Qazi of Gujarat and Sarkhej in 1696 and 1697, and a paper to a Nawab of Azamgarh a hundred years ago.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Three potters from Kutch</p><blockquote class="dr-quote"><p>The Nizamabad branch specialized in traditional black pottery.</p><p>Another family branch settled in Gorakhpur, focusing on terracotta work (crafting clay elephants, horses, etc.).</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, History and Origin; p. 1, History and Origin</p></li>
+</ol>
+<details class="dr-more"><summary>4 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A qazi under Aurangzeb</p><blockquote class="dr-quote"><p>It is believed that black pottery took root in Nizamabad due to a qazi's efforts during the rule of the Mughal emperor Aurangzeb. The qazi brought the art and craft of black pottery from Kutch, Gujarat, where it was first developed.</p></blockquote><p class="dr-by">All About The GI-Tagged Nizamabad Black Pottery, 2023, line 3</p></li>
+<li class="dr-read"><p class="dr-v">Abdul Farah, Qazi of Gujarat</p><blockquote class="dr-quote"><p>Between 1696 and 1697, Abdul Farah was the Qazi of Gujarat and Sarkhej. Qazi Abdul Farah brought along some black clay artisans of Gujarat to Nizamabad town.</p><p>Over a period of time, their descendants in the town's Prajapati community acquired and developed the art to its current form.</p></blockquote><p class="dr-by">Makers of Azamgarh’s Famous Black Clayware Are Having to…, 2022, paragraph 3; paragraph 3</p></li>
+<li class="dr-read"><p class="dr-v">A feudal ruler, for land</p><p class="dr-ref">Quoted under <a href="#fig-differ-age">How old is the craft?</a></p><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, H) Proof of Origin, lines 177-179</p></li>
+<li class="dr-read"><p class="dr-v">The Nawab of Azamgarh</p><blockquote class="dr-quote"><p>Mesmerized by its elegance, the Nawab pursued the King to send a few potters to Azamgarh.</p><p>A hundreds years ago, the Nawab of Azamgarh on a visit to the Kingdom of Kutch, received an exquisite artefact of black pottery as a souvenir from the King.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 26-28; lines 22-25</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-from-kutch" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-how-many" aria-labelledby="fig-differ-how-many-h">
+<h4 class="dr-q" id="fig-differ-how-many-h">How many families make it?</h4>
+<p class="dr-s"><span class="s" data-src="55fb59c4 a79aef3a 4f10a3e4">The 1961 census monograph reported thirty families, the GI’s statement of case about 45 still in the colony, and a 2020 report about 250.</span> <span class="s" data-src="8aed2193 99a257d1">A potter told Rashmi Pratap only two of over 200 families continue, while a 2025 review counts more than 500 registered pottery artists with their families.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Thirty families, 1961</p><blockquote class="dr-quote"><p>Thirty families were reported to be engaged [in] pro-</p><p>duction of pottery-ware at [Nizamabad].</p></blockquote><p class="dr-by">Handicrafts Survey Monograph No-3, Pottery Industry In…, 2014, p. 8, line 1458; p. 9, line 1462</p></li>
+</ol>
+<details class="dr-more"><summary>8 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About 45 families</p><blockquote class="dr-quote"><p>There are about 45 families still living in the colony which is gradually diminishing; in the last 25 years, 60 families have already left to find work elsewhere.</p></blockquote><p class="dr-by">Statement of Case for Nizamabad Black Clay Pottery of Uttar…, 2014, paragraph 4, lines 41-44</p></li>
+<li class="dr-read"><p class="dr-v">About 250 families</p><blockquote class="dr-quote"><p>Centuries later, the descendants of those craftspeople, about 250 families, continue to make black pottery vases, tea pots, jars, utensils and decorative items for the domestic as well as overseas markets.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, paragraph 5</p></li>
+<li class="dr-read"><p class="dr-v">Of over 200, two continue</p><blockquote class="dr-quote"><p>There was no market for black pottery and while there were over 200 families once practicing the craft here, all the youngsters left for bigger cities since no one was buying our products. Only two families continued to practice the craft.</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, paragraph 16</p></li>
+<li class="dr-read"><p class="dr-v">More than 500 registered artists</p><blockquote class="dr-quote"><p>where about more than 500 registered pottery artists with their families are working relentlessly to keep the tradition on track.</p></blockquote><p class="dr-by">An analysis of challenges and future prospect of…, 2026, p. 188, lines 49-50</p></li>
+<li class="dr-read"><p class="dr-v">200 families, 40 to 50% shifted</p><blockquote class="dr-quote"><p>Initially there were 200 families performing this craft, However now 40 to 50% of the families have shifted to making karva chauth matkas.</p></blockquote><p class="dr-by">Black Pottery of Nizamabad: Research Report, 2023, Primary research, lines 321-324</p></li>
+<li class="dr-read"><p class="dr-v">350 units, 800 employed</p><blockquote class="dr-quote"><p>3 No. of functional units in the clusters 350</p><p>6 Employment in Cluster 800</p></blockquote><p class="dr-by">District Industrial Profile of Azamgarh district, 2012, section 4.2.1, lines 517-519; section 4.2.1, line 524</p></li>
+<li class="dr-read"><p class="dr-v">About 200 artisans</p><blockquote class="dr-quote"><p>निजामाबाद के 200 से अधिक अनुभवी शिल्पकार अपनी पारंपरिक कला को पीढ़ी-दर-पीढ़ी जीवंत रखे हुए हैं।</p></blockquote><p class="dr-by">Azamgarh News: ब्लैक पाटरी को नया आयाम दे रहीं निजामाबाद की…, 2026, paragraph 7</p></li>
+<li class="dr-read"><p class="dr-v">Around 500 registered artists</p><blockquote class="dr-quote"><p>Following international exposure in recent times, the black pottery craft has gained some traction and brought some steady income to around 500 registered artists - most of them from the Prajapati caste - who are engaged in making it.</p></blockquote><p class="dr-by">Forget the pot and kettle, black is the calling in Nizamabad, 2024, paragraph 6</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-how-many" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-gi-year" aria-labelledby="fig-differ-gi-year-h">
+<h4 class="dr-q" id="fig-differ-gi-year-h">When did it become a GI?</h4>
+<p class="dr-s"><span class="s" data-src="98c4bb03 8af3eaeb">One source gives 2015 for its GI tag, and a conference paper says the tag was granted in 2013.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">2015</p><blockquote class="dr-quote"><p>This black beauty was awarded the GI tag in 2015.</p></blockquote><p class="dr-by">Nizamabad Black Pottery: GI product details, paragraph 3</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">2013</p><blockquote class="dr-quote"><p>The government of India in the year 2013 granted the Geographical Indications tag to Nizamabad Black Pottery</p></blockquote><p class="dr-by">Black Pottery of Nizamabad, India, 2023, lines 33-34</p></li>
+<li class="dr-read"><p class="dr-v">December 2015</p><blockquote class="dr-quote"><p>It got a Geographical Indication tag in December 2015.</p></blockquote><p class="dr-by">Forget the pot and kettle, black is the calling in Nizamabad, 2024, paragraph 5</p></li>
+<li class="dr-read"><p class="dr-v">Filed on 31 October 2013</p><blockquote class="dr-quote"><p>G.I. APPLICATION NUMBER - 459 Application Date - 31-10-2013</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 7, lines 113-114</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-gi-459" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-gi-route" aria-labelledby="fig-differ-gi-route-h">
+<h4 class="dr-q" id="fig-differ-gi-route-h">Through whom was the GI won?</h4>
+<p class="dr-s"><span class="s" data-src="5772f319 3f73e0b7">A potter at the Centre’s workshop said the GI came through DC Handicrafts in Banaras, while a potter told the Times of India in 2015 that they applied with NABARD and a Varanasi NGO.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">DC Handicrafts, Banaras</p><blockquote class="dr-quote"><p>Nizamabad Black Pottery has received a GI. They do it through an institution, so our GI was done through DC Handicrafts in Banaras, and under that we are also authorized users.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 4:59–5:36</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">NABARD and the Human Welfare Association</p><blockquote class="dr-quote"><p>We have applied for GI certification for our artifacts in October 2013 with the support of National Bank for Agriculture and Rural Development (NABARD), Lucknow and a Varanasi-based NGO Human Welfare Association</p></blockquote><p class="dr-by">Azamgarh black clay pottery in race to get GI tag, 2015, line 3</p></li>
+<li class="dr-read"><p class="dr-v">Facilitated from Sarnath</p><blockquote class="dr-quote"><p>Application Date - 31-10-2013 Application is made by Yuva Jagriti Pottery Shilp Samiti</p><p>Facilitated by Human Welfare Association, S.15/116,2-AC, Mawaiya,Sarnath, Varanasi</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, line 114; p. 8, lines 116-117</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-gi-459" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-varanasi" aria-labelledby="fig-differ-varanasi-h">
+<h4 class="dr-q" id="fig-differ-varanasi-h">How far is it from Varanasi?</h4>
+<p class="dr-s"><span class="s" data-src="f4edc177 513ddee5">The GI journal puts Nizamabad about 100 km north of Varanasi, and Rashmi Pratap about 80 km.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">About 100 km</p><blockquote class="dr-quote"><p>Nizamabad is a small town situated about 100km (62 miles) north of Varanasi</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 8, G) Geographical Area, lines 166-167</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">About 80 km</p><blockquote class="dr-quote"><p>Nizamabad, a village in Uttar Pradesh's Azamgarh, about 80 km from Varanasi</p></blockquote><p class="dr-by">How Nizamabad's 500-year-old black pottery is regaining…, 2020, line 1</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-nizamabad-tons" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-headquarters" aria-labelledby="fig-differ-headquarters-h">
+<h4 class="dr-q" id="fig-differ-headquarters-h">How far is it from Azamgarh town?</h4>
+<p class="dr-s"><span class="s" data-src="5525188e 7c7efffd b0dd1dc8">The Centre’s written process gives 13 km from the district centre, the 1989 gazetteer 17 km, and a Hindi report about 15 km.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">13 km</p><blockquote class="dr-quote"><p>One potter settled in Azamgarh district, specifically in Nizamabad village (13 km from the main district center).</p></blockquote><p class="dr-by">Black Pottery written process: documentation of the…, 2026, p. 1, History and Origin, Lineage &amp; Locations</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">17 km</p><blockquote class="dr-quote"><p>river Tons, the place falls on Azamgarh-Nizamabad road at a distance .of 17-km. from the tahsil and district headquarters.</p></blockquote><p class="dr-by">Uttar Pradesh District Gazetteers: Azamgarh, 1989, Part IV, Directory, Nizamabad, lines 18561-18564</p></li>
+<li class="dr-read"><p class="dr-v">About 15 km</p><blockquote class="dr-quote"><p>जिला मुख्यालय से करीब 15 किमी दूर निजामाबाद क्षेत्र की काली मिट्टी के बने बर्तन देश ही नहीं पूरी दुनिया में जिले की पहचान बनी हैं।</p></blockquote><p class="dr-by">Azamgarh News: ब्लैक पाटरी को नया आयाम दे रहीं निजामाबाद की…, 2026, paragraph 3</p></li>
+<li class="dr-read"><p class="dr-v">25 km</p><blockquote class="dr-quote"><p>The small town of Nizamabad is located 25km far from the Azamgarh district of Uttar Pradesh</p></blockquote><p class="dr-by">An analysis of challenges and future prospect of…, 2026, p. 188, lines 48-49</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-nizamabad-tons" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-trade" aria-labelledby="fig-differ-trade-h">
+<h4 class="dr-q" id="fig-differ-trade-h">What was the trade worth?</h4>
+<p class="dr-s"><span class="s" data-src="2bfb5521 3d68be5f">An 1895 monograph valued Nizamabad’s annual exports at only Rs. 600, and the 1883 statistical account its whole annual value at no more than Rs. 820.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Exports of Rs. 600</p><blockquote class="dr-quote"><p>The total annual exports however are valued at only Rs. 600, and the trade is said to [be] declining.</p></blockquote><p class="dr-by">Monograph on the Pottery and Glass Industries of the…, 1895, chapter on trade, paragraph 1265</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">No more than Rs. 820</p><blockquote class="dr-quote"><p>it can scarcely rank [as a] branch of commerce; for the whole annual value of the work is estimated at no more than [Rs]. 820.</p></blockquote><p class="dr-by">Statistical, Descriptive And Historical Account Of The…, 1883, Part I, Pottery, lines 5041-5044</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-roads-to-buyers" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-first-made" aria-labelledby="fig-differ-first-made-h">
+<h4 class="dr-q" id="fig-differ-first-made-h">What did the potters make first?</h4>
+<p class="dr-s"><span class="s" data-src="31ca07dc 9ee85fdf">An artisan told News18 the families first made small vessels for pickle, water and curd, while the 1895 monograph lists chiefly teapots, sugar-bowls, candle-sticks and vases.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Small vessels</p><blockquote class="dr-quote"><p>यहां शुरुआत में कुम्हार परिवार मुख्य रूप से अचार रखने के मटके, पानी पीने के घड़े, दही जमाने की हांडी और चिकन हांडी जैसे छोटे-मोटे बर्तन बनाते थे.</p></blockquote><p class="dr-by">मिट्टी को खास धुएं से देते हैं काला रंग, विदेशों तक पहुंच…, 2026, paragraph 6</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Teapots, sugar-bowls, candle-sticks, vases</p><blockquote class="dr-quote"><p>The articles produced are chiefly teapots, sugar-bowls, candle-sticks, vases, and the like, the price of which is very moderate; two large milk jugs, for instance, selling for 7 annas, and a flower vase for 10 annas.</p></blockquote><p class="dr-by">Monograph on the Pottery and Glass Industries of the…, 1895, Section II, Nizamabad pottery (Azamgarh), paragraphs 884-887</p></li>
+<li class="dr-read"><p class="dr-v">Decorative pieces, even dinner sets</p><blockquote class="dr-quote"><p>The accent then was on making decorative pieces. So a lot of wall hangings, plaques, fruit bowls, jars, flower pots were made, even dinner sets and tea sets were the order of the day.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, paragraph 6</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-fourteen-pieces" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-art" aria-labelledby="fig-differ-art-h">
+<h4 class="dr-q" id="fig-differ-art-h">Is it fine art?</h4>
+<p class="dr-s"><span class="s" data-src="fc64075a 1780a6d1">Notes on the industries of the United Provinces judged the art neither high nor pure, and Mehta found charm in the black but not always in the designs.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Neither high nor pure</p><blockquote class="dr-quote"><p>The Nizamabad art is neither high nor pure, but the ware is good enough both for use and for decoration in middle class homes.</p></blockquote><p class="dr-by">Notes on the industries of the United provinces, 1908, p. 148, para. 208, lines 6561-6564</p></li>
+</ol>
+<details class="dr-more"><summary>1 more reading, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Charm in the black, not the forms</p><blockquote class="dr-quote"><p>Though the superior black colouration of the pottery of Azamgarh has a distinct charm, the same cannot always be said of its inferior designs and its feeble and unimaginative forms.</p></blockquote><p class="dr-by">The Handicrafts and Industrial Arts of India, Pottery chapter, lines 8573-8576</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-documents" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-cost" aria-labelledby="fig-differ-cost-h">
+<h4 class="dr-q" id="fig-differ-cost-h">Does making it cost the potters much?</h4>
+<p class="dr-s"><span class="s" data-src="56a167a7 fe76dcd3">The GI’s statement of case says the potters incur virtually no production costs, while a potter at the Centre’s workshop said the raw material is the highest cost.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Virtually no production costs</p><blockquote class="dr-quote"><p>Unlike many other artisans, the Nizamabad potters incur virtually no production costs, as most materials are freely available locally. Nevertheless, they live in abject poverty, as they are dependent on traders from Delhi and Mumbai, who purchase finished objects for a pittance.</p></blockquote><p class="dr-by">Statement of Case for Nizamabad Black Clay Pottery of Uttar…, 2014, paragraph 23, lines 371-374</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Raw material costs most</p><blockquote class="dr-quote"><p>It is for the raw material. If we use metal, if large orders with metal come, then its cost will also be higher, and our raw material is clay, and upla (cow dung cake used for firing), and all of these.</p></blockquote><p class="dr-by">Field interview, Shristi O Anusandhan 3rd Toolkit Workshop…, 2026, 3:49–4:05</p></li>
+<li class="dr-read"><p class="dr-v">Clay at Rs 2,500 a tractor</p><blockquote class="dr-quote"><p>A few years ago, clay was available in his vicinity at Rs 300 to Rs 400 per tractor.</p><p>Today, artisans are forced to fetch soil from distant villages. Priced at Rs 1,000 to Rs 1,200 per tractor a couple of years, half the quantity of the same clay is now sold at Rs 2,500 per tractor.</p></blockquote><p class="dr-by">Makers of Azamgarh’s Famous Black Clayware Are Having to…, 2022, paragraph 7; paragraph 8</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-price-ruler" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-only-black" aria-labelledby="fig-differ-only-black-h">
+<h4 class="dr-q" id="fig-differ-only-black-h">Only black?</h4>
+<p class="dr-s"><span class="s" data-src="92e5b638 714459ce">Ceramics Technical says the area makes red and stone-burnished pottery as well as the black, and the GI’s statement of case says potters now use a dark brown slip or leave pieces chalky white.</span> <span class="s" data-src="badab257 1045e28a">The GI application form adds sky blue motifs on a white ground, and the GI journal praises a fine blend of vibrant hues.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Red and stone-burnished too</p><blockquote class="dr-quote"><p>The area specialises in making pots of both red and stone burnished pottery as well as the traditional black pottery.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, paragraph 12</p></li>
+</ol>
+<details class="dr-more"><summary>3 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Dark brown, or chalky white</p><blockquote class="dr-quote"><p>Following the pace of modern trend, the potters use dark brown slip to render the items desired hue or the items are left chalky white colored.</p></blockquote><p class="dr-by">Statement of Case for Nizamabad Black Clay Pottery of Uttar…, 2014, paragraph 20, lines 236-239</p></li>
+<li class="dr-read"><p class="dr-v">Sky blue on white</p><blockquote class="dr-quote"><p>Sometimes to sport floral designs, the artisans use sky blue motifs against a white background.</p></blockquote><p class="dr-by">Form GI-1C: Nizamabad Black Clay Pottery, application for…, 2013, Uniqueness, item 4, lines 81-84</p></li>
+<li class="dr-read"><p class="dr-v">A blend of vibrant hues</p><blockquote class="dr-quote"><p>The fine blend of vibrant hues makes the Nizamabad Black pottery eye catching.</p></blockquote><p class="dr-by">Geographical Indications Journal No. 68: Nizamabad Black…, 2015, p. 10, Method of Production and Uniqueness, lines 211 and 220</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-new-paint" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="record" id="fig-differ-women" aria-labelledby="fig-differ-women-h">
+<h4 class="dr-q" id="fig-differ-women-h">Who works the clay: men, women, or both?</h4>
+<p class="dr-s"><span class="s" data-src="c5a4ba72 a679f0c6">The GI’s statement of case says that, apart from certain rituals, it is taboo for women to work on the wheel or even touch it, but The Wire found women and men making utensils in the potters’ locality.</span> <span class="s" data-src="33502360">Another account says the patterns are usually carved by the women of the household, though men are experts at it too.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">Women may not touch the wheel</p><blockquote class="dr-quote"><p>Apart from during certain rituals, it is taboo for women through on the wheel or even touches it.</p></blockquote><p class="dr-by">Statement of Case for Nizamabad Black Clay Pottery of Uttar…, 2014, paragraph 22, lines 327-330</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">Women and men make utensils</p><blockquote class="dr-quote"><p>But a closer look reveals that red clay pots, lotas meant for Karva Chauth, and diyas (despite Diwali being several months away) have largely replaced the silvery black utensils.</p><p>In the potters' locality, both women and men are busy making utensils.</p></blockquote><p class="dr-by">Makers of Azamgarh’s Famous Black Clayware Are Having to…, 2022, paragraph 5; paragraph 5</p></li>
+<li class="dr-read"><p class="dr-v">Women carve the patterns</p><blockquote class="dr-quote"><p>Engraving is done freehand by the women with a paste of mercury, lead and zinc.</p></blockquote><p class="dr-by">Etched Black Pottery from Azamgarh, Nizamabad, India, 2014, Process of making, line 15</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-seven-hands" data-fig-ref></a></p></details>
+</article>
+<article class="dr-card" data-group="making" id="fig-differ-wheel-made" aria-labelledby="fig-differ-wheel-made-h">
+<h4 class="dr-q" id="fig-differ-wheel-made-h">What is the wheel made of?</h4>
+<p class="dr-s"><span class="s" data-src="9c653824 ee5c4a30">The GI’s statement of case describes a solid block wheel of fired clay on a pivot set in stone, and Pottery Techniques in Peasant India a clay disk with a stone socket, common in Uttar Pradesh.</span></p>
+<ol class="dr-reads">
+<li class="dr-read"><p class="dr-v">A solid block of fired clay</p><blockquote class="dr-quote"><p>Here a solid disc called a block wheel is used, made of fired clay with a socket carved underneath to rest upon a detatched pivot fixed to the fioor on a stone.</p></blockquote><p class="dr-by">Statement of Case for Nizamabad Black Clay Pottery of Uttar…, 2014, paragraph 22, lines 325-328</p></li>
+</ol>
+<details class="dr-more"><summary>2 more readings, and where it is drawn</summary><ol class="dr-reads dr-rest">
+<li class="dr-read"><p class="dr-v">A clay disk, a stone socket</p><blockquote class="dr-quote"><p>The clay disk thus well cut and prepared is fitted with a stone socket at its centre.</p><p>This type of wheel is extensively found in Uttar Pradesh.</p></blockquote><p class="dr-by">Pottery Techniques in Peasant India, 1966, p. 12, lines 741-742; p. 12, line 746</p></li>
+<li class="dr-read"><p class="dr-v">Electric wheels now</p><blockquote class="dr-quote"><p>लेकिन, सरकार और जिला उद्योग कार्यालय के सहयोग से अब कारीगरों को टूल किट और इलेक्ट्रॉनिक चाक उपलब्ध कराए गए हैं. साथ ही, मिट्टी की समस्या भी दूर हुई है.</p><p>पहले मिट्टी की कमी और संसाधनों के अभाव में यह कला विलुप्त होने के कगार पर पहुंच गई थी.</p></blockquote><p class="dr-by">मिट्टी को खास धुएं से देते हैं काला रंग, विदेशों तक पहुंच…, 2026, paragraph 8; paragraph 8</p></li>
+</ol>
+<p class="dr-fig">Drawn in <a class="kv-figref inline" href="#fig-stone-to-electric" data-fig-ref></a></p></details>
+</article>
+</div>
+<ul class="dr-legend"><li><i></i>Between two readings: the sources differ</li></ul>
+</div>
+<div class="fig-foot">
+<p class="fig-status" data-fig-status role="status"></p>
+<p class="src-line" data-src-line></p>
+</div>
+</figure>
+</div>
+</section>

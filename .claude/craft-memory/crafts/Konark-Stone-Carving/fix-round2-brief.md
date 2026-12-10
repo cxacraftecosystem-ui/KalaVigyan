@@ -1,0 +1,19 @@
+# Konark Stone Carving: fix round 2
+
+Review round 2 (`review-round2.md`, render 48467794805, page a4c76b51) passed 14 of 20 sections; 37 of round 1's 47 defects are fixed and 10 partly fixed. It failed on 20 defects, D1 to D20: the people rules in four chapters (D1 to D4, D9), chapter 4's view inside a stone (D5), works of its own (D6: 111 against Bamboo's 116), blank width inside figure panels at 1440 (D7), and smaller figure defects. One lane fixes all of them, in this order: the people rules, then research, then the figures, then the layout.
+
+Read `review-round2.md` whole, then `fix-round1-brief.md` ("Read first", "Where you work": the same rules hold, with the lane name `r2`), and the skill's builder's rules. Bamboo Root Carving's screens are in `C:/Users/anujk/AppData/Local/Temp/ksc-r2/shots/best/`, this page's in `.../ksc-r2/shots/page/`.
+
+## The lead's decisions for this round
+
+- **Named people, public or not (D1 to D4).** A master sculptor known in public (Raghunath Mohapatra, Pravakara Maharana, Arun Yogiraj and the like) may be named with his works, his posts, the institutions that trained or employed him, and his honours. Never his family (parents, grandparents, descent, a family's trade as his), his childhood, his schooling, his home, his land, his money or earnings, or his health. No words are ever credited to a named maker, even when a paper printed the name: credit the paper ("The New Indian Express reported…", "a Mysuru sculptor told Star of Mysore…"). The citation's own quote, which a reader opens, stays the source's words. This holds in every chapter, the kin chapter and the differ board.
+- **The named woman (D9).** Every credit of the makers' words is "an Odisha stone carver at the Centre's 2026 workshop", with no place and no pronoun that singles out the one woman the page names ("they", or the carver's role).
+- **Fig. 13 (D5).** Look for an openly licensed image of an Indian khondalite, chlorite schist or soapstone thin section or plate (the conservation papers the page cites, Commons, a government or museum record). If one is found, show one stone's grains at its stated scale with its cited minerals. If not, take the storyboard's fallback: drop Fig. 13, put the cited Mohs values on the grains of Fig. 14's section where the edge meets them, draw kochila with no position, and let Fig. 14 carry the mechanism. Never ship a number line of hardness.
+- **Research (D6).** At least six new works of the page's own (the page must end above Bamboo's 116), chapter 5 to at least 25 cited sentences (the Centre's transcripts, C90 and C91, as the review says), chapter 14 toward 18 works with Indian stone-dust studies.
+- **Layout (D7).** Bamboo's figures fill their panels. At 1440, a drawing with the detail to carry it takes the panel's width (the maps, Figs. 23, 24, 33, 37); narrow drawings go two to a row (Figs. 15 with 16, 29 with 30) or beside their first notes (`.fig-dn`). Fig. 40's last row and Fig. 88's lone fifth photograph are balanced.
+
+## Where you work
+
+Worktree `C:/dev/IIT/kvb-ksc-r2`, branch `craft-lane/ksc-r2`, made from `craft/Konark-Stone-Carving` at the commit that added this brief. You own every chapter file this round; never `frame.html` or `stitch.mjs`. Report new sources under "Sources for the lead" (`source-classes.json` and `source-titles.json` shapes, each block preceded by its file name). Alone: no subagents, no forks. Quick renders as in round 1, into `C:/Users/anujk/AppData/Local/Temp/ksc-r2-lane/`. Notes in `build-fix2.md`: each defect and what you did, research before and after, sources for the lead, the renders, what remains and why, tokens and minutes.
+
+Done when every defect is fixed or its reason for staying is written, every hard gate passes, and every advisory check reads 0 (the masthead's sanctioned retelling excepted). Look at every chapter at 360 dark yourself for dark fills held only by a hairline (D17), since the check measures strokes only.
