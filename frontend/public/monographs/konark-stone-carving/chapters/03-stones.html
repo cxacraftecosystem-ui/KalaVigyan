@@ -57,6 +57,7 @@
 #fig-temple-stones .ts-ground { stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-around { fill: var(--dye-ksc-khondalite); fill-opacity: 0.5; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-sand { fill: url(#fig-temple-stones-sand); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-temple-stones .ts-sandbg { fill: none; stroke: none; }
 #fig-temple-stones .ts-grain { fill: var(--ink-2); }
 #fig-temple-stones .ts-load { fill: none; stroke: var(--chart-reference); stroke-width: 1.6px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
 #fig-temple-stones .ts-tick, #fig-temple-stones .ts-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
@@ -111,7 +112,9 @@
 
 #fig-stone-uses .su-block { stroke: var(--dye-ksc-line); stroke-width: 1; }
 #fig-stone-uses .su-pbg { fill: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #fig-temple-stones .ts-sandbg { fill: color-mix(in srgb, var(--dye-ksc-khadi) 50%, var(--sunk)); } :root:not([data-theme="light"]) #fig-temple-stones .ts-grain { fill: var(--sunk); } :root:not([data-theme="light"]) #fig-temple-stones .ts-around { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); fill-opacity: 1; } :root:not([data-theme="light"]) #fig-temple-stones .ts-around, :root:not([data-theme="light"]) #fig-temple-stones .ts-sand { stroke: var(--dye-lime); } :root:not([data-theme="light"]) #fig-temple-stones .ts-load { stroke: var(--dye-lime); } } 
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #fig-stone-uses .su-pbg-s { fill: #857561; } :root:not([data-theme="light"]) #fig-stone-uses .su-pbg-r { fill: #9A705E; } :root:not([data-theme="light"]) #fig-stone-uses .su-pbg-p { fill: #8F7175; } }
+:root[data-theme="dark"] #fig-temple-stones .ts-sandbg { fill: color-mix(in srgb, var(--dye-ksc-khadi) 50%, var(--sunk)); } :root[data-theme="dark"] #fig-temple-stones .ts-grain { fill: var(--sunk); } :root[data-theme="dark"] #fig-temple-stones .ts-around { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); fill-opacity: 1; } :root[data-theme="dark"] #fig-temple-stones .ts-around, :root[data-theme="dark"] #fig-temple-stones .ts-sand { stroke: var(--dye-lime); } :root[data-theme="dark"] #fig-temple-stones .ts-load { stroke: var(--dye-lime); }
 :root[data-theme="dark"] #fig-stone-uses .su-pbg-s { fill: #857561; } :root[data-theme="dark"] #fig-stone-uses .su-pbg-r { fill: #9A705E; } :root[data-theme="dark"] #fig-stone-uses .su-pbg-p { fill: #8F7175; }
 #fig-stone-uses .su-hs { stroke: var(--dye-mud); stroke-width: 2.4; }
 #fig-stone-uses .su-hr { stroke: var(--dye-red-ochre); stroke-width: 2.4; }
@@ -238,7 +241,7 @@
 <path class="ts-ground" d="M8 176 L320 176"/>
 <path class="ts-khond ts-layer" data-stone="khondalite" d="M64 176.0 L264 176.0 L264 189.0 L64 189.0 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 189.0 L264 189.0 L264 202.0 L64 202.0 Z"/><path class="ts-khond ts-layer" data-stone="khondalite" d="M64 202.0 L264 202.0 L264 215.0 L64 215.0 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 215.0 L264 215.0 L264 227.9 L64 227.9 Z"/><path class="ts-khond ts-layer" data-stone="khondalite" d="M64 227.9 L264 227.9 L264 240.9 L64 240.9 Z"/><path class="ts-lat ts-layer" data-stone="laterite" d="M64 240.9 L264 240.9 L264 253.9 L64 253.9 Z"/>
 <path class="ts-around" d="M24 176 L64 176 L64 253.9 L24 253.9 Z M264 176 L304 176 L304 253.9 L264 253.9 Z"/>
-<path class="ts-sand" d="M24 253.9 L304 253.9 L304 336.7 L24 336.7 Z"/>
+<path class="ts-sandbg" d="M24 253.9 L304 253.9 L304 336.7 L24 336.7 Z"/><path class="ts-sand" d="M24 253.9 L304 253.9 L304 336.7 L24 336.7 Z"/>
 <path class="ts-load" d="M64 176 L19.0 253.9 M264 176 L309.0 253.9"/>
 <path class="ts-tick" d="M316 176 L316 336.7 M311 176 L321 176 M311 253.9 L321 253.9 M311 336.7 L321 336.7"/>
 <text class="lab strong" x="8" y="14">Above ground: not to scale</text>
