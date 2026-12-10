@@ -399,3 +399,11 @@ Round 5 found five files that kept a sliver of a person at one edge, in both siz
 - `workshop-film-dropper-bottle-and-metal-on-plate`: top 20 px (a lap).
 
 The eight `field-*-960.jpg` tool-grid files were never loaded, since Fig. 23's SVG draws the `-500` files. They are deleted, and their credits list the `-500` only. Fig. 50's black ground has a fixed silver rim of 2 px, so its edge shows at 360 dark.
+
+## Fix round 5 (2026-12-10): every still in its frame, with a 40 px margin
+
+Every film still and workshop photograph (54 and 20) was put back in its source frame or Drive original, its box found by matching. The band of 120 px round each box was looked at with contrast raised and the shadows opened, and the frames 0.5 s either side were looked at too. No part of a person other than hands and forearms now lies within 40 px of any edge of a crop, outside it, in the frame's own pixels. 42 pictures were recut, both sizes from one cut, and 32 kept. `.claude/craft-memory/crafts/Nizamabad-Black-Pottery/build-fix5.md` records every file with its frame, its box, the nearest person outside each edge and its result.
+- Four are another frame of the same step: `workshop-film-clay-coated-matka-on-grass` (0:42), `-thumb-on-inlaid-pot` (8:36; its caption now says twelve seconds before the traced frame), `-hands-holding-turned-bottle` (2:48.8) and `-oiled-bottle-set-down` (1:58.3). `-pot-rubbed-in-cloth-hands` keeps its frame at 0:14, cut tighter to the pot, the hands and the cloth.
+- `workshop-plain-black-vase` is now another photograph of the same vase from the same session (`IMG_20260917_165236935.jpg`, Drive `1XRVeWaiggK9Xui2L_cT8ceWwEsgnQMqb`), cut below the far table.
+- The 13 `workshop-film-*-960.jpg` files whose pictures are placed with their `-500` only are deleted, and their credits list the `-500` only.
+- Each credit's `changes` line now says once what the crop leaves out.
