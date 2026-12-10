@@ -9,7 +9,7 @@
 #work .tr.muguni .tr-stone { fill: var(--dye-ksc-muguni); stroke: var(--dye-ksc-line); stroke-width: 2px; }
 #work .tr.kochila .tr-stone { fill: var(--dye-ksc-kochila); stroke: var(--dye-ksc-line); stroke-width: 2px; }
 #work .tr.sahana .tr-stone { fill: var(--dye-ksc-sahana); }
-#work .tr-ln { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#work .tr-ln { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1.3px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #work .tr.muguni .tr-ln, #work .tr.kochila .tr-ln { stroke: var(--dye-ksc-khadi); }
 #work .mk { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.2; }
 #work .hx-d { stroke: var(--chart-differ); stroke-width: 1.4; }
@@ -54,7 +54,7 @@
 #fig-scale-stair .st-lentil { fill: var(--dye-kesari); stroke: var(--dye-lamp-black); stroke-width: 0.8; }
 #fig-scale-stair .st-murti { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 6; stroke-linejoin: round; }
 #fig-scale-stair .st-slab { fill: var(--dye-ksc-muguni); stroke: none; }
-#fig-scale-stair .st-none { fill: url(#fig-scale-stair-x); stroke: var(--dye-ksc-line); stroke-width: 1.2; stroke-dasharray: 3 2; }
+#fig-scale-stair .st-none { fill: url(#fig-scale-stair-x); stroke: var(--dye-ksc-line); stroke-width: 2.4; stroke-dasharray: 4 2; }
 #fig-scale-stair .st-border { fill: var(--dye-ksc-khondalite); stroke: var(--dye-lamp-black); stroke-width: 0.8; }
 #fig-scale-stair .st-pink { fill: url(#fig-scale-stair-pk); }
 #fig-scale-stair .st-pk { stroke: var(--dye-pink); stroke-width: 2.4; }
@@ -78,8 +78,8 @@
 #fig-wheel .pl-hs.dz { fill: url(#fig-wheel-d); stroke: var(--chart-differ); stroke-width: 1; }
 @media (min-width: 1200px) { #work .fig-dn.dn-side { display: block; columns: 2; column-gap: var(--space-6); column-rule: 1px solid var(--rule); } #work .fig-dn.dn-side > .fig-drawing { max-width: none; width: 100%; margin: 0 0 var(--space-5); break-inside: avoid; } #work .fig-dn.dn-side > .fig-notes { display: contents; } }
 @media (min-width: 1200px) { #fig-replicas .fig-drawing { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); row-gap: var(--space-4); align-items: start; } #fig-replicas .fig-drawing > * { min-width: 0; margin-top: 0; } #fig-replicas .fig-drawing { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); } }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #work .tr.muguni .tr-stone { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); } }
-:root[data-theme="dark"] #work .tr.muguni .tr-stone { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #work .tr.muguni .tr-stone { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); } :root:not([data-theme="light"]) #work .tr.muguni .tr-ln { stroke: var(--dye-lime); } }
+:root[data-theme="dark"] #work .tr.muguni .tr-stone { fill: color-mix(in srgb, var(--dye-ksc-muguni) 70%, var(--dye-ksc-khadi)); } :root[data-theme="dark"] #work .tr.muguni .tr-ln { stroke: var(--dye-lime); }
 </style>
 <div class="kv-wrap kv-chapter">
 
