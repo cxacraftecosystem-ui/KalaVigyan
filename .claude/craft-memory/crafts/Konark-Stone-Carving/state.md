@@ -1,6 +1,6 @@
 # Konark Stone Carving (Odisha): state
 
-**Phase:** fix round 1 (2026-12-10). Review round 1 (`review-round1.md`, render 48395686625, page 743d9d70) failed 12 of 20 sections with 47 defects; every hard gate was green. Four fix lanes (science, making, work, people) run from `fix-round1-brief.md` on `craft-lane/ksc-<lane>`; the lead merges them, renders and calls review round 2. Set up 2026-12-09. **Branch:** `craft/Konark-Stone-Carving`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-ksc`.
+**Phase:** fix round 2 (2026-12-10). Review round 1 failed 12 of 20 sections (47 defects); fix round 1's four lanes fixed 37 and partly fixed 10. Review round 2 (`review-round2.md`, render 48467794805, page a4c76b51) passed 14 of 20 with 20 defects (people rules, chapter 4's inside view, works of its own, panel width). One lane runs from `fix-round2-brief.md` on `craft-lane/ksc-r2`. Set up 2026-12-09. **Branch:** `craft/Konark-Stone-Carving`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-ksc`.
 
 ## Held at start
 
