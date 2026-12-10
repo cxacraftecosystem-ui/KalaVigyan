@@ -8,7 +8,7 @@ The page is `frame.html` plus one file per chapter, joined by the stitch script 
 |---|---|
 | `chapters/NN-key.html`, your one chapter | `frame.html`, `index.html`, another chapter's files |
 | `figures/fig-<name>.js`, one file per figure that needs a script | `/monographs/kit/*` |
-| `img/<picture>-500.jpg` and `-960.jpg`, plus their entry in `img/credits.json` | |
+| `img/<picture>-500.jpg` and `-960.jpg`, plus their entry in `img/credits.json`, whose `author` is the name alone (the stitch adds "Photo:") | |
 
 - `NN` is the chapter's place in the page (`01`, `02` and so on). `key` is lower case with hyphens.
 - The lead adds the marker `<kv-slot chapter="NN-key"></kv-slot>` to `frame.html` where your chapter goes.
@@ -53,6 +53,7 @@ The page is `frame.html` plus one file per chapter, joined by the stitch script 
   - A margin that also holds a small picture takes `class="margin note keep"`, so the picture still shows below 1200 px. The picture is no taller than the passage beside it; a short lead beside a tall picture leaves the column blank. Otherwise set the picture in the column as a plate.
 - `.t-lede` sentences are what the Listen player reads aloud. Give each chapter one lede.
 - Link to a figure with `<a class="kv-figref inline" href="#fig-..." data-fig-ref></a>`. Stitch writes "Fig. N". Link inside the sentence that needs it, never as a pointer sentence ("...: Fig. N").
+- A figure in another lane's chapter is not on your branch, and your stitch refuses to number it. Link it in plain words, `<a class="kv-figref inline" href="#fig-...">the firing</a>`; the integration lane numbers it after the merge.
 
 ## Citing a sentence
 
@@ -64,7 +65,7 @@ Every reader sentence is a `<span class="s" data-src="...">` that names the Kala
 
 - `data-src` lists fact ids from `get_page` (parts `["brief"]`), whole or by an 8-character prefix, separated by spaces. Read each fact with `get_facts` before you write its sentence.
 - The sentence says nothing beyond its facts: no added date, cause, place or source.
-- **One fact, one home.** The storyboard names the figure each fact lives in. Anywhere else, name it in a phrase and link that figure. Before you keep a sentence, search the stitched `index.html` for each fact id it cites.
+- **One fact, one home.** The storyboard names the figure each fact lives in. Anywhere else, name it in a phrase and link that figure. Before you keep a sentence, search the stitched `index.html` for each fact id it cites. The phrase only points ("For the firing, see Fig. 33") and claims nothing of its own.
 - **Prose never retells a figure's labels.** When a figure labels its numbers, the cited sentences are its labels or its notes, and no paragraph beside it says them again.
 - Write no button and no number. Stitch does this for each sentence:
   - It reads each fact's quotes, locators and sources from `citations.json`.
@@ -76,6 +77,7 @@ Every reader sentence is a `<span class="s" data-src="...">` that names the Kala
 - One sentence, one cluster. Sentences never nest, and every `span.s` must cite: plain apparatus text ("Press a source…") stays outside `span.s`.
 - Two sources that disagree: cite both in one sentence that says they differ, then put `<details class="differs">` after the paragraph, never inside it.
 - A fact that is not held yet goes through the KalaVigyan gates (`propose_facts`, then `get_proposal`). Once it is published, run stitch with `--fetch`. Stitch refuses a sentence citing an unknown fact and names the sentence and its chapter.
+- A fact with no quoted source in `citations.json` (a family's older seed facts) is never cited, and stitch refuses it. Re-source it through the gates, or the figure does without.
 
 ## A figure
 
@@ -102,6 +104,9 @@ Every reader sentence is a `<span class="s" data-src="...">` that names the Kala
 - `id` starts `fig-` and is unique on the page. Every id inside the figure starts with the figure's id.
 - `data-facts` names every fact the drawing draws a value from. Stitch checks each one and writes the source line from them and from the figure's cited sentences.
 - Every value drawn is a cited value: no interpolation, no invented curve between two readings, no derived number the facts do not state.
+- Every SVG label stays inside its own drawing at 360. Count it before placing it, at about 0.47 em a character, and wrap it, move it inward or set it in HTML; the `clippedLabels` check reports a label cut by 2 px or more.
+- At 1440 a drawing fills its panel: one with the detail to carry it takes the panel's width (a wide layout from 1200 px), narrow drawings go two to a row, and a picture grid's short last row is centred or its cells span. The `panelBlanks` check reports content that leaves 250 px or more of the panel blank on both sides, and a grid row two thirds empty.
+- A sound from the Centre's film is used only when its spectrogram shows the struck object and no speech, and its caption says plainly what it is and what it is not.
 - The figure is complete at rest. The HTML holds the drawing's final state, so it reads with no script, in print and under reduced motion.
 - `fig-status` is filled only when the reader acts. Leave it empty at rest.
 - The drawing is `role="img"` with a title and a desc. Nothing inside a `role="img"` drawing is focusable or carries ARIA state.
@@ -118,14 +123,14 @@ Use the frame's `.fig-dn` instead, inside `.fig-body`:
 - `.fig-notes` holds the notes under it, in columns that balance themselves: one column on a phone, two once each can be 18rem wide. The columns end within a few lines of each other, so neither side stands blank.
 - Each note is a `<div>` with an `h4` and one or more cited paragraphs or a short list. A heading never ends a column. A note that must not split, such as a boxed card, takes `class="keep"`; keep such a note short, since a column can end that much early.
 - Notes hold words only. A picture goes in `.fig-drawing`.
-- A drawing laid out at 328 px for the phone would grow to the figure's full width at 1440, about 930 px. Either give it a wide layout from 1200 px (a second SVG with a `viewBox` about 928 wide, shown under a media query) or cap it with `--fig-drawing-max`, scoped to the figure, so it stays under about 640 px tall. A capped drawing is centred, never set to one side.
+- A drawing laid out at 328 px for the phone would grow to the panel's full width at 1440, about 990 px. Either give it a wide layout from 1200 px (a second SVG with a `viewBox` about 990 wide, shown under a media query) or cap it with `--fig-drawing-max`, scoped to the figure, so it stays under about 640 px tall. A capped drawing is centred, never set to one side, and never so narrow that 250 px or more of the panel stands blank on both sides at 1440, which a cap under about 490 px does: past that, give it the wide layout or pair it with a second drawing.
 
 The worked example: a figure of one drawing and three notes. Its only style is the cap.
 
 ```html
 <section class="kv-ch" id="inside" data-label="Inside the material" data-rail="Inside" aria-labelledby="inside-h">
 <style>
-#fig-inside-wall { --fig-drawing-max: 480px; }
+#fig-inside-wall { --fig-drawing-max: 640px; }
 </style>
 ...
 <div class="spread">
@@ -153,7 +158,7 @@ The worked example: a figure of one drawing and three notes. Its only style is t
 </section>
 ```
 
-At 360 the drawing fills the panel and the notes follow it in one column. At 1440 the drawing stands centred at 480 px and the three notes run under it in two columns that end level. On paper the drawing never splits, and the notes keep their columns.
+At 360 the drawing fills the panel and the notes follow it in one column. At 1440 the drawing stands centred at 640 px and the three notes run under it in two columns that end level. On paper the drawing never splits, and the notes keep their columns.
 
 ## A figure's script
 
@@ -189,6 +194,7 @@ BP.figure('fig-oxide-colours', function (fig, kit) {
   - Type: `--font-reading`, `--font-headline`, `--font-ui`; `--text-caption` (12 px, the floor) to `--text-h2`.
   - Space: `--space-1…10`. Motion: `--dur-press`, `--dur-state`, `--dur-panel`, `--ease-out`, `--ease-inout`.
 - **Lines in dark mode.** A material's own ink is fixed, so a thin dark stroke vanishes on the dark panel. The page has one line token, `--dye-{abbr}-line`, in `kv-page-tokens`: the material's cut ink in light, a pale material colour in dark. Every stroke that lies on the panel (hairs, halos, dashes, cracks, outlines, ticks, leaders) uses it. A stroke drawn on a light material keeps the material's fixed ink. Every fill reads at 3:1 or more against the dark panel, and a white-ground plate sits on a dimmed frame.
+- **Materials in dark mode.** A material is drawn opaque from its `--dye-*` token, never from `--ink-*`, a surface (`--ground`, `--raised`, `--sunk`) or a ramp: those turn with the theme, so a black slip drawn in `--ink-1` turns white and a core in `--sunk` turns black. A translucent material over the panel turns too. A dark material (a black pot, dark stone, iron) sits on a card that stays light in both themes, or wears a fixed pale rim of 2 px or more. The `darkFills` check reports fills under 3:1 on the dark panel with no such rim, and `--dye-*` fills that invert between the themes.
 - The hatches each have one meaning, explained in the figure's legend:
   - 135° lines in `--chart-differ` mean sources differ.
   - A 45° and 135° cross-hatch in `--rule-strong` means no reading.
