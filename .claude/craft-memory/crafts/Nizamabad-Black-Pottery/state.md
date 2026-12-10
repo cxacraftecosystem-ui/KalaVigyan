@@ -1,6 +1,6 @@
 # Nizamabad Black Pottery (Azamgarh, Uttar Pradesh): state
 
-**Phase:** fix round 2 (2026-12-10). Review round 1 failed 17 of 19 chapters (97 defects); fix round 1's four lanes fixed 71 and partly fixed 26. Review round 2 (`review-round2.md`, render 48483875061, page 43112435) passed 15 of 19 with 34 defects (Fig. 39's stills, works of its own 107 against 116, dark-mode inversions, chapters 6, 8 and 11 thin). Three lanes run from `fix-round2-brief.md`. **Branch:** `craft/Nizamabad-Black-Pottery`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-nbp`.
+**Phase:** fix round 3 (2026-12-10). Reviews: round 1 FAIL 2/19 (97 defects), round 2 FAIL 15/19 (34), round 3 FAIL 14/19 (`review-round3.md`, page c065e445: blocking D1/D2 people shown beyond their hands, D3 Fig. 41 in dark mode; 122 own works against 116). One lane runs from `fix-round3-brief.md` on `craft-lane/nbp-r3`; then review round 4. d`. **Branch:** `craft/Nizamabad-Black-Pottery`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-nbp`.
 
 ## Held at start
 
