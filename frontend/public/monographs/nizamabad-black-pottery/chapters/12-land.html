@@ -31,8 +31,12 @@
 #land .ld-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
 #land .ld-grid > * { min-width: 0; }
 @media (min-width: 1200px) { #land .ld-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; column-gap: var(--space-6); } }
-#fig-ponds-by-use, #fig-under-ponds, #fig-usar-reh { --fig-drawing-max: 920px; }
+#fig-ponds-by-use, #fig-under-ponds { --fig-drawing-max: 920px; }
+#fig-usar-reh { --fig-drawing-max: 600px; }
+#fig-ponds-by-use svg[aria-labelledby="fig-ponds-by-use-st3 fig-ponds-by-use-sd3"] { display: block; max-width: 560px; margin-inline: auto; }
 #fig-goats-cattle { --fig-drawing-max: 920px; }
+#land .ld-wide { display: none; }
+@media (min-width: 1200px) { #land .ld-wide { display: block; } #land .ld-narrow { display: none; } }
 #fig-goats-cattle .gc-card { fill: var(--ld-card); stroke: var(--dye-nbp-line); stroke-width: 1; }
 #fig-goats-cattle svg[data-fit] .lab, #fig-goats-cattle svg[data-fit] .lab.strong { fill: var(--ld-ink); }
 #fig-goats-cattle .gc-an { stroke: var(--ld-ink); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -338,7 +342,7 @@
 <text class="lab strong" x="19.1" y="129.2" text-anchor="middle">Oct</text>
 <text class="lab strong" x="57.9" y="61.9" text-anchor="middle">Nov</text>
 <text class="lab strong" x="125.2" y="23.1" text-anchor="middle">Dec</text>
-<text class="lab" x="164" y="160" text-anchor="middle">the</text><text class="lab" x="164" y="174" text-anchor="middle">potters’ year</text><text class="lab strong ld-halo" x="233" y="156" text-anchor="middle">dig</text><text class="lab strong ld-halo" x="203" y="208" text-anchor="middle">dung</text><text class="lab strong ld-halo" x="158" y="218" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="176" y="111" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="122" y="184" text-anchor="middle">full</text>
+<text class="lab strong ld-halo" x="233" y="156" text-anchor="middle">dig</text><text class="lab strong ld-halo" x="203" y="208" text-anchor="middle">dung</text><text class="lab strong ld-halo" x="158" y="218" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="176" y="111" text-anchor="middle">slow</text><text class="lab strong ld-halo" x="122" y="184" text-anchor="middle">full</text>
 <text class="lab strong ld-halo" x="132" y="284" text-anchor="middle">335 mm</text>
 </svg>
 <ul class="fig-legend" aria-hidden="true">
