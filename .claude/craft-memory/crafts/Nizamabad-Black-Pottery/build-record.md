@@ -57,7 +57,11 @@ Every chapter is at or above its target. Every sentence's quote comes from `cita
 | Run | What it held | Gates | Checks in my chapters |
 |---|---|---|---|
 | 48386100603 | chapter 11 | all six hard gates pass (citations 35/35, no console errors, no overflow, accessibility clean, 0.59 MB first load) | blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 0 |
-| 48388182308 | chapters 11, 13, 14 and 15 | see below | see below |
+| 48388182308 | chapters 11, 13, 14 and 15 | all six pass (207/207 cited, 64 sources, 23 figures on the lane's page, 0.80 MB first load) | one blank column: the GI ledger's two grid columns at 1440 (254 px); everything else 0 |
+| 48451310797 | the ledger in balanced CSS columns, the map's districts outlined, Fig. 66's bidri road (+3 sentences), Fig. 77's dated list | all six pass (210/210 cited, 67 sources) | **all clear**: blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 0 |
+| final, pushed after 48451310797 | label moves seen in its 360 screens: "Sewan" and the map captions cut at the right edge, "applied" and "registered" touching on Fig. 67's strip; the ledger's date column narrowed at 360 | started as the lane stopped; see its run on the branch | label positions only, no new elements |
+
+**Looked at in the screens** (1440 and 360, light): the four chapters read as built. Weak points a reviewer may take: Fig. 55's potter is a stroked figure, not a traced silhouette; Fig. 53's thumb is a plain outline; Fig. 74's stations are numbered discs, not traced hands; Fig. 73's marks are small at 1440 in three columns; chapter 13 has no opener picture.
 
 ## For other lanes
 
