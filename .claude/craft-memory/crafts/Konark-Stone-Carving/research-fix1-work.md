@@ -20,7 +20,7 @@ Five sent, five published, none refused. Gate cost about 0.007 USD.
 |---|---|---|---|
 | Masthead | 6 / 11 | 6 / 11 | the sanctioned retelling |
 | 2 The work | 40 / 19 | 40 / 19 | held |
-| 3 Khadi to muguni | 54 / 28 | 59 / 29 | 58 / 22: met |
+| 3 Khadi to muguni | 54 / 28 | 58 / 28 (59 / 29 before the merge, when `1ac5f421` became a link to Figs. 13 and 16) | 58 / 22: met |
 | 11 Odisha's stone country | 65 / 33 | 65 / 33 | held |
 
 New work of the page's own: the Indian Minerals Yearbook 2020's talc chapter (the IBM, grade B). The page's sources went from 137 to 142 on this branch; the other four arrived with the fetch, from sources other lanes added to held facts.

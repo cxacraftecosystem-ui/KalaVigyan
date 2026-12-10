@@ -25,8 +25,8 @@ No figure in these chapters is drawn from nothing now. Each piece is traced from
 | **D21** Fig. 9 box tree | Dropped. The photograph itself is marked: 1 dark red specks (garnet), 2 the pale ground (quartz and feldspar), 3 a band along the layering, 4 a pocket of pale crystals; sillimanite said to be unseen at this scale. Key in HTML. Still Rushikonda's khondalite, captioned as Andhra Pradesh: no open Konark specimen exists. |
 | **D10** Fig. 11 grey beds, no walk | Kochila in its sample; red, green and kenduadi ("a greyish carving stone" in the carver's gloss) hatched in the hue of their names. A dashed stair walks down beside the beds from today to the three generations on kochila. The second carver's account (Kendujhri, kochila, green stone, closed) stands in its own column, linking Fig. 25 for his words. The dossier's column is not drawn: its list is no published fact. |
 | **D23** Fig. 12 card grid | Five stone blocks, each its own small drawing in a grid (five across at 1440), with a traced piece standing on it as the source's use: a standing figure on sandstone, the gajasimha on granite, the panel on naali, the small seated figure on soft stone under a 3-foot line, nothing on pink stone. The six cited sentences moved into the notes; Kendujhar's granite volumes added to granite. |
-| **D25** the masthead plate | A new plate: the same Buddha head photographed alone on the workshop carpet at 13:01 (unused till now), cropped to the head and base, no boxes or pole; a carver's bare foot shows at the left behind the head. At 1440 it shows whole (an override from chapter 2's style, since the masthead's styles sit in `01-answer`), its height near the text column. Save and Cite this answer restored (`figures/fig-mast-act.js`, Bamboo's, with this page's key); the part-by-part list names all 17 chapters. |
-| **D26 (masthead half) and told twice** | Sentences 2 to 6 rewritten in the masthead's own words, each sending the reader to its figure (Figs. 7, 1, 34, 69, 11, 23, 62, 46). The check still counts the 9 facts the masthead shares with its homes: the sanctioned retelling. |
+| **D25** the masthead plate | A new plate: the same Buddha head photographed alone on the workshop carpet at 13:01 (unused till now), cropped to the head and base, no boxes or pole; a carver's bare foot shows at the left behind the head. At 1440 it shows whole, its height near the text column; the rule is in `01-answer.html`'s masthead block, which the lead opened to this lane once the science lane finished (the flex row for Save, Cite and Listen is there too). Save and Cite this answer restored (`figures/fig-mast-act.js`, Bamboo's, with this page's key); the part-by-part list names all 17 chapters. |
+| **D26 (masthead half) and told twice** | Sentences 2 to 6 rewritten in the masthead's own words, each sending the reader to its figure (Figs. 7, 1, 34, 69, 11, 23, 62, 46); sentence 3 is now "The stone decides the stroke, soft stone being scraped and hard stone chiselled away, and a single blow tells a carver which kind he holds (Fig. 1)". The check still counts the 9 facts the masthead shares with its homes: the sanctioned retelling. At the lead's word, `1ac5f421` (Dhakotha's colours and soft granite), close to the science lane's `6e184adc` (Fig. 16) and `f7e28c63` (Fig. 13), is no longer cited in Fig. 7: its note now links those two figures. |
 | **D27** a wall of side research | The six sentences of "What the districts' own records say" moved into Fig. 52's notes as "The districts' own records"; the section is gone. |
 | **D20** Fig. 53 range bars | A map on Fig. 52's base (its district paths copied): six districts shaded by the rock their own gazetteer or survey report names (soft stones, khondalite, the delta's alluvium), numbered, with the sources' words in an HTML key. The heights stay in the table. |
 | **D36** Fig. 56 triangle coast, dark sea | The shore is OpenStreetMap's coastline (12 ways, 392 points, read 10 December 2026), projected on the figure's own scale. The sea takes a tint of `--series-rain` over `--map-water`, so in dark mode it is a blue, not near-black; "Bay of Bengal" in `--ink-1`. The data credits say so. |
@@ -35,7 +35,7 @@ Also: notes paragraphs no longer break across the two note columns in these chap
 
 ## Research (counts in `research-fix1-work.md`)
 
-Chapter 3: 54 → 59 cited sentences, 28 → 29 works (row 58 / 22: met). Chapters 2 (40 / 19) and 11 (65 / 33) and the masthead (6 / 11) held. Five facts proposed, five published. New work: the Indian Minerals Yearbook 2020's talc chapter.
+Chapter 3: 54 → 58 cited sentences, 28 → 28 works after the merge (row 58 / 22: met; 59 / 29 before `1ac5f421` became a link). Chapters 2 (40 / 19) and 11 (65 / 33) and the masthead (6 / 11) held. Five facts proposed, five published. New work: the Indian Minerals Yearbook 2020's talc chapter.
 
 ## Pictures added
 
@@ -54,7 +54,7 @@ Chapter 3: 54 → 59 cited sentences, 28 → 29 works (row 58 / 22: met). Chapte
 
 ## For other lanes
 
-- **science, `01-answer.html`:** the masthead's styles live in its `<style>` (`.kv-mast:has(+ #answer)`). This lane now overrides the plate at 1440 from `02-work.html` (`.kv-mast:has(~ #work) #pic-ksc-buddha-head .ph { aspect-ratio: auto }`) and adds the Save and Cite row's style there. If the science lane changes the masthead block, keep the plate's 4 / 5 crop below 1024 px; the lead may move all masthead styles into one place.
+- **science, `01-answer.html`:** done here at the lead's word: only the masthead block at the top of its style was changed (the plate whole at 1440, the flex row, Save and Cite). Nothing else in the file.
 - **science, chapter 1's opener (D26):** masthead sentence 3 now reads "The stone decides the stroke, soft stone being scraped and hard stone chiselled away, and a single blow tells a carver which kind he holds (Fig. 1)". The opener should not retell it.
 - **people, `18-reading.html`:** the glossary's serpentine entry links Fig. 8, which still prints the formula; nothing to change. Fig. 7's notes link `#fig-lang` for the machine-spelt Odia.
 - **people, `12-history.html` (Fig. 60):** Fig. 3 now pairs Raghunath Mohapatra's Konark Horse with the temple's and links Fig. 60 for him; Fig. 60 keeps his works (`1fff84ef`).
@@ -62,7 +62,7 @@ Chapter 3: 54 → 59 cited sentences, 28 → 29 works (row 58 / 22: met). Chapte
 
 ## For the lead
 
-- Masthead styles are split between `01-answer` (science) and `02-work` (this lane). One home would be cleaner.
+- The craft branch (a96336fd) is merged into this lane (5fb94aa7); `index.html` re-stitched, `credits.json` merged cleanly (no entry without its files). The merge carried your committed `citations.json`; this lane committed no `citations.json` of its own.
 - No token was added; the frame is yours. Hatches use the site's `--dye-red-ochre`, `--dye-sem-green`, `--dye-pink`, `--dye-mud`; the lentil `--dye-kesari`; the delta `--dye-river-soil`.
 - Weight: index.html grew from 2.07 MB to about 2.4 MB raw (about +120 KB gzipped) with the traced paths; first load measured 1.44 MB on the first render here.
 
