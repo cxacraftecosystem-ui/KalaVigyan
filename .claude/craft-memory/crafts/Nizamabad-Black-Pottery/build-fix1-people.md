@@ -57,7 +57,7 @@ Lane people, 2026-12-10, alone on `craft-lane/nbp-people` (worktree `C:/dev/IIT/
 | 18 Reading | 104 / 30 | 104 / 32 | 80 / 25 |
 | Differ board | 48 / 46 | 48 / 48 | 44 / 44 |
 
-**The page's works of its own:** 104 in the source list before the fire lane's merge, 7 of them encyclopaedia entries, so 97 without them (A 16, B 58, C 23); after merging the fire lane, 103 with 2 encyclopaedia entries, so 101 (A 14, B 64, C 23), CAMEO and Digitalfire each counted once. Round 1's 99 came to about 85 by the same count; the thirteen interviews, which the stitch had folded into four by date, give nine of the gain, and three new museums and the 1881 papers the rest.
+**The page's works of its own:** 104 in the source list before the fire lane's merge, 7 of them encyclopaedia entries, so 97 without them (A 16, B 58, C 23); after merging the fire lane, 103 with 2 encyclopaedia entries, so 101 (A 14, B 64, C 23); after merging the clay lane, 108 with 1 encyclopaedia entry, so **107** (A 19, B 65, C 23), CAMEO and Digitalfire each counted once. Round 1's 99 came to about 85 by the same count; the thirteen interviews, which the stitch had folded into four by date, give nine of the gain, and three new museums and the 1881 papers the rest.
 
 ## Sources for the lead
 
@@ -77,9 +77,13 @@ None outside my files: the new sources' classes and titles are already in `sourc
 
 - 48477489760 (`3f5ab072`): every gate green; blank columns, small labels and small targets 0; dark strokes 14, all strokes on fills (cards with translucent fills, which the check composites over the dark panel, and leaders ending on the black vase), fixed after with opaque card fills, a pale rim on the what-if's black vases and kabiz leaders in Fig. 68; told twice 7, the masthead's retelling.
 - 48478994384 (`2ea3a755`): Fig. 69 in two columns, the kin and documents scales one at a time, the what-if at 14 sentences.
-- 48479879740 (`aab36b34`): after merging the fire lane; see the report for its gates.
+- 48479879740 (`aab36b34`): after merging the fire lane (superseded).
+- 48480448865 (`9ccd75c4`): the last dark-mode and blank-column fixes (superseded).
+- **48481018737 (`a82077c9`), the last:** after merging the fire and clay lanes. Every gate green: 110 figures, 796 of 796 sentences cited, no console error, no overflow, accessibility clean, first load 1.32 MB. Checks on chapters 13 to 19: blank columns 0, small labels 0, small targets 0, dark strokes 0; told twice 2, both the masthead's sanctioned retelling (`19e247ed` in chapter 15, `98c4bb03` in chapter 14).
 
-## The lead's items after the fire lane's merge
+## The lead's items after the fire and clay lanes' merges
+
+- The clay lane's six sources (Singh and Prasad 2020, Nainwal and others 2016, Singh and others 2024, Singh and Mishra 2026, Ram and others 2010, Watt vol. V 1891) classed and titled from its notes; `img/credits.json` merged by hand (its three botanical plates in, its four deleted pictures out, every author line of mine kept).
 
 - Its nine sources classed and titled in `source-classes.json` and `source-titles.json` (one-space indent, LF); the 1881 papers kept with their full title; the two undated references (Wealth of India, KVIC's Pottery Profile) given `"year": null` in the classes so no scan date shows.
 - `workshop-stall-inlaid-vases`: "and a peacock" dropped from its `shows`.
