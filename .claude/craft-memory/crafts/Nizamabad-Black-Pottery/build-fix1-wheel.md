@@ -64,6 +64,8 @@ Copy-ready example (a black vase at scale 0.56):
 
 ## Each defect and what was done
 
+Figure numbers are the round-1 review's; ids are given where the numbering moved.
+
 | Defect | What was done |
 |---|---|
 | D9 | The vase and its band traced once from the 3072 × 4080 P1 original (above); in Fig. 30 (the band on the pot, on a light card), Fig. 1's nine vases, Fig. 2's inlaid pot and Fig. 3's shelf. Pushed first (900b3d8f) and messaged to the lead. |
@@ -73,8 +75,9 @@ Copy-ready example (a black vase at scale 0.56):
 | D30 | Fig. 6: the drawn roofline is dropped; the elephant from two sides (the side view was held and unplaced); no horse photograph exists, and the figure says so; the note runs full width under the pictures. |
 | D74 | Fig. 2's 7-inch price note is cut; Fig. 69 is linked. |
 | D38 | Chapter 5: 23 → 33 cited sentences, 13 → 16 works (two new A works: Gandon et al. 2020, PLOS ONE; Gandon et al. 2021, JAS Reports). Centring, opening, pulling, wall thinning, the pressure the potter can apply, wheel speeds and the 120 rpm threshold, the turning stick, the sutohi and chelni. |
-| D39 | Fig. 24: three hands traced from film frames (a palm holding a lump, from a new frame of step 1; a hand rubbing a slipped bottle, from Fig. 26's still; two hands holding a turned pot, from step 2's still), each with its note; the strike and the bhatti, which no usable still shows, are a note linking Figs. 37 and 34. The five pins and the vase are gone. |
+| D39 | Fig. 24: three photographs from the Centre's film, each cropped to the hands and the work (no face, no body): a small pot in an open palm (step 1, 31:52), a slipped pot rubbed inside a cloth (step 5, 2:40.6), a turned bottle held in two hands (step 2, 0:06.4), each with its note. Hand tracings were tried in the first render and read as blobs, so the frames themselves are shown. The strike and the bhatti, which no usable frame shows, are a note linking Figs. 36 and 33. The five pins and the vase are gone. |
 | D81 (Fig. 24) | The ")))" mark is gone. |
+| Checks | Render 48479153277 measured two labels under 12 px (`#fig-sheen-survives`'s state labels, now `.lab` at 12 px; `#fig-band-read`'s markers, now r 36 at 44 px) and six thin dark strokes (`#fig-eye-hand-ear`'s hand outlines, gone with the photographs; `#fig-before-or-after`'s cells and rule; `#fig-sheen-survives`'s rims), all fixed. Fig. 2's "metal goes only on display" rule no longer wraps letter by letter, and Fig. 3's shelf picture fills its column. |
 | D40 | Fig. 22: the eight grid photographs cropped to their tools, each scaled by its own inch grid, laid on one 0–9 inch ruler (SVG `<image>` of the 500 px files); the silhouettes and the eight repeated cards are gone. Lengths measured again: blades 7.9 in, cutting strip 8.3 (thread to 15), triangular blade 6.7, hooked scraper 7.0, kalaam 5.0, whetstone 6.7 by 2.1, sutuha ring 2.1, soft stone 1.3 by 1.3 (the round-1 table had 7.8, 6.6, 6.5, 4.9, 6.0, 2.0 and 1.2 by 0.9). The credit is the Centre's field team (D2). |
 | D79 | Fig. 20: under each still, the matching step of the Centre's ten-step written process (ruled, dashed where none matches); at 1200 px the strip is five stills a row, the active one ringed. |
 | D80 | Fig. 22's grid lines stop above each label row; Fig. 23's "a day" is lifted clear of "4 days or more". |
@@ -89,8 +92,8 @@ Copy-ready example (a black vase at scale 0.56):
 | D82 | Chapter 6 opens on a new frame of step 5: hands working oil into a slipped pot, no face. Fig. 27's labels are rebuilt on separate lines. |
 | D21 | Fig. 32: the band cropped from the full-size original (new picture `workshop-decorative-pot-band-close`), the four parts outlined at rest from the D9 tracing with numbered markers, a numbered HTML key under the photograph, and a dek about flowing lines and floral patterns (0a189a35). |
 | D41 | Chapter 7: 23 → 28 cited sentences, 15 → 17 works: Nizamabad and Patan famous for engraving, the engraver's hands, crisp patterns cut leather-hard, Dobbs's naqqashi chisel and pebble, the potter's wife incising. |
-| D83 | Fig. 29 draws only two points: the kalaam's (traced from its grid) and the film's metal point (drawn from the step 6 still); the needle, twig and pebble are named in a note, not drawn; each label on one line. The kalaam photograph is now only on Fig. 22's ruler. |
-| D8 | Figs. 27, 30 and 31 sit on a fixed light card with fixed inks; Fig. 2 and 3's black bodies carry a fixed pale rim; Fig. 24's hands are outlined in the line token. |
+| D83 | `#fig-four-tools` draws only two points, each in a lens: the kalaam's own point (traced from its grid photograph) held upright and the film's metal point (drawn from the step 6 still) held low; the needle, twig and pebble are named in a note, not drawn; each label on one line. The kalaam's length is only on Fig. 22's ruler (the traced bar above the lenses read as a blob at 1440 and is gone). |
+| D8 | Figs. 27, 30 and 31 sit on a fixed light card with fixed inks; Fig. 2 and 3's black bodies carry a fixed pale rim; `#fig-sheen-survives`'s lip and mouth rims are 2 px; `#fig-before-or-after`'s black and empty cells carry no stroke and its rule is 2 px. |
 | D1 | The one Wikipedia sentence in my chapters (the matka, Fig. 4) is cut. |
 
 ## For other lanes
@@ -103,8 +106,8 @@ Copy-ready example (a black vase at scale 0.56):
 
 ## For the lead
 
-- `pictures.md` still lists the three deleted pictures (D3) and the uncropped stills; update it.
-- Kept `workshop-decorative-pot-inlaid-band-vikash-prajapati` (P1 whole) for the people and silver lanes' Figs. 66 and 86; my Fig. 32 now places the band crop instead.
+- `pictures.md` still lists the three deleted pictures (D3) and the uncropped stills; update it. New pictures of this lane, each in `credits.json`: `workshop-film-electric-wheel-and-motor` (Fig. 21), `workshop-film-oil-rubbed-into-slipped-pot` (chapter 6's opener), `workshop-decorative-pot-band-close` (`#fig-band-read`), `workshop-film-clay-pot-in-palm`, `workshop-film-rubbing-pot-in-cloth` and `workshop-film-turned-bottle-in-hands` (Fig. 24), all cropped to hands and work.
+- Kept `workshop-decorative-pot-inlaid-band-vikash-prajapati` (P1 whole) for the people and silver lanes' Figs. 66 and 86; my `#fig-band-read` now places the band crop instead.
 - New works of this lane: 2 (Gandon et al. 2020 and 2021), plus the fire lane's Bose 1942 and Wealth of India 1944 cited in Fig. 27. Short of 6 by 2 (the readable A/B sources on Indian burnished ware were not reachable; see the research file).
 
 ## Sources for the lead
