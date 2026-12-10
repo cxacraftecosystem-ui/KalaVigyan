@@ -27,6 +27,7 @@ BINARY_SUFFIXES = frozenset(
         ".gz",
         ".tif",
         ".tiff",
+        ".m4a",
         ".mp3",
         ".mp4",
         ".wav",
