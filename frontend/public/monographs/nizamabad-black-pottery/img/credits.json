@@ -496,14 +496,14 @@
         "workshop-film-digging-furnace-pit-500.jpg",
         "workshop-film-digging-furnace-pit-960.jpg"
       ],
-      "shows": "A man digs a pit with a pickaxe in a grassy yard",
+      "shows": "Hands swing a pickaxe into the earth of a grassy yard, opening a pit",
       "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1cv-5oE_mrka-WouSCpWq_w_x4P9wEG2o/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:16.200 of the natural furnace film, step 1; cropped; resized"
+      "changes": "frame at 0:16.200 of the natural furnace film, step 1; cropped to the hands, the pickaxe and the pit, leaving out the person's head; resized"
     },
     "workshop-film-dipping-pot-in-slip": {
       "files": [
@@ -594,14 +594,14 @@
         "workshop-film-electric-kiln-glowing-500.jpg",
         "workshop-film-electric-kiln-glowing-960.jpg"
       ],
-      "shows": "The electric kiln's door opened a little, its inside glowing red",
+      "shows": "The electric kiln opened, its inside glowing red round the black pots and a steel bowl",
       "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1hRDFdMQJHGbFcqGPzcUXS01V5NbnAuSG/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 6:42.500 of the electric furnace film, step 3; resized"
+      "changes": "frame at 6:46.500 of the electric furnace film, step 3, a frame of the kiln with no person in it; resized"
     },
     "workshop-film-electric-wheel-and-motor": {
       "files": [
@@ -748,14 +748,14 @@
         "workshop-film-loading-electric-kiln-500.jpg",
         "workshop-film-loading-electric-kiln-960.jpg"
       ],
-      "shows": "A man loads slipped pots into an electric kiln, its door open",
+      "shows": "A hand sets a steel bowl among the slipped pots in the open electric kiln",
       "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1miQtnyg8zKfI0AgqC4OQBrvmlXhmbvHH/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 1:46.150 of the electric furnace film, step 1; resized"
+      "changes": "frame at 3:06.500 of the electric furnace film, step 1, a frame that shows only the hand and the kiln; resized"
     },
     "workshop-film-loading-pots-into-matka": {
       "files": [
@@ -895,7 +895,7 @@
       "source": "https://drive.google.com/file/d/1zSHGDOUwv-chFXq5w3faeJJ_ZJXoZ0CP/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:03.550 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; resized"
+      "changes": "frame at 0:03.550 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; cropped to the hands, the lid and the bucket, leaving out the person's face; resized"
     },
     "workshop-film-silvery-granules-on-plate": {
       "files": [
@@ -951,7 +951,7 @@
       "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 1:39.675 of the film's step 9 (initiation of firing and covering with ceramic cloth); resized"
+      "changes": "frame at 1:39.675 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to the hands and the furnace, leaving out the edge of a face; resized"
     },
     "workshop-film-smouldering-fuel-on-tile": {
       "files": [
