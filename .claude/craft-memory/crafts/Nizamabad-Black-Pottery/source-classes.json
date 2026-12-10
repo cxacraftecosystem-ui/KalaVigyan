@@ -1640,5 +1640,14 @@
   "apart": false,
   "byline": "Shanti Swarup, D. B. Taraporevala Sons, Bombay",
   "year": 1957
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.15622/2015.15622.District-Census-Handbook-Uttar-Pradesh-35--Azamgarh-District_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A census publication of the Government of India; its foreword sets it apart from the District Population Statistics volume",
+  "apart": false,
+  "byline": "Census of India 1951, Uttar Pradesh",
+  "year": 1955
  }
 }

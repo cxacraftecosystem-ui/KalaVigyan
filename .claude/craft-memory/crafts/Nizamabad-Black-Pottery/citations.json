@@ -1835,6 +1835,40 @@
         }
       ]
     },
+    "7d67d6ee-2c0a-4913-ab36-3e5e9a5c6b91": {
+      "text": "In the Paschim Medinipur study, 60% of the male and 40% of the female pottery workers were overweight, and 5% of the women obese.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "The results revealed that the 40% of male and 55% of female workers were within normal range but 60% of male and 40% of female workers were overweight and 5% of females were obese.",
+          "locator": "Abstract"
+        },
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "Eighty potters were chosen at random from Paschim Medinipur district of West Bengal for this study.",
+          "locator": "Abstract"
+        }
+      ]
+    },
+    "6ef89537-10c1-4a27-b246-d07c1ede1f22": {
+      "text": "In the Pottery Town study, the potters' and statue makers' RULA and REBA posture scores averaged between 5 and 9, a medium to high risk.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "Rapid Upper Limb Assessment (RULA) and Rapid Entire Body Assessment (REBA) scores averaged between 5-9, indicating medium to high risk.",
+          "locator": "line 4, Abstract"
+        },
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "This study aims to evaluate the ergonomic and anthropometric problems encountered by the potters' community of Pottery Town, Bengaluru.",
+          "locator": "line 4, Abstract"
+        }
+      ]
+    },
     "7c71250d-757d-44c2-b9e2-5fbb2f2f8558": {
       "text": "In the same study 94% of the Bidri workers had moderate to severe chronic generalized gingivitis.",
       "field": "OVERVIEW",
@@ -2398,6 +2432,23 @@
           "sourceId": "64fdc837-0660-5504-b887-401b61a9cea4",
           "quote": "The most commonly reported clinical symptoms among the artisans included burning or watery eyes (58%), headaches (58%), anxiety (51.9%), muscle aches (47.3%), stomach cramps or pain (43.5%) and increased tiredness (38.2%).",
           "locator": "Results"
+        }
+      ]
+    },
+    "e4388ae7-0a6b-4571-8d31-6c71480cfcd1": {
+      "text": "The District Census Handbook of Azamgarh District lists, in its index of non-agricultural occupations, 649 potters and makers of earthenware, 550 men and 99 women.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Index of Non-agticulturai Occupations",
+          "locator": "Index of Non-agricultural Occupations"
+        },
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Potters and makers of earthenware 649 550 99",
+          "locator": "Index of Non-agricultural Occupations, code 4.41; persons, males, females"
         }
       ]
     },
@@ -4420,6 +4471,23 @@
           "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
           "quote": "They were originally large pots (mutka) for containing water or grain, with enlarged openings and reinforced by three thick metal wires placed in rings around the diameters of the bottom, middle and top.",
           "locator": "p. 71"
+        }
+      ]
+    },
+    "7b09f3bd-b16e-4879-bd10-910f8ba2dbc5": {
+      "text": "Perryman saw a Nizamabad engraver cut designs into the polished pots with an improvised tool, an umbrella spoke sharpened to a point.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "sitting on the wall outside his house absorbed in engraving designs on the polished pots, pausing from time to time to smoke his chillum which stands beside him.",
+          "locator": "p. 69"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "His improvised tool was once an umbrella spoke which has been sharpened to a point.",
+          "locator": "p. 69"
         }
       ]
     },
@@ -13171,6 +13239,23 @@
           "sourceId": "87360fe0-d19a-563e-9e38-c0a7de3c66d8",
           "quote": "For design, he takes inspiration from the Internet, movies, and the customers.",
           "locator": "paragraph 19"
+        }
+      ]
+    },
+    "2897eb63-bf8f-46b7-b678-f9bafa82d602": {
+      "text": "In Perryman's account the Nizamabad engraver draws freehand, sometimes traditional geometric designs and sometimes floral motifs of his own invention, and the needle's lines are left undisturbed by the fine clay.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "The needle moves across the surface like a dream, the engraved lines undisturbed by the fine clay",
+          "locator": "p. 69"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "He draws freehand, sometimes using traditional geometric designs and sometimes the floral motifs which are his inventions but always with an intuitive sense of spacing and proportion.",
+          "locator": "p. 69"
         }
       ]
     },
@@ -26131,6 +26216,18 @@
       "url": "https://censusindia.gov.in/nada/index.php/catalog/30946/download/34127/43626_1961_KHU.pdf",
       "kind": "OTHER",
       "reliability": "B",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "e6e00a4b-3c6f-562e-8205-5dc0835bed5b": {
+      "title": "District Census Handbook Uttar Pradesh 35- Azamgarh District",
+      "authors": [
+        "Govt. Of India"
+      ],
+      "publisher": null,
+      "year": 1955,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.15622/2015.15622.District-Census-Handbook-Uttar-Pradesh-35--Azamgarh-District_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
     "2e2b4997-6b97-5a66-87d0-fa85a9d393d1": {
