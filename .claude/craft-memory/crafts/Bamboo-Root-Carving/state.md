@@ -1,6 +1,6 @@
 # Bamboo Root Carving (Tripura): state
 
-**Phase:** LIVE (2026-12-06), through #307 with Udayagiri's follow-up #306 in one release; the Vercel production build is READY and `/crafts/Bamboo-Root-Carving` serves the page. **Branch:** `craft/Bamboo-Root-Carving`, deleted after merge. Claimed 2026-12-05 on the owner's word ("Go ahead with the Tripura one"; "ship it once it is done").
+**Phase:** LIVE (2026-12-06), through #307 with Udayagiri's follow-up #306 in one release; the Vercel production build is READY and `/crafts/Bamboo-Root-Carving` serves the page. Follow-ups found after release by the dark-fill check (`tools-gates-notes.md`, 2026-12-10): five fills fade or invert in dark mode. The spade in `fig-harvest-dig`, the chisels in `fig-mk-stuck` (1.13:1) and the chisel's cream bevel in `fig-mk-life` (1.87:1) are steel drawn in `--ink-3`. The culm in `fig-ppl-life` and `fig-ppl-start` is `--dye-brc-culm` at 55 per cent. **Branch:** `craft/Bamboo-Root-Carving`, deleted after merge. Claimed 2026-12-05 on the owner's word ("Go ahead with the Tripura one"; "ship it once it is done").
 
 **Stitch:** `node .claude/craft-memory/crafts/Bamboo-Root-Carving/stitch.mjs --fetch --strict`. **Render:** `gh workflow run "Craft page" --ref craft/Bamboo-Root-Carving -f slug=Bamboo-Root-Carving`.
 

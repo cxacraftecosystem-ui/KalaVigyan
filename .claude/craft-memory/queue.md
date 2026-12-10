@@ -4,7 +4,7 @@ Crafts are taken top to bottom. A craft whose `craft/<Slug>` branch exists on Gi
 
 The owner or the lead reorders this list.
 
-**The best custom page live so far:** Bamboo-Root-Carving (live 2026-12-06). Its independent review, in round 4, judged that it beats Udayagiri Wooden Cutlery as a whole: research (669 cited sentences against 656, 116 works of its own against 101, 37 disputes against 33), finish, and the plant, its anatomy, the harvest, seeing the face in the root, the making, the history, the market and the people. It falls behind only where its held gap lies: no photograph of the makers at work. Each run that goes live and beats it names itself here, and the next page must beat that one.
+**The best custom page live so far:** Nizamabad-Black-Pottery (live 2026-12-11, released with Konark-Stone-Carving). Each of the two was judged by its own independent review to beat Bamboo Root Carving as a whole: Nizamabad in round 7 (862 cited sentences against 669, 122 works of its own against 116, 109 figures against 83, 40 disputes against 37), Konark in round 4 (844 cited sentences, 128 works of its own, 98 figures, 44 disputes). Neither was reviewed against the other. Nizamabad is named here because it leads on cited sentences and figures, but Konark leads on works of its own and disputes, so the next page must beat both. Where Bamboo still leads Nizamabad is the research grades (A 39 against A 21). Each run that goes live and beats it names itself here, and the next page must beat that one.
 
 1. Agates-Of-Cambay (the lead's recommendation: the best chemistry of the stone crafts, carnelian made by heat)
 2. Mahabalipuram-Stone-Sculpture (27 field photographs; granite)

@@ -76,6 +76,8 @@ Each run takes one craft forward as far as its budget allows. It leaves the craf
    5. **Go live.** When the review passes:
       - write `Verdict: PASS` and the `Page: <digest>` line that `review.mjs --verdict` prints into `review.md`;
       - run `node .claude/craft-memory/runner/review.mjs <Slug> --verdict`; it must pass;
+      - if you change the page after the passing review, even with a fix the reviewer prescribed exactly, run a quick render and have a fresh reviewer check those changes before you write the `Page:` line (lesson 80);
+      - check that every file type in the page folder is text or is listed in `BINARY_SUFFIXES` (`tools/hygiene/text_files.py`); a new binary type goes to main in its own PR first, since the craft PR touches only its two folders (lesson 79);
       - mark the pull request ready.
 
       The `Craft merge` workflow merges it when every file is in the craft's two folders, the verdict holds and CI is green. The site then serves `frontend/public/monographs/<slug-lowercase>/index.html` at `/crafts/<Slug>` by itself. Set `state.md` to `LIVE`, and if the page beats the best live page, name it in `queue.md`.
