@@ -379,3 +379,13 @@ Every picture was checked whole against the people rule (no torso, shirt, lanyar
 ## The lead's decision before release (2026-12-10, after review round 4)
 
 - **Every picture the page does not use is deleted** with its credit: `field-scraper-hooked-side-52a727ede287`, `field-scraper-triangular-across-grid-3b2076e05537`, `field-sutuha-rings-318eb6bc6863`, `field-whetstone-side-grid-1037d7ed1525`, `workshop-decorative-pot-inlaid-band`, `workshop-film-black-pots-in-electric-kiln`, `workshop-film-box-of-metal-pieces`, `workshop-film-electric-kiln-controller`, `workshop-film-tile-laid-over-matka`, `workshop-unfired-pots-drying`. An unused file in the public folder is still published, and round 4 found two of them showing people beyond their hands (`workshop-film-tile-laid-over-matka`, `workshop-film-box-of-metal-pieces`). The rule applies to every image file as published, not only to the page's crop.
+
+## Fix round 4 (2026-12-10): every file at its full extent
+
+All 187 image files in `img/` were opened whole in both sizes; 94 pictures remain. The page's CSS crop is not counted. 17 pictures were recut in the file itself, both sizes from one cut of the film frame or the Drive original.
+- `workshop-film-smoke-at-sealed-furnace`, `-carved-vase-held-up`: the review's D2 and D3.
+- `-vase-silvered-over-pattern`, `-thumb-on-inlaid-pot`: the review's D4; now frames at 7:26 and 8:38 of step 13.
+- `-furnace-under-ceramic-cloth`, `-electric-wheel-and-motor`, `-elephant-money-bank-silvered`, `-hands-setting-pot-in-matka`, `-hands-loading-matka`, `-sealed-lid-with-dung-cake`, `-sealed-matka-under-tile`, `-thrown-pots-on-stand`: each kept a foot, a sandal, trousers, a sleeve, an arm or a dress at an edge.
+- `workshop-plain-round-pot`, `-prakriti-cup`, `-shivling`, `-flower-vase`, `-plain-black-vase`: each kept blurred shapes under the far table that may be people's legs.
+
+`workshop-film-unfired-pot-in-cloth` is deleted with its credit; Fig. 25's Touch is drawn. `.claude/craft-memory/crafts/Nizamabad-Black-Pottery/build-fix4.md` lists every picture with its check.
