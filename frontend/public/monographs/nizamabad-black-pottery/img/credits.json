@@ -85,34 +85,6 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
-    "field-scraper-hooked-side-52a727ede287": {
-      "files": [
-        "field-scraper-hooked-side-52a727ede287-500.jpg",
-        "field-scraper-hooked-side-52a727ede287-960.jpg"
-      ],
-      "shows": "The scraper (the record's Scrapper): a rusted metal blade with an upturned end, from the side on the A3 one-inch grid, 2026-09-15",
-      "author": "the Centre’s field team, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur field documentation",
-      "licenceUrl": null,
-      "source": "https://kalavigyan.vercel.app/api/field-voices/images/52a727ed-e287-5fe0-9b61-9e4a08526e6d",
-      "via": "Field Repository",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "field-scraper-triangular-across-grid-3b2076e05537": {
-      "files": [
-        "field-scraper-triangular-across-grid-3b2076e05537-500.jpg",
-        "field-scraper-triangular-across-grid-3b2076e05537-960.jpg"
-      ],
-      "shows": "The triangular blade lying across the A3 one-inch grid (the record's length and breadth grid for Scrapper), 2026-09-15",
-      "author": "the Centre’s field team, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur field documentation",
-      "licenceUrl": null,
-      "source": "https://kalavigyan.vercel.app/api/field-voices/images/3b2076e0-5537-5d8f-bf00-c12747cc13b0",
-      "via": "Field Repository",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
     "field-scraper-triangular-grid-0c4ad2dfb3f5": {
       "files": [
         "field-scraper-triangular-grid-0c4ad2dfb3f5-500.jpg",
@@ -151,34 +123,6 @@
       "licence": "IIT Kharagpur field documentation",
       "licenceUrl": null,
       "source": "https://kalavigyan.vercel.app/api/field-voices/images/7305e597-76a1-5312-908f-f64cd92b6f89",
-      "via": "Field Repository",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "field-sutuha-rings-318eb6bc6863": {
-      "files": [
-        "field-sutuha-rings-318eb6bc6863-500.jpg",
-        "field-sutuha-rings-318eb6bc6863-960.jpg"
-      ],
-      "shows": "The sutuha: two metal rings, one a thin band, one wider and dished, on the A3 one-inch grid, 2026-09-15",
-      "author": "the Centre’s field team, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur field documentation",
-      "licenceUrl": null,
-      "source": "https://kalavigyan.vercel.app/api/field-voices/images/318eb6bc-6863-5174-ba8f-43180e458474",
-      "via": "Field Repository",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "field-whetstone-side-grid-1037d7ed1525": {
-      "files": [
-        "field-whetstone-side-grid-1037d7ed1525-500.jpg",
-        "field-whetstone-side-grid-1037d7ed1525-960.jpg"
-      ],
-      "shows": "The whetstone, a grey rectangular block, from the side on the field team's A3 grid of one-inch squares (the record's height grid for Whetstone), 2026-09-16",
-      "author": "the Centre’s field team, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur field documentation",
-      "licenceUrl": null,
-      "source": "https://kalavigyan.vercel.app/api/field-voices/images/1037d7ed-1525-5756-a8fa-362c1e2f9112",
       "via": "Field Repository",
       "retrieved": "2026-12-09",
       "changes": "resized"
@@ -309,20 +253,6 @@
       "retrieved": "2026-12-10",
       "changes": "cropped from the full-size original to the band; resized"
     },
-    "workshop-decorative-pot-inlaid-band": {
-      "files": [
-        "workshop-decorative-pot-inlaid-band-500.jpg",
-        "workshop-decorative-pot-inlaid-band-960.jpg"
-      ],
-      "shows": "A black pot with a band of silver flowers and leaves around its shoulder, on a green sheet, 17 September 2026",
-      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
     "workshop-decorative-pot-vase": {
       "files": [
         "workshop-decorative-pot-vase-500.jpg",
@@ -407,20 +337,6 @@
       "retrieved": "2026-12-10",
       "changes": "frame at 0:44.400 of the film's step 11 (the finished products taken out of the matka); cropped to the matka, the pots and a hand, leaving out a knee, trousers and shoes; resized"
     },
-    "workshop-film-black-pots-in-electric-kiln": {
-      "files": [
-        "workshop-film-black-pots-in-electric-kiln-500.jpg",
-        "workshop-film-black-pots-in-electric-kiln-960.jpg"
-      ],
-      "shows": "Black pots inside the electric kiln after the firing",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1VBlBFrPOWKi_PKudVVO3vbMA2ymBwssz/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 1:15.500 of the electric furnace film, step 4; resized"
-    },
     "workshop-film-black-pots-in-glowing-matka": {
       "files": [
         "workshop-film-black-pots-in-glowing-matka-500.jpg",
@@ -462,20 +378,6 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
       "changes": "frame at 1:24.175 of the film's step 12 (cleaning the surfaces for the silver inlay); cropped to the vases on the carpet, leaving out a foot and a leg; resized"
-    },
-    "workshop-film-box-of-metal-pieces": {
-      "files": [
-        "workshop-film-box-of-metal-pieces-500.jpg",
-        "workshop-film-box-of-metal-pieces-960.jpg"
-      ],
-      "shows": "A man holds open a clear box of crumpled grey metal pieces and a small bottle",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1RiUKxukHqfuUSNxBQSFQPnpz1MwHyUO2/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 1:00.350 of the Centre’s film of the lead, zinc and mercury fill rubbed into the carved lines of the pots; resized"
     },
     "workshop-film-clay-coated-matka-on-grass": {
       "files": [
@@ -588,20 +490,6 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
       "changes": "frame at 2:27.600 of the electric furnace film, step 4; cropped to the pots and a hand, leaving out a sleeve and a knee; resized"
-    },
-    "workshop-film-electric-kiln-controller": {
-      "files": [
-        "workshop-film-electric-kiln-controller-500.jpg",
-        "workshop-film-electric-kiln-controller-960.jpg"
-      ],
-      "shows": "The electric kiln's control panel: the furnace controller reads 388 above 450, the safety controller 351 above 451",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1hRDFdMQJHGbFcqGPzcUXS01V5NbnAuSG/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 5:12.050 of the electric furnace film, step 3; resized"
     },
     "workshop-film-electric-kiln-glowing": {
       "files": [
@@ -925,20 +813,6 @@
       "retrieved": "2026-12-10",
       "changes": "frame at 36:42.250 of the film's step 1 (soil refining, filtering and shaping); cropped to the stand and the pots, leaving out the legs and feet of the people beside it; resized"
     },
-    "workshop-film-tile-laid-over-matka": {
-      "files": [
-        "workshop-film-tile-laid-over-matka-500.jpg",
-        "workshop-film-tile-laid-over-matka-960.jpg"
-      ],
-      "shows": "Hands lay a square tile over the mouth of the packed matka",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 6:43.400 of the film's step 7 (getting ready for the firing); the same footage as the natural furnace film's step 3; resized"
-    },
     "workshop-film-turned-bottle-in-hands": {
       "files": [
         "workshop-film-turned-bottle-in-hands-500.jpg",
@@ -1173,20 +1047,6 @@
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1WnpilCMypV2pyw1BbZM3KfnQFs-6IwgN/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "workshop-unfired-pots-drying": {
-      "files": [
-        "workshop-unfired-pots-drying-500.jpg",
-        "workshop-unfired-pots-drying-960.jpg"
-      ],
-      "shows": "Unfired buff-grey pots, vases, cylinders and lamps with cut-out flowers set out on a wall and the ground, 18 September 2026",
-      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1viEU_IFi7s1-zzOGxqn2EAy2X0C-sOHu/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "resized"
