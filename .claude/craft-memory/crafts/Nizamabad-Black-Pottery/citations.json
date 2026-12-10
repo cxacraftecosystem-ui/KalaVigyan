@@ -3525,6 +3525,28 @@
         }
       ]
     },
+    "80b1995b-2823-4ca9-84a8-7c312c2f44ad": {
+      "text": "Dobbs's monograph on the pottery of the North-Western Provinces and Oudh says that after the scraping, the final polish is given by pressing a stone called ghont, a shell, a peeled stick or a piece of cloth against the revolving vessel.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "After the scraping the final polish is given by pressing against the revolving vessel either an earthen",
+          "locator": "Section III (6), Polishing and scraping instruments, p. 9"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "cloth (patta, palait, patient, jMiyauat) .",
+          "locator": "Section III (6), p. 9"
+        },
+        {
+          "sourceId": "16547d67-c665-5c86-9a73-91adb160aaab",
+          "quote": "cup ( pari >1 a) a shell (stppi), a stone (ghont), a peeled stick ( karliat lainsar) or a piece of",
+          "locator": "Section III (6), Polishing and scraping instruments, p. 9"
+        }
+      ]
+    },
     "70d48acb-89d5-5aa7-a662-53fd55f5cc74": {
       "text": "Dry lumps of clay are beaten to a fine powder, water is added, and the clay is wedged by foot and then by hand to remove stones and coarse material.",
       "field": "PROCESS",

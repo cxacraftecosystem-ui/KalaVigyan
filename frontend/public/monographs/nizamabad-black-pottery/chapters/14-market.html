@@ -40,7 +40,7 @@
 #fig-price-ruler .pr-ink { fill: var(--dye-nbp-black); }
 #fig-price-ruler .pr-guide { stroke: var(--chart-grid); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-price-ruler .pr-range { fill: var(--chart-series); }
-@media (min-width: 1024px) { #fig-price-ruler .pr-three { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; } }
+@media (min-width: 1024px) { #fig-price-ruler .pr-three { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: start; } #fig-price-ruler .pr-pots { grid-row: span 2; align-self: center; } #fig-price-ruler .pr-three > svg { max-width: 560px; } }
 #fig-roads-to-buyers { --fig-drawing-max: 720px; }
 #fig-roads-to-buyers .mp-land { fill: var(--map-land); stroke: var(--map-coast); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
 #fig-roads-to-buyers .mp-state { fill: none; stroke: var(--map-border-state); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }

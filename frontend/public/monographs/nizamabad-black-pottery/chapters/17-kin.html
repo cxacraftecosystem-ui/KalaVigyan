@@ -46,13 +46,13 @@
 #fig-mirror-crafts .sec-svg svg { display: block; width: 100%; height: auto; }
 #fig-black-wares .bw-line svg[data-fit] { display: block; width: 100%; height: auto; margin-inline: auto; }
 #fig-black-wares .bw-narrow { max-width: 440px; }
-#fig-black-wares .bw-wide { display: none; }
+#fig-black-wares .bw-line svg.bw-wide[data-fit] { display: none; }
 #fig-black-wares .bw-span { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-span.red { fill: var(--raised); stroke: var(--madder); stroke-width: 1.6px; }
 #fig-black-wares .bw-break { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-lead { stroke: var(--dye-nbp-line); stroke-width: 1px; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-undated { margin-top: var(--space-2); font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
-@media (min-width: 1024px) { #fig-black-wares .bw-wide { display: block; } #fig-black-wares .bw-narrow { display: none; } }
+@media (min-width: 1024px) { #fig-black-wares .bw-line svg.bw-wide[data-fit] { display: block; } #fig-black-wares .bw-line svg.bw-narrow[data-fit] { display: none; } }
 #fig-black-wares .bw-rail { stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-dot { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-silver); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-black-wares .bw-dot.red { fill: var(--raised); stroke: var(--madder); stroke-width: 1.6px; }
@@ -140,7 +140,7 @@
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-black-wares-t">Seven wares of India and the Americas, each black, or not, for its own reason</h3>
-<p class="chart-dek">The line puts in order the one date each source gives; it is spaced by order, not by years. Below, each ware with how its colour is made and the thing it shares with Nizamabad. Where no open picture was found, none is shown.</p>
+<p class="chart-dek">The line sets each date a source gives on a scale of years, broken between 200 and 1750 CE. Below, each ware with how its colour is made and the thing it shares with Nizamabad. Where no open picture was found, none is shown.</p>
 </figcaption>
 <div class="fig-body">
 <div class="bw-line">
