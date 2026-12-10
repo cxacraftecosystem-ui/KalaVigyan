@@ -3102,8 +3102,23 @@
       "citations": [
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बैठने के बाद इसको हम छान देते हैं नेट से कपड़े से",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बाल्टी में इसको घोल देंगे। उस पेस्ट को घोलने के बाद उसको रख देंगे। जैसे एक रात तक रख देंगे। आठ घंटा सात घंटा रख देंगे।",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Taking that, we do the coating by dipping.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसके बाद ओखली होती है। ओखली में डालकर थोड़ा सा पानी डालकर इसको कूटते हैं।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3114,6 +3129,11 @@
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Putting it in the okhli and adding a little water, we pound it.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसको लेकर हम कोटिंग करते हैं डुबाकर।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3163,6 +3183,16 @@
         },
         {
           "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "आकार देने के बाद अब उसको हम लोग एक room temperature पर रख देते हैं सूखने के लिए। उसके अगले दिन हम लोग एक मिट्टी का base बनाते हैं। उस पर बर्तन को रखकर छिलाई करते हैं, खराद करते हैं।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "उसमें हमारे कुछ औजार लगते हैं। उसका नाम सुतुवा, घोंट, छोलनी।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
           "quote": "After shaping, we now keep it at room temperature to dry. The next day, we make a clay base. Placing the vessel on that, we scrape and turn it.",
           "locator": "0:49–2:51"
         }
@@ -3175,6 +3205,11 @@
       "citations": [
         {
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "कंडा इस्तेमाल करते हैं लेकिन कंडा बड़ा होता है। लेकिन ये मतलब हमारे बर्तन को कहीं पे नहीं तक जाना है तो नहीं जा पाएगा। ये छोटा size में तो ये कहीं नीचे तक चला जाता है।",
+          "locator": "11:01-11:09, in Hindi"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "So that is why we use this goat dung. We can use it; we can use kanda too.",
           "locator": "11:10–11:14"
         },
@@ -3182,6 +3217,11 @@
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "We use kanda. We use kanda, but kanda is large. If it needs to reach all the way down around our pots, it won't be able to reach. This is small in size, so it goes all the way down.",
           "locator": "11:01–11:09"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "तो इसलिए हम ये बकरी की पोट्टी यानी use करते हैं।",
+          "locator": "11:10-11:14, in Hindi"
         }
       ]
     },
