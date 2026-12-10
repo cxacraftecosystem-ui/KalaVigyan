@@ -1105,7 +1105,7 @@
       "source": "https://drive.google.com/file/d/1-ketOa3CBSv0c_xv6ilfF8dMt7n8WACv/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
-      "changes": "cut out from its background, its rough lower block left out; resized"
+      "changes": "cut out from its background with a smoothed, feathered edge, its rough lower block left out; resized"
     }
   }
 }
