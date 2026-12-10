@@ -81,9 +81,22 @@ Kin bylines that stitch as junk (the kin pages' records): "UNITED STATES" for th
 
 ## Quick renders
 
-(below)
+| Run | Commit | Hard gates | Checks on chapters 6, 8, 9, 10 |
+|---|---|---|---|
+| 48460692439 | 0f1ac4fb | all six pass (764 of 764 sentences cited, 146 sources, 99 figures, first load 1,265,520 bytes) | blank columns 0, small labels 0, small targets 0, **dark strokes 8, all in ch. 9** (lens rings and leaders in the line token on the light plate; the plate's grid lines; one lens fill's stroke on the panel), told twice: only the masthead's sanctioned retellings (662d1930, 571bdc8d, bf67e5a1) |
+| **48462150746** | **89d24cdb** | all six pass | blank columns 0, small labels 0, small targets 0, **dark strokes 0**, told twice: only the masthead's sanctioned retellings |
+
+Fixes between the two: Figs. 43 and 45 drawn whole on the light grid plate, their rings and leaders in fixed ink (lesson 37); the plates' grid drawn as fills, not strokes; Fig. 42's mallet traced as head and handle hulls and its length dimension moved clear of the head; the film strip's single credit written by hand (a data-credit carries one frame's time); Fig. 37's photographs full width at 360 (`sizes` and `width: 100%`, since a w-descriptor sized them at 45vw); every note in chapters 8 and 9 kept whole, so none breaks mid-sentence across columns.
+
+Screens read at 1440 light, 360 light and 360 dark for chapters 6, 8, 9 and 10, beside Bamboo's toolkit and its "Four edges, four cuts".
 
 ## What remains
 
-- G15, G16: no source gives the heats, quench or temper colours of Odisha's chisels; Fig. 43 says so once, in its notes.
-- The weights of the strikers and the force of a blow: no source.
+- G15, G16: no source gives the heats, quench or temper colours of Odisha's chisels; Fig. 43 says so once, in its notes, and draws only the EPCH report's two edges.
+- The weights of the strikers and the force of a blow: no source; Fig. 42 is traced and measured, not weighed.
+- The physics of the blow (EPCH lines 504-507) and the five kinds of tool were refused as too general; Fig. 42 links Figs. 1 and 14 instead.
+- Fig. 47's belt is a labelled band, not trees: no open photograph of the Konark casuarina belt was traced.
+
+## Tokens and minutes
+
+About 2 hours 40 minutes of wall time; research about 70 minutes (45 proposals, 4 source additions, about 25 source reads), the figures and two renders about 90 minutes. Tokens: about 1.1 million input (mostly cached) and 60 thousand output, by the session's own estimate.
