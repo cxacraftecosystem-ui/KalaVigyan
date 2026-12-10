@@ -47,7 +47,9 @@ Each run takes one craft forward as far as its budget allows. It leaves the craf
       - `search_sources` and `read_source` with quote checks;
       - `propose_facts`, then `get_proposal` until DONE;
       - `propose_structure` for stage, native and botanical entries, naming a fact the page already holds as `claim_id` instead of restating it (decision 0268);
-      - climate and geography values from the site's own district data (`/api/map/districts/{lgd}`), never typed in.
+      - climate and geography values from the site's own district data (`/api/map/districts/{lgd}`), never typed in;
+      - the Field Repository's interviews are already transcribed: look at `/voices/<id>` before transcribing, and supply a transcript at that address (lesson 64);
+      - a fact with no quoted source in `citations.json` is never cited: re-source it, or the figure does without (lesson 67).
 
       Log every source and fact id in `research-<lane>.md`, each fact with its chapter and its home figure. After the settle pass, write each chapter's published facts and new works beside its targets in the storyboard.
 
@@ -57,7 +59,8 @@ Each run takes one craft forward as far as its budget allows. It leaves the craf
       - copy `.claude/craft-memory/template/chapters/README.md` into `chapters/`, replacing `{Craft}`, `{Slug}`, `{slug}` and `{abbr}`. It is the page's contract, with the drawing-and-notes layout `.fig-dn` and a worked example;
       - write each chapter to its own file in `chapters/`; parallel lanes may each write their chapters, each following the builder's rules and the check loop below;
       - each fact goes into its home figure: a label, a state, a note, a data table. Never a wall of side research; what does not bear on the craft is left out;
-      - stitch the chapters into `index.html`; an integration lane makes the lanes' work one page and carries out their cross-lane fixes (lessons 36, 56);
+      - stitch the chapters into `index.html`; an integration lane makes the lanes' work one page and carries out their cross-lane fixes (lessons 36, 56). It numbers the lanes' plain links to each other's figures (lesson 66) and merges `img/credits.json` three ways, against the common base, never as a union (lesson 69);
+      - a script that rewrites a memory or page file keeps its LF endings and its own indent (`source-*.json` use 1) (lesson 70);
       - every figure is bespoke code over cited facts;
       - every sentence carries its citation as Ajrakh's do, its quote taken from `get_facts`, never typed by hand;
       - pictures go in `img/` with their licence, author and source. Search widely: museum collections (CC0 ones such as the Met, Cooper Hewitt, the Rijksmuseum and LACMA, and non-commercial ones such as the British Museum and the V&A, since KalaVigyan is non-commercial), Commons, Flickr and Openverse, the GI journal, reports. NC licences are fine with their credit; show an ND picture whole, never cropped. Field photographs sit beside these, never instead of them.
@@ -66,8 +69,9 @@ Each run takes one craft forward as far as its budget allows. It leaves the craf
       - Run `node .claude/craft-memory/runner/review.mjs <Slug>`. It renders this page, Ajrakh's and the best live page at 360 and 1440 px, light and dark, with reduced motion on and off, into the gitignored `review/` folder. It writes `gates.json`: at least as many figures as Ajrakh, every citation resolving, no console errors, no sideways overflow, no serious accessibility violations, and a first load under 3 MB. Ajrakh's own file fails accessibility and weight, so a page built from its shell must fix both.
       - Every hard gate must pass.
       - A machine with no browser renders in CI instead: the craft pull request's `Craft page` workflow keeps the gates (`craft-page-review-gates`) and the reviewer's screens (`craft-page-review`). When the pull request's runs do not start, start it by hand: `gh workflow run "Craft page" --ref craft/<Slug> -f slug=<Slug>`.
-      - Spawn a reviewer subagent with fresh context. Give it only the screenshots of this page, of Ajrakh and of the best custom page live so far (`queue.md` names it), chapter by chapter, plus the gates, the storyboard, this skill's bar and the last round's review. Never give it a lane's notes or an account of what changed: a lane's notes are not a review (lesson 55). It returns `review.md`: for each chapter, a pass or fail against Ajrakh's chapter and the best live page's, and every concrete defect (a stock-looking figure, an empty or cramped figure, a fact told twice, thin research, weak opening), and for each of the last round's defects whether the screens show it fixed.
-      - Each defect goes to the lane that owns its file. The lanes fix, run the check loop again, and you render and review again.
+      - Spawn a reviewer subagent with fresh context. It works alone: its brief says "no subagents and no forks" (lesson 68). Give it only the screenshots of this page, of Ajrakh and of the best custom page live so far (`queue.md` names it), chapter by chapter, plus the gates, the storyboard, this skill's bar and the last round's review. Never give it a lane's notes or an account of what changed: a lane's notes are not a review (lesson 55). It returns `review.md`: for each chapter, a pass or fail against Ajrakh's chapter and the best live page's, and every concrete defect (a stock-looking figure, an empty or cramped figure, a fact told twice, thin research, weak opening), and for each of the last round's defects whether the screens show it fixed.
+      - The reviewer also judges what the checks cannot: materials drawn in theme tokens that invert, collisions, stock forms, and the people rules (below) in every chapter.
+      - Each defect goes to the lane that owns its file. A people-rule defect is fixed by searching every file of the page for its class, not only the places the review lists (lesson 71). The lanes fix, run the check loop again, and you render and review again.
       - The review passes only when every chapter passes, every gate is green, and the page brings at least one idea no earlier page had. If four rounds do not pass, save the defects in `state.md`; the next run starts from them.
    5. **Go live.** When the review passes:
       - write `Verdict: PASS` and the `Page: <digest>` line that `review.mjs --verdict` prints into `review.md`;
@@ -84,15 +88,18 @@ Each run takes one craft forward as far as its budget allows. It leaves the craf
 
 ## The builder's rules
 
-Every lane follows these from its first draft, with the page's `chapters/README.md` and every lesson. Bamboo Root Carving's reviews found them broken round after round.
+Every lane follows these from its first draft, with the page's `chapters/README.md` and every lesson. Bamboo Root Carving's reviews found them broken round after round, and Nizamabad Black Pottery's and Konark Stone Carving's added the dark materials, the blank panels, the cut labels and the people rules.
 
-- **One fact, one home.** Cite only published facts, each read whole with `get_facts`. A fact lives in the figure the storyboard names; elsewhere it is a phrase and a link. Search the stitched page for each fact id before you keep a sentence. What-if cards, the quiz, the retelling and the differ board name a consequence and link the home (lessons 24, 51).
+- **One fact, one home.** Cite only published facts, each read whole with `get_facts`. A fact lives in the figure the storyboard names; elsewhere it is a phrase and a link. Search the stitched page for each fact id before you keep a sentence. What-if cards, the quiz, the retelling and the differ board name a consequence and link the home (lessons 24, 51). The words left where a repeat is cut only point ("For the firing, see Fig. 33") and claim nothing of their own (lesson 72).
 - **Figures, not walls.** A fact goes into its figure as a label, a state, a note or a table row. Prose never retells a figure's labels (lesson 57).
 - **No blank column.** A drawing with its notes uses `.fig-dn`: the drawing across the figure, the notes under it in columns that balance. Never a drawing in one column beside its notes in another (lesson 49).
-- **Readable at 360.** Labels measure a cap height of 9 px or more in the 360 screens (lesson 54). Every control is at least 44 px tall below 640 px, whatever the pointer (lesson 53). A picture whose labels are its point shows them whole (lesson 58).
-- **Dark mode.** A stroke on the panel uses the page's line token, and a stroke on a light material keeps its fixed ink. Every fill reads at 3:1 or more against the dark panel (lessons 37, 52).
+- **No blank panel.** At 1440 a drawing with the detail to carry it takes its panel's width (a wide layout from 1200 px); narrow drawings go two to a row; a picture grid's short last row is centred or its cells span. Nothing leaves 250 px of the panel blank on both sides (lesson 62).
+- **Readable at 360.** Labels measure a cap height of 9 px or more in the 360 screens (lesson 54), and each stays inside its own drawing: count it at about 0.47 em a character before placing it (lesson 63). Every control is at least 44 px tall below 640 px, whatever the pointer (lesson 53). A picture whose labels are its point shows them whole (lesson 58).
+- **Dark mode.** A stroke on the panel uses the page's line token, and a stroke on a light material keeps its fixed ink (lessons 37, 52). A material is drawn opaque from its `--dye-*` token, never from an ink, surface or ramp token, so it never inverts between the themes. A dark material sits on a card that stays light, or wears a fixed pale rim of 2 px or more; every other fill reads at 3:1 against the dark panel (lesson 61).
+- **People.** As the owner ruled (lesson 71): no face whose age is unrecorded and may be young (crop to the hands); no words credited to a named maker, even from a published interview; a public master keeps his works, posts, training and honours, never his family, descent, childhood, schooling, home, land or earnings, and is never quoted by name; nothing singles out one named woman; a traced body carries no one else's injuries under a name; a named maker appears only in the captions the lead allows.
+- **Credits and sounds.** A credit's author is the name alone; the stitch adds "Photo:" (lesson 65). A sound from the Centre's film is used only when its spectrogram shows the struck object and no speech, and its caption says what it is and is not (lesson 73).
 - **The storyboard's form.** Build the figure the storyboard designed. A better form, or one you cannot build, goes in your notes with the reason (lesson 59).
-- **Your files only.** A fix in another lane's file goes in your notes under "For other lanes", by the lane and file that own it. The lead or the integration lane hands it on (lesson 56).
+- **Your files only.** A fix in another lane's file goes in your notes under "For other lanes", by the lane and file that own it. The lead or the integration lane hands it on (lesson 56). A link to another lane's figure is a plain link with words, `<a class="kv-figref inline" href="#fig-…">…</a>`, since your stitch cannot number a figure not on your branch; the integration numbers it (lesson 66).
 
 ## The builder's check loop
 
@@ -106,7 +113,15 @@ A lane checks its own chapters in CI, as the reviewer will see them, before it h
    gh run watch <run id>
    gh run download <run id> -n craft-page-review -D <a scratch folder>
    ```
-3. Read `gates.json`: every hard gate, then the measured `checks` in your chapters: blank columns at 1440, labels under 12 px at 360, tap targets under 44 px, thin strokes under 3:1 in dark mode, and facts told twice.
+3. Read `gates.json`: every hard gate, then the eight measured `checks` in your chapters:
+   - `blankColumns`: a column of a figure or opener ending 200 px early at 1440;
+   - `panelBlanks`: a drawing that leaves 250 px or more of its panel blank on both sides at 1440, or a picture grid's row two thirds empty;
+   - `smallLabels`: labels under 12 px at 360;
+   - `clippedLabels`: SVG labels cut 2 px or more by their own drawing's edge at 360;
+   - `smallTargets`: tap targets under 44 px at 360;
+   - `darkStrokes`: strokes under 2 px and 3:1 in 360 dark;
+   - `darkFills`: fills under 3:1 on the 360 dark panel with no 2 px rim, and `--dye-*` materials that invert between the themes;
+   - `toldTwice`: facts told in more than one chapter.
 4. Look at your chapters' screens in `page/1440-light-reduced/`, `page/360-light-reduced/` and `page/360-dark-reduced/`, at twice their size, for what no check measures: collisions, a picture that does not show its caption, a stock form.
 5. Fix and render again until your chapters clear the checks. A check you cannot clear, or judge wrong, goes in your notes with the reason; never report it cleared.
 6. Write the run id and what it cleared in your notes. The lead reads the render, not the notes (lesson 38).
