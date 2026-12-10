@@ -104,7 +104,7 @@ New works of the page's own, published and cited: Jane Perryman, *Traditional Po
 
 - **48476549998** on e65bcbd0: all six gates pass (first load 1.20 MB). Checks: blank columns 1 (Fig. 49's drawing column beside its two stacked stills); labels 0; targets 0; thin dark strokes 14, all mine (outlines and veins in the line token on a clay or skin fill, Fig. 54's marks on the newly pale thumb, Fig. 37's mid line); told twice 7, all the masthead's sanctioned retelling. Seen by eye at 1440 light and 360 dark: Fig. 1's red-ochre hatch reads as the reddish brown; black vases keep a pale rim in dark mode; Fig. 46's "recycled" sat on its arrow; Fig. 48's tiles crowded at four columns; Fig. 55's hands read as blobs in mud brown; an ash dot sat on Fig. 56's label.
 - **48477832195** on a72190d4: all six gates pass (first load 1.28 MB). Blank columns 0, labels 0, targets 0, told twice 7 (the masthead's), thin dark strokes 5 (Fig. 1's red vase lip and mouth, Fig. 38's cloth folds). Fig. 49's stills now sit side by side under the drawing; Fig. 48 is back to three columns with the last card spanning two.
-- **48478962829** on cd59e18f: the five strokes fixed (a pale lip on the red vase, 2 px folds); the last render of this lane.
+- **48478962829** on cd59e18f: all six gates pass (first load 1.28 MB); blank columns 0, labels 0, targets 0, thin dark strokes 0, told twice 7 (all the masthead's sanctioned retelling). The last render of this lane.
 
 ## What remains, and why
 
