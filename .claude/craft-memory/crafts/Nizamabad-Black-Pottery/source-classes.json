@@ -1467,5 +1467,13 @@
   "apart": false,
   "byline": "University Museums, Iowa State University",
   "year": 2020
+ },
+ "https://web.archive.org/web/2026/https://www.metmuseum.org/art/collection/search/736324": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A museum’s object record and its audio guide",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
  }
 }
