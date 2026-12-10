@@ -68,7 +68,17 @@ Chapter 3: 54 → 58 cited sentences, 28 → 28 works after the merge (row 58 / 
 
 ## Quick renders
 
-(filled below)
+`Craft page`, `quick=true`, on `craft-lane/ksc-work`.
+
+| Run | Commit | Gates | Checks (whole page) | What it cleared, or showed |
+|---|---|---|---|---|
+| 48462296646 | 9c9b2243 | all pass; first load 1,436,114 | blank 0, labels 0, targets 0, dark strokes 9 (all this lane's), told twice 9 (the masthead) | chapters 2 and 3 traced, the masthead; showed thin strokes on stone in dark, small centred drawings at 1440, notes splitting a sentence across columns, the plate 240 px short |
+| 48463916619 | 48dedfcb | all pass; first load 1,421,704 | dark strokes 7, told twice 9, the rest 0 | shelves and stone cells in grids, the masthead balanced, chapter 11 (Figs. 52, 53, 56) |
+| 48465137070 | aed77054 | cancelled by the next dispatch | | |
+| 48465768500 | 5fb94aa7 (craft branch a96336fd merged) | all pass; 838 cited sentences, 153 sources, 100 figures | dark strokes 2 (Fig. 5), told twice 10 | the merged page; the masthead's rules in `01-answer` |
+| **48466579993** | **6343125c** | **all pass**: figures 100, citations 838 of 838 from 153 sources, console 0, overflow none, accessibility 0 failing at 360 light, 360 dark and 1440 light, first load 1,488,826 bytes (3,518,955 after scrolling, accepted) | **blank columns 0, labels under 12 px 0, targets under 44 px 0, dark strokes 0, told twice 10**: the masthead's nine sanctioned facts and `4d876a1d` (inside against making, not this lane's) | page digest cac0c10f6beb7996 |
+
+Screens read at 1440 light, 360 light and 360 dark for the masthead and chapters 2, 3 and 11, beside the round-1 screens and Bamboo's.
 
 ## What remains, and why
 
@@ -80,4 +90,4 @@ Chapter 3: 54 → 58 cited sentences, 28 → 28 works after the merge (row 58 / 
 
 ## Tokens and minutes
 
-(filled below)
+About 1 hour 35 minutes of wall time on 2026-12-10 (07:50 to 09:25 IST by the machine's clock), one agent, no subagents, five quick renders (one cancelled). Tokens: roughly 1.5 million read (the brief, review, skill, lessons, storyboard sections, chapter markup, about 40 photographs and contact sheets, five renders' gates and screens) and about 120,000 written; the session's own meter is the authority. Gate cost: five fact proposals, about 0.007 USD.
