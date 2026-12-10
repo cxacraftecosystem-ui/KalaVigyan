@@ -96,6 +96,39 @@ Figure numbers are the round-1 review's; ids are given where the numbering moved
 | D8 | Figs. 27, 30 and 31 sit on a fixed light card with fixed inks; Fig. 2 and 3's black bodies carry a fixed pale rim; `#fig-sheen-survives`'s lip and mouth rims are 2 px; `#fig-before-or-after`'s black and empty cells carry no stroke and its rule is 2 px. |
 | D1 | The one Wikipedia sentence in my chapters (the matka, Fig. 4) is cut. |
 
+## Quick renders
+
+| Run | Commit | Gates | Checks on my chapters |
+|---|---|---|---|
+| 48479153277 | 9ec9871b | all pass (104 figures, 812/812 citations, 143 sources, console 0, overflow none, accessibility clean, first load 1,415,724 bytes) | blank columns 0, small labels 2, small targets 0, thin dark strokes 6, told twice 2 (the opening's) |
+| 48481182789 | 031d903f (after merging the craft branch) | all pass (105 figures, 821/821, 136 sources) | blank columns 0, small labels 0, small targets 0, thin dark strokes 0, told twice 2 (the opening's) |
+| **48482609013** | **3205439a** (after merging the craft branch at 846716a9) | **all pass** (110 figures, 817/817 citations, 141 sources, console 0, overflow none, accessibility clean, first load 1,498,211 bytes, 3,977,244 after scrolling) | **blank columns 0, small labels 0, small targets 0, thin dark strokes 0; told twice 2, both the opening masthead's sanctioned repeats (f12eb825, c3e06062)** |
+
+The last render's screens of chapters 2, 5, 6 and 7 were read at 1440 light and 360 light and dark: no collisions, no blank column, every picture shows its caption.
+
+## Chapter counts (stitched page, before → after)
+
+| Chapter | Cited sentences | Works | Target |
+|---|---|---|---|
+| 2, the work | 30 → 30 | 17 → 18 | held (its fix round asked for no new research) |
+| 5, wheel and kharad | 23 → 33 | 13 → 18 | 30 sentences: met |
+| 6, ghont and oil | 14 → 20 | 12 → 15 | 24 sentences: short by 4, a named gap in `research-fix1-wheel.md` |
+| 7, nakkashi | 23 → 28 | 15 → 18 | 28 sentences: met |
+
+Works counts after the merge include works other lanes' facts brought into the same figures' sources.
+
+## What remains, and why
+
+- Chapter 6 is 4 cited sentences short of 24: the readable A or B sources on burnishing in Indian black ware were searched (`research-fix1-wheel.md`, "Searched and not found") and the reachable ones are cited; seven proposals were refused for NOVELTY and not re-sent.
+- New works of the page's own from this lane: 2 (Gandon et al. 2020 and 2021), plus the fire lane's two (Bose 1942, Wealth of India 1944) cited in Fig. 27; short of 6 by 2.
+- Fig. 24 shows no strike and no bhatti check: no usable frame shows either, so they are one note linking their homes.
+- Fig. 22's measured lengths differ from round 1's table (listed under D40); the new ones are read from each photograph's own inch grid.
+- Fig. 27's two-line state labels sit 16 units apart so they do not touch at 360; at 1440 the gap looks loose.
+
+## Tokens and minutes
+
+About 5 hours of wall time across two sessions (one context compaction); token use not metered by the lane, roughly 2 to 3 million including image reads.
+
 ## For other lanes
 
 - **fire** (`01-answer.html`): Fig. 1 already carries the traced vase (D9); keep the `d` attributes if Fig. 1 is redrawn.
