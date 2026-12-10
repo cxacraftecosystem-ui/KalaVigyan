@@ -1681,5 +1681,32 @@
   "reason": "Peer-reviewed journal article",
   "apart": false,
   "byline": "RUHS Journal of Health Sciences"
+ },
+ "https://web.archive.org/web/20230203042317/https://www.ancient-asia-journal.com/articles/10.5334/aa.12305/": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Journals and theses",
+  "reason": "Peer-reviewed journal article (DOI 10.5334/aa.12305), CC BY, read at the Wayback copy of the journal's page",
+  "apart": false,
+  "byline": "Dilruba Sharmin and Fumio Okada, Ancient Asia",
+  "year": 2012
+ },
+ "https://archive.org/stream/ancient-india-1_202601/Ancient%20India%201_djvu.txt": {
+  "kind": "journal article",
+  "grade": "B",
+  "group": "Journals and theses",
+  "reason": "The Archaeological Survey of India's bulletin, with its archaeological chemist's report",
+  "apart": false,
+  "byline": "Krishna Deva and R. E. M. Wheeler, with M. Sana Ullah, Archaeological Survey of India",
+  "year": 1946
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.107092/2015.107092.Monograph-On-The-Pottery-And-Glassware-Of-Bengal_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government and law",
+  "reason": "Provincial industrial monograph printed by the Government of India",
+  "apart": false,
+  "byline": "T. N. Mukharji, Indian Museum, Calcutta; Superintendent of Government Printing, India",
+  "year": 1895
  }
 }
