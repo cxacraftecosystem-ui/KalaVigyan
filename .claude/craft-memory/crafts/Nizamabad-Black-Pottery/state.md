@@ -1,6 +1,6 @@
 # Nizamabad Black Pottery (Azamgarh, Uttar Pradesh): state
 
-**Phase:** setup (2026-12-09). **Branch:** `craft/Nizamabad-Black-Pottery`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-nbp`.
+**Phase:** integrated, waiting for review round 1 (2026-12-10). Earlier: setup (2026-12-09), storyboard, research, five build lanes merged. **Branch:** `craft/Nizamabad-Black-Pottery`, claimed 2026-12-09 by the lead's session on the owner's word ("Go ahead with Nizamabad Black Pottery (3rd workshop) with Odisha (Konark) stone carving"). Built alongside its pair (`craft/Nizamabad-Black-Pottery` and `craft/Konark-Stone-Carving`) for one release. Worktree `C:/dev/IIT/kv-nbp`.
 
 ## Held at start
 
@@ -49,3 +49,16 @@ The skill's phases, with its new loop (`.claude/skills/kalavigyan-craft-monograp
 3. Build lanes, each clearing its chapters with the quick render and the measured checks.
 4. Review rounds.
 5. Release with its pair.
+
+## Integration (2026-12-10, done)
+
+- `build-integrate.md` beside this file: the page before and after, the cross-lane fixes, links, one fact one home, the re-sourced facts placed, Fig. 37's sound, interactions, research added, what no check measured, the renders and what remains.
+- **Facts told in two chapters (`toldTwice`): 7, all the masthead's sanctioned retelling** (the brief makes the masthead the one retelling, and the check counts `#opening` as a chapter):
+  - `f12eb825` (a shiny black surface with engraved silver patterns), home Fig. 32;
+  - `19e247ed` (traditionally only Prajapatis were potters), home chapter 15's lede;
+  - `d21e6e77` (the silver inlay, the final touch), home Fig. 47;
+  - `c3e06062` (naqqashi, mostly freehand), home Fig. 30;
+  - `98c4bb03` (a GI since 2015), home Fig. 67;
+  - `ab7b2a60` (pebbles and polythene in the ponds) and `56c5ab09` (ponds kept for fish farming), home Fig. 10.
+- **Next:** review round 1, with an independent reviewer on the CI screens (the skill's step 4).
+

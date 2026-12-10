@@ -1,6 +1,11 @@
 <section class="kv-ch" id="black" data-label="Why black" data-rail="Black" aria-labelledby="black-h">
 <style>
 #black .bk-open { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
+#fig-carbon-sources .lt-keys { margin-block: var(--space-3); }
+#fig-carbon-sources .lt-keys button { min-height: var(--target); min-width: var(--target); justify-content: center; }
+#fig-carbon-sources .lt-keys[hidden] { display: none; }
+#fig-carbon-sources .lt-dim { opacity: 0.2; }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-carbon-sources [data-part] { transition: opacity var(--dur-state) var(--ease-out); } }
 #black .bk-open > * { min-width: 0; }
 #black .bk-open .plate { margin: 0; }
 #black .bk-open .plate .ph { aspect-ratio: 3 / 2; }
@@ -62,6 +67,7 @@
 #fig-two-blacks[data-state="air"] .when-sealed { display: none; }
 #fig-two-blacks[data-iron="off"] .iron { display: none; }
 #fig-two-blacks[data-carbon="off"] .carbon { display: none; }
+#fig-two-blacks .reduced .fe { stroke: none; }
 #fig-two-blacks .when-opened { display: none; }
 #fig-two-blacks[data-state="opened"] .when-opened { display: inline; }
 #fig-two-blacks[data-state="opened"] .when-sealed, #fig-two-blacks[data-state="opened"] .carbon { display: none; }
@@ -168,7 +174,7 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-carbon-sources" data-facts="f7b1a324 882b97a4 64c9b010 26593d09 4107053e" aria-labelledby="fig-carbon-sources-t">
+<figure class="kv-fig wide" id="fig-carbon-sources" data-script="/monographs/nizamabad-black-pottery/figures/fig-carbon-sources.js" data-facts="f7b1a324 882b97a4 64c9b010 26593d09 4107053e" aria-labelledby="fig-carbon-sources-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-carbon-sources-t">Six feeders of carbon, all into one sealed pot</h3>
@@ -176,17 +182,18 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
+<div class="fig-key lt-keys" role="toolbar" aria-label="Light one feeder" hidden><button type="button" aria-pressed="true" data-v="all" data-say="Six feeders of carbon the record names, all into one sealed pot.">All six</button><button type="button" aria-pressed="false" data-v="dung" data-say="Goat-dung cakes, siai, beneath and around the pots: the Centre&#x27;s written process, whose dense smoke turns them black.">Goat dung</button><button type="button" aria-pressed="false" data-v="slip" data-say="The slip&#x27;s mango bark, bamboo and adusath leaves, which carbonise in the firing: Handmade in India.">The slip</button><button type="button" aria-pressed="false" data-v="oil" data-say="Mustard or linseed oil smeared on the vessels so that an oily substance permeates the clay: Dobbs, 1895.">Oil</button><button type="button" aria-pressed="false" data-v="wood" data-say="Wood, cow dung and sawdust packed in an earthen pot: Ceramics Technical.">Wood and dung</button><button type="button" aria-pressed="false" data-v="husk" data-say="Rice husks in an enclosed kiln: one account of the firing.">Rice husks</button><button type="button" aria-pressed="false" data-v="paddy" data-say="Paddy husk, sawdust and dried leaves for the smoke-firing: AIACA&#x27;s craft note.">Paddy husk</button></div>
 <div class="bk-pair">
 <div class="bk-svg">
 <svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-carbon-sources-st fig-carbon-sources-sd">
 <title id="fig-carbon-sources-st">The carbon the record names, flowing into the sealed matka</title>
 <desc id="fig-carbon-sources-sd">Six inputs drawn as labels around a sealed matka, each joined to it by a dashed line: goat dung, siai; the slip's mango bark, bamboo and adusath leaves, on the pots themselves; mustard or linseed oil smeared on the vessels; wood, cow dung and sawdust packed in the pot; rice husks; and paddy husk, sawdust and dried leaves. The lines are not scaled: no source gives the shares.</desc>
-<rect class="chip" x="4" y="20" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="44">goat dung, siai</text>
-<rect class="chip" x="4" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="12" y="104">wood, cow dung,</text><text class="lab strong" x="12" y="120">sawdust</text>
-<rect class="chip" x="4" y="156" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="180">rice husks</text>
-<rect class="chip" x="214" y="20" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="38">slip’s bark,</text><text class="lab strong" x="222" y="54">bamboo, adusath</text>
-<rect class="chip" x="214" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="104">mustard or</text><text class="lab strong" x="222" y="120">linseed oil</text>
-<rect class="chip" x="214" y="156" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="174">paddy husk,</text><text class="lab strong" x="222" y="190">dried leaves</text>
+<g data-part="dung"><rect class="chip" x="4" y="20" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="44">goat dung, siai</text></g>
+<g data-part="wood"><rect class="chip" x="4" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="12" y="104">wood, cow dung,</text><text class="lab strong" x="12" y="120">sawdust</text></g>
+<g data-part="husk"><rect class="chip" x="4" y="156" width="110" height="40" rx="4"/><text class="lab strong" x="12" y="180">rice husks</text></g>
+<g data-part="slip"><rect class="chip" x="214" y="20" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="38">slip’s bark,</text><text class="lab strong" x="222" y="54">bamboo, adusath</text></g>
+<g data-part="oil"><rect class="chip" x="214" y="86" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="104">mustard or</text><text class="lab strong" x="222" y="120">linseed oil</text></g>
+<g data-part="paddy"><rect class="chip" x="214" y="156" width="110" height="44" rx="4"/><text class="lab strong" x="222" y="174">paddy husk,</text><text class="lab strong" x="222" y="190">dried leaves</text></g>
 <path class="flow" d="M114 40 C150 40 150 196 150 214 M114 108 C140 108 156 180 158 214 M114 176 C130 176 160 200 162 214 M214 42 C176 42 172 196 170 214 M214 108 C186 108 172 186 168 214 M214 178 C196 178 170 200 166 214"/>
 <g transform="translate(164 214) scale(0.8)"><path class="mk-in" d="M-26 8 C-40 14 -53 30 -53 50 C-53 76 -36 98 -16 100 L16 100 C36 98 53 76 53 50 C53 30 40 14 26 8 Z"/><path class="mk-wall" d="M-30 0 C-30 3 -27.5 5.5 -26 8 C-40 14 -53 30 -53 50 C-53 76 -36 98 -16 100 L16 100 C36 98 53 76 53 50 C53 30 40 14 26 8 C27.5 5.5 30 3 30 0"/></g>
 <ellipse class="haze" cx="164" cy="236" rx="34" ry="14"/>
