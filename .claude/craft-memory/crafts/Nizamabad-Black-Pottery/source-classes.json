@@ -1541,5 +1541,59 @@
   "reason": "Government publication (state tourism department)",
   "apart": false,
   "byline": "Uttar Pradesh Tourism"
+ },
+ "https://ijplantenviro.com/index.php/IJPE/article/download/1283/739": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Anjali Singh and Vishal Prasad, International Journal of Plant and Environment",
+  "year": 2020
+ },
+ "https://ijplantenviro.com/index.php/IJPE/article/download/1158/643": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. C. Nainwal and others, International Journal of Plant and Environment",
+  "year": 2016
+ },
+ "https://journal.indiansedimentologists.com/ojs/index.php/1/article/download/348/184": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Ranjan Pratap Singh and others, Journal of the Indian Association of Sedimentologists",
+  "year": 2024
+ },
+ "https://ijfsmr.com/index.php/files/article/download/43/43": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Abhishek Singh and Dev Brat Mishra, IJFSMR",
+  "year": 2026
+ },
+ "https://scientifictemper.com/index.php/tst/article/download/67/32": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. B. Ram, A. K. Gautam and Rubee Lata, The Scientific Temper",
+  "year": 2010
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.206830/2015.206830.Dictionary-Of_djvu.txt": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": false,
+  "byline": "George Watt, Government of India",
+  "year": 1891
  }
 }
