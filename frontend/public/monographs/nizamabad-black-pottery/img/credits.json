@@ -432,7 +432,7 @@
         "workshop-film-dropper-bottle-and-metal-on-plate-500.jpg",
         "workshop-film-dropper-bottle-and-metal-on-plate-960.jpg"
       ],
-      "shows": "Fingers work silvery metal on a black plate; a clear box of metal pieces beside it",
+      "shows": "Fingers work silvery metal on a black plate; a clear plastic box of crumpled paper beside it",
       "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
@@ -499,8 +499,7 @@
     },
     "workshop-film-electric-wheel-and-motor": {
       "files": [
-        "workshop-film-electric-wheel-and-motor-500.jpg",
-        "workshop-film-electric-wheel-and-motor-960.jpg"
+        "workshop-film-electric-wheel-and-motor-500.jpg"
       ],
       "shows": "The workshop's electric wheel: clay spinning on its head, its switches, and the motor beneath, September 2026",
       "author": "the Centre's 2026 workshop film, IIT Kharagpur",
@@ -509,7 +508,7 @@
       "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
-      "changes": "frame at 31:44.500 of the film's step 1 (soil refining, filtering and shaping); cropped to the wheel, leaving out the potter; resized"
+      "changes": "frame at 31:44.500 of the film's step 1 (soil refining, filtering and shaping); cropped to the wheel, leaving out the potter"
     },
     "workshop-film-elephant-money-bank-silvered": {
       "files": [

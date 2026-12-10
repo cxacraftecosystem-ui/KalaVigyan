@@ -407,3 +407,17 @@ Every film still and workshop photograph (54 and 20) was put back in its source 
 - `workshop-plain-black-vase` is now another photograph of the same vase from the same session (`IMG_20260917_165236935.jpg`, Drive `1XRVeWaiggK9Xui2L_cT8ceWwEsgnQMqb`), cut below the far table.
 - The 13 `workshop-film-*-960.jpg` files whose pictures are placed with their `-500` only are deleted, and their credits list the `-500` only.
 - Each credit's `changes` line now says once what the crop leaves out.
+
+## The lead, after review round 7 (2026-12-11)
+
+Review round 7 passed every chapter and named five minor defects. The lead folded in the three with exact fixes, and left the other two:
+- **Two margins (D1).** Each still was recut from its frame:
+  - `workshop-film-electric-wheel-and-motor`, at 31:44.500, box [115, 370, 605, 1250]. The trouser leg is now beyond 40 px of the top-left corner.
+  - `workshop-film-oiled-bottle-set-down`, at 1:58.300, box [945, 230, 1265, 670]. The pink cuff is about 57 px off the left edge, and the forearm still crosses that edge.
+
+  The wheel's crop is now narrower than 500 px, so its `-960` would have been the same file. It is deleted, and the credit lists the `-500` only.
+- **Step 13's alt text and `shows` (D4)** now say what the box holds: "a clear plastic box of crumpled paper".
+- **Step 6's tile (D5)** is set to the left of its square, so the fingertips and the point stay in the portrait tile.
+- **Left as they are:**
+  - The cloth still (Fig. 26) and Fig. 73's Finish frame are the sharpest frames of their steps that keep the 40 px margin (`build-fix5.md`).
+  - D2 (Fig. 12's pictograms) and D3 (grades) stay as the brief left them.
