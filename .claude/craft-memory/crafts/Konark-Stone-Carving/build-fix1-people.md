@@ -24,7 +24,7 @@ Branch `craft-lane/ksc-people`, worktree `C:/dev/IIT/kvb-ksc-people`, 2026-12-10
 | **D40** | 28 Odia sentences: two more words that can mislead (muguni, gunati) and four more chapter lines (price, the two clouds, the voices, the water vein), each with its English. Still labelled machine-translated and unchecked. Hindi is not added: the lead dropped it; the storyboard's Fig. 90 line still names Hindi (for the lead). |
 | **D41** | Two Odisha sources: the NHRC note holding up Orissa's Silicosis Board (`b619ebac`, in "Not counted in Odisha") and Odisha's draft OSH Rules of 2021 declaring work on stone with free silica dangerous (`41cc6374`, replacing the Thai sandstone note). The other Thai figure (measured silica) now says it is the nearest measurement found and that none has been made at an Odisha bench. No Indian study measuring soapstone or khondalite dust was found (searches in the research log). |
 | **D46** | When Fig. 76 shows the murti in muguni, a khadi-coloured plinth now stands behind it, so the dark murti reads on a light ground in both themes. |
-| **D47** | **Stays.** Fig. 63's trucks are unchanged: no open photograph of an Odisha stone truck was found to trace, and the time went to the severe defects. |
+| **D47** | **Stays.** Fig. 63's trucks are unchanged: a pictures search found no open photograph of a stone truck in India to trace, and the time went to the severe defects. |
 | **D4** (ch. 15, 18, differ) | Met: see the counts below. |
 
 ## Figures rebuilt
@@ -33,15 +33,15 @@ Fig. 60 (relaid), 61 (ruler of years), 64 (murti of costs, traced murti), 66 (ro
 
 ## Research, by chapter (cited sentences / works, stitched page)
 
-| Chapter | Before (743d9d70) | After (10c084ec) | Target |
+| Chapter | Before (743d9d70) | After (7244ba84) | Target |
 |---|---|---|---|
 | 12 History | 63 / 35 | 62 / 34 | held |
 | 13 Market and law | 47 / 25 | 50 / 25 | 50 |
 | 14 Dust and the body | 43 / 11 | 44 / 13 | 34 / 18 (median) |
 | 15 The carvers | 43 / 18 | 50 (6 translated) / 19 | 50 / 19 |
-| 18 Reading tools | 68 (22) / 17 | 90 (28) / 26 | 79 (28) / 25 |
-| Where the sources differ | 38 / 39 | 42 / 47 | 42 / 44 |
-| The page | 723 / 137 | 759 / 142 | |
+| 18 Reading tools | 68 (22) / 17 | 92 (28) / 27 | 79 (28) / 25 |
+| Where the sources differ | 38 / 39 | 44 / 48 | 42 / 44 |
+| The page | 723 / 137 | 804 / 146 (after merging the making lane) | |
 
 New facts published: 9 (`07d6b8bd`, `1fa1188d`, `3f725e25`, `8eb6a5ef`, `d95abe00`, `2a2392fd`, `29b719d3`, `b619ebac`, `41cc6374`). New works on the page: the NHRC background note and the Odisha Gazette's draft OSH Rules (two works the page did not cite before); the page went from 137 to 142 works on this branch. Ch. 14 stays below the median chapter's 18 works: no further Indian study naming Odisha's stones was found.
 
@@ -65,6 +65,13 @@ For `source-titles.json` (the NHRC record carries a junk title, lesson 17):
 
 Report the NHRC title with `report_site_gap` if the site's record keeps "Microsoft Word - Background Note on Silicosis".
 
+## The lead's three items (after the making lane's merge)
+
+- **The board:** two more disputes in the sources' words, "Sharpened on sandstone, or blunted by it?" (`a9b2a526` against `5ed98bd1`, drawn in Fig. 44) and "Is the diamond held in brass?" (`1a5b0092` against `53f7dea1`, drawn in Fig. 45): 44 cards.
+- **Kin:** chapter 17 cites none of the thirteen kin facts chapters 8 and 9 now hold; each kin note now links where its comparison sits (Figs. 33, 36, 39, 41, 42, 43, 45 by id).
+- **Glossary:** *matha* (`3024d7bd`, Fig. 37) and *peedha* (`b3bd97fb`, Fig. 32): 34 words.
+- `deploy/craft/Konark-Stone-Carving` (27f7ea68) merged into the lane (7244ba84); `index.html` settled by stitching.
+
 ## For other lanes
 
 - **science, `04-inside.html`:** chapter 14's Fig. 68 used to link `#fig-micrographs` for the stones that hold quartz; it now links `#fig-khondalite` (Fig. 9) so it survives if Fig. 13 is dropped (D5). Nothing to change in `04-inside`.
@@ -82,7 +89,10 @@ Report the NHRC title with `report_site_gap` if the site's record keeps "Microso
 
 | Run | Commit | Gates | Checks on my chapters |
 |---|---|---|---|
-| 48461329259 | 10c084ec | (pending) | (pending) |
+| 48461329259 | 10c084ec | all pass; 759 of 759 cited, 142 sources, 99 figures, console 0, overflow none, accessibility pass, weight pass | blank columns 0, small labels 0, small targets 1 (Fig. 69's "All", 43 px), dark strokes 9 (Figs. 60, 64, 66, 74, 76), told twice 9 (the masthead's only) |
+| 48462655536 | cfd7342e | all pass | small targets 0, dark strokes 3 (Fig. 64's axis and price lines over its full-width bands), the rest as before |
+| 48463434101 | 7ae0e140 | completed cancelled (superseded by the merge) | not read |
+| **48463657019** | **7244ba84** (merged with the making lane, 27f7ea68) | **all pass**: 804 of 804 cited, 146 sources, 99 figures, console 0, overflow none, accessibility pass, weight pass; page digest 15c6f8835f94cda9 | **blank columns 0, small labels 0, small targets 0, dark strokes 0; told twice 9, all the masthead's sanctioned retelling** |
 
 ## What remains, and why
 
@@ -93,3 +103,5 @@ Report the NHRC title with `report_site_gap` if the site's record keeps "Microso
 ## Tokens and minutes
 
 About three hours of wall time on 2026-12-10 (from about 07:45 to 10:45 IST), one agent. Tokens: roughly 2.5 million read (brief, review, skill, lessons, storyboard, chapters, transcripts, renders and rasters) and about 150,000 written; the session's own meter is the authority. Gate cost: 13 fact proposals, about $0.07.
+
+Screens read: run 48461329259 at 1440 light, 360 light and 360 dark for chapters 12 to 19 (contact sheets, Fig. 72 at twice its size), and run 48463657019 at 360 dark for chapter 13 (Fig. 64 after its last change). Each rebuilt drawing was also rasterised locally from its SVG (sharp, no browser) in light and dark before pushing.
