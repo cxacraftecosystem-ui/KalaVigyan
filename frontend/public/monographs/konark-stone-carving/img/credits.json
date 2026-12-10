@@ -617,6 +617,58 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
+    "ksc-lens-khiching-stone": {
+      "files": [
+        "ksc-lens-khiching-stone-260.jpg"
+      ],
+      "shows": "Plain dark stone blocks of the Kichakeswari temple, Khiching, Mayurbhanj, Odisha, close, a crack across them",
+      "author": "R Ashwani Banjan Murmu",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Stone_Craft_Work_Kichakeswari_temple.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to plain blocks"
+    },
+    "ksc-lens-konark-chlorite": {
+      "files": [
+        "ksc-lens-konark-chlorite-200.jpg"
+      ],
+      "shows": "The polished stone of the south niche of the Konark Sun Temple’s sanctuary, beside its Surya, which is carved from chlorite, close, 2005",
+      "author": "G41rn8",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Konark_ei2-26.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the stone"
+    },
+    "ksc-lens-konark-khondalite": {
+      "files": [
+        "ksc-lens-konark-khondalite-260.jpg"
+      ],
+      "shows": "The weathered khondalite of a 13th-century composite image of Surya and Shiva from Konark, Indian Museum, Kolkata, close",
+      "author": "SpeakingArch",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Composite_image_of_Surya_and_Shiva,_Konark,_13th_century_CE,_Khondalite,_Indian_Museum,_Kolkata.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the stone"
+    },
+    "ksc-lens-pale-block": {
+      "files": [
+        "ksc-lens-pale-block-260.jpg"
+      ],
+      "shows": "A pale stone block at the Centre's 2026 workshop, its cut face close, cropped clear of the hands from a still of the film; the record does not name the block's stone",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur; filmed by Epictetus Photography",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1DaIKjJVNqSk5wD_zI1d4BfxH9n_jp68e/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:53.875; cropped to the stone alone"
+    },
     "museum-bm-konarak-navagraha-surya-soma-mangala": {
       "files": [
         "museum-bm-konarak-navagraha-surya-soma-mangala-500.jpg",
@@ -785,6 +837,20 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
+    "workshop-draupadi-gedi-hands-mallet-relief": {
+      "files": [
+        "workshop-draupadi-gedi-hands-mallet-relief-500.jpg",
+        "workshop-draupadi-gedi-hands-mallet-relief-960.jpg"
+      ],
+      "shows": "Draupadi Gedi's hands raise a wooden mallet over a chisel set in the grey stone relief she is carving, 16 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the hands, the mallet and the relief, leaving out the face; resized"
+    },
     "workshop-draupadi-gedi-mallet-and-chisel": {
       "files": [
         "workshop-draupadi-gedi-mallet-and-chisel-500.jpg",
@@ -795,20 +861,6 @@
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1QZo3cvdxGvsHv8gm7cr5YQlnv-cfBFsm/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "workshop-draupadi-gedi-seated-carving": {
-      "files": [
-        "workshop-draupadi-gedi-seated-carving-500.jpg",
-        "workshop-draupadi-gedi-seated-carving-960.jpg"
-      ],
-      "shows": "Draupadi Gedi, seated cross-legged, raises a wooden mallet over a chisel set in a grey stone relief, 16 November 2026",
-      "author": "the Centre, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "resized"
