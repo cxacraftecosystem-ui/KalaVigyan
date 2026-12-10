@@ -37,15 +37,20 @@
 @media (max-width: 639px) { #block .fig-key button { min-height: var(--target); } }
 #block .xx-dim { opacity: 0.3; }
 #block .rb-side { fill: color-mix(in srgb, var(--dye-ksc-khadi) 82%, var(--dye-ksc-muguni)); }
-#fig-four-tests, #fig-flaw-price { --fig-drawing-max: 520px; }
+#fig-flaw-price { --fig-drawing-max: 520px; }
+#fig-four-tests { --fig-drawing-max: 900px; }
+#fig-four-tests .ft-svg { display: block; width: 100%; height: auto; }
+#fig-four-tests .ft-wide { display: none; }
+#fig-four-tests .ft-narrow { max-width: 480px; margin-inline: auto; }
+@media (min-width: 1200px) { #fig-four-tests .ft-wide { display: block; } #fig-four-tests .ft-narrow { display: none; } }
 #fig-slice-block, #fig-which-mountain { --fig-drawing-max: 520px; }
 #fig-four-tests .ft-stone { fill: var(--dye-ksc-sahana); stroke: none; }
 #fig-four-tests .ft-hi { fill: var(--dye-lime); opacity: 0.3; }
 #fig-four-tests .ft-sh { fill: var(--dye-lamp-black); opacity: 0.24; }
 #fig-four-tests .ft-sh2 { fill: var(--dye-lamp-black); opacity: 0.12; }
 #fig-four-tests .ft-vein { fill: none; stroke: var(--dye-lime); stroke-width: 1px; opacity: 0.85; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-four-tests .ft-vein-on { stroke: var(--dye-lamp-black); stroke-width: 1.6px; opacity: 0.8; }
-#fig-four-tests .ft-hidden { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1px; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
+#fig-four-tests .ft-vein-on { stroke: var(--dye-lamp-black); stroke-width: 2px; opacity: 1; }
+#fig-four-tests .ft-hidden { fill: none; stroke: var(--dye-lamp-black); stroke-width: 2px; stroke-dasharray: 2 2; vector-effect: non-scaling-stroke; }
 #fig-four-tests .ft-wet { fill: var(--dye-red-ochre); opacity: 0.45; }
 #fig-four-tests .ft-gloss { fill: var(--dye-lime); opacity: 0.22; }
 #fig-four-tests .ft-wipe, #fig-four-tests .ft-trail, #fig-four-tests .ft-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
@@ -58,13 +63,13 @@
 #fig-which-mountain .wm-sea { fill: var(--map-water); }
 #fig-which-mountain .wm-india { fill: var(--map-land-foreign); stroke: var(--map-coast); stroke-width: 0.8; stroke-linejoin: round; }
 #fig-which-mountain .wm-d { fill: var(--map-land); stroke: var(--rule-strong); stroke-width: 0.6; stroke-linejoin: round; }
-#fig-which-mountain .wm-on { fill: var(--map-selection); }
+#fig-which-mountain .wm-on { fill: color-mix(in srgb, var(--map-land) 72%, var(--terracotta)); }
 #fig-which-mountain .wm-state { fill: none; stroke: var(--map-border-state); stroke-width: 1.2; stroke-linejoin: round; }
-#fig-which-mountain .wm-mark { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 2 1.5; vector-effect: non-scaling-stroke; }
+#fig-which-mountain .wm-mark { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-muguni); stroke-width: 1px; stroke-dasharray: 2 1.5; vector-effect: non-scaling-stroke; }
 #fig-which-mountain .wm-core { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-muguni); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-which-mountain .wm-crack { fill: none; stroke: var(--madder); stroke-width: 1.4px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-which-mountain .wm-crack { fill: none; stroke: var(--dye-madder); stroke-width: 1.4px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-which-mountain .wm-spot { fill: var(--dye-ksc-muguni); }
-#fig-which-mountain .wm-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-which-mountain .wm-lead { fill: none; stroke: var(--ink-1); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-which-mountain svg[data-fit] .lab { paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
 #fig-slice-block .sb-pebble, #fig-flaw-price .fp-pebble { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-muguni); stroke-width: 1px; }
 #fig-slice-block .sb-vein { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 1.4px; stroke-dasharray: 5 2; }
@@ -89,58 +94,117 @@
 <p class="chart-dek"><span class="s" data-src="a7606e41">An Odisha stone carver at the Centre’s workshop said a block is inspected and gauged from all 4 sides to find where its grain aligns before it is worked, since one mistake destroys the piece and wastes days of labour.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg viewBox="0 0 328 352" data-fit role="img" aria-labelledby="fig-four-tests-d-st fig-four-tests-d-sd"><title id="fig-four-tests-d-st">One block drawn four times, one test on each</title><desc id="fig-four-tests-d-sd">The same block, traced from the pink block of the Centre’s film, four times. 1, look: its surface and veins are read, while three pebbles inside are drawn dashed, unseen. 2, wet: its left half is wetted and its colour shows. 3, strike: a chisel bites its top and a chip flies; a blow tells hard from soft, and an expert can tell the stone by its sound. 4, turn: face 1 on top and face 2 at the front are numbered, faces 3 and 4 lie below and behind, and an arrow turns the block about its length to find where its grain runs.</desc>
+<div class="fig-drawing"><svg class="ft-svg ft-narrow" viewBox="0 0 328 360" data-fit role="img" aria-labelledby="fig-four-tests-d-st fig-four-tests-d-sd"><title id="fig-four-tests-d-st">One block drawn four times, one test on each</title><desc id="fig-four-tests-d-sd">The same block, traced from the pink block of the Centre’s film, four times. 1, look: its surface and veins are read, while three pebbles inside are drawn dashed, unseen. 2, wet: its left half is wetted and its colour shows. 3, strike: a chisel bites its top and a chip flies; a blow tells hard from soft, and an expert can tell the stone by its sound. 4, turn: face 1 on top and face 2 at the front are numbered, faces 3 and 4 lie below and behind, and an arrow turns the block about its length to find where its grain runs.</desc>
 <g class="ft-cell" data-test="look">
-<path class="ft-stone" d="M31.1 53.3 L48.2 44 L103.4 65.8 L132.2 93.8 L132.9 100 L97.9 128 L31.8 62.7 Z"/>
-<path class="ft-hi" d="M31.1 53.3 L48.2 44 L103.4 65.8 L132.2 93.8 L96.4 122.6 Z"/>
-<path class="ft-sh" d="M96.4 122.6 L132.2 93.8 L132.9 100 L97.9 128 Z"/>
-<path class="ft-sh2" d="M31.1 53.3 L96.4 122.6 L97.9 128 L31.8 62.7 Z"/>
-<path class="ft-vein ft-vein-on" d="M53.6 53.3 L55.9 58 L61.4 64.2 L66.1 67.3 L68.4 73.6 L72.3 76.7 L78.5 79.5 L84.7 81.6 L89.4 82.9"/><path class="ft-vein ft-vein-on" d="M62.9 50.2 L62.9 56.4 L65.7 64.2 L67.6 68.1"/><path class="ft-vein ft-vein-on" d="M73.8 51.8 L76.9 56.4 L81.6 61.1 L86.3 64.2 L92.5 68.9"/><path class="ft-vein ft-vein-on" d="M62.9 82.9 L72.3 84.4 L81.6 84.4 L89.4 86.3 L100.3 89.4"/><path class="ft-vein ft-vein-on" d="M72.3 89.1 L75.4 93.8 L81.6 97.2 L86.6 103.1"/>
-<circle class="ft-hidden" cx="67.6" cy="89.1" r="5.2"/>
-<circle class="ft-hidden" cx="89.4" cy="76.7" r="4.4"/>
-<circle class="ft-hidden" cx="55.2" cy="68.9" r="3.8"/>
+<path class="ft-stone" d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L132.9 96 L97.9 124 L31.8 58.7 Z"/>
+<path class="ft-hi" d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L96.4 118.6 Z"/>
+<path class="ft-sh" d="M96.4 118.6 L132.2 89.8 L132.9 96 L97.9 124 Z"/>
+<path class="ft-sh2" d="M31.1 49.3 L96.4 118.6 L97.9 124 L31.8 58.7 Z"/>
+<clipPath id="fig-four-tests-n-c0"><path d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L96.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-n-c0)"><path class="ft-vein ft-vein-on" d="M53.6 49.3 L55.9 54 L61.4 60.2 L66.1 63.3 L68.4 69.6 L72.3 72.7 L78.5 75.5 L84.7 77.6 L89.4 78.9"/><path class="ft-vein ft-vein-on" d="M62.9 46.2 L62.9 52.4 L65.7 60.2 L67.6 64.1"/><path class="ft-vein ft-vein-on" d="M73.8 47.8 L76.9 52.4 L81.6 57.1 L86.3 60.2 L92.5 64.9"/><path class="ft-vein ft-vein-on" d="M62.9 78.9 L72.3 80.4 L81.6 80.4 L89.4 82.3 L100.3 85.4"/><path class="ft-vein ft-vein-on" d="M72.3 85.1 L75.4 89.8 L81.6 93.2 L86.6 99.1"/></g>
+<circle class="ft-hidden" cx="67.6" cy="85.1" r="5.2"/>
+<circle class="ft-hidden" cx="89.4" cy="72.7" r="4.4"/>
+<circle class="ft-hidden" cx="55.2" cy="64.9" r="3.8"/>
 <text class="lab strong" x="8" y="16">1 Look</text>
-<text class="lab" x="8" y="150">the surface and its veins;</text>
-<text class="lab" x="8" y="165">inside, unseen</text>
+<text class="lab" x="8" y="156">surface and veins;</text>
+<text class="lab" x="8" y="171">inside, unseen</text>
 </g>
 <g class="ft-cell" data-test="wet">
-<path class="ft-stone" d="M195.1 53.3 L212.2 44 L267.4 65.8 L296.2 93.8 L296.9 100 L261.9 128 L195.8 62.7 Z"/>
-<path class="ft-hi" d="M195.1 53.3 L212.2 44 L267.4 65.8 L296.2 93.8 L260.4 122.6 Z"/>
-<path class="ft-sh" d="M260.4 122.6 L296.2 93.8 L296.9 100 L261.9 128 Z"/>
-<path class="ft-sh2" d="M195.1 53.3 L260.4 122.6 L261.9 128 L195.8 62.7 Z"/>
-<path class="ft-vein" d="M217.6 53.3 L219.9 58 L225.4 64.2 L230.1 67.3 L232.4 73.6 L236.3 76.7 L242.5 79.5 L248.7 81.6 L253.4 82.9"/><path class="ft-vein" d="M226.9 50.2 L226.9 56.4 L229.7 64.2 L231.6 68.1"/><path class="ft-vein" d="M237.8 51.8 L240.9 56.4 L245.6 61.1 L250.3 64.2 L256.5 68.9"/><path class="ft-vein" d="M226.9 82.9 L236.3 84.4 L245.6 84.4 L253.4 86.3 L264.3 89.4"/><path class="ft-vein" d="M236.3 89.1 L239.4 93.8 L245.6 97.2 L250.6 103.1"/>
-<clipPath id="fig-four-tests-wet"><rect x="174" y="30" width="71.6" height="120"/></clipPath>
-<g clip-path="url(#fig-four-tests-wet)"><path class="ft-wet" d="M195.1 53.3 L212.2 44 L267.4 65.8 L296.2 93.8 L296.9 100 L261.9 128 L195.8 62.7 Z"/><path class="ft-gloss" d="M195.1 53.3 L212.2 44 L267.4 65.8 L296.2 93.8 L260.4 122.6 Z"/></g>
-<path class="ft-wipe" d="M245.6 40 V134"/>
+<path class="ft-stone" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L296.9 96 L261.9 124 L195.8 58.7 Z"/>
+<path class="ft-hi" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/>
+<path class="ft-sh" d="M260.4 118.6 L296.2 89.8 L296.9 96 L261.9 124 Z"/>
+<path class="ft-sh2" d="M195.1 49.3 L260.4 118.6 L261.9 124 L195.8 58.7 Z"/>
+<clipPath id="fig-four-tests-n-c1"><path d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-n-c1)"><path class="ft-vein" d="M217.6 49.3 L219.9 54 L225.4 60.2 L230.1 63.3 L232.4 69.6 L236.3 72.7 L242.5 75.5 L248.7 77.6 L253.4 78.9"/><path class="ft-vein" d="M226.9 46.2 L226.9 52.4 L229.7 60.2 L231.6 64.1"/><path class="ft-vein" d="M237.8 47.8 L240.9 52.4 L245.6 57.1 L250.3 60.2 L256.5 64.9"/><path class="ft-vein" d="M226.9 78.9 L236.3 80.4 L245.6 80.4 L253.4 82.3 L264.3 85.4"/><path class="ft-vein" d="M236.3 85.1 L239.4 89.8 L245.6 93.2 L250.6 99.1"/></g>
+<clipPath id="fig-four-tests-n-wet"><rect x="174" y="26" width="71.6" height="120"/></clipPath>
+<g clip-path="url(#fig-four-tests-n-wet)"><path class="ft-wet" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L296.9 96 L261.9 124 L195.8 58.7 Z"/><path class="ft-gloss" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/></g>
 <text class="lab strong" x="172" y="16">2 Wet</text>
-<text class="lab" x="172" y="150">wetted half: its colour</text>
-<text class="lab" x="172" y="165">shows, red, green or black</text>
+<text class="lab" x="172" y="156">the wetted half</text>
+<text class="lab" x="172" y="171">shows its colour</text>
 </g>
 <g class="ft-cell" data-test="strike">
-<path class="ft-stone" d="M31.1 225.3 L48.2 216 L103.4 237.8 L132.2 265.8 L132.9 272 L97.9 300 L31.8 234.7 Z"/>
-<path class="ft-hi" d="M31.1 225.3 L48.2 216 L103.4 237.8 L132.2 265.8 L96.4 294.6 Z"/>
-<path class="ft-sh" d="M96.4 294.6 L132.2 265.8 L132.9 272 L97.9 300 Z"/>
-<path class="ft-sh2" d="M31.1 225.3 L96.4 294.6 L97.9 300 L31.8 234.7 Z"/>
-<path class="ft-vein" d="M53.6 225.3 L55.9 230 L61.4 236.2 L66.1 239.3 L68.4 245.6 L72.3 248.7 L78.5 251.5 L84.7 253.6 L89.4 254.9"/><path class="ft-vein" d="M62.9 222.2 L62.9 228.4 L65.7 236.2 L67.6 240.1"/><path class="ft-vein" d="M73.8 223.8 L76.9 228.4 L81.6 233.1 L86.3 236.2 L92.5 240.9"/><path class="ft-vein" d="M62.9 254.9 L72.3 256.4 L81.6 256.4 L89.4 258.3 L100.3 261.4"/><path class="ft-vein" d="M72.3 261.1 L75.4 265.8 L81.6 269.2 L86.6 275.1"/>
-<path class="ft-chisel" d="M65 201.6 L70.2 201.6 L69.2 245.6 L66 245.6 Z"/>
-<path class="ft-notch" d="M63.6 245.6 l14 2 l-3 9 l-9 -3 Z"/>
-<path class="ft-chip" d="M89.6 215.6 l11 -4 l3 9 l-9 4 Z"/><path class="ft-trail" d="M73.6 241.6 L87.6 223.6"/>
-<text class="lab strong" x="8" y="188">3 Strike</text>
-<text class="lab" x="8" y="322">a blow tells hard from soft;</text>
-<text class="lab" x="8" y="337">an expert knows it by sound</text>
+<path class="ft-stone" d="M31.1 229.3 L48.2 220 L103.4 241.8 L132.2 269.8 L132.9 276 L97.9 304 L31.8 238.7 Z"/>
+<path class="ft-hi" d="M31.1 229.3 L48.2 220 L103.4 241.8 L132.2 269.8 L96.4 298.6 Z"/>
+<path class="ft-sh" d="M96.4 298.6 L132.2 269.8 L132.9 276 L97.9 304 Z"/>
+<path class="ft-sh2" d="M31.1 229.3 L96.4 298.6 L97.9 304 L31.8 238.7 Z"/>
+<clipPath id="fig-four-tests-n-c2"><path d="M31.1 229.3 L48.2 220 L103.4 241.8 L132.2 269.8 L96.4 298.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-n-c2)"><path class="ft-vein" d="M53.6 229.3 L55.9 234 L61.4 240.2 L66.1 243.3 L68.4 249.6 L72.3 252.7 L78.5 255.5 L84.7 257.6 L89.4 258.9"/><path class="ft-vein" d="M62.9 226.2 L62.9 232.4 L65.7 240.2 L67.6 244.1"/><path class="ft-vein" d="M73.8 227.8 L76.9 232.4 L81.6 237.1 L86.3 240.2 L92.5 244.9"/><path class="ft-vein" d="M62.9 258.9 L72.3 260.4 L81.6 260.4 L89.4 262.3 L100.3 265.4"/><path class="ft-vein" d="M72.3 265.1 L75.4 269.8 L81.6 273.2 L86.6 279.1"/></g>
+<path class="ft-chisel" d="M65 207.6 L70.2 207.6 L69.2 249.6 L66 249.6 Z"/>
+<path class="ft-notch" d="M63.6 249.6 l14 2 l-3 9 l-9 -3 Z"/>
+<path class="ft-chip" d="M89.6 219.6 l11 -4 l3 9 l-9 4 Z"/><path class="ft-trail" d="M73.6 245.6 L87.6 227.6"/>
+<text class="lab strong" x="8" y="196">3 Strike</text>
+<text class="lab" x="8" y="336">hard or soft: the</text>
+<text class="lab" x="8" y="351">blow, the sound</text>
 </g>
 <g class="ft-cell" data-test="turn">
-<path class="ft-stone" d="M195.1 225.3 L212.2 216 L267.4 237.8 L296.2 265.8 L296.9 272 L261.9 300 L195.8 234.7 Z"/>
-<path class="ft-hi" d="M195.1 225.3 L212.2 216 L267.4 237.8 L296.2 265.8 L260.4 294.6 Z"/>
-<path class="ft-sh" d="M260.4 294.6 L296.2 265.8 L296.9 272 L261.9 300 Z"/>
-<path class="ft-sh2" d="M195.1 225.3 L260.4 294.6 L261.9 300 L195.8 234.7 Z"/>
-<path class="ft-vein" d="M217.6 225.3 L219.9 230 L225.4 236.2 L230.1 239.3 L232.4 245.6 L236.3 248.7 L242.5 251.5 L248.7 253.6 L253.4 254.9"/><path class="ft-vein" d="M226.9 222.2 L226.9 228.4 L229.7 236.2 L231.6 240.1"/><path class="ft-vein" d="M237.8 223.8 L240.9 228.4 L245.6 233.1 L250.3 236.2 L256.5 240.9"/><path class="ft-vein" d="M226.9 254.9 L236.3 256.4 L245.6 256.4 L253.4 258.3 L264.3 261.4"/><path class="ft-vein" d="M236.3 261.1 L239.4 265.8 L245.6 269.2 L250.6 275.1"/>
-<text class="lab strong ft-face-n" x="245.6" y="260.4" text-anchor="middle">1</text>
-<path class="ft-lead" d="M226.9 265 L212.9 277"/><text class="lab strong ft-face-n2" x="210.9" y="285" text-anchor="end">2</text>
-<path class="ft-turn" d="M290 306 a50 9 0 1 0 -6 -6"/><path class="ft-turn-h" d="M284 300 l6 1 l-2 5"/>
-<text class="lab strong" x="172" y="188">4 Turn</text>
-<text class="lab" x="172" y="332">all 4 sides, 3 and 4 below</text>
-<text class="lab" x="172" y="347">and behind: the grain’s run</text>
+<path class="ft-stone" d="M195.1 229.3 L212.2 220 L267.4 241.8 L296.2 269.8 L296.9 276 L261.9 304 L195.8 238.7 Z"/>
+<path class="ft-hi" d="M195.1 229.3 L212.2 220 L267.4 241.8 L296.2 269.8 L260.4 298.6 Z"/>
+<path class="ft-sh" d="M260.4 298.6 L296.2 269.8 L296.9 276 L261.9 304 Z"/>
+<path class="ft-sh2" d="M195.1 229.3 L260.4 298.6 L261.9 304 L195.8 238.7 Z"/>
+<clipPath id="fig-four-tests-n-c3"><path d="M195.1 229.3 L212.2 220 L267.4 241.8 L296.2 269.8 L260.4 298.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-n-c3)"><path class="ft-vein" d="M217.6 229.3 L219.9 234 L225.4 240.2 L230.1 243.3 L232.4 249.6 L236.3 252.7 L242.5 255.5 L248.7 257.6 L253.4 258.9"/><path class="ft-vein" d="M226.9 226.2 L226.9 232.4 L229.7 240.2 L231.6 244.1"/><path class="ft-vein" d="M237.8 227.8 L240.9 232.4 L245.6 237.1 L250.3 240.2 L256.5 244.9"/><path class="ft-vein" d="M226.9 258.9 L236.3 260.4 L245.6 260.4 L253.4 262.3 L264.3 265.4"/><path class="ft-vein" d="M236.3 265.1 L239.4 269.8 L245.6 273.2 L250.6 279.1"/></g>
+<text class="lab strong ft-face-n" x="245.6" y="264.4" text-anchor="middle">1</text>
+<path class="ft-lead" d="M226.9 269 L212.9 281"/><text class="lab strong ft-face-n2" x="210.9" y="289" text-anchor="end">2</text>
+<path class="ft-turn" d="M212 312 Q256 326 300 312"/><path class="ft-turn" d="M300 312 l-7 -4 M300 312 l-2 -8"/>
+<text class="lab strong" x="172" y="196">4 Turn</text>
+<text class="lab" x="172" y="336">all 4 sides,</text>
+<text class="lab" x="172" y="351">for the grain</text>
+</g>
+</svg><svg class="ft-svg ft-wide" viewBox="0 0 656 184" data-fit role="img" aria-labelledby="fig-four-tests-w-st fig-four-tests-d-sd"><title id="fig-four-tests-w-st">One block drawn four times, one test on each</title>
+<g class="ft-cell" data-test="look">
+<path class="ft-stone" d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L132.9 96 L97.9 124 L31.8 58.7 Z"/>
+<path class="ft-hi" d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L96.4 118.6 Z"/>
+<path class="ft-sh" d="M96.4 118.6 L132.2 89.8 L132.9 96 L97.9 124 Z"/>
+<path class="ft-sh2" d="M31.1 49.3 L96.4 118.6 L97.9 124 L31.8 58.7 Z"/>
+<clipPath id="fig-four-tests-w-c0"><path d="M31.1 49.3 L48.2 40 L103.4 61.8 L132.2 89.8 L96.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-w-c0)"><path class="ft-vein ft-vein-on" d="M53.6 49.3 L55.9 54 L61.4 60.2 L66.1 63.3 L68.4 69.6 L72.3 72.7 L78.5 75.5 L84.7 77.6 L89.4 78.9"/><path class="ft-vein ft-vein-on" d="M62.9 46.2 L62.9 52.4 L65.7 60.2 L67.6 64.1"/><path class="ft-vein ft-vein-on" d="M73.8 47.8 L76.9 52.4 L81.6 57.1 L86.3 60.2 L92.5 64.9"/><path class="ft-vein ft-vein-on" d="M62.9 78.9 L72.3 80.4 L81.6 80.4 L89.4 82.3 L100.3 85.4"/><path class="ft-vein ft-vein-on" d="M72.3 85.1 L75.4 89.8 L81.6 93.2 L86.6 99.1"/></g>
+<circle class="ft-hidden" cx="67.6" cy="85.1" r="5.2"/>
+<circle class="ft-hidden" cx="89.4" cy="72.7" r="4.4"/>
+<circle class="ft-hidden" cx="55.2" cy="64.9" r="3.8"/>
+<text class="lab strong" x="8" y="16">1 Look</text>
+<text class="lab" x="8" y="156">surface and veins;</text>
+<text class="lab" x="8" y="171">inside, unseen</text>
+</g>
+<g class="ft-cell" data-test="wet">
+<path class="ft-stone" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L296.9 96 L261.9 124 L195.8 58.7 Z"/>
+<path class="ft-hi" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/>
+<path class="ft-sh" d="M260.4 118.6 L296.2 89.8 L296.9 96 L261.9 124 Z"/>
+<path class="ft-sh2" d="M195.1 49.3 L260.4 118.6 L261.9 124 L195.8 58.7 Z"/>
+<clipPath id="fig-four-tests-w-c1"><path d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-w-c1)"><path class="ft-vein" d="M217.6 49.3 L219.9 54 L225.4 60.2 L230.1 63.3 L232.4 69.6 L236.3 72.7 L242.5 75.5 L248.7 77.6 L253.4 78.9"/><path class="ft-vein" d="M226.9 46.2 L226.9 52.4 L229.7 60.2 L231.6 64.1"/><path class="ft-vein" d="M237.8 47.8 L240.9 52.4 L245.6 57.1 L250.3 60.2 L256.5 64.9"/><path class="ft-vein" d="M226.9 78.9 L236.3 80.4 L245.6 80.4 L253.4 82.3 L264.3 85.4"/><path class="ft-vein" d="M236.3 85.1 L239.4 89.8 L245.6 93.2 L250.6 99.1"/></g>
+<clipPath id="fig-four-tests-w-wet"><rect x="174" y="26" width="71.6" height="120"/></clipPath>
+<g clip-path="url(#fig-four-tests-w-wet)"><path class="ft-wet" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L296.9 96 L261.9 124 L195.8 58.7 Z"/><path class="ft-gloss" d="M195.1 49.3 L212.2 40 L267.4 61.8 L296.2 89.8 L260.4 118.6 Z"/></g>
+<text class="lab strong" x="172" y="16">2 Wet</text>
+<text class="lab" x="172" y="156">the wetted half</text>
+<text class="lab" x="172" y="171">shows its colour</text>
+</g>
+<g class="ft-cell" data-test="strike">
+<path class="ft-stone" d="M359.1 49.3 L376.2 40 L431.4 61.8 L460.2 89.8 L460.9 96 L425.9 124 L359.8 58.7 Z"/>
+<path class="ft-hi" d="M359.1 49.3 L376.2 40 L431.4 61.8 L460.2 89.8 L424.4 118.6 Z"/>
+<path class="ft-sh" d="M424.4 118.6 L460.2 89.8 L460.9 96 L425.9 124 Z"/>
+<path class="ft-sh2" d="M359.1 49.3 L424.4 118.6 L425.9 124 L359.8 58.7 Z"/>
+<clipPath id="fig-four-tests-w-c2"><path d="M359.1 49.3 L376.2 40 L431.4 61.8 L460.2 89.8 L424.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-w-c2)"><path class="ft-vein" d="M381.6 49.3 L383.9 54 L389.4 60.2 L394.1 63.3 L396.4 69.6 L400.3 72.7 L406.5 75.5 L412.7 77.6 L417.4 78.9"/><path class="ft-vein" d="M390.9 46.2 L390.9 52.4 L393.7 60.2 L395.6 64.1"/><path class="ft-vein" d="M401.8 47.8 L404.9 52.4 L409.6 57.1 L414.3 60.2 L420.5 64.9"/><path class="ft-vein" d="M390.9 78.9 L400.3 80.4 L409.6 80.4 L417.4 82.3 L428.3 85.4"/><path class="ft-vein" d="M400.3 85.1 L403.4 89.8 L409.6 93.2 L414.6 99.1"/></g>
+<path class="ft-chisel" d="M393 27.6 L398.2 27.6 L397.2 69.6 L394 69.6 Z"/>
+<path class="ft-notch" d="M391.6 69.6 l14 2 l-3 9 l-9 -3 Z"/>
+<path class="ft-chip" d="M417.6 39.6 l11 -4 l3 9 l-9 4 Z"/><path class="ft-trail" d="M401.6 65.6 L415.6 47.6"/>
+<text class="lab strong" x="336" y="16">3 Strike</text>
+<text class="lab" x="336" y="156">hard or soft: the</text>
+<text class="lab" x="336" y="171">blow, the sound</text>
+</g>
+<g class="ft-cell" data-test="turn">
+<path class="ft-stone" d="M523.1 49.3 L540.2 40 L595.4 61.8 L624.2 89.8 L624.9 96 L589.9 124 L523.8 58.7 Z"/>
+<path class="ft-hi" d="M523.1 49.3 L540.2 40 L595.4 61.8 L624.2 89.8 L588.4 118.6 Z"/>
+<path class="ft-sh" d="M588.4 118.6 L624.2 89.8 L624.9 96 L589.9 124 Z"/>
+<path class="ft-sh2" d="M523.1 49.3 L588.4 118.6 L589.9 124 L523.8 58.7 Z"/>
+<clipPath id="fig-four-tests-w-c3"><path d="M523.1 49.3 L540.2 40 L595.4 61.8 L624.2 89.8 L588.4 118.6 Z"/></clipPath>
+<g clip-path="url(#fig-four-tests-w-c3)"><path class="ft-vein" d="M545.6 49.3 L547.9 54 L553.4 60.2 L558.1 63.3 L560.4 69.6 L564.3 72.7 L570.5 75.5 L576.7 77.6 L581.4 78.9"/><path class="ft-vein" d="M554.9 46.2 L554.9 52.4 L557.7 60.2 L559.6 64.1"/><path class="ft-vein" d="M565.8 47.8 L568.9 52.4 L573.6 57.1 L578.3 60.2 L584.5 64.9"/><path class="ft-vein" d="M554.9 78.9 L564.3 80.4 L573.6 80.4 L581.4 82.3 L592.3 85.4"/><path class="ft-vein" d="M564.3 85.1 L567.4 89.8 L573.6 93.2 L578.6 99.1"/></g>
+<text class="lab strong ft-face-n" x="573.6" y="84.4" text-anchor="middle">1</text>
+<path class="ft-lead" d="M554.9 89 L540.9 101"/><text class="lab strong ft-face-n2" x="538.9" y="109" text-anchor="end">2</text>
+<path class="ft-turn" d="M540 132 Q584 146 628 132"/><path class="ft-turn" d="M628 132 l-7 -4 M628 132 l-2 -8"/>
+<text class="lab strong" x="500" y="16">4 Turn</text>
+<text class="lab" x="500" y="156">all 4 sides,</text>
+<text class="lab" x="500" y="171">for the grain</text>
 </g>
 </svg></div>
 <div class="fig-notes">
@@ -259,6 +323,7 @@
 </svg></div>
 <div class="fig-notes">
 <div class="keep"><h4>Sukhuapada’s khondalite</h4><p><span class="s" data-src="d6f74725">The first private agency engaged to extract khondalite at the Sukhuapada mines left half-way after six months, citing the sub-standard quality of the stones, OrissaPOST reported.</span> <span class="s" data-src="2bdf9f2d">An OMC regional manager said the khondalite mined from the Sukhuapoda mine is brittle, so the stone is being mined from Gobindapur in Cuttack instead.</span></p></div>
+<div class="keep"><h4>Named for its hill elsewhere</h4><p><span class="s" data-src="b725de0a">Mysuru’s Krishna Shile, on that craft’s page, is named by its place: a geologist describes the stone dug at Gujjegowdanapura as a fine to medium-grained, sky-blue metamorphic rock of the soapstone kind.</span> <span class="s" data-src="36cf169e">Mahabalipuram’s GI journal says its black, white and green granite and its sandstone lie in its own region and the areas near it.</span> <span class="s" data-src="2b780875">At Shanpung in Meghalaya, the flat capstone of a cairn is chosen and taken from the village’s sacred Kpep by the eldest man of the clan.</span></p></div>
 <div class="keep"><h4>The map</h4><p>District outlines and marks as on <a class="kv-figref inline" href="#fig-stone-map" data-fig-ref></a>, where the six khondalite mines stand at their districts’ centres. The stones one family worked and lost, one after another, are <a class="kv-figref inline" href="#fig-lost-stones" data-fig-ref></a>.</p></div>
 </div>
 </div></div>

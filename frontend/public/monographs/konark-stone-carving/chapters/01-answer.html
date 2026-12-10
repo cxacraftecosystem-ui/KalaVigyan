@@ -31,17 +31,19 @@
 #fig-one-blow .ob-sh2 { fill: var(--dye-lamp-black); opacity: 0.12; }
 #fig-one-blow .ob-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-grain { fill: none; stroke-width: 1px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-grain-khadi, #fig-one-blow .ob-grain-sahana { stroke: var(--dye-ksc-muguni); opacity: 0.55; }
-#fig-one-blow .ob-grain-kochila, #fig-one-blow .ob-grain-muguni { stroke: var(--dye-ksc-khadi); opacity: 0.5; }
+#fig-one-blow .ob-grain-khadi { stroke: var(--dye-ksc-muguni); }
+#fig-one-blow .ob-grain-sahana { stroke: var(--dye-lamp-black); }
+#fig-one-blow .ob-grain-kochila, #fig-one-blow .ob-grain-muguni { stroke: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-chisel, #fig-one-blow .ob-lens-tool { fill: color-mix(in srgb, var(--dye-bidri-black) 55%, var(--dye-bidri-silver)); stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-lens-tool { stroke: none; }
 #fig-one-blow .ob-wood { fill: color-mix(in srgb, var(--dye-harda) 40%, var(--dye-mud)); stroke: none; }
 #fig-one-blow .ob-wood-hi { fill: var(--dye-lime); opacity: 0.14; }
-#fig-one-blow .ob-woodgrain { fill: none; stroke: var(--dye-mud-wet); stroke-width: 0.8px; opacity: 0.8; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-woodgrain { fill: none; stroke: var(--dye-kut); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-handle { fill: color-mix(in srgb, var(--dye-mud-wet) 65%, var(--dye-kut)); stroke: none; }
 #fig-one-blow .ob-ironhead { fill: var(--dye-bidri-black); }
 #fig-one-blow .ob-bevel { fill: none; stroke: var(--dye-bidri-silver); stroke-width: 0.8px; opacity: 0.6; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-speck { fill: var(--dye-bidri-silver); opacity: 0.75; }
-#fig-one-blow .ob-tool-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-tool-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-groove { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 2.2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-groove-k { stroke: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.8px; stroke-linecap: round; stroke-dasharray: 0.5 3.2; vector-effect: non-scaling-stroke; }
@@ -50,13 +52,13 @@
 #fig-one-blow .ob-notch, #fig-one-blow .ob-crater { fill: var(--dye-lime); opacity: 0.6; stroke: none; }
 #fig-one-blow .ob-crack { fill: none; stroke: var(--dye-lime); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-trail, #fig-one-blow .ob-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-lens-ring { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-lens-ring { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-sheet, #fig-one-blow .ob-curl { fill: none; stroke-width: 1.1px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-sheet-khadi, #fig-one-blow .ob-curl-khadi { stroke: var(--dye-ksc-muguni); }
 #fig-one-blow .ob-sheet-kochila, #fig-one-blow .ob-curl-kochila { stroke: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-curl { stroke-width: 1.8px; }
 #fig-one-blow .ob-grain-cell { stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-gc-sahana { stroke: var(--dye-ksc-muguni); }
+#fig-one-blow .ob-gc-sahana { stroke: var(--dye-lamp-black); }
 #fig-one-blow .ob-gc-muguni { stroke: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-gc0 { fill: var(--dye-lime); fill-opacity: 0.22; }
 #fig-one-blow .ob-gc1 { fill: none; }
@@ -138,7 +140,6 @@
 <path class="ob-sheet ob-sheet-khadi" d="M114 64 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-khadi" d="M114 70 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-khadi" d="M114 76 q11 -2 22 0 t22 0"/>
-<path class="ob-sheet ob-sheet-khadi" d="M114 82 q11 -2 22 0 t22 0"/>
 <path class="ob-lens-tool" d="M112 45.9 L134 55 L112 52.5 Z"/>
 <path class="ob-curl ob-curl-khadi" d="M135 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
@@ -193,7 +194,6 @@
 <path class="ob-sheet ob-sheet-kochila" d="M278 64 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-kochila" d="M278 70 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-kochila" d="M278 76 q11 -2 22 0 t22 0"/>
-<path class="ob-sheet ob-sheet-kochila" d="M278 82 q11 -2 22 0 t22 0"/>
 <path class="ob-lens-tool" d="M276 45.9 L298 55 L276 52.5 Z"/>
 <path class="ob-curl ob-curl-kochila" d="M299 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
@@ -341,7 +341,6 @@
 <path class="ob-sheet ob-sheet-khadi" d="M114 64 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-khadi" d="M114 70 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-khadi" d="M114 76 q11 -2 22 0 t22 0"/>
-<path class="ob-sheet ob-sheet-khadi" d="M114 82 q11 -2 22 0 t22 0"/>
 <path class="ob-lens-tool" d="M112 45.9 L134 55 L112 52.5 Z"/>
 <path class="ob-curl ob-curl-khadi" d="M135 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
@@ -396,7 +395,6 @@
 <path class="ob-sheet ob-sheet-kochila" d="M302 64 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-kochila" d="M302 70 q11 -2 22 0 t22 0"/>
 <path class="ob-sheet ob-sheet-kochila" d="M302 76 q11 -2 22 0 t22 0"/>
-<path class="ob-sheet ob-sheet-kochila" d="M302 82 q11 -2 22 0 t22 0"/>
 <path class="ob-lens-tool" d="M300 45.9 L322 55 L300 52.5 Z"/>
 <path class="ob-curl ob-curl-kochila" d="M323 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
@@ -511,7 +509,7 @@
 <div class="ob-photos">
 <p class="ob-ph-h">The stones themselves, close</p>
 <div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-pale-block-260.jpg" width="260" height="260" alt="A pale cut stone face, close: chisel marks across it and a weathered brown rind at one edge." loading="lazy" decoding="async"><p class="ob-ph-k">Khadi’s colour</p><p class="ob-ph-c">A pale block at the workshop; the record does not name its stone.</p></div>
-<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-chlorite-260.jpg" width="260" height="260" alt="Polished grey-green stone, close, smooth and faintly speckled." loading="lazy" decoding="async"><p class="ob-ph-k">Chlorite, kochila’s rock</p><p class="ob-ph-c">The south-niche Surya at Konark, carved from chlorite.</p></div>
+<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-chlorite-200.jpg" width="200" height="200" alt="Polished grey stone, close: a smooth upright face with a dark shadow beside it." loading="lazy" decoding="async"><p class="ob-ph-k">Chlorite, kochila’s rock</p><p class="ob-ph-c">Konark’s south niche, whose Surya is carved from chlorite.</p></div>
 <div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-khondalite-260.jpg" width="260" height="260" alt="Weathered grey-brown stone, close, its surface grainy and streaked." loading="lazy" decoding="async"><p class="ob-ph-k">Khondalite, sahana’s rock</p><p class="ob-ph-c">A Konark image in khondalite, Indian Museum, Kolkata.</p></div>
 <div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-khiching-stone-260.jpg" width="260" height="260" alt="Dark grey dressed stone blocks, close, a crack running across them." loading="lazy" decoding="async"><p class="ob-ph-k">Khiching’s stone</p><p class="ob-ph-c">A carver names Khiching as a source of muguni: <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>.</p></div>
 <div class="ob-credits"><p class="credit" data-credit="ksc-lens-pale-block"></p><p class="credit" data-credit="ksc-lens-konark-chlorite"></p><p class="credit" data-credit="ksc-lens-konark-khondalite"></p><p class="credit" data-credit="ksc-lens-khiching-stone"></p></div>
