@@ -101,6 +101,12 @@ The Wire's record carries 2026 (the day it was read); the article is of May 2019
 | Run | Commit | Gates | Checks |
 |---|---|---|---|
 | 48479505042 | 37f9019b | all hard gates pass; 98 figures, 845/845 cited, 156 sources, first load 1,433,171 B | blank 0, labels 0, targets 0, dark strokes 6 (all in my new drawings; fixed in af89a1ce), told twice 11 (masthead) |
+| 48481785236 | af89a1ce | all hard gates pass; first load 1,443,126 B | blank 1 (Fig. 3's two columns; rebalanced in 2d5739f2), labels 0, targets 0, dark strokes 6 (line tracings at 0.6 opacity, Fig. 3's join, the hammer bevel; fixed in 2d5739f2), told twice 11 (masthead) |
+| 48483130777 | 2d5739f2 | all hard gates pass; first load 1,435,486 B | blank 2 (Fig. 3's shared grid rows; each column stacked on its own in 4041d59d), dark strokes 3 (the dancer's ear marks on the panel, Fig. 3's join), told twice 11 (masthead) |
+| 48484190321 | 4041d59d | all hard gates pass; first load 1,435,422 B | blank 0, labels 0, targets 0, dark strokes 1 (the dancer's sash past the torso; shortened in a1ad8af5), told twice 11 (masthead) |
+| 48485067323 | a1ad8af5 | all hard gates pass; first load 1,435,396 B | blank 0, labels 0, targets 0, dark strokes 1 (the dancer's bangle past the forearm; its ornament lines clipped to the outline in 0f938d9b), told twice 11 (masthead) |
+| 48486079497 | 0f938d9b | all hard gates pass; first load 1,435,654 B | blank 0, labels 0, targets 0, dark strokes 1 (the check measures the line's geometry, not its clipped rendering; the lines trimmed to the figure in 882b13c4), told twice 11 (masthead) |
+| 48486930732 | 882b13c4 | **all hard gates pass**: 98 figures, 845/845 cited, 156 sources, no console errors, no overflow, no accessibility failures, first load 1,359,302 B (after scroll 3,341,725) | **blank 0, labels 0, targets 0, dark strokes 0**, told twice 11 (all the masthead's sanctioned retelling) |
 
 ## What remains, and why
 
@@ -110,3 +116,5 @@ The Wire's record carries 2026 (the day it was read); the article is of May 2019
 - Ch. 14 has 16 works against the 18 the brief aimed toward.
 
 ## Tokens and minutes
+
+About 90 minutes of wall time from the brief (10:20 IST) to the last render's dispatch (about 12:00); seven quick renders. Tokens: not metered in this session; one Opus agent, no subagents.
