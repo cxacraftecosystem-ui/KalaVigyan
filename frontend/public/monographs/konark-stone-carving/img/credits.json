@@ -1064,6 +1064,34 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "frame at 2:34.125; cropped to the piece"
+    },
+    "konark-war-horse-1890": {
+      "files": [
+        "konark-war-horse-1890-500.jpg",
+        "konark-war-horse-1890-960.jpg"
+      ],
+      "shows": "Statue of one of the two horses near the ashvadvara, Surya Temple or Black Pagoda, Konark, photographed about 1890",
+      "author": "Unknown photographer (about 1890), Archaeological Survey of India collections",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_of_one_of_the_two_horses_near_the_ashvadavara,_Surya_Temple_or_Black_Pagoda,_Konark_-_Orissa_1890.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": "resized"
+    },
+    "konark-horse-bhubaneswar-side": {
+      "files": [
+        "konark-horse-bhubaneswar-side-500.jpg",
+        "konark-horse-bhubaneswar-side-960.jpg"
+      ],
+      "shows": "The Konark Horse at Master Canteen Square, Bhubaneswar, built by the sculptor Raghunath Mohapatra (side view)",
+      "author": "Subhrasingh",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Konark_Horse_at_Bhubaneswar_(side_view).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": "resized"
     }
   }
 }
