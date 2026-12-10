@@ -968,5 +968,51 @@
   "reason": "The Indian Bureau of Mines' yearbook review of talc, soapstone and steatite, 2020",
   "apart": false,
   "byline": "Indian Bureau of Mines"
+ },
+ "https://www.thehindu.com/news/national/recreating-the-sun-temples-exquisite-carvings/article65592686.ece": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.newindianexpress.com/amp/story/states/odisha/2022/jul/10/eyesore-no-more-plain-stone-slabs-at-konark-temple-to-be-bedecked-with-carvings-2474932.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://www.newindianexpress.com/states/odisha/2021/Jun/09/not-enough-khondalite-stones-for-repair-of-temples-in-odisha-2313674.html": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false
+ },
+ "https://link.springer.com/article/10.1186/s12995-023-00379-1?error=cookies_not_supported&code=67055e61-1996-4c75-8002-9b00fb2d9d0a": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal of Occupational Medicine and Toxicology, peer-reviewed",
+  "apart": false,
+  "href": "https://doi.org/10.1186/s12995-023-00379-1",
+  "byline": "Rupani, Journal of Occupational Medicine and Toxicology 18"
+ },
+ "https://science.thewire.in/health/india-temple-builders-workers-silicosis-disease/": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false,
+  "byline": "Priyanka Jain and Jibitesh Sahoo, The Wire Science"
+ },
+ "https://theleaflet.in/equality/why-stone-carving-industry-in-rajasthan-should-be-identified-as-hazardous": {
+  "kind": "press",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "A newspaper, magazine or news site",
+  "apart": false,
+  "byline": "Tanya Chaudhary, The Leaflet"
  }
 }
