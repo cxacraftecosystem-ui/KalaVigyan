@@ -131,6 +131,12 @@
 #fig-slip-faults .shard { fill: var(--dye-nbp-black); stroke: var(--kb-ink); stroke-width: 1.2; }
 #fig-slip-faults[data-state] .pane { opacity: 0.45; }
 #fig-slip-faults[data-state="ok"] .pane.ok, #fig-slip-faults[data-state="thin"] .pane.thin, #fig-slip-faults[data-state="wet"] .pane.wet, #fig-slip-faults[data-state="undried"] .pane.undried { opacity: 1; }
+@media (min-width: 1024px) {
+#fig-cake-to-dip { --fig-drawing-max: 100%; }
+#fig-cake-to-dip .kb-drawing { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); column-gap: var(--space-6); align-items: center; }
+#fig-cake-to-dip .kb-drawing .plate { margin-top: 0; }
+#fig-cake-to-dip .kb-drawing .plate .ph { max-width: none; }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">

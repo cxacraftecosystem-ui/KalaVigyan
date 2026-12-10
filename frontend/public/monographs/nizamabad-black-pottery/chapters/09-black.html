@@ -150,6 +150,12 @@
 #fig-carbon-sources .bk-photo .ph { flex: 1 1 auto; min-height: 240px; position: relative; }
 #fig-carbon-sources .bk-photo .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; } }
 @media (min-width: 1024px) { #fig-four-explanations .bk-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1024px) {
+#fig-black-depth { --fig-drawing-max: 100%; }
+#fig-black-depth .fig-drawing { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: var(--space-6); align-items: start; }
+#fig-black-depth .fig-drawing > .bk-svg, #fig-black-depth .fig-drawing > .bk-ctl { grid-column: 1; }
+#fig-black-depth .bk-sherd { grid-column: 2; grid-row: 1 / span 2; align-self: center; max-inline-size: none; margin: 0; }
+}
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -232,7 +238,7 @@
 <div class="fig-drawing">
 <div class="fig-key lt-keys" role="toolbar" aria-label="Light one feeder" hidden><button type="button" aria-pressed="true" data-v="all" data-say="Seven feeders of carbon the record names, all into one sealed pot.">All seven</button><button type="button" aria-pressed="false" data-v="box" data-say="Straw and husk packed round the oiled pots in a firing box, which char and give off plenty of smoke: the United Provinces&#x27; Commercial Directory.">Straw and husk</button><button type="button" aria-pressed="false" data-v="dung" data-say="Goat-dung cakes, siai, beneath and around the pots: the Centre&#x27;s written process, whose dense smoke turns them black.">Goat dung</button><button type="button" aria-pressed="false" data-v="slip" data-say="The slip&#x27;s mango bark, bamboo and adusath leaves, which carbonise in the firing: Handmade in India.">The slip</button><button type="button" aria-pressed="false" data-v="oil" data-say="Mustard or linseed oil smeared on the vessels so that an oily substance permeates the clay: Dobbs, 1895.">Oil</button><button type="button" aria-pressed="false" data-v="wood" data-say="Wood, cow dung and sawdust packed in an earthen pot: Ceramics Technical.">Wood and dung</button><button type="button" aria-pressed="false" data-v="husk" data-say="Rice husks in an enclosed kiln: one account of the firing.">Rice husks</button><button type="button" aria-pressed="false" data-v="paddy" data-say="Paddy husk, sawdust and dried leaves for the smoke-firing: AIACA&#x27;s craft note.">Paddy husk</button></div>
 <div class="bk-pair">
-<div class="bk-svg">
+<div class="bk-svg fx-light">
 <svg viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-carbon-sources-st fig-carbon-sources-sd">
 <title id="fig-carbon-sources-st">The carbon the record names, flowing into the sealed matka</title>
 <desc id="fig-carbon-sources-sd">Seven inputs drawn as themselves around a sealed matka, each joined to it by a dashed line: goat-dung pellets, siai; logs, a cow-dung cake and sawdust; rice husks; straw and husk in a firing box; the slip’s mango bark with bamboo and adusath leaves; drops of mustard or linseed oil; and paddy husk with a dried leaf. The lines are not scaled: no source gives the shares.</desc>
@@ -244,7 +250,7 @@
 <rect class="lid" x="136" y="209" width="56" height="5"/>
 </svg>
 </div>
-<div class="bk-photo"><figure class="plate" id="pic-nbp-smoke-furnace"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-960.jpg 750w" sizes="(min-width: 768px) 300px, 260px" width="750" height="1220" alt="Smoke rises at the foot of the sealed matka in its pit while a hand works clay into its plaster; a bucket of slurry stands in front." loading="lazy" decoding="async"></div><figcaption><p class="cap">Smoke at the foot of the sealed furnace, its plaster patched with clay.</p><p class="credit" data-credit="workshop-film-smoke-at-sealed-furnace"></p></figcaption></figure></div>
+<div class="bk-photo"><figure class="plate" id="pic-nbp-smoke-furnace"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-smoke-at-sealed-furnace-960.jpg 720w" sizes="(min-width: 768px) 300px, 260px" width="720" height="1020" alt="Smoke rises at the foot of the sealed matka in its pit while a hand works clay into its plaster; a bucket of slurry stands in front." loading="lazy" decoding="async"></div><figcaption><p class="cap">Smoke at the foot of the sealed furnace, its plaster patched with clay.</p><p class="credit" data-credit="workshop-film-smoke-at-sealed-furnace"></p></figcaption></figure></div>
 </div>
 </div>
 <div class="fig-notes">
