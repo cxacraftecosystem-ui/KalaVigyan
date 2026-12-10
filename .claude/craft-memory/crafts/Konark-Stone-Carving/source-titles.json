@@ -50,5 +50,32 @@
  },
  "https://ipindia.gov.in/frontend/pdf/gi/registered/State_wise_Registered_GI_of_India.pdf": {
   "title": "State-wise registered GIs of India"
+ },
+ "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/tools-and-raw-materials": {
+  "title": "Stone Carving - Bhubaneswar, Orissa: Tools and Raw Materials",
+  "byline": "D'source, IDC School of Design, IIT Bombay",
+  "year": 2016
+ },
+ "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/making-process": {
+  "title": "Stone Carving - Bhubaneswar, Orissa: Making Process",
+  "byline": "D'source, IDC School of Design, IIT Bombay",
+  "year": 2016
+ },
+ "https://utkalikaodisha.com/stone-carving/": {
+  "title": "Stone Carving",
+  "byline": "Utkalika, the Odisha State Co-operative Handicraft Corporation"
+ },
+ "https://web.archive.org/web/20240715225649id_/https://khordha.odisha.gov.in/about-district/art-culture": {
+  "title": "Art & Culture, Khordha district",
+  "byline": "District administration, Government of Odisha (CC BY 4.0)"
+ },
+ "https://web.archive.org/web/20250326085351id_/https://www.odishashop.com/art-handicraft-of-orissa/stone-carving/": {
+  "title": "Stone Carving Craft of Odisha",
+  "byline": "Odisha Shop"
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/150-from-odisha-bring-sculptures-to-life-at-ram-mandir/articleshow/105160413.cms": {
+  "title": "150 from Odisha bring sculptures to life at Ram Mandir",
+  "byline": "The Times of India",
+  "year": 2023
  }
 }

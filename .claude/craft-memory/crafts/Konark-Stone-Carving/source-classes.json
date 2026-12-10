@@ -896,5 +896,53 @@
   "reason": "V&A collection record",
   "apart": false,
   "byline": "Victoria and Albert Museum"
+ },
+ "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/tools-and-raw-materials": {
+  "kind": "craft documentation",
+  "grade": "C",
+  "group": "Craft documentation",
+  "reason": "IIT Bombay's design resource documenting Bhubaneswar's stone carving",
+  "apart": false,
+  "byline": "D'source, IDC School of Design, IIT Bombay"
+ },
+ "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/making-process": {
+  "kind": "craft documentation",
+  "grade": "C",
+  "group": "Craft documentation",
+  "reason": "IIT Bombay's design resource documenting Bhubaneswar's stone carving",
+  "apart": false,
+  "byline": "D'source, IDC School of Design, IIT Bombay"
+ },
+ "https://utkalikaodisha.com/stone-carving/": {
+  "kind": "government corporation page",
+  "grade": "C",
+  "group": "Government records",
+  "reason": "The Odisha State Co-operative Handicraft Corporation's page on the craft",
+  "apart": false,
+  "byline": "Utkalika"
+ },
+ "https://web.archive.org/web/20240715225649id_/https://khordha.odisha.gov.in/about-district/art-culture": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Khordha district administration's page, CC BY 4.0",
+  "apart": false,
+  "byline": "District administration, Khordha"
+ },
+ "https://web.archive.org/web/20250326085351id_/https://www.odishashop.com/art-handicraft-of-orissa/stone-carving/": {
+  "kind": "trade page",
+  "grade": "C",
+  "group": "Press and web",
+  "reason": "A seller's page on the craft, read at its Wayback copy",
+  "apart": false,
+  "byline": "Odisha Shop"
+ },
+ "https://timesofindia.indiatimes.com/city/bhubaneswar/150-from-odisha-bring-sculptures-to-life-at-ram-mandir/articleshow/105160413.cms": {
+  "kind": "news report",
+  "grade": "C",
+  "group": "Press and web",
+  "reason": "News report on Odisha's sculptors at Ayodhya",
+  "apart": false,
+  "byline": "The Times of India"
  }
 }
