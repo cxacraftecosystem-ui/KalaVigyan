@@ -1,24 +1,44 @@
 BP.figure('fig-ghont-particles', function (fig, kit) {
   'use strict';
-  var ctl = fig.querySelector('.gp-ctl');
-  var input = ctl && ctl.querySelector('input');
-  var stone = fig.querySelector('.gp-stone-g');
-  var body = fig.querySelector('.gp-body');
-  var sheen = fig.querySelector('.gp-sheen');
-  if (!input || !stone || !body || !sheen) return;
-  var rough = body.getAttribute('data-rough').split(' ').map(function (p) { return p.split(',').map(Number); });
-  function draw(sx) {
-    var prof = rough.map(function (p) { return [p[0], p[0] < sx ? 131 : p[1]]; });
-    body.setAttribute('d', 'M20 131 ' + prof.map(function (p) { return 'L' + p[0] + ' ' + p[1]; }).join(' ') + ' L308 200 L20 200 Z');
-    sheen.setAttribute('d', sx > 22 ? 'M20 134 H' + sx : 'M20 134 H20');
-    stone.setAttribute('transform', 'translate(' + sx + ' 0)');
+  var bar = fig.querySelector('.gp-keys');
+  var buttons = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
+  if (!buttons.length) return;
+  var words = {
+    '1': 'Pass 1, the scraper: the wall as the turning leaves it, uneven and with no shine.',
+    '2': 'Pass 2, the stone pressed on the turning pot: the surface smoothed, a first line of shine.',
+    '3': 'Pass 3, the cloth: almost silken, a broader shine.',
+    '4': 'Pass 4, the slip and the oil: a film of oil over the brown slip, the brightest shine.'
+  };
+  var current = null;
+  function show(v, focus) {
+    current = v;
+    if (v) fig.setAttribute('data-st', v); else fig.removeAttribute('data-st');
+    buttons.forEach(function (b, i) {
+      var on = b.getAttribute('data-st') === v;
+      b.setAttribute('aria-pressed', String(on));
+      b.tabIndex = (on || (!v && i === 0)) ? 0 : -1;
+      if (on && focus) b.focus();
+    });
   }
-  input.addEventListener('input', function () {
-    var v = Number(input.value);
-    var sx = 20 + v * 24;
-    draw(sx);
-    kit.say(v === 0 ? 'The stone at the start: the whole surface rough.' : v === 12 ? 'Rubbed all the way: the surface smooth and shining.' : 'The stone ' + Math.round(v / 12 * 100) + ' per cent of the way across: smooth and shining behind it, rough ahead.');
+  buttons.forEach(function (b, i) {
+    b.addEventListener('click', function () {
+      var v = b.getAttribute('data-st');
+      if (current === v) { show(null, false); kit.say('All four passes shown.'); return; }
+      show(v, false);
+      kit.say(words[v]);
+    });
+    b.addEventListener('keydown', function (e) {
+      var next = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = buttons[(i + 1) % buttons.length];
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = buttons[(i + buttons.length - 1) % buttons.length];
+      else if (e.key === 'Home') next = buttons[0];
+      else if (e.key === 'End') next = buttons[buttons.length - 1];
+      if (!next) return;
+      e.preventDefault();
+      show(next.getAttribute('data-st'), true);
+      kit.say(words[next.getAttribute('data-st')]);
+    });
   });
-  draw(164);
-  ctl.hidden = false;
+  show(null, false);
+  bar.hidden = false;
 });
