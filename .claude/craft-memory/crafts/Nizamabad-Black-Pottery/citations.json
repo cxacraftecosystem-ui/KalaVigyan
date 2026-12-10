@@ -1835,6 +1835,40 @@
         }
       ]
     },
+    "7d67d6ee-2c0a-4913-ab36-3e5e9a5c6b91": {
+      "text": "In the Paschim Medinipur study, 60% of the male and 40% of the female pottery workers were overweight, and 5% of the women obese.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "The results revealed that the 40% of male and 55% of female workers were within normal range but 60% of male and 40% of female workers were overweight and 5% of females were obese.",
+          "locator": "Abstract"
+        },
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "Eighty potters were chosen at random from Paschim Medinipur district of West Bengal for this study.",
+          "locator": "Abstract"
+        }
+      ]
+    },
+    "6ef89537-10c1-4a27-b246-d07c1ede1f22": {
+      "text": "In the Pottery Town study, the potters' and statue makers' RULA and REBA posture scores averaged between 5 and 9, a medium to high risk.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "Rapid Upper Limb Assessment (RULA) and Rapid Entire Body Assessment (REBA) scores averaged between 5-9, indicating medium to high risk.",
+          "locator": "line 4, Abstract"
+        },
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "This study aims to evaluate the ergonomic and anthropometric problems encountered by the potters' community of Pottery Town, Bengaluru.",
+          "locator": "line 4, Abstract"
+        }
+      ]
+    },
     "7c71250d-757d-44c2-b9e2-5fbb2f2f8558": {
       "text": "In the same study 94% of the Bidri workers had moderate to severe chronic generalized gingivitis.",
       "field": "OVERVIEW",
@@ -2398,6 +2432,23 @@
           "sourceId": "64fdc837-0660-5504-b887-401b61a9cea4",
           "quote": "The most commonly reported clinical symptoms among the artisans included burning or watery eyes (58%), headaches (58%), anxiety (51.9%), muscle aches (47.3%), stomach cramps or pain (43.5%) and increased tiredness (38.2%).",
           "locator": "Results"
+        }
+      ]
+    },
+    "e4388ae7-0a6b-4571-8d31-6c71480cfcd1": {
+      "text": "The District Census Handbook of Azamgarh District lists, in its index of non-agricultural occupations, 649 potters and makers of earthenware, 550 men and 99 women.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Index of Non-agticulturai Occupations",
+          "locator": "Index of Non-agricultural Occupations"
+        },
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Potters and makers of earthenware 649 550 99",
+          "locator": "Index of Non-agricultural Occupations, code 4.41; persons, males, females"
         }
       ]
     },
@@ -3066,6 +3117,18 @@
         }
       ]
     },
+    "a60a92f4-ff36-4c68-bfc0-a6d67fd0d5fd": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop gave the Hindi name of the dung cake used for firing as उपला (upla).",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "और firing के लिए वो क्या होता है उपला बोलते हैं",
+          "locator": "0:48-0:54"
+        }
+      ]
+    },
     "166cb45b-2e20-4e03-8553-fac8488de288": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said a coating done wrong lowers the quality of the firing, and such faults bring trouble in selling and cancelled orders.",
       "field": "PROCESS",
@@ -3090,8 +3153,23 @@
       "citations": [
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बैठने के बाद इसको हम छान देते हैं नेट से कपड़े से",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बाल्टी में इसको घोल देंगे। उस पेस्ट को घोलने के बाद उसको रख देंगे। जैसे एक रात तक रख देंगे। आठ घंटा सात घंटा रख देंगे।",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Taking that, we do the coating by dipping.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसके बाद ओखली होती है। ओखली में डालकर थोड़ा सा पानी डालकर इसको कूटते हैं।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3102,6 +3180,11 @@
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Putting it in the okhli and adding a little water, we pound it.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसको लेकर हम कोटिंग करते हैं डुबाकर।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3151,6 +3234,16 @@
         },
         {
           "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "आकार देने के बाद अब उसको हम लोग एक room temperature पर रख देते हैं सूखने के लिए। उसके अगले दिन हम लोग एक मिट्टी का base बनाते हैं। उस पर बर्तन को रखकर छिलाई करते हैं, खराद करते हैं।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "उसमें हमारे कुछ औजार लगते हैं। उसका नाम सुतुवा, घोंट, छोलनी।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
           "quote": "After shaping, we now keep it at room temperature to dry. The next day, we make a clay base. Placing the vessel on that, we scrape and turn it.",
           "locator": "0:49–2:51"
         }
@@ -3163,6 +3256,11 @@
       "citations": [
         {
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "कंडा इस्तेमाल करते हैं लेकिन कंडा बड़ा होता है। लेकिन ये मतलब हमारे बर्तन को कहीं पे नहीं तक जाना है तो नहीं जा पाएगा। ये छोटा size में तो ये कहीं नीचे तक चला जाता है।",
+          "locator": "11:01-11:09, in Hindi"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "So that is why we use this goat dung. We can use it; we can use kanda too.",
           "locator": "11:10–11:14"
         },
@@ -3170,6 +3268,11 @@
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "We use kanda. We use kanda, but kanda is large. If it needs to reach all the way down around our pots, it won't be able to reach. This is small in size, so it goes all the way down.",
           "locator": "11:01–11:09"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "तो इसलिए हम ये बकरी की पोट्टी यानी use करते हैं।",
+          "locator": "11:10-11:14, in Hindi"
         }
       ]
     },
@@ -26079,6 +26182,18 @@
       "url": "https://censusindia.gov.in/nada/index.php/catalog/30946/download/34127/43626_1961_KHU.pdf",
       "kind": "OTHER",
       "reliability": "B",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "e6e00a4b-3c6f-562e-8205-5dc0835bed5b": {
+      "title": "District Census Handbook Uttar Pradesh 35- Azamgarh District",
+      "authors": [
+        "Govt. Of India"
+      ],
+      "publisher": null,
+      "year": 1955,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.15622/2015.15622.District-Census-Handbook-Uttar-Pradesh-35--Azamgarh-District_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
     "2e2b4997-6b97-5a66-87d0-fa85a9d393d1": {
