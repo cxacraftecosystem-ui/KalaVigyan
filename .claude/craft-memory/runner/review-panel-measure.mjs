@@ -1,4 +1,4 @@
-export function pagePanels({ mark, panel, drawings, controls, smallest }) {
+export function pagePanels({ mark, panel, drawings, smallest }) {
   const range = document.createRange();
   const classesOf = (element) => (typeof element.className === "string" ? element.className : (element.className?.baseVal ?? "")).trim();
   const named = (element) => `${element.localName}${element.id ? `#${element.id}` : ""}${classesOf(element) ? `.${classesOf(element).split(/\s+/).slice(0, 2).join(".")}` : ""}`;
@@ -22,13 +22,22 @@ export function pagePanels({ mark, panel, drawings, controls, smallest }) {
     const xs = [bounds.x, bounds.x + bounds.width].flatMap((x) => [bounds.y, bounds.y + bounds.height].map((y) => matrix.a * x + matrix.c * y + matrix.e));
     return [Math.max(box.left, Math.min(...xs)), Math.min(box.right, Math.max(...xs))];
   };
+  const keptSpan = (element, body, [left, right]) => {
+    let span = [left, right];
+    for (let at = element.parentElement; at && at !== body.parentElement; at = at.parentElement) {
+      if (getComputedStyle(at).overflowX === "visible") continue;
+      const box = at.getBoundingClientRect();
+      span = [Math.max(span[0], box.left), Math.min(span[1], box.right)];
+    }
+    return span;
+  };
   const drawingsIn = (body) => {
     const found = [];
     for (const element of body.querySelectorAll(drawings)) {
-      if (element.parentElement.closest("svg") || element.closest(controls) || !shown(element)) continue;
+      if (element.parentElement.closest("svg") || !shown(element)) continue;
       const box = element.getBoundingClientRect();
       if (box.width < smallest || box.height < smallest) continue;
-      const [left, right] = drawnSpan(element, box);
+      const [left, right] = keptSpan(element, body, drawnSpan(element, box));
       if (right - left >= 1) found.push({ node: element, drawn: { element: named(element), ...onPage(left, right, box) } });
     }
     return found;
@@ -52,7 +61,7 @@ export function pagePanels({ mark, panel, drawings, controls, smallest }) {
   const gridsIn = (body, pictures) => {
     const found = [];
     for (const container of [body, ...body.querySelectorAll("*")]) {
-      if (container instanceof SVGElement || container.closest(controls) || !laidInRows(getComputedStyle(container)) || !shown(container)) continue;
+      if (container instanceof SVGElement || !laidInRows(getComputedStyle(container)) || !shown(container)) continue;
       const children = [...container.children].filter((child) => getComputedStyle(child).position !== "absolute" && shown(child));
       const cells = children.map((child) => cellOf(child, pictures)).filter((cell) => cell.right > cell.left && cell.bottom > cell.top);
       const box = container.getBoundingClientRect();

@@ -17,7 +17,7 @@ type Clip = { region: string; chapter: string; element: string; text: string; bo
 type Sentence = { facts: string[]; chapter: string | null; region: string | null; text: string; y: number };
 type Finding = Record<string, unknown>;
 type Colours = { contrastRatio: (a: Colour, b: Colour) => number; over: (top: Colour, base: Colour) => Colour; flattened: (layers: Colour[]) => Colour; MIDDLE_LUMINANCE: number };
-type FillFindings = { fadingFills: (dark: Paint, light: Paint | null, minimum: number, share: number) => Finding[] };
+type FillFindings = { fadingFills: (dark: Paint, light: Paint | null, minimum: number, share: number, shadowBelow: number) => Finding[] };
 type PanelFindings = { panelBlanks: (panels: Panel[], widest: number, emptyShare: number) => Finding[]; clippedLabels: (labels: Clip[], slack: number, lineShare: number) => Finding[] };
 type Findings = {
   blankColumns: (containers: Container[], run: number, width: number) => Finding[];
@@ -132,25 +132,30 @@ test("a translucent stroke is laid over its ground before its contrast is taken,
   expect(fadingStrokes(dark, null, 3, 0.4)).toMatchObject([{ region: "fig-b", on: "background, assumed", contrast: 1.2, light: null, fadesInDark: false }]);
 });
 
-test("a large fill under 3:1 on the dark panel is found when it reads in light, unless a 2 px rim or a light card holds it or it is a tint in both themes", async () => {
+test("a large fill under 3:1 on the dark panel is found where it reads in light, unless a 2 px rim or a light card holds it or it is a tint in both themes", async () => {
   const { fadingFills } = await runner<FillFindings>("review-fill-findings.mjs");
   const fill = (key: string, element: string, colour: Colour, grounds: (Colour | null)[], rim: Fill["rim"] = null): Fill => ({ region: "fig-pot", chapter: "black", key, svg: 0, element, fill: colour, area: 9600, rim, material: false, grounds, sampled: true, x: 3, y: 4 });
   const open = [null, null, null, null, null];
   const card: Colour = [240, 236, 228, 1];
   const silver = { stroke: [201, 202, 193, 1], width: 2.4 };
-  const shapes = (tint: Colour) => [fill("0:1", "path.pot", [4, 8, 7, 1], open), fill("0:2", "path.rimmed", [4, 8, 7, 1], open, silver), fill("0:3", "path.on-card", [4, 8, 7, 1], [card, card, card, card, null]), fill("0:4", "rect.tint", tint, open)];
+  const kabiz: Colour = [116, 78, 57, 1];
+  const shapes = (tint: Colour) => [fill("0:1", "path.pot", [4, 8, 7, 1], open), fill("0:2", "path.rimmed", [4, 8, 7, 1], open, silver), fill("0:3", "path.on-card", [4, 8, 7, 1], [card, card, card, card, null]), fill("0:4", "rect.tint", tint, open), fill("0:5", "path.stacked", kabiz, [kabiz, kabiz, null, null, null])];
   const dark: Paint = { svgs: [{ backdrop: [[20, 20, 20, 1]] }], strokes: [], fills: shapes([30, 30, 30, 1]) };
   const light: Paint = { svgs: [{ backdrop: [[255, 255, 255, 1]] }], strokes: [], fills: shapes([240, 240, 240, 1]) };
-  expect(fadingFills(dark, light, 3, 0.4)).toEqual([{ region: "fig-pot", chapter: "black", element: "path.pot", fill: "rgb(4, 8, 7)", kind: "fades", contrast: 1.09, light: 20.13, shown: "rgb(4, 8, 7)", lightShown: "rgb(4, 8, 7)", area: 9600, elements: 1, x: 3, y: 4 }]);
+  const found = fadingFills(dark, light, 3, 0.4, 0.02);
+  expect(found).toHaveLength(2);
+  expect(found[0]).toEqual({ region: "fig-pot", chapter: "black", element: "path.pot", fill: "rgb(4, 8, 7)", kind: "fades", contrast: 1.09, light: 20.13, shown: "rgb(4, 8, 7)", lightShown: "rgb(4, 8, 7)", area: 9600, elements: 1, x: 3, y: 4 });
+  expect(found[1]).toMatchObject({ element: "path.stacked", kind: "fades", contrast: 2.54, light: 7.26 });
 });
 
-test("a material wash that turns from light to dark between the themes is found as inverted, the same wash with no material token is a tint, and an opaque material only fades", async () => {
+test("a material wash that turns from light to dark between the themes is found as inverted, but not a near-black shadow, nor the same wash with no material token; an opaque material only fades", async () => {
   const { fadingFills } = await runner<FillFindings>("review-fill-findings.mjs");
   const wash = (key: string, material: boolean): Fill => ({ region: "fig-bucket", chapter: "kabiz", key, svg: 0, element: "rect.clear", fill: [116, 78, 57, 0.35], area: 2000, rim: null, material, grounds: [null], sampled: true, x: 0, y: 9 });
   const solid: Fill = { ...wash("0:3", true), element: "path.kabiz", fill: [116, 78, 57, 1] };
-  const dark: Paint = { svgs: [{ backdrop: [[20, 20, 20, 1]] }], strokes: [], fills: [wash("0:1", true), wash("0:2", false), solid] };
-  const light: Paint = { svgs: [{ backdrop: [[255, 255, 255, 1]] }], strokes: [], fills: [wash("0:1", false), wash("0:2", false), { ...solid }] };
-  expect(fadingFills(dark, light, 3, 0.4)).toMatchObject([
+  const shadow: Fill = { ...wash("0:4", true), element: "path.shadow", fill: [23, 22, 20, 0.3] };
+  const dark: Paint = { svgs: [{ backdrop: [[20, 20, 20, 1]] }], strokes: [], fills: [wash("0:1", true), wash("0:2", false), solid, shadow] };
+  const light: Paint = { svgs: [{ backdrop: [[255, 255, 255, 1]] }], strokes: [], fills: [wash("0:1", false), wash("0:2", false), { ...solid }, { ...shadow }] };
+  expect(fadingFills(dark, light, 3, 0.4, 0.02)).toMatchObject([
     { element: "rect.clear", kind: "inverts", shown: "rgb(54, 40, 33)", lightShown: "rgb(206, 193, 186)", contrast: 1.3, light: 1.75 },
     { element: "path.kabiz", kind: "fades", contrast: 2.54, light: 7.26 }
   ]);

@@ -21,13 +21,13 @@ function emptyRows(grids, emptyShare, reported) {
   const found = [];
   for (const grid of grids) {
     const rows = stacked(grid.cells, (cell) => cell.top, (cell) => cell.bottom);
-    const first = rows[0].items;
-    if (rows.length < 2 || first.length < 2 || !first.every((cell) => cell.pictured)) continue;
+    const full = rows.reduce((widest, row) => (row.items.length > widest.items.length ? row : widest), rows[0]);
     const last = rows.at(-1);
+    if (last === full || full.items.length < 2 || !full.items.every((cell) => cell.pictured)) continue;
     const used = Math.max(...last.items.map((cell) => cell.right)) - Math.min(...last.items.map((cell) => cell.left));
     const width = grid.right - grid.left;
     const covered = reported.some((band) => band.top < last.end && band.bottom > last.start);
-    if (used <= (1 - emptyShare) * width && !covered) found.push({ kind: "row", element: grid.container, cells: last.items.length, columns: first.length, panelWidth: width, contentWidth: used, top: last.start, bottom: last.end });
+    if (used <= (1 - emptyShare) * width && !covered) found.push({ kind: "row", element: grid.container, cells: last.items.length, columns: full.items.length, panelWidth: width, contentWidth: used, top: last.start, bottom: last.end });
   }
   return found;
 }

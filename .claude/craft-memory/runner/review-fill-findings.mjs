@@ -8,45 +8,49 @@ function fillSamples(fill, svgs) {
     const under = ground === null ? base : over(ground, base);
     const shown = over(fill.fill, under);
     const rim = fill.rim === null ? 0 : contrastRatio(over(fill.rim.stroke, under), under);
-    return { shown, edge: Math.max(contrastRatio(shown, under), rim) };
+    return { shown, under, edge: Math.max(contrastRatio(shown, under), rim) };
   });
 }
 
-function faded(samples, minimum, share) {
-  const low = samples.filter((sample) => sample.edge < minimum);
-  return low.length > 0 && low.length >= share * samples.length;
-}
-
-function meanShown(samples) {
-  return [0, 1, 2].map((channel) => samples.reduce((sum, sample) => sum + sample.shown[channel], 0) / samples.length);
+function meanOf(samples, key) {
+  return [0, 1, 2].map((channel) => samples.reduce((sum, sample) => sum + sample[key][channel], 0) / samples.length);
 }
 
 function inverted(dark, light, minimum) {
-  const [inDark, inLight] = [meanShown(dark), meanShown(light)];
-  const sides = (relativeLuminance(inDark) - MIDDLE_LUMINANCE) * (relativeLuminance(inLight) - MIDDLE_LUMINANCE);
-  return sides < 0 && contrastRatio(inDark, inLight) >= minimum;
+  const [inDark, inLight] = [meanOf(dark, "shown"), meanOf(light, "shown")];
+  const [shownDark, shownLight] = [relativeLuminance(inDark), relativeLuminance(inLight)];
+  const crosses = (shownDark - MIDDLE_LUMINANCE) * (shownLight - MIDDLE_LUMINANCE) < 0;
+  const turns = (shownDark - relativeLuminance(meanOf(dark, "under"))) * (shownLight - relativeLuminance(meanOf(light, "under"))) < 0;
+  return crosses && turns && contrastRatio(inDark, inLight) >= minimum;
 }
 
-function kindOf(dark, light, material, { minimum, share }) {
-  if (material && light !== null && inverted(dark, light, minimum)) return "inverts";
-  if (faded(dark, minimum, share) && (light === null || !faded(light, minimum, share))) return "fades";
-  return null;
+function fadingPoints(dark, light, minimum) {
+  const lit = (at) => light[at] ?? light.at(-1);
+  return [...dark.keys()].filter((at) => dark[at].edge < minimum && (light === null || lit(at).edge >= minimum));
+}
+
+function lowest(samples, points) {
+  return Math.min(...points.map((at) => (samples[at] ?? samples.at(-1)).edge));
 }
 
 function judged(fill, twin, svgs, limits) {
   const dark = fillSamples(fill, svgs.dark);
   const light = twin === undefined ? null : fillSamples(twin, svgs.light);
-  const kind = kindOf(dark, light, fill.material || twin?.material === true, limits);
-  if (kind === null) return null;
-  const lowest = (samples) => Math.min(...samples.map((sample) => sample.edge));
-  return { kind, contrast: lowest(dark), light: light === null ? null : lowest(light), shown: rgbText(meanShown(dark)), lightShown: light === null ? null : rgbText(meanShown(light)) };
+  const shadow = fill.fill[3] < 1 && relativeLuminance(fill.fill) < limits.shadowBelow;
+  const material = (fill.material || twin?.material === true) && !shadow;
+  const every = [...dark.keys()];
+  const shown = { shown: rgbText(meanOf(dark, "shown")), lightShown: light === null ? null : rgbText(meanOf(light, "shown")) };
+  if (material && light !== null && inverted(dark, light, limits.minimum)) return { kind: "inverts", contrast: lowest(dark, every), light: lowest(light, every), ...shown };
+  const fading = fadingPoints(dark, light, limits.minimum);
+  if (fading.length === 0 || fading.length < limits.share * dark.length) return null;
+  return { kind: "fades", contrast: lowest(dark, fading), light: light === null ? null : lowest(light, fading), ...shown };
 }
 
-export function fadingFills(dark, light, minimum, share) {
+export function fadingFills(dark, light, minimum, share, shadowBelow) {
   const keyOf = (fill) => `${fill.region}|${fill.key}`;
   const twins = new Map((light?.fills ?? []).map((fill) => [keyOf(fill), fill]));
   const svgs = { dark: dark.svgs, light: light?.svgs ?? [] };
-  const found = dark.fills.map((fill) => ({ fill, found: judged(fill, twins.get(keyOf(fill)), svgs, { minimum, share }) })).filter((entry) => entry.found !== null);
+  const found = dark.fills.map((fill) => ({ fill, found: judged(fill, twins.get(keyOf(fill)), svgs, { minimum, share, shadowBelow }) })).filter((entry) => entry.found !== null);
   const groups = grouped(
     found,
     ({ fill, found: one }) => `${fill.region}|${fill.element}|${rgbText(fill.fill)}|${one.kind}`,

@@ -28,6 +28,7 @@ const FILL_AREA_GRID = 5;
 const FILL_RIM_PX = 2;
 const FILL_MIN_CONTRAST = 3;
 const FILL_FADING_SHARE = 0.4;
+const FILL_SHADOW_LUMINANCE = 0.02;
 const TOLD_EXEMPT = ["reading", "sources"];
 const CHECK_LISTED = 100;
 const MARK = { region: "data-review-region", kind: "data-review-kind", chapter: "data-review-chapter" };
@@ -38,7 +39,7 @@ const UNPAINTED = "defs, marker, pattern, clipPath, clippath, mask, symbol";
 const REGIONS = { mark: MARK, chapter: CHAPTER, opener: ".kv-open, .spread", controls: CONTROLS };
 const COLLECTORS = {
   columns: [pageColumns, { mark: MARK, excluded: ["#sources", ".kv-credits"], spread: ".spread", shortest: BLANK_RUN_PX }],
-  panels: [pagePanels, { mark: MARK, panel: ".fig-body", drawings: "svg, img, canvas, video", controls: `button, ${CONTROLS}`, smallest: PANEL_DRAWING_MIN_PX }],
+  panels: [pagePanels, { mark: MARK, panel: ".fig-body", drawings: "svg, img, canvas, video", smallest: PANEL_DRAWING_MIN_PX }],
   labels: [pageLabels, { mark: MARK, below: LABEL_MIN_PX + 1, citation: CITATION }],
   clips: [pageLabelClips, { mark: MARK, unpainted: UNPAINTED }],
   targets: [pageTargets, { mark: MARK, targets: 'button, [role="button"], [role="radio"], [role="tab"], input[type="range"], a[href]', citation: CITATION }],
@@ -128,7 +129,7 @@ export function checked(renders, strict) {
     clippedLabels: check(phone, WEIGHT_VARIANT, { cutPx: LABEL_CUT_PX, lineShare: LABEL_CUT_LINE_SHARE }, (measures, locate) => clippedLabels(measures.clips, LABEL_CUT_PX, LABEL_CUT_LINE_SHARE).map(locate)),
     smallTargets: check(phone, WEIGHT_VARIANT, { minimumPx: TARGET_MIN_PX, touchFailed: phone?.touch?.failed ?? null }, (measures, locate) => smallTargets(measures.targets, TARGET_MIN_PX, measures.touch?.targets ?? null).map(locate), stillSmallOnTouch),
     darkStrokes: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, thinnerThanPx: STROKE_THIN_PX, minimumContrast: STROKE_MIN_CONTRAST }, (measures, locate) => fadingStrokes(measures.paint, usableLight, STROKE_MIN_CONTRAST, STROKE_FADING_SHARE).map(locate), counted("fadesInDark", (finding) => finding.fadesInDark)),
-    darkFills: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, minimumAreaPx: FILL_MIN_AREA_PX, rimPx: FILL_RIM_PX, minimumContrast: FILL_MIN_CONTRAST }, (measures, locate) => fadingFills(measures.paint, usableLight, FILL_MIN_CONTRAST, FILL_FADING_SHARE).map(locate), counted("inverts", (finding) => finding.kind === "inverts")),
+    darkFills: check(dark, DARK_VARIANT, { comparedWith: WEIGHT_VARIANT, minimumAreaPx: FILL_MIN_AREA_PX, rimPx: FILL_RIM_PX, minimumContrast: FILL_MIN_CONTRAST, shadowBelowLuminance: FILL_SHADOW_LUMINANCE }, (measures, locate) => fadingFills(measures.paint, usableLight, FILL_MIN_CONTRAST, FILL_FADING_SHARE, FILL_SHADOW_LUMINANCE).map(locate), counted("inverts", (finding) => finding.kind === "inverts")),
     toldTwice: check(wide, REFERENCE_VARIANT, { exempt: TOLD_EXEMPT }, (measures, locate) => toldTwice(measures.facts, TOLD_EXEMPT).map((finding) => ({ ...finding, places: finding.places.map(locate) })))
   };
   return { advisory: !strict, passed: Object.values(checks).every((one) => one.measured && one.count === 0), ...checks };
