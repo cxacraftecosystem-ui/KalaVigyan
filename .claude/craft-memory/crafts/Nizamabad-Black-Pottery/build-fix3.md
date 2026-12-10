@@ -141,7 +141,7 @@ Replaced keys: `workshop-film-pounding-in-small-mortar` → `workshop-film-slip-
 | Run | Commit | Gates | Checks |
 |---|---|---|---|
 | 48533740306 | 0be94603 | all six pass (109 figures; 860 of 860 cited, 153 sources; console 0; overflow none; accessibility clean; first load 1,536,414 B) | blank columns 1 (Fig. 1's photo column, fixed since), small labels 0, small targets 0, thin dark strokes 12 (all on the new light cards: fixed since), told twice 5 (the masthead's sanctioned retellings) |
-| RENDER2 | | | |
+| 48535675503 | b10a50cc | all six pass (109 figures; 862 of 862 cited, 153 sources; console 0; overflow none; accessibility clean at 360 light, 360 dark and 1440; first load 1,537,255 B) | blank columns 0, small labels 0, small targets 0, thin dark strokes 0, told twice 5 (the masthead's sanctioned retellings: d21e6e77, c3e06062, 98c4bb03, ab7b2a60, 56c5ab09). Looked at by eye: every changed chapter at 360 dark (the cards hold Figs. 2, 3, 22, 36, 41, 44 to 48, 52, 53, 58, 59, 61, 70), Figs. 1, 21, 26, 27, 33, 38, 39 and 73 at 1440. |
 
 ## For the lead
 
