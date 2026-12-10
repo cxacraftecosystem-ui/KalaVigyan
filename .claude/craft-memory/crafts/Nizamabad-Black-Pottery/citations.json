@@ -3334,6 +3334,18 @@
         }
       ]
     },
+    "baa77538-fc76-4214-8b2d-fa911d4fca72": {
+      "text": "In Perryman's account the lead and zinc powder is mixed with a few drops of mercury on the palm of the hand and pressed into the engraved lines with the thumb.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Equal portions are pounded into a powder, mixed with a few drops of mercury on the palm of the hand, and pressed into the engraved lines with the thumb.",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
+        }
+      ]
+    },
     "dc5ba9bc-1e54-51a0-a41b-a9adae0b7e3f": {
       "text": "In Ram Jatan's account to Ceramics Technical, the pots are dipped in the solution, dried, rubbed with mustard seed oil and engraved before they are baked in the kiln.",
       "field": "PROCESS",
@@ -3430,6 +3442,23 @@
           "sourceId": "dc8782f4-f312-502c-8783-2ec50cc830e4",
           "quote": "Their units have small pits into which the clay is filtered, mixed with water and left for some days. When it thickens, the clay is kneaded by feet or using machines to make it lump-free.",
           "locator": "line 10"
+        }
+      ]
+    },
+    "ced13214-91c4-4a15-8d76-e41e0ae5bf2b": {
+      "text": "Jane Perryman's Traditional Pottery of India records that Nizamabad's inlayers buy lead and zinc in the market, beat them into thin strips like tinfoil, and pound equal portions into a powder.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "Equal portions are pounded into a powder, mixed with a few drops of mercury on the palm of the hand, and pressed into the engraved lines with the thumb.",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "The lead and zinc are bought in the market and beaten into thin strips resembling tinfoil.",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
         }
       ]
     },
@@ -6641,6 +6670,18 @@
           "sourceId": "d2eeb719-ee91-5b81-9d54-294804d08068",
           "quote": "208. The pottery of Nizamabad in the district of Azamgarh is a brown or black ware picked out with designs in white.",
           "locator": "p. 147, para. 208, lines 6551-6552"
+        }
+      ]
+    },
+    "ac23cb71-310f-4b1a-a43c-92cd54cfdd51": {
+      "text": "Perryman records that Nizamabad's inlay metal was once silver and is now a mixture of lead, zinc and mercury.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "once the metal was silver but is now a mixture of lead, zinc and mercury",
+          "locator": "p. 72, Uttar Pradesh: Nizamabad"
         }
       ]
     },
@@ -23637,6 +23678,18 @@
       "publisher": "en.wikipedia.org",
       "year": 2010,
       "url": "https://en.wikipedia.org/wiki/Barro_negro_pottery",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "435a4aae-53e5-544b-abd7-4f7b5a206fcb": {
+      "title": "Traditional Pottery of India",
+      "authors": [
+        "Jane Perryman"
+      ],
+      "publisher": null,
+      "year": 2000,
+      "url": "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
