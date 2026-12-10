@@ -1224,14 +1224,14 @@
         "workshop-stall-inlaid-vases-500.jpg",
         "workshop-stall-inlaid-vases-960.jpg"
       ],
-      "shows": "Black vases on the workshop's stall, inlaid with silver flowers and leaves, 16 September 2026",
+      "shows": "Two black vases on the workshop's stall, inlaid with silver flowers and leaves, 16 September 2026",
       "author": "the Centre, IIT Kharagpur, 2026",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1EJsRFCKlxX3lsc_vGx4I3j7_bOCJHCDa/view",
       "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "cropped; resized"
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the two vases; resized"
     },
     "workshop-unfired-pots-close": {
       "files": [
@@ -1399,6 +1399,45 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
       "changes": "frame at 0:30.000 of the film’s step 7 (getting ready for the firing); cropped to the hands; resized"
+    },
+    "workshop-film-turned-pot-close": {
+      "files": [
+        "workshop-film-turned-pot-close-500.jpg"
+      ],
+      "shows": "Two hands hold a turned, unfired grey pot on its side, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:14.0 of the film's step 2 (trimming and surface smoothing); cropped to the hands and the pot, leaving out the person; resized"
+    },
+    "workshop-film-pot-rubbed-in-cloth-hands": {
+      "files": [
+        "workshop-film-pot-rubbed-in-cloth-hands-500.jpg"
+      ],
+      "shows": "Clay-grey hands rub a small unfired pot held in a white cloth, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1HQuBp6aAPvrkSXd-U1VqIjNSsSbYGRq5/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:18.0 of the film's step 2 (trimming, surface smoothing, polishing); cropped to the hands, the cloth and the pot, leaving out the face; resized"
+    },
+    "workshop-film-oiled-bottle-in-cloth": {
+      "files": [
+        "workshop-film-oiled-bottle-in-cloth-500.jpg"
+      ],
+      "shows": "Two hands rub a brown slipped bottle with a cloth, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:20.0 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the hands and the bottle, leaving out the face; resized"
     }
   }
 }
