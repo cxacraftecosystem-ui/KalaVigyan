@@ -15,33 +15,73 @@
 .kv-mast:has(+ #answer) .mp-t { font: 400 var(--text-body-sm)/var(--lh-body-sm) var(--font-reading); }
 .kv-mast:has(+ #answer) .kicker { font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
 #fig-one-blow .ob-svg { display: block; width: 100%; height: auto; }
-#fig-one-blow .ob-wide { display: none; }
-@media (min-width: 1200px) { #fig-one-blow .ob-wide { display: block; } #fig-one-blow .ob-narrow { display: none; } }
 #fig-one-blow { --fig-drawing-max: 928px; }
+#fig-one-blow .ob-svg { display: block; width: 100%; height: auto; }
+#fig-one-blow .ob-wide { display: none; }
 #fig-one-blow .ob-narrow { max-width: 480px; margin-inline: auto; }
-#fig-one-blow .ob-face { stroke: none; }
+@media (min-width: 1200px) { #fig-one-blow .ob-wide { display: block; } #fig-one-blow .ob-narrow { display: none; } }
 #fig-one-blow .ob-khadi { fill: var(--dye-ksc-khadi); }
 #fig-one-blow .ob-kochila { fill: var(--dye-ksc-kochila); }
 #fig-one-blow .ob-sahana { fill: var(--dye-ksc-sahana); }
 #fig-one-blow .ob-muguni { fill: var(--dye-ksc-muguni); }
-#fig-one-blow .ob-hi { fill: var(--dye-lime); opacity: 0.28; }
-#fig-one-blow .ob-sh { fill: var(--dye-lamp-black); opacity: 0.22; }
-#fig-one-blow .ob-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-chisel { fill: var(--dye-bidri-silver); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-wood { fill: var(--dye-lime); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-iron { fill: var(--dye-lamp-black); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-groove { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 2.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-one-blow [data-stone="kochila"] .ob-groove { stroke: var(--dye-ksc-khadi); }
-#fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.6px; stroke-linecap: round; stroke-dasharray: 0.5 3.5; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-face { stroke: none; }
+#fig-one-blow .ob-speck-layer { fill: var(--dye-lamp-black); opacity: 0.2; }
+#fig-one-blow .ob-hi { fill: var(--dye-lime); opacity: 0.3; }
+#fig-one-blow .ob-sh { fill: var(--dye-lamp-black); opacity: 0.24; }
+#fig-one-blow .ob-sh2 { fill: var(--dye-lamp-black); opacity: 0.12; }
+#fig-one-blow .ob-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-grain { fill: none; stroke-width: 1px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-grain-khadi { stroke: var(--dye-ksc-muguni); }
+#fig-one-blow .ob-grain-sahana { stroke: var(--dye-lamp-black); }
+#fig-one-blow .ob-grain-kochila, #fig-one-blow .ob-grain-muguni { stroke: var(--dye-ksc-khadi); }
+#fig-one-blow .ob-chisel, #fig-one-blow .ob-lens-tool { fill: color-mix(in srgb, var(--dye-bidri-black) 55%, var(--dye-bidri-silver)); stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-lens-tool { stroke: none; }
+#fig-one-blow .ob-wood { fill: color-mix(in srgb, var(--dye-harda) 40%, var(--dye-mud)); stroke: none; }
+#fig-one-blow .ob-wood-hi { fill: var(--dye-lime); opacity: 0.14; }
+#fig-one-blow .ob-woodgrain { fill: none; stroke: var(--dye-kut); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-handle { fill: color-mix(in srgb, var(--dye-mud-wet) 65%, var(--dye-kut)); stroke: none; }
+#fig-one-blow .ob-ironhead { fill: var(--dye-bidri-black); }
+#fig-one-blow .ob-bevel { fill: none; stroke: var(--dye-bidri-silver); stroke-width: 0.8px; opacity: 0.6; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-speck { fill: var(--dye-bidri-silver); opacity: 0.75; }
+#fig-one-blow .ob-tool-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-groove { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 2.2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-groove-k { stroke: var(--dye-ksc-khadi); }
+#fig-one-blow .ob-powder { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.8px; stroke-linecap: round; stroke-dasharray: 0.5 3.2; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-dust { fill: var(--dye-ksc-line); }
 #fig-one-blow .ob-flake, #fig-one-blow .ob-chip, #fig-one-blow .ob-chunk { stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-one-blow .ob-notch, #fig-one-blow .ob-crater { fill: var(--dye-lime); opacity: 0.6; stroke: none; }
 #fig-one-blow .ob-crack { fill: none; stroke: var(--dye-lime); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-trail { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-trail, #fig-one-blow .ob-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-lens-ring { fill: none; stroke: var(--dye-ksc-line); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-sheet, #fig-one-blow .ob-curl { fill: none; stroke-width: 1.1px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-sheet-khadi, #fig-one-blow .ob-curl-khadi { stroke: var(--dye-ksc-muguni); }
+#fig-one-blow .ob-sheet-kochila, #fig-one-blow .ob-curl-kochila { stroke: var(--dye-ksc-khadi); }
+#fig-one-blow .ob-curl { stroke-width: 1.8px; }
+#fig-one-blow .ob-grain-cell { stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-gc-sahana { stroke: var(--dye-lamp-black); }
+#fig-one-blow .ob-gc-muguni { stroke: var(--dye-lime); }
+#fig-one-blow .ob-gc1 { fill: none; }
+#fig-one-blow .ob-gc0.ob-gc-sahana { fill: color-mix(in srgb, var(--dye-ksc-sahana) 78%, var(--dye-lime)); }
+#fig-one-blow .ob-gc2.ob-gc-sahana { fill: color-mix(in srgb, var(--dye-ksc-sahana) 84%, var(--dye-lamp-black)); }
+#fig-one-blow .ob-gc0.ob-gc-muguni { fill: color-mix(in srgb, var(--dye-ksc-muguni) 88%, var(--dye-lime)); }
+#fig-one-blow .ob-gc2.ob-gc-muguni { fill: color-mix(in srgb, var(--dye-ksc-muguni) 84%, var(--dye-lamp-black)); }
+#fig-one-blow .ob-lens-crack { fill: none; stroke-width: 1.6px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-one-blow .ob-lc-sahana { stroke: var(--dye-lamp-black); }
+#fig-one-blow .ob-lc-muguni { stroke: var(--dye-lime); }
 #fig-one-blow .ob-pick { fill: none; stroke: none; }
 #fig-one-blow .ob-cell.is-on .ob-pick { stroke: var(--chart-emph); stroke-width: 2px; stroke-dasharray: 5 4; vector-effect: non-scaling-stroke; }
-#fig-one-blow .ob-bar { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-top: var(--space-4); }
-#fig-one-blow .ob-bar .seg button { min-height: var(--target); }
-#fig-one-blow .ob-strike { min-height: var(--target); }
+#fig-one-blow .ob-bar { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; justify-content: center; margin-top: var(--space-4); }
+#fig-one-blow .ob-bar .seg button, #fig-one-blow .ob-strike { min-height: var(--target); }
+#fig-one-blow .ob-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-4); margin: var(--space-6) 0 0; padding: var(--space-5) 0 0; border-top: 1px solid var(--rule); }
+@media (min-width: 1200px) { #fig-one-blow .ob-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+#fig-one-blow .ob-ph { min-width: 0; text-align: center; }
+#fig-one-blow .ob-ph img { display: block; width: 100%; max-width: 128px; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin-inline: auto; box-shadow: 0 0 0 2px var(--dye-ksc-line); }
+#fig-one-blow .ob-ph-k { margin-top: var(--space-3); font: 600 var(--text-label)/1.3 var(--font-ui); color: var(--ink-1); }
+#fig-one-blow .ob-ph-c { margin-top: 4px; font: 400 var(--text-label)/1.45 var(--font-ui); color: var(--ink-2); }
+#fig-one-blow .ob-ph-h { grid-column: 1 / -1; font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); text-align: start; }
+#fig-one-blow .ob-credits { grid-column: 1 / -1; display: grid; gap: 2px; text-align: start; }
+#fig-one-blow .fig-tracing { margin-top: var(--space-2); font: italic 400 var(--text-caption)/1.5 var(--font-reading); color: var(--ink-2); }
+#fig-one-blow .ob-credits .credit { font: 400 var(--text-caption)/1.45 var(--font-ui); color: var(--ink-3); }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -49,12 +89,12 @@
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="answer-h">A chisel scrapes the soft stones and breaks the hard ones</h2>
-<p class="t-lede"><span class="s" data-src="17301c64">Odisha’s carvers work the harder stones by chiselling out the extra material, and the softer stones by scraping it out with a sharp flat-edged iron tool.</span></p>
+<p class="t-lede"><span class="s" data-src="edb33abe">D’source’s record of Bhubaneswar’s carving says soft soapstone allows gentle, intricate carving, while sandstone, a fragile rock of fine flattened grains in layers, breaks easily and has to be touched with extreme care.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-one-blow" data-script="/monographs/konark-stone-carving/figures/fig-one-blow.js" data-facts="17301c64 4202c465 a3d4627c 6de2355b 7687427a 7e4e9aa0" aria-labelledby="fig-one-blow-t">
+<figure class="kv-fig wide" id="fig-one-blow" data-script="/monographs/konark-stone-carving/figures/fig-one-blow.js" data-facts="17301c64 4202c465 a3d4627c 6de2355b 7687427a 7e4e9aa0 4800f2a2 4c8dcb82 748abd48" aria-labelledby="fig-one-blow-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-one-blow-t">One blow, four stones: two are scraped, two are chiselled out</h3>
@@ -62,134 +102,433 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
-<svg class="ob-svg ob-narrow" viewBox="0 0 328 440" data-fit role="img" aria-labelledby="fig-one-blow-narrow-t fig-one-blow-sd"><title id="fig-one-blow-narrow-t">One blow on four stones</title><desc id="fig-one-blow-sd">Four blocks in the carvers’ order. Khadi, ultra soft and white, soft by the stone policy: struck through a chisel with a wooden mallet, it is scraped, leaving a groove and a curl of powder. Kochila, slightly harder and greenish, soft: struck with a wooden mallet, scraped, a flake shaved off. Sahana, still harder and pinkish, semi-hard: struck with an iron hammer, chiselled out, a chip lifted from its edge. Muguni, hardest and black, hard: struck with an iron hammer, chiselled out, a crushed crater, cracks and a chunk flying.</desc>
-<g class="ob-cell" data-stone="khadi" transform="translate(0 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Khadi</text>
-<g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-khadi" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-khadi" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-khadi" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-groove" d="M50 110 L114 103"/><g class="ob-fly" data-fx="78" data-fy="106"><path class="ob-powder" d="M114 102 q10 -5 7 -13 q-3 -7 -11 -3 q-6 4 -1 9"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">soft</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
+<svg class="ob-svg ob-narrow" viewBox="0 0 328 484" data-fit role="img" aria-labelledby="fig-one-blow-narrow-t fig-one-blow-sd"><title id="fig-one-blow-narrow-t">One blow on four stones, each with a lens on its strike</title><desc id="fig-one-blow-sd">Four stones in the carvers' order, each a block traced from a photograph and filled in its own sampled colour, each struck once through a chisel. Khadi, ultra soft and white, soft by the stone policy: struck with the wooden mallet it is scraped, a clean groove and a curl of powder, powder fallen at its foot; in the lens the chisel edge slides between sheets of talc and lifts them. Kochila, harder and greenish, soft: struck with the wooden mallet it is scraped, a thin flake shaved along its sheets; the lens shows sheets of chlorite parting. Sahana, harder and pinkish, semi-hard: struck with the iron hammer through the chisel it is chiselled out, a chip lifted from its edge; in the lens the edge stops against hard grains of garnet and quartz and a crack runs round them. Muguni, hardest and black, hard: struck with the iron hammer it is chiselled out, a crushed crater, cracks and a chunk flying; the lens shows hard grains. The wooden mallet, the iron hammer and the chisel are traced from the carvers' photographs on one-inch grids and drawn at one scale with each other; the blocks are traced from other photographs and are not to that scale.</desc><defs><filter id="fig-one-blow-grit-n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.25"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs><g class="ob-cell" data-stone="khadi">
+<rect class="ob-pick" x="2" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="8" y="16">Khadi</text>
+<text class="lab" x="8" y="31">ultra soft, white</text>
+<path class="ob-face ob-khadi" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/>
+<path class="ob-grain ob-grain-khadi" d="M59.4 132.3 L63.6 140.7 L62.2 150.6 L66.4 160.4 L64.3 171.6"/>
+<path class="ob-grain ob-grain-khadi" d="M77.6 135.1 L83.2 136.5 L86 143.5 L84.6 153.4"/>
+<path class="ob-grain ob-grain-khadi" d="M96.5 132.3 L97.9 143.5 L97.5 156.2 L98.9 168.8"/>
+<path class="ob-grain ob-grain-khadi" d="M53.8 174.4 L60.8 180 L69.2 181.4"/>
+<path class="ob-hi" d="M52.4 125.3 L72 120 L107.7 123.6 L91.6 127 Z"/>
+<path class="ob-sh" d="M91.6 127 L107.7 123.6 L109.8 194 L91.6 194 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-n)" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/><path class="ob-edge" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/>
+<path class="ob-groove" d="M80 124 L106 127"/>
+<g class="ob-fly" data-fx="-26" data-fy="8"><path class="ob-powder" d="M107 126 q9 -4 7 -12 q-3 -7 -10 -3 q-6 4 -1 9"/></g>
+<circle class="ob-dust" cx="112" cy="186" r="1.1"/>
+<circle class="ob-dust" cx="117" cy="188" r="1.1"/>
+<circle class="ob-dust" cx="123" cy="187" r="1.1"/>
+<circle class="ob-dust" cx="108" cy="189" r="1.1"/>
+<circle class="ob-dust" cx="128" cy="190" r="1.1"/>
+<path class="ob-chisel" d="M73.5 73.2 L76.1 72.9 L76 74.5 L82.2 118.7 L83.8 123.8 L80.2 124.3 L80.3 118.9 L74.1 74.8 Z"/>
+<g class="ob-striker">
+<path class="ob-wood" d="M77.6 38.3 L76.8 37.7 L75.3 37.7 L69.5 38.6 L68.7 38.9 L64.4 39.9 L63.9 40.7 L63.4 40.9 L63 41.4 L63.1 48.1 L63 48.4 L63.4 52.1 L48.1 54.6 L48.1 55 L46.8 55.5 L45.2 55.7 L45.1 55.4 L38.1 56.4 L36 57 L31.1 57.6 L30.6 57.5 L25 58.5 L14.9 59.5 L14.2 59.4 L8.3 60.3 L7.8 60.7 L5.6 61 L5 61.7 L4.9 62.7 L5.6 66 L6.6 67 L12 66.5 L32.9 63.3 L64 59.1 L65.4 68.3 L66.4 71.3 L66.9 71.9 L69.1 72.5 L74.2 72.3 L79 71.8 L80.9 71.1 L81.3 70.6 L81.4 69.4 L80.9 60.5 L78.5 42.3 Z"/>
+<path class="ob-woodgrain" d="M74.3 40.5 L76.9 52.1 L77.5 68"/>
+<path class="ob-woodgrain" d="M69.8 41.8 L72.7 55.4 L73.1 70"/>
+<path class="ob-woodgrain" d="M65.9 42.4 L67.9 52.1 L68.6 66.6"/>
+<path class="ob-woodgrain" d="M59.2 56.3 L37.7 59.6 L10.8 62.9"/>
+<path class="ob-woodgrain" d="M61.5 58.6 L34.8 62.7 L9.2 65.8"/>
+<path class="ob-wood-hi" d="M77.6 37.7 L82.3 71.1 L66.8 73.2 L62.1 39.9 Z"/>
+<path class="ob-tool-edge" d="M77.6 38.3 L76.8 37.7 L75.3 37.7 L69.5 38.6 L68.7 38.9 L64.4 39.9 L63.9 40.7 L63.4 40.9 L63 41.4 L63.1 48.1 L63 48.4 L63.4 52.1 L48.1 54.6 L48.1 55 L46.8 55.5 L45.2 55.7 L45.1 55.4 L38.1 56.4 L36 57 L31.1 57.6 L30.6 57.5 L25 58.5 L14.9 59.5 L14.2 59.4 L8.3 60.3 L7.8 60.7 L5.6 61 L5 61.7 L4.9 62.7 L5.6 66 L6.6 67 L12 66.5 L32.9 63.3 L64 59.1 L65.4 68.3 L66.4 71.3 L66.9 71.9 L69.1 72.5 L74.2 72.3 L79 71.8 L80.9 71.1 L81.3 70.6 L81.4 69.4 L80.9 60.5 L78.5 42.3 Z"/>
 </g>
-<g class="ob-cell" data-stone="kochila" transform="translate(164 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Kochila</text>
-<g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-kochila" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-kochila" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-kochila" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-groove" d="M60 109 L100 105"/><g class="ob-fly" data-fx="78" data-fy="106"><path class="ob-flake ob-kochila" d="M100 104 q12 -14 26 -12 q-12 4 -22 14 z"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">soft</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
+<path class="ob-lead" d="M120.6 73.4 L88 122"/>
+<clipPath id="fig-one-blow-ln-0"><circle cx="136" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-ln-0)"><rect class="ob-face ob-khadi" x="114" y="36" width="44" height="44"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 40 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 46 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 52 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 58 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 64 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 70 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 76 q11 -2 22 0 t22 0"/>
+<path class="ob-lens-tool" d="M112 45.9 L134 55 L112 52.5 Z"/>
+<path class="ob-curl ob-curl-khadi" d="M135 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
-<g class="ob-cell" data-stone="sahana" transform="translate(0 224)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Sahana</text>
-<g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-sahana" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-sahana" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-sahana" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-notch" d="M68 114 L90 114 L86 128 L72 125 Z"/><g class="ob-fly" data-fx="80" data-fy="112"><path class="ob-chip ob-sahana" d="M104 80 L116 75 L120 86 L109 90 Z"/><path class="ob-trail" d="M90 106 L102 90"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">semi-hard</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
+<circle class="ob-lens-ring" cx="136" cy="58" r="22"/>
+<text class="lab" x="136" y="94" text-anchor="middle">talc</text>
+<text class="lab" x="136" y="108" text-anchor="middle">sheets</text>
+<text class="lab" x="82" y="214" text-anchor="middle">soft</text>
+<text class="lab strong" x="82" y="230" text-anchor="middle">scraped</text>
 </g>
-<g class="ob-cell" data-stone="muguni" transform="translate(164 224)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Muguni</text>
-<g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-muguni" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-muguni" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-muguni" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-crater" d="M66 108 L72 102 L80 105 L88 101 L92 107 L86 112 L76 113 Z"/><path class="ob-crack" d="M86 112 L94 124 M72 112 L64 126 M80 113 L82 132"/><g class="ob-fly" data-fx="80" data-fy="106"><path class="ob-chunk ob-muguni" d="M108 70 L124 64 L130 76 L122 88 L110 84 Z"/><path class="ob-chunk ob-muguni" d="M134 92 L140 89 L142 96 L136 98 Z"/><path class="ob-chunk ob-muguni" d="M54 84 L60 80 L63 87 L57 89 Z"/><path class="ob-trail" d="M90 102 L106 82 M74 102 L62 90"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">hard</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
+<g class="ob-cell" data-stone="kochila">
+<rect class="ob-pick" x="166" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="172" y="16">Kochila</text>
+<text class="lab" x="172" y="31">harder, greenish</text>
+<path class="ob-face ob-kochila" d="M184.9 158.3 L184.8 163.7 L185.7 167.4 L187.5 170.2 L187.5 175.5 L189.8 181.5 L190.3 186.3 L192.9 188.5 L193.5 190.1 L196.1 191.8 L209.7 192.1 L214.9 190.7 L226.7 190.1 L230 191.4 L236.3 191.6 L251.4 194 L265.1 193.2 L269.6 192.1 L272 189.2 L280 188.7 L281.5 187.6 L288.7 186.7 L292.6 185 L297.2 181.2 L299.5 175.2 L301.2 167.3 L300.3 157.8 L298.9 155.1 L298 149.4 L296.8 148 L293.4 133.1 L289.1 129 L279.6 127.1 L271.5 121.3 L269 120.5 L261.1 121.5 L241.6 121.9 L234.4 120.8 L217.6 120 L207.7 122.2 L205 123.5 L201.9 127.1 L201.6 128.5 L199.3 129.1 L193.4 135 L192.1 138.5 L194.4 138.6 L194.4 141.2 L190.8 141.3 L190.3 142.2 L190.3 144.8 L188.5 147.1 L187.1 154.9 Z"/>
+<path class="ob-grain ob-grain-kochila" d="M186.6 174.6 L244.4 126.9"/>
+<path class="ob-grain ob-grain-kochila" d="M268.8 155.9 L282.3 163.6"/>
+<path class="ob-grain ob-grain-kochila" d="M264.9 136.7 L277.7 133.8"/>
+<path class="ob-grain ob-grain-kochila" d="M196.6 159.9 L207.6 160"/>
+<path class="ob-grain ob-grain-kochila" d="M236.9 144.5 L247.4 146.8"/>
+<path class="ob-grain ob-grain-kochila" d="M202.3 151.4 L212.8 151.9"/>
+<path class="ob-grain ob-grain-kochila" d="M288.3 157.8 L298.3 166.4"/>
+<path class="ob-grain ob-grain-kochila" d="M247.8 153 L256.1 153.7"/>
+<path class="ob-grain ob-grain-kochila" d="M233.2 123.5 L239.6 125.8"/>
+<path class="ob-grain ob-grain-kochila" d="M277.5 147.1 L282.9 158.4"/>
+<path class="ob-grain ob-grain-kochila" d="M234.4 168.5 L239.4 162.4"/>
+<path class="ob-grain ob-grain-kochila" d="M232.3 143.7 L237 144.6"/>
+<path class="ob-grain ob-grain-kochila" d="M258 141 L262.1 145.2"/>
+<path class="ob-grain ob-grain-kochila" d="M251.2 149.3 L255.3 151.6"/>
+<path class="ob-grain ob-grain-kochila" d="M248.7 144.9 L252.7 147.8"/>
+<path class="ob-grain ob-grain-kochila" d="M283.9 156.2 L287.9 156.7"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-n)" d="M184.9 158.3 L184.8 163.7 L185.7 167.4 L187.5 170.2 L187.5 175.5 L189.8 181.5 L190.3 186.3 L192.9 188.5 L193.5 190.1 L196.1 191.8 L209.7 192.1 L214.9 190.7 L226.7 190.1 L230 191.4 L236.3 191.6 L251.4 194 L265.1 193.2 L269.6 192.1 L272 189.2 L280 188.7 L281.5 187.6 L288.7 186.7 L292.6 185 L297.2 181.2 L299.5 175.2 L301.2 167.3 L300.3 157.8 L298.9 155.1 L298 149.4 L296.8 148 L293.4 133.1 L289.1 129 L279.6 127.1 L271.5 121.3 L269 120.5 L261.1 121.5 L241.6 121.9 L234.4 120.8 L217.6 120 L207.7 122.2 L205 123.5 L201.9 127.1 L201.6 128.5 L199.3 129.1 L193.4 135 L192.1 138.5 L194.4 138.6 L194.4 141.2 L190.8 141.3 L190.3 142.2 L190.3 144.8 L188.5 147.1 L187.1 154.9 Z"/><path class="ob-edge" d="M184.9 158.3 L184.8 163.7 L185.7 167.4 L187.5 170.2 L187.5 175.5 L189.8 181.5 L190.3 186.3 L192.9 188.5 L193.5 190.1 L196.1 191.8 L209.7 192.1 L214.9 190.7 L226.7 190.1 L230 191.4 L236.3 191.6 L251.4 194 L265.1 193.2 L269.6 192.1 L272 189.2 L280 188.7 L281.5 187.6 L288.7 186.7 L292.6 185 L297.2 181.2 L299.5 175.2 L301.2 167.3 L300.3 157.8 L298.9 155.1 L298 149.4 L296.8 148 L293.4 133.1 L289.1 129 L279.6 127.1 L271.5 121.3 L269 120.5 L261.1 121.5 L241.6 121.9 L234.4 120.8 L217.6 120 L207.7 122.2 L205 123.5 L201.9 127.1 L201.6 128.5 L199.3 129.1 L193.4 135 L192.1 138.5 L194.4 138.6 L194.4 141.2 L190.8 141.3 L190.3 142.2 L190.3 144.8 L188.5 147.1 L187.1 154.9 Z"/>
+<path class="ob-groove ob-groove-k" d="M248 124.8 L266 126.8"/>
+<g class="ob-fly" data-fx="-18" data-fy="6"><path class="ob-flake ob-kochila" d="M266 126.8 q10 -13 25 -12 q-11 4 -21 14 z"/></g>
+<path class="ob-chisel" d="M241.5 74 L244.1 73.6 L244 75.3 L250.2 119.4 L251.8 124.5 L248.2 125 L248.3 119.7 L242.1 75.6 Z"/>
+<g class="ob-striker">
+<path class="ob-wood" d="M245.6 39 L244.8 38.5 L243.3 38.4 L237.5 39.3 L236.7 39.7 L232.4 40.6 L231.9 41.4 L231.4 41.6 L231 42.2 L231.1 48.9 L231 49.1 L231.4 52.8 L216.1 55.4 L216.1 55.7 L214.8 56.2 L213.2 56.4 L213.1 56.2 L206.1 57.2 L204 57.7 L199.1 58.3 L198.6 58.2 L193 59.2 L182.9 60.3 L182.2 60.1 L176.3 61 L175.8 61.4 L173.6 61.8 L173 62.4 L172.9 63.5 L173.6 66.8 L174.6 67.7 L180 67.2 L200.9 64 L232 59.9 L233.4 69 L234.4 72 L234.9 72.7 L237.1 73.2 L242.2 73.1 L247 72.5 L248.9 71.9 L249.3 71.3 L249.4 70.1 L248.9 61.2 L246.5 43.1 Z"/>
+<path class="ob-woodgrain" d="M242.3 41.2 L244.9 52.9 L245.5 68.8"/>
+<path class="ob-woodgrain" d="M237.8 42.5 L240.7 56.1 L241.1 70.7"/>
+<path class="ob-woodgrain" d="M233.9 43.1 L235.9 52.8 L236.6 67.4"/>
+<path class="ob-woodgrain" d="M227.2 57 L205.7 60.4 L178.8 63.6"/>
+<path class="ob-woodgrain" d="M229.5 59.4 L202.8 63.5 L177.2 66.5"/>
+<path class="ob-wood-hi" d="M245.6 38.5 L250.3 71.8 L234.8 74 L230.1 40.6 Z"/>
+<path class="ob-tool-edge" d="M245.6 39 L244.8 38.5 L243.3 38.4 L237.5 39.3 L236.7 39.7 L232.4 40.6 L231.9 41.4 L231.4 41.6 L231 42.2 L231.1 48.9 L231 49.1 L231.4 52.8 L216.1 55.4 L216.1 55.7 L214.8 56.2 L213.2 56.4 L213.1 56.2 L206.1 57.2 L204 57.7 L199.1 58.3 L198.6 58.2 L193 59.2 L182.9 60.3 L182.2 60.1 L176.3 61 L175.8 61.4 L173.6 61.8 L173 62.4 L172.9 63.5 L173.6 66.8 L174.6 67.7 L180 67.2 L200.9 64 L232 59.9 L233.4 69 L234.4 72 L234.9 72.7 L237.1 73.2 L242.2 73.1 L247 72.5 L248.9 71.9 L249.3 71.3 L249.4 70.1 L248.9 61.2 L246.5 43.1 Z"/>
 </g>
-</svg>
-<svg class="ob-svg ob-wide" viewBox="0 0 740 218" data-fit role="img" aria-labelledby="fig-one-blow-wide-t fig-one-blow-sd"><title id="fig-one-blow-wide-t">One blow on four stones</title>
-<g class="ob-cell" data-stone="khadi" transform="translate(0 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Khadi</text>
-<g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-khadi" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-khadi" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-khadi" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-groove" d="M50 110 L114 103"/><g class="ob-fly" data-fx="78" data-fy="106"><path class="ob-powder" d="M114 102 q10 -5 7 -13 q-3 -7 -11 -3 q-6 4 -1 9"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">soft</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
+<path class="ob-lead" d="M284.6 73.4 L256 122.8"/>
+<clipPath id="fig-one-blow-ln-1"><circle cx="300" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-ln-1)"><rect class="ob-face ob-kochila" x="278" y="36" width="44" height="44"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 40 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 46 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 52 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 58 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 64 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 70 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M278 76 q11 -2 22 0 t22 0"/>
+<path class="ob-lens-tool" d="M276 45.9 L298 55 L276 52.5 Z"/>
+<path class="ob-curl ob-curl-kochila" d="M299 55 q8 -1 9 -8 q0 -6 -6 -5"/>
 </g>
-<g class="ob-cell" data-stone="kochila" transform="translate(192 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Kochila</text>
-<g class="ob-striker"><rect class="ob-wood" x="104" y="34" width="44" height="6" rx="2"/><rect class="ob-wood" x="82" y="16" width="22" height="40" rx="3"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-kochila" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-kochila" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-kochila" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-groove" d="M60 109 L100 105"/><g class="ob-fly" data-fx="78" data-fy="106"><path class="ob-flake ob-kochila" d="M100 104 q12 -14 26 -12 q-12 4 -22 14 z"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">soft</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">scraped</text>
+<circle class="ob-lens-ring" cx="300" cy="58" r="22"/>
+<text class="lab" x="300" y="94" text-anchor="middle">chlorite</text>
+<text class="lab" x="300" y="108" text-anchor="middle">sheets</text>
+<text class="lab" x="246" y="214" text-anchor="middle">soft</text>
+<text class="lab strong" x="246" y="230" text-anchor="middle">scraped</text>
 </g>
-<g class="ob-cell" data-stone="sahana" transform="translate(384 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Sahana</text>
-<g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-sahana" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-sahana" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-sahana" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-notch" d="M68 114 L90 114 L86 128 L72 125 Z"/><g class="ob-fly" data-fx="80" data-fy="112"><path class="ob-chip ob-sahana" d="M104 80 L116 75 L120 86 L109 90 Z"/><path class="ob-trail" d="M90 106 L102 90"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">semi-hard</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
+<g class="ob-cell" data-stone="sahana">
+<rect class="ob-pick" x="2" y="244" width="160" height="236" rx="6"/>
+<text class="lab strong" x="8" y="258">Sahana</text>
+<text class="lab" x="8" y="273">harder, pinkish</text>
+<path class="ob-face ob-sahana" d="M34.1 370.2 L49.2 362 L97.8 381.2 L123.2 405.9 L123.9 411.3 L93 436 L34.8 378.4 Z"/>
+<path class="ob-grain ob-grain-sahana" d="M54 370.2 L56 374.3 L60.8 379.8 L65 382.6 L67 388 L70.4 390.8 L75.9 393.2 L81.4 395.2 L85.5 396.3"/>
+<path class="ob-grain ob-grain-sahana" d="M62.2 367.5 L62.2 373 L64.7 379.8 L66.3 383.2"/>
+<path class="ob-grain ob-grain-sahana" d="M71.8 368.9 L74.5 373 L78.7 377.1 L82.8 379.8 L88.2 383.9"/>
+<path class="ob-grain ob-grain-sahana" d="M62.2 396.3 L70.4 397.6 L78.7 397.6 L85.5 399.3 L95.1 402"/>
+<path class="ob-grain ob-grain-sahana" d="M70.4 401.7 L73.2 405.9 L78.7 408.9 L83 414.1"/>
+<path class="ob-hi" d="M34.1 370.2 L49.2 362 L97.8 381.2 L123.2 405.9 L91.7 431.2 Z"/>
+<path class="ob-sh2" d="M34.1 370.2 L91.7 431.2 L93 436 L34.8 378.4 Z"/>
+<path class="ob-sh" d="M91.7 431.2 L123.2 405.9 L123.9 411.3 L93 436 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-n)" d="M34.1 370.2 L49.2 362 L97.8 381.2 L123.2 405.9 L123.9 411.3 L93 436 L34.8 378.4 Z"/><path class="ob-edge" d="M34.1 370.2 L49.2 362 L97.8 381.2 L123.2 405.9 L123.9 411.3 L93 436 L34.8 378.4 Z"/>
+<path class="ob-notch" d="M72 376.1 L92 378.1 L88 388.1 L76 385.1 Z"/>
+<g class="ob-fly" data-fx="-26" data-fy="26"><path class="ob-chip ob-sahana" d="M102 351.1 l13 -5 l4 11 l-11 4 Z"/><path class="ob-trail" d="M92 373.1 L102 359.1"/></g>
+<path class="ob-chisel" d="M71.5 326.4 L74.1 326 L74 327.7 L80.2 371.8 L81.8 376.9 L78.2 377.4 L78.3 372.1 L72.1 327.9 Z"/>
+<g class="ob-striker">
+<path class="ob-handle" d="M77.2 314.6 L76.3 310.6 L75.2 310.5 L74.5 308.4 L73.7 308.3 L73.5 308 L72.9 305.1 L72.8 301.5 L72.4 301.4 L65.9 302.5 L64.4 302.9 L63.4 303.6 L63.2 304.1 L63.4 305.6 L63.1 306.1 L63.5 307.5 L64 311 L63.8 311.2 L26.2 316 L7.4 318.1 L5.6 318.5 L5 319.6 L4.7 321 L4.8 323 L5.1 324.9 L5.8 326 L6.2 326.3 L7.6 326.2 L39.5 321.8 L39.5 321 L44.6 320.3 L48.6 319.5 L51.8 319.1 L51.9 319.9 L58.3 319.1 L60.9 318.6 L61.2 318.3 L64.9 317.9 L65.3 318.1 L66.2 319.9 L67 324.9 L68.2 325.4 L69.9 325.6 L74 325.3 L76.4 324.8 L76.8 324.6 L76.5 323.4 L76.3 323.4 L75.3 318 L75.9 317.7 L75.8 317.3 L76.1 316.9 L76 315.6 L77 315.4 Z"/>
+<path class="ob-ironhead" d="M74.5 301.1 L77.8 324.9 L66.9 326.4 L63.6 302.6 Z"/>
+<path class="ob-bevel" d="M74.8 303.4 L63.9 304.9"/>
+<path class="ob-bevel" d="M77.5 322.6 L66.6 324.1"/>
+<circle class="ob-speck" cx="72.1" cy="306.8" r="0.7"/>
+<circle class="ob-speck" cx="69.4" cy="311.1" r="0.7"/>
+<circle class="ob-speck" cx="73.9" cy="315.2" r="0.7"/>
+<circle class="ob-speck" cx="69.2" cy="319.8" r="0.7"/>
+<circle class="ob-speck" cx="66.4" cy="308.9" r="0.7"/>
+<circle class="ob-speck" cx="73.4" cy="321.2" r="0.7"/>
+<path class="ob-tool-edge" d="M77.2 314.6 L76.3 310.6 L75.2 310.5 L74.5 308.4 L73.7 308.3 L73.5 308 L72.9 305.1 L72.8 301.5 L72.4 301.4 L65.9 302.5 L64.4 302.9 L63.4 303.6 L63.2 304.1 L63.4 305.6 L63.1 306.1 L63.5 307.5 L64 311 L63.8 311.2 L26.2 316 L7.4 318.1 L5.6 318.5 L5 319.6 L4.7 321 L4.8 323 L5.1 324.9 L5.8 326 L6.2 326.3 L7.6 326.2 L39.5 321.8 L39.5 321 L44.6 320.3 L48.6 319.5 L51.8 319.1 L51.9 319.9 L58.3 319.1 L60.9 318.6 L61.2 318.3 L64.9 317.9 L65.3 318.1 L66.2 319.9 L67 324.9 L68.2 325.4 L69.9 325.6 L74 325.3 L76.4 324.8 L76.8 324.6 L76.5 323.4 L76.3 323.4 L75.3 318 L75.9 317.7 L75.8 317.3 L76.1 316.9 L76 315.6 L77 315.4 Z"/>
 </g>
-<g class="ob-cell" data-stone="muguni" transform="translate(576 0)">
-<rect class="ob-pick" x="2" y="2" width="160" height="214" rx="6"/>
-<text class="lab strong" x="82" y="15" text-anchor="middle">Muguni</text>
-<g class="ob-striker"><rect class="ob-wood" x="100" y="38" width="48" height="5" rx="2"/><rect class="ob-iron" x="84" y="26" width="16" height="28" rx="1.5"/></g>
-<path class="ob-chisel" d="M85.5 50 L91 50 L82 100 L79 100 Z"/>
-<path class="ob-face ob-muguni" d="M28 114 L124 114 L124 176 L28 176 Z"/>
-<path class="ob-face ob-muguni" d="M28 114 L44 100 L140 100 L124 114 Z"/><path class="ob-hi" d="M28 114 L44 100 L140 100 L124 114 Z"/>
-<path class="ob-face ob-muguni" d="M124 114 L140 100 L140 162 L124 176 Z"/><path class="ob-sh" d="M124 114 L140 100 L140 162 L124 176 Z"/>
-<path class="ob-edge" d="M28 114 L44 100 L140 100 L140 162 L124 176 L28 176 Z M28 114 L124 114 L140 100 M124 114 L124 176"/>
-<path class="ob-crater" d="M66 108 L72 102 L80 105 L88 101 L92 107 L86 112 L76 113 Z"/><path class="ob-crack" d="M86 112 L94 124 M72 112 L64 126 M80 113 L82 132"/><g class="ob-fly" data-fx="80" data-fy="106"><path class="ob-chunk ob-muguni" d="M108 70 L124 64 L130 76 L122 88 L110 84 Z"/><path class="ob-chunk ob-muguni" d="M134 92 L140 89 L142 96 L136 98 Z"/><path class="ob-chunk ob-muguni" d="M54 84 L60 80 L63 87 L57 89 Z"/><path class="ob-trail" d="M90 102 L106 82 M74 102 L62 90"/></g>
-<text class="lab" x="82" y="196" text-anchor="middle">hard</text>
-<text class="lab strong" x="82" y="212" text-anchor="middle">chiselled out</text>
+<path class="ob-lead" d="M120.6 315.4 L86 375.1"/>
+<clipPath id="fig-one-blow-ln-2"><circle cx="136" cy="300" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-ln-2)"><rect class="ob-face ob-sahana" x="114" y="278" width="44" height="44"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M114 278 L128.3 278 L130.5 290.1 L120.6 295.6 L114 292.3 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M128.3 278 L142.6 278 L143.7 289 L130.5 290.1 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-sahana" d="M142.6 278 L158 278 L158 293.4 L148.1 295.6 L143.7 289 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M114 292.3 L120.6 295.6 L122.8 307.7 L114 311 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M120.6 295.6 L130.5 290.1 L143.7 289 L148.1 295.6 L142.6 306.6 L122.8 307.7 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-sahana" d="M148.1 295.6 L158 293.4 L158 309.9 L149.2 311 L142.6 306.6 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M114 311 L122.8 307.7 L142.6 306.6 L149.2 311 L147 322 L114 322 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M149.2 311 L158 309.9 L158 322 L147 322 Z"/>
+<path class="ob-lens-tool" d="M129.4 276 L134.9 289.4 L140.4 276 Z"/>
+<path class="ob-lens-crack ob-lc-sahana" d="M134.9 289.7 L143.7 289 L148.1 295.6 M134.9 289.7 L130.5 290.1"/>
 </g>
-</svg>
+<circle class="ob-lens-ring" cx="136" cy="300" r="22"/>
+<text class="lab" x="136" y="336" text-anchor="middle">garnet,</text>
+<text class="lab" x="136" y="350" text-anchor="middle">quartz</text>
+<text class="lab" x="82" y="456" text-anchor="middle">semi-hard</text>
+<text class="lab strong" x="82" y="472" text-anchor="middle">chiselled out</text>
+</g>
+<g class="ob-cell" data-stone="muguni">
+<rect class="ob-pick" x="166" y="244" width="160" height="236" rx="6"/>
+<text class="lab strong" x="172" y="258">Muguni</text>
+<text class="lab" x="172" y="273">hardest, black</text>
+<path class="ob-face ob-muguni" d="M188.3 400.7 L294.2 406.7 L302 420.5 L300.3 436 L186.6 421.4 L184 411.9 Z"/>
+<path class="ob-grain ob-grain-muguni" d="M195.2 403.3 L217.6 404.3 L238.3 405.3"/>
+<path class="ob-grain ob-grain-muguni" d="M246.9 405.9 L269.3 406.7 L289.9 408.1"/>
+<path class="ob-grain ob-grain-muguni" d="M193.5 416.2 L238.3 418.8 L286.5 422.2"/>
+<path class="ob-hi" d="M188.3 400.7 L294.2 406.7 L302 420.5 L184 411.9 Z"/>
+<path class="ob-sh2" d="M184 411.9 L302 420.5 L300.3 436 L186.6 421.4 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-n)" d="M188.3 400.7 L294.2 406.7 L302 420.5 L300.3 436 L186.6 421.4 L184 411.9 Z"/><path class="ob-edge" d="M188.3 400.7 L294.2 406.7 L302 420.5 L300.3 436 L186.6 421.4 L184 411.9 Z"/>
+<path class="ob-crater" d="M230 407.7 l6 -5 l7 3 l7 -4 l4 6 l-6 5 l-10 1 Z"/>
+<path class="ob-crack" d="M248 411.7 l7 12 M234 411.7 l-8 13 M241 412.7 l2 18"/>
+<g class="ob-fly" data-fx="-30" data-fy="30"><path class="ob-chunk ob-muguni" d="M266 372.7 l15 -6 l6 12 l-8 12 l-12 -4 Z"/><path class="ob-chunk ob-muguni" d="M288 392.7 l6 -3 l2 7 l-6 2 Z"/><path class="ob-trail" d="M250 402.7 L264 384.7 M254 404.7 L286 396.7"/></g>
+<path class="ob-chisel" d="M233.5 355.9 L236.1 355.6 L236 357.3 L242.2 401.4 L243.8 406.5 L240.2 407 L240.3 401.7 L234.1 357.5 Z"/>
+<g class="ob-striker">
+<path class="ob-handle" d="M239.2 344.2 L238.3 340.2 L237.2 340.1 L236.5 338 L235.7 337.9 L235.5 337.6 L234.9 334.7 L234.8 331.1 L234.4 331 L227.9 332 L226.4 332.5 L225.4 333.2 L225.2 333.7 L225.4 335.2 L225.1 335.7 L225.5 337.1 L226 340.6 L225.8 340.8 L188.2 345.6 L169.4 347.7 L167.6 348.1 L167 349.1 L166.7 350.6 L166.8 352.6 L167.1 354.5 L167.8 355.6 L168.2 355.9 L169.6 355.8 L201.5 351.4 L201.5 350.6 L206.6 349.9 L210.6 349.1 L213.8 348.7 L213.9 349.5 L220.3 348.7 L222.9 348.2 L223.2 347.9 L226.9 347.5 L227.3 347.7 L228.2 349.5 L229 354.5 L230.2 355 L231.9 355.2 L236 354.9 L238.4 354.4 L238.8 354.2 L238.5 353 L238.3 353 L237.3 347.6 L237.9 347.3 L237.8 346.9 L238.1 346.5 L238 345.2 L239 345 Z"/>
+<path class="ob-ironhead" d="M236.5 330.7 L239.8 354.5 L228.9 356 L225.6 332.2 Z"/>
+<path class="ob-bevel" d="M236.8 333 L225.9 334.5"/>
+<path class="ob-bevel" d="M239.5 352.2 L228.6 353.7"/>
+<circle class="ob-speck" cx="234.1" cy="336.4" r="0.7"/>
+<circle class="ob-speck" cx="231.4" cy="340.7" r="0.7"/>
+<circle class="ob-speck" cx="235.9" cy="344.8" r="0.7"/>
+<circle class="ob-speck" cx="231.2" cy="349.4" r="0.7"/>
+<circle class="ob-speck" cx="228.4" cy="338.5" r="0.7"/>
+<circle class="ob-speck" cx="235.4" cy="350.8" r="0.7"/>
+<path class="ob-tool-edge" d="M239.2 344.2 L238.3 340.2 L237.2 340.1 L236.5 338 L235.7 337.9 L235.5 337.6 L234.9 334.7 L234.8 331.1 L234.4 331 L227.9 332 L226.4 332.5 L225.4 333.2 L225.2 333.7 L225.4 335.2 L225.1 335.7 L225.5 337.1 L226 340.6 L225.8 340.8 L188.2 345.6 L169.4 347.7 L167.6 348.1 L167 349.1 L166.7 350.6 L166.8 352.6 L167.1 354.5 L167.8 355.6 L168.2 355.9 L169.6 355.8 L201.5 351.4 L201.5 350.6 L206.6 349.9 L210.6 349.1 L213.8 348.7 L213.9 349.5 L220.3 348.7 L222.9 348.2 L223.2 347.9 L226.9 347.5 L227.3 347.7 L228.2 349.5 L229 354.5 L230.2 355 L231.9 355.2 L236 354.9 L238.4 354.4 L238.8 354.2 L238.5 353 L238.3 353 L237.3 347.6 L237.9 347.3 L237.8 346.9 L238.1 346.5 L238 345.2 L239 345 Z"/>
+</g>
+<path class="ob-lead" d="M284.6 315.4 L248 404.7"/>
+<clipPath id="fig-one-blow-ln-3"><circle cx="300" cy="300" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-ln-3)"><rect class="ob-face ob-muguni" x="278" y="278" width="44" height="44"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M278 278 L292.3 278 L294.5 290.1 L284.6 295.6 L278 292.3 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M292.3 278 L306.6 278 L307.7 289 L294.5 290.1 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-muguni" d="M306.6 278 L322 278 L322 293.4 L312.1 295.6 L307.7 289 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M278 292.3 L284.6 295.6 L286.8 307.7 L278 311 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M284.6 295.6 L294.5 290.1 L307.7 289 L312.1 295.6 L306.6 306.6 L286.8 307.7 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-muguni" d="M312.1 295.6 L322 293.4 L322 309.9 L313.2 311 L306.6 306.6 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M278 311 L286.8 307.7 L306.6 306.6 L313.2 311 L311 322 L278 322 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M313.2 311 L322 309.9 L322 322 L311 322 Z"/>
+<path class="ob-lens-tool" d="M293.4 276 L298.9 289.4 L304.4 276 Z"/>
+<path class="ob-lens-crack ob-lc-muguni" d="M298.9 289.7 L307.7 289 L312.1 295.6 M298.9 289.7 L294.5 290.1"/>
+</g>
+<circle class="ob-lens-ring" cx="300" cy="300" r="22"/>
+<text class="lab" x="300" y="336" text-anchor="middle">hard</text>
+<text class="lab" x="300" y="350" text-anchor="middle">grains</text>
+<text class="lab" x="246" y="456" text-anchor="middle">hard</text>
+<text class="lab strong" x="246" y="472" text-anchor="middle">chiselled out</text>
+</g></svg>
+<svg class="ob-svg ob-wide" viewBox="0 0 752 242" data-fit role="img" aria-labelledby="fig-one-blow-wide-t fig-one-blow-sd"><title id="fig-one-blow-wide-t">One blow on four stones, each with a lens on its strike</title><defs><filter id="fig-one-blow-grit-w" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.25"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs><g class="ob-cell" data-stone="khadi">
+<rect class="ob-pick" x="2" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="8" y="16">Khadi</text>
+<text class="lab" x="8" y="31">ultra soft, white</text>
+<path class="ob-face ob-khadi" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/>
+<path class="ob-grain ob-grain-khadi" d="M59.4 132.3 L63.6 140.7 L62.2 150.6 L66.4 160.4 L64.3 171.6"/>
+<path class="ob-grain ob-grain-khadi" d="M77.6 135.1 L83.2 136.5 L86 143.5 L84.6 153.4"/>
+<path class="ob-grain ob-grain-khadi" d="M96.5 132.3 L97.9 143.5 L97.5 156.2 L98.9 168.8"/>
+<path class="ob-grain ob-grain-khadi" d="M53.8 174.4 L60.8 180 L69.2 181.4"/>
+<path class="ob-hi" d="M52.4 125.3 L72 120 L107.7 123.6 L91.6 127 Z"/>
+<path class="ob-sh" d="M91.6 127 L107.7 123.6 L109.8 194 L91.6 194 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-w)" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/><path class="ob-edge" d="M48.2 136.5 L52.4 125.3 L72 120 L107.7 123.6 L109.8 194 L48.4 194 Z"/>
+<path class="ob-groove" d="M80 124 L106 127"/>
+<g class="ob-fly" data-fx="-26" data-fy="8"><path class="ob-powder" d="M107 126 q9 -4 7 -12 q-3 -7 -10 -3 q-6 4 -1 9"/></g>
+<circle class="ob-dust" cx="112" cy="186" r="1.1"/>
+<circle class="ob-dust" cx="117" cy="188" r="1.1"/>
+<circle class="ob-dust" cx="123" cy="187" r="1.1"/>
+<circle class="ob-dust" cx="108" cy="189" r="1.1"/>
+<circle class="ob-dust" cx="128" cy="190" r="1.1"/>
+<path class="ob-chisel" d="M73.5 73.2 L76.1 72.9 L76 74.5 L82.2 118.7 L83.8 123.8 L80.2 124.3 L80.3 118.9 L74.1 74.8 Z"/>
+<g class="ob-striker">
+<path class="ob-wood" d="M77.6 38.3 L76.8 37.7 L75.3 37.7 L69.5 38.6 L68.7 38.9 L64.4 39.9 L63.9 40.7 L63.4 40.9 L63 41.4 L63.1 48.1 L63 48.4 L63.4 52.1 L48.1 54.6 L48.1 55 L46.8 55.5 L45.2 55.7 L45.1 55.4 L38.1 56.4 L36 57 L31.1 57.6 L30.6 57.5 L25 58.5 L14.9 59.5 L14.2 59.4 L8.3 60.3 L7.8 60.7 L5.6 61 L5 61.7 L4.9 62.7 L5.6 66 L6.6 67 L12 66.5 L32.9 63.3 L64 59.1 L65.4 68.3 L66.4 71.3 L66.9 71.9 L69.1 72.5 L74.2 72.3 L79 71.8 L80.9 71.1 L81.3 70.6 L81.4 69.4 L80.9 60.5 L78.5 42.3 Z"/>
+<path class="ob-woodgrain" d="M74.3 40.5 L76.9 52.1 L77.5 68"/>
+<path class="ob-woodgrain" d="M69.8 41.8 L72.7 55.4 L73.1 70"/>
+<path class="ob-woodgrain" d="M65.9 42.4 L67.9 52.1 L68.6 66.6"/>
+<path class="ob-woodgrain" d="M59.2 56.3 L37.7 59.6 L10.8 62.9"/>
+<path class="ob-woodgrain" d="M61.5 58.6 L34.8 62.7 L9.2 65.8"/>
+<path class="ob-wood-hi" d="M77.6 37.7 L82.3 71.1 L66.8 73.2 L62.1 39.9 Z"/>
+<path class="ob-tool-edge" d="M77.6 38.3 L76.8 37.7 L75.3 37.7 L69.5 38.6 L68.7 38.9 L64.4 39.9 L63.9 40.7 L63.4 40.9 L63 41.4 L63.1 48.1 L63 48.4 L63.4 52.1 L48.1 54.6 L48.1 55 L46.8 55.5 L45.2 55.7 L45.1 55.4 L38.1 56.4 L36 57 L31.1 57.6 L30.6 57.5 L25 58.5 L14.9 59.5 L14.2 59.4 L8.3 60.3 L7.8 60.7 L5.6 61 L5 61.7 L4.9 62.7 L5.6 66 L6.6 67 L12 66.5 L32.9 63.3 L64 59.1 L65.4 68.3 L66.4 71.3 L66.9 71.9 L69.1 72.5 L74.2 72.3 L79 71.8 L80.9 71.1 L81.3 70.6 L81.4 69.4 L80.9 60.5 L78.5 42.3 Z"/>
+</g>
+<path class="ob-lead" d="M120.6 73.4 L88 122"/>
+<clipPath id="fig-one-blow-lw-0"><circle cx="136" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-lw-0)"><rect class="ob-face ob-khadi" x="114" y="36" width="44" height="44"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 40 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 46 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 52 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 58 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 64 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 70 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-khadi" d="M114 76 q11 -2 22 0 t22 0"/>
+<path class="ob-lens-tool" d="M112 45.9 L134 55 L112 52.5 Z"/>
+<path class="ob-curl ob-curl-khadi" d="M135 55 q8 -1 9 -8 q0 -6 -6 -5"/>
+</g>
+<circle class="ob-lens-ring" cx="136" cy="58" r="22"/>
+<text class="lab" x="136" y="94" text-anchor="middle">talc</text>
+<text class="lab" x="136" y="108" text-anchor="middle">sheets</text>
+<text class="lab" x="82" y="214" text-anchor="middle">soft</text>
+<text class="lab strong" x="82" y="230" text-anchor="middle">scraped</text>
+</g>
+<g class="ob-cell" data-stone="kochila">
+<rect class="ob-pick" x="190" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="196" y="16">Kochila</text>
+<text class="lab" x="196" y="31">harder, greenish</text>
+<path class="ob-face ob-kochila" d="M208.9 158.3 L208.8 163.7 L209.7 167.4 L211.5 170.2 L211.5 175.5 L213.8 181.5 L214.3 186.3 L216.9 188.5 L217.5 190.1 L220.1 191.8 L233.7 192.1 L238.9 190.7 L250.7 190.1 L254 191.4 L260.3 191.6 L275.4 194 L289.1 193.2 L293.6 192.1 L296 189.2 L304 188.7 L305.5 187.6 L312.7 186.7 L316.6 185 L321.2 181.2 L323.5 175.2 L325.2 167.3 L324.3 157.8 L322.9 155.1 L322 149.4 L320.8 148 L317.4 133.1 L313.1 129 L303.6 127.1 L295.5 121.3 L293 120.5 L285.1 121.5 L265.6 121.9 L258.4 120.8 L241.6 120 L231.7 122.2 L229 123.5 L225.9 127.1 L225.6 128.5 L223.3 129.1 L217.4 135 L216.1 138.5 L218.4 138.6 L218.4 141.2 L214.8 141.3 L214.3 142.2 L214.3 144.8 L212.5 147.1 L211.1 154.9 Z"/>
+<path class="ob-grain ob-grain-kochila" d="M210.6 174.6 L268.4 126.9"/>
+<path class="ob-grain ob-grain-kochila" d="M292.8 155.9 L306.3 163.6"/>
+<path class="ob-grain ob-grain-kochila" d="M288.9 136.7 L301.7 133.8"/>
+<path class="ob-grain ob-grain-kochila" d="M220.6 159.9 L231.6 160"/>
+<path class="ob-grain ob-grain-kochila" d="M260.9 144.5 L271.4 146.8"/>
+<path class="ob-grain ob-grain-kochila" d="M226.3 151.4 L236.8 151.9"/>
+<path class="ob-grain ob-grain-kochila" d="M312.3 157.8 L322.3 166.4"/>
+<path class="ob-grain ob-grain-kochila" d="M271.8 153 L280.1 153.7"/>
+<path class="ob-grain ob-grain-kochila" d="M257.2 123.5 L263.6 125.8"/>
+<path class="ob-grain ob-grain-kochila" d="M301.5 147.1 L306.9 158.4"/>
+<path class="ob-grain ob-grain-kochila" d="M258.4 168.5 L263.4 162.4"/>
+<path class="ob-grain ob-grain-kochila" d="M256.3 143.7 L261 144.6"/>
+<path class="ob-grain ob-grain-kochila" d="M282 141 L286.1 145.2"/>
+<path class="ob-grain ob-grain-kochila" d="M275.2 149.3 L279.3 151.6"/>
+<path class="ob-grain ob-grain-kochila" d="M272.7 144.9 L276.7 147.8"/>
+<path class="ob-grain ob-grain-kochila" d="M307.9 156.2 L311.9 156.7"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-w)" d="M208.9 158.3 L208.8 163.7 L209.7 167.4 L211.5 170.2 L211.5 175.5 L213.8 181.5 L214.3 186.3 L216.9 188.5 L217.5 190.1 L220.1 191.8 L233.7 192.1 L238.9 190.7 L250.7 190.1 L254 191.4 L260.3 191.6 L275.4 194 L289.1 193.2 L293.6 192.1 L296 189.2 L304 188.7 L305.5 187.6 L312.7 186.7 L316.6 185 L321.2 181.2 L323.5 175.2 L325.2 167.3 L324.3 157.8 L322.9 155.1 L322 149.4 L320.8 148 L317.4 133.1 L313.1 129 L303.6 127.1 L295.5 121.3 L293 120.5 L285.1 121.5 L265.6 121.9 L258.4 120.8 L241.6 120 L231.7 122.2 L229 123.5 L225.9 127.1 L225.6 128.5 L223.3 129.1 L217.4 135 L216.1 138.5 L218.4 138.6 L218.4 141.2 L214.8 141.3 L214.3 142.2 L214.3 144.8 L212.5 147.1 L211.1 154.9 Z"/><path class="ob-edge" d="M208.9 158.3 L208.8 163.7 L209.7 167.4 L211.5 170.2 L211.5 175.5 L213.8 181.5 L214.3 186.3 L216.9 188.5 L217.5 190.1 L220.1 191.8 L233.7 192.1 L238.9 190.7 L250.7 190.1 L254 191.4 L260.3 191.6 L275.4 194 L289.1 193.2 L293.6 192.1 L296 189.2 L304 188.7 L305.5 187.6 L312.7 186.7 L316.6 185 L321.2 181.2 L323.5 175.2 L325.2 167.3 L324.3 157.8 L322.9 155.1 L322 149.4 L320.8 148 L317.4 133.1 L313.1 129 L303.6 127.1 L295.5 121.3 L293 120.5 L285.1 121.5 L265.6 121.9 L258.4 120.8 L241.6 120 L231.7 122.2 L229 123.5 L225.9 127.1 L225.6 128.5 L223.3 129.1 L217.4 135 L216.1 138.5 L218.4 138.6 L218.4 141.2 L214.8 141.3 L214.3 142.2 L214.3 144.8 L212.5 147.1 L211.1 154.9 Z"/>
+<path class="ob-groove ob-groove-k" d="M272 124.8 L290 126.8"/>
+<g class="ob-fly" data-fx="-18" data-fy="6"><path class="ob-flake ob-kochila" d="M290 126.8 q10 -13 25 -12 q-11 4 -21 14 z"/></g>
+<path class="ob-chisel" d="M265.5 74 L268.1 73.6 L268 75.3 L274.2 119.4 L275.8 124.5 L272.2 125 L272.3 119.7 L266.1 75.6 Z"/>
+<g class="ob-striker">
+<path class="ob-wood" d="M269.6 39 L268.8 38.5 L267.3 38.4 L261.5 39.3 L260.7 39.7 L256.4 40.6 L255.9 41.4 L255.4 41.6 L255 42.2 L255.1 48.9 L255 49.1 L255.4 52.8 L240.1 55.4 L240.1 55.7 L238.8 56.2 L237.2 56.4 L237.1 56.2 L230.1 57.2 L228 57.7 L223.1 58.3 L222.6 58.2 L217 59.2 L206.9 60.3 L206.2 60.1 L200.3 61 L199.8 61.4 L197.6 61.8 L197 62.4 L196.9 63.5 L197.6 66.8 L198.6 67.7 L204 67.2 L224.9 64 L256 59.9 L257.4 69 L258.4 72 L258.9 72.7 L261.1 73.2 L266.2 73.1 L271 72.5 L272.9 71.9 L273.3 71.3 L273.4 70.1 L272.9 61.2 L270.5 43.1 Z"/>
+<path class="ob-woodgrain" d="M266.3 41.2 L268.9 52.9 L269.5 68.8"/>
+<path class="ob-woodgrain" d="M261.8 42.5 L264.7 56.1 L265.1 70.7"/>
+<path class="ob-woodgrain" d="M257.9 43.1 L259.9 52.8 L260.6 67.4"/>
+<path class="ob-woodgrain" d="M251.2 57 L229.7 60.4 L202.8 63.6"/>
+<path class="ob-woodgrain" d="M253.5 59.4 L226.8 63.5 L201.2 66.5"/>
+<path class="ob-wood-hi" d="M269.6 38.5 L274.3 71.8 L258.8 74 L254.1 40.6 Z"/>
+<path class="ob-tool-edge" d="M269.6 39 L268.8 38.5 L267.3 38.4 L261.5 39.3 L260.7 39.7 L256.4 40.6 L255.9 41.4 L255.4 41.6 L255 42.2 L255.1 48.9 L255 49.1 L255.4 52.8 L240.1 55.4 L240.1 55.7 L238.8 56.2 L237.2 56.4 L237.1 56.2 L230.1 57.2 L228 57.7 L223.1 58.3 L222.6 58.2 L217 59.2 L206.9 60.3 L206.2 60.1 L200.3 61 L199.8 61.4 L197.6 61.8 L197 62.4 L196.9 63.5 L197.6 66.8 L198.6 67.7 L204 67.2 L224.9 64 L256 59.9 L257.4 69 L258.4 72 L258.9 72.7 L261.1 73.2 L266.2 73.1 L271 72.5 L272.9 71.9 L273.3 71.3 L273.4 70.1 L272.9 61.2 L270.5 43.1 Z"/>
+</g>
+<path class="ob-lead" d="M308.6 73.4 L280 122.8"/>
+<clipPath id="fig-one-blow-lw-1"><circle cx="324" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-lw-1)"><rect class="ob-face ob-kochila" x="302" y="36" width="44" height="44"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 40 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 46 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 52 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 58 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 64 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 70 q11 -2 22 0 t22 0"/>
+<path class="ob-sheet ob-sheet-kochila" d="M302 76 q11 -2 22 0 t22 0"/>
+<path class="ob-lens-tool" d="M300 45.9 L322 55 L300 52.5 Z"/>
+<path class="ob-curl ob-curl-kochila" d="M323 55 q8 -1 9 -8 q0 -6 -6 -5"/>
+</g>
+<circle class="ob-lens-ring" cx="324" cy="58" r="22"/>
+<text class="lab" x="324" y="94" text-anchor="middle">chlorite</text>
+<text class="lab" x="324" y="108" text-anchor="middle">sheets</text>
+<text class="lab" x="270" y="214" text-anchor="middle">soft</text>
+<text class="lab strong" x="270" y="230" text-anchor="middle">scraped</text>
+</g>
+<g class="ob-cell" data-stone="sahana">
+<rect class="ob-pick" x="378" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="384" y="16">Sahana</text>
+<text class="lab" x="384" y="31">harder, pinkish</text>
+<path class="ob-face ob-sahana" d="M410.1 128.2 L425.2 120 L473.8 139.2 L499.2 163.9 L499.9 169.3 L469 194 L410.8 136.4 Z"/>
+<path class="ob-grain ob-grain-sahana" d="M430 128.2 L432 132.3 L436.8 137.8 L441 140.6 L443 146 L446.4 148.8 L451.9 151.2 L457.4 153.2 L461.5 154.3"/>
+<path class="ob-grain ob-grain-sahana" d="M438.2 125.5 L438.2 131 L440.7 137.8 L442.3 141.2"/>
+<path class="ob-grain ob-grain-sahana" d="M447.8 126.9 L450.5 131 L454.7 135.1 L458.8 137.8 L464.2 141.9"/>
+<path class="ob-grain ob-grain-sahana" d="M438.2 154.3 L446.4 155.6 L454.7 155.6 L461.5 157.3 L471.1 160"/>
+<path class="ob-grain ob-grain-sahana" d="M446.4 159.7 L449.2 163.9 L454.7 166.9 L459 172.1"/>
+<path class="ob-hi" d="M410.1 128.2 L425.2 120 L473.8 139.2 L499.2 163.9 L467.7 189.2 Z"/>
+<path class="ob-sh2" d="M410.1 128.2 L467.7 189.2 L469 194 L410.8 136.4 Z"/>
+<path class="ob-sh" d="M467.7 189.2 L499.2 163.9 L499.9 169.3 L469 194 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-w)" d="M410.1 128.2 L425.2 120 L473.8 139.2 L499.2 163.9 L499.9 169.3 L469 194 L410.8 136.4 Z"/><path class="ob-edge" d="M410.1 128.2 L425.2 120 L473.8 139.2 L499.2 163.9 L499.9 169.3 L469 194 L410.8 136.4 Z"/>
+<path class="ob-notch" d="M448 134.1 L468 136.1 L464 146.1 L452 143.1 Z"/>
+<g class="ob-fly" data-fx="-26" data-fy="26"><path class="ob-chip ob-sahana" d="M478 109.1 l13 -5 l4 11 l-11 4 Z"/><path class="ob-trail" d="M468 131.1 L478 117.1"/></g>
+<path class="ob-chisel" d="M447.5 84.4 L450.1 84 L450 85.7 L456.2 129.8 L457.8 134.9 L454.2 135.4 L454.3 130.1 L448.1 85.9 Z"/>
+<g class="ob-striker">
+<path class="ob-handle" d="M453.2 72.6 L452.3 68.6 L451.2 68.5 L450.5 66.4 L449.7 66.3 L449.5 66 L448.9 63.1 L448.8 59.5 L448.4 59.4 L441.9 60.5 L440.4 60.9 L439.4 61.6 L439.2 62.1 L439.4 63.6 L439.1 64.1 L439.5 65.5 L440 69 L439.8 69.2 L402.2 74 L383.4 76.1 L381.6 76.5 L381 77.6 L380.7 79 L380.8 81 L381.1 82.9 L381.8 84 L382.2 84.3 L383.6 84.2 L415.5 79.8 L415.5 79 L420.6 78.3 L424.6 77.5 L427.8 77.1 L427.9 77.9 L434.3 77.1 L436.9 76.6 L437.2 76.3 L440.9 75.9 L441.3 76.1 L442.2 77.9 L443 82.9 L444.2 83.4 L445.9 83.6 L450 83.3 L452.4 82.8 L452.8 82.6 L452.5 81.4 L452.3 81.4 L451.3 76 L451.9 75.7 L451.8 75.3 L452.1 74.9 L452 73.6 L453 73.4 Z"/>
+<path class="ob-ironhead" d="M450.5 59.1 L453.8 82.9 L442.9 84.4 L439.6 60.6 Z"/>
+<path class="ob-bevel" d="M450.8 61.4 L439.9 62.9"/>
+<path class="ob-bevel" d="M453.5 80.6 L442.6 82.1"/>
+<circle class="ob-speck" cx="448.1" cy="64.8" r="0.7"/>
+<circle class="ob-speck" cx="445.4" cy="69.1" r="0.7"/>
+<circle class="ob-speck" cx="449.9" cy="73.2" r="0.7"/>
+<circle class="ob-speck" cx="445.2" cy="77.8" r="0.7"/>
+<circle class="ob-speck" cx="442.4" cy="66.9" r="0.7"/>
+<circle class="ob-speck" cx="449.4" cy="79.2" r="0.7"/>
+<path class="ob-tool-edge" d="M453.2 72.6 L452.3 68.6 L451.2 68.5 L450.5 66.4 L449.7 66.3 L449.5 66 L448.9 63.1 L448.8 59.5 L448.4 59.4 L441.9 60.5 L440.4 60.9 L439.4 61.6 L439.2 62.1 L439.4 63.6 L439.1 64.1 L439.5 65.5 L440 69 L439.8 69.2 L402.2 74 L383.4 76.1 L381.6 76.5 L381 77.6 L380.7 79 L380.8 81 L381.1 82.9 L381.8 84 L382.2 84.3 L383.6 84.2 L415.5 79.8 L415.5 79 L420.6 78.3 L424.6 77.5 L427.8 77.1 L427.9 77.9 L434.3 77.1 L436.9 76.6 L437.2 76.3 L440.9 75.9 L441.3 76.1 L442.2 77.9 L443 82.9 L444.2 83.4 L445.9 83.6 L450 83.3 L452.4 82.8 L452.8 82.6 L452.5 81.4 L452.3 81.4 L451.3 76 L451.9 75.7 L451.8 75.3 L452.1 74.9 L452 73.6 L453 73.4 Z"/>
+</g>
+<path class="ob-lead" d="M496.6 73.4 L462 133.1"/>
+<clipPath id="fig-one-blow-lw-2"><circle cx="512" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-lw-2)"><rect class="ob-face ob-sahana" x="490" y="36" width="44" height="44"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M490 36 L504.3 36 L506.5 48.1 L496.6 53.6 L490 50.3 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M504.3 36 L518.6 36 L519.7 47 L506.5 48.1 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-sahana" d="M518.6 36 L534 36 L534 51.4 L524.1 53.6 L519.7 47 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M490 50.3 L496.6 53.6 L498.8 65.7 L490 69 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M496.6 53.6 L506.5 48.1 L519.7 47 L524.1 53.6 L518.6 64.6 L498.8 65.7 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-sahana" d="M524.1 53.6 L534 51.4 L534 67.9 L525.2 69 L518.6 64.6 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-sahana" d="M490 69 L498.8 65.7 L518.6 64.6 L525.2 69 L523 80 L490 80 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-sahana" d="M525.2 69 L534 67.9 L534 80 L523 80 Z"/>
+<path class="ob-lens-tool" d="M505.4 34 L510.9 47.4 L516.4 34 Z"/>
+<path class="ob-lens-crack ob-lc-sahana" d="M510.9 47.7 L519.7 47 L524.1 53.6 M510.9 47.7 L506.5 48.1"/>
+</g>
+<circle class="ob-lens-ring" cx="512" cy="58" r="22"/>
+<text class="lab" x="512" y="94" text-anchor="middle">garnet,</text>
+<text class="lab" x="512" y="108" text-anchor="middle">quartz</text>
+<text class="lab" x="458" y="214" text-anchor="middle">semi-hard</text>
+<text class="lab strong" x="458" y="230" text-anchor="middle">chiselled out</text>
+</g>
+<g class="ob-cell" data-stone="muguni">
+<rect class="ob-pick" x="566" y="2" width="160" height="236" rx="6"/>
+<text class="lab strong" x="572" y="16">Muguni</text>
+<text class="lab" x="572" y="31">hardest, black</text>
+<path class="ob-face ob-muguni" d="M588.3 158.7 L694.2 164.7 L702 178.5 L700.3 194 L586.6 179.4 L584 169.9 Z"/>
+<path class="ob-grain ob-grain-muguni" d="M595.2 161.3 L617.6 162.3 L638.3 163.3"/>
+<path class="ob-grain ob-grain-muguni" d="M646.9 163.9 L669.3 164.7 L689.9 166.1"/>
+<path class="ob-grain ob-grain-muguni" d="M593.5 174.2 L638.3 176.8 L686.5 180.2"/>
+<path class="ob-hi" d="M588.3 158.7 L694.2 164.7 L702 178.5 L584 169.9 Z"/>
+<path class="ob-sh2" d="M584 169.9 L702 178.5 L700.3 194 L586.6 179.4 Z"/>
+<path class="ob-speck-layer" filter="url(#fig-one-blow-grit-w)" d="M588.3 158.7 L694.2 164.7 L702 178.5 L700.3 194 L586.6 179.4 L584 169.9 Z"/><path class="ob-edge" d="M588.3 158.7 L694.2 164.7 L702 178.5 L700.3 194 L586.6 179.4 L584 169.9 Z"/>
+<path class="ob-crater" d="M630 165.7 l6 -5 l7 3 l7 -4 l4 6 l-6 5 l-10 1 Z"/>
+<path class="ob-crack" d="M648 169.7 l7 12 M634 169.7 l-8 13 M641 170.7 l2 18"/>
+<g class="ob-fly" data-fx="-30" data-fy="30"><path class="ob-chunk ob-muguni" d="M666 130.7 l15 -6 l6 12 l-8 12 l-12 -4 Z"/><path class="ob-chunk ob-muguni" d="M688 150.7 l6 -3 l2 7 l-6 2 Z"/><path class="ob-trail" d="M650 160.7 L664 142.7 M654 162.7 L686 154.7"/></g>
+<path class="ob-chisel" d="M633.5 113.9 L636.1 113.6 L636 115.3 L642.2 159.4 L643.8 164.5 L640.2 165 L640.3 159.7 L634.1 115.5 Z"/>
+<g class="ob-striker">
+<path class="ob-handle" d="M639.2 102.2 L638.3 98.2 L637.2 98.1 L636.5 96 L635.7 95.9 L635.5 95.6 L634.9 92.7 L634.8 89.1 L634.4 89 L627.9 90 L626.4 90.5 L625.4 91.2 L625.2 91.7 L625.4 93.2 L625.1 93.7 L625.5 95.1 L626 98.6 L625.8 98.8 L588.2 103.6 L569.4 105.7 L567.6 106.1 L567 107.1 L566.7 108.6 L566.8 110.6 L567.1 112.5 L567.8 113.6 L568.2 113.9 L569.6 113.8 L601.5 109.4 L601.5 108.6 L606.6 107.9 L610.6 107.1 L613.8 106.7 L613.9 107.5 L620.3 106.7 L622.9 106.2 L623.2 105.9 L626.9 105.5 L627.3 105.7 L628.2 107.5 L629 112.5 L630.2 113 L631.9 113.2 L636 112.9 L638.4 112.4 L638.8 112.2 L638.5 111 L638.3 111 L637.3 105.6 L637.9 105.3 L637.8 104.9 L638.1 104.5 L638 103.2 L639 103 Z"/>
+<path class="ob-ironhead" d="M636.5 88.7 L639.8 112.5 L628.9 114 L625.6 90.2 Z"/>
+<path class="ob-bevel" d="M636.8 91 L625.9 92.5"/>
+<path class="ob-bevel" d="M639.5 110.2 L628.6 111.7"/>
+<circle class="ob-speck" cx="634.1" cy="94.4" r="0.7"/>
+<circle class="ob-speck" cx="631.4" cy="98.7" r="0.7"/>
+<circle class="ob-speck" cx="635.9" cy="102.8" r="0.7"/>
+<circle class="ob-speck" cx="631.2" cy="107.4" r="0.7"/>
+<circle class="ob-speck" cx="628.4" cy="96.5" r="0.7"/>
+<circle class="ob-speck" cx="635.4" cy="108.8" r="0.7"/>
+<path class="ob-tool-edge" d="M639.2 102.2 L638.3 98.2 L637.2 98.1 L636.5 96 L635.7 95.9 L635.5 95.6 L634.9 92.7 L634.8 89.1 L634.4 89 L627.9 90 L626.4 90.5 L625.4 91.2 L625.2 91.7 L625.4 93.2 L625.1 93.7 L625.5 95.1 L626 98.6 L625.8 98.8 L588.2 103.6 L569.4 105.7 L567.6 106.1 L567 107.1 L566.7 108.6 L566.8 110.6 L567.1 112.5 L567.8 113.6 L568.2 113.9 L569.6 113.8 L601.5 109.4 L601.5 108.6 L606.6 107.9 L610.6 107.1 L613.8 106.7 L613.9 107.5 L620.3 106.7 L622.9 106.2 L623.2 105.9 L626.9 105.5 L627.3 105.7 L628.2 107.5 L629 112.5 L630.2 113 L631.9 113.2 L636 112.9 L638.4 112.4 L638.8 112.2 L638.5 111 L638.3 111 L637.3 105.6 L637.9 105.3 L637.8 104.9 L638.1 104.5 L638 103.2 L639 103 Z"/>
+</g>
+<path class="ob-lead" d="M684.6 73.4 L648 162.7"/>
+<clipPath id="fig-one-blow-lw-3"><circle cx="700" cy="58" r="22"/></clipPath>
+<g clip-path="url(#fig-one-blow-lw-3)"><rect class="ob-face ob-muguni" x="678" y="36" width="44" height="44"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M678 36 L692.3 36 L694.5 48.1 L684.6 53.6 L678 50.3 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M692.3 36 L706.6 36 L707.7 47 L694.5 48.1 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-muguni" d="M706.6 36 L722 36 L722 51.4 L712.1 53.6 L707.7 47 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M678 50.3 L684.6 53.6 L686.8 65.7 L678 69 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M684.6 53.6 L694.5 48.1 L707.7 47 L712.1 53.6 L706.6 64.6 L686.8 65.7 Z"/>
+<path class="ob-grain-cell ob-gc2 ob-gc-muguni" d="M712.1 53.6 L722 51.4 L722 67.9 L713.2 69 L706.6 64.6 Z"/>
+<path class="ob-grain-cell ob-gc0 ob-gc-muguni" d="M678 69 L686.8 65.7 L706.6 64.6 L713.2 69 L711 80 L678 80 Z"/>
+<path class="ob-grain-cell ob-gc1 ob-gc-muguni" d="M713.2 69 L722 67.9 L722 80 L711 80 Z"/>
+<path class="ob-lens-tool" d="M693.4 34 L698.9 47.4 L704.4 34 Z"/>
+<path class="ob-lens-crack ob-lc-muguni" d="M698.9 47.7 L707.7 47 L712.1 53.6 M698.9 47.7 L694.5 48.1"/>
+</g>
+<circle class="ob-lens-ring" cx="700" cy="58" r="22"/>
+<text class="lab" x="700" y="94" text-anchor="middle">hard</text>
+<text class="lab" x="700" y="108" text-anchor="middle">grains</text>
+<text class="lab" x="646" y="214" text-anchor="middle">hard</text>
+<text class="lab strong" x="646" y="230" text-anchor="middle">chiselled out</text>
+</g></svg>
 <div class="ob-bar" role="toolbar" aria-label="Choose a stone and strike it">
 <div class="seg" role="group" aria-label="Stone"><button type="button" data-pick="khadi" aria-pressed="true">Khadi</button><button type="button" data-pick="kochila" aria-pressed="false">Kochila</button><button type="button" data-pick="sahana" aria-pressed="false">Sahana</button><button type="button" data-pick="muguni" aria-pressed="false">Muguni</button></div>
 <button class="kv-btn sm ob-strike" type="button" data-strike>Strike</button>
 </div>
+<div class="ob-photos">
+<p class="ob-ph-h">The stones themselves, close</p>
+<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-pale-block-260.jpg" width="260" height="260" alt="A pale cut stone face, close: chisel marks across it and a weathered brown rind at one edge." loading="lazy" decoding="async"><p class="ob-ph-k">Khadi’s colour</p><p class="ob-ph-c">A pale block at the workshop; the record does not name its stone.</p></div>
+<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-chlorite-200.jpg" width="200" height="200" alt="Polished grey stone, close: a smooth upright face with a dark shadow beside it." loading="lazy" decoding="async"><p class="ob-ph-k">Chlorite, kochila’s rock</p><p class="ob-ph-c">Konark’s south niche, whose Surya is carved from chlorite.</p></div>
+<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-konark-khondalite-260.jpg" width="260" height="260" alt="Weathered grey-brown stone, close, its surface grainy and streaked." loading="lazy" decoding="async"><p class="ob-ph-k">Khondalite, sahana’s rock</p><p class="ob-ph-c">A Konark image in khondalite, Indian Museum, Kolkata.</p></div>
+<div class="ob-ph"><img src="/monographs/konark-stone-carving/img/ksc-lens-khiching-stone-260.jpg" width="260" height="260" alt="Dark grey dressed stone blocks, close, a crack running across them." loading="lazy" decoding="async"><p class="ob-ph-k">Khiching’s stone</p><p class="ob-ph-c">A carver names Khiching as a source of muguni: <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>.</p></div>
+<div class="ob-credits"><p class="credit" data-credit="ksc-lens-pale-block"></p><p class="credit" data-credit="ksc-lens-konark-chlorite"></p><p class="credit" data-credit="ksc-lens-konark-khondalite"></p><p class="credit" data-credit="ksc-lens-khiching-stone"></p></div>
+</div>
 </div>
 <div class="fig-notes">
-<div><h4>Struck to know</h4><p><span class="s" data-src="7687427a">A carver at the Centre’s workshop said they splash a little water on a stone to see its colour, red, green or black, and that whether it is hard or soft becomes known the moment it is struck with a tool.</span></p></div>
-<div><h4>Broken, not scraped</h4><p><span class="s" data-src="7e4e9aa0">Hard stone fractures easily upon impact and chips away, another carver said, so that although carvers work it accordingly, its natural expression diminishes.</span></p></div>
-<div class="keep"><h4>Read further</h4><p>The order of the four stones and their names: <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>. Why an edge stops at hard grains: <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>. Which striker goes on which stone: <a class="kv-figref inline" href="#fig-mallet-hammer" data-fig-ref></a>. The chunk that flies off along the grain: <a class="kv-figref inline" href="#fig-grain" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Scraped, or chiselled out</h4><p><span class="s" data-src="17301c64">Odisha Tourism writes that the harder stones are worked by chiselling out the extra material, the softer ones by scraping it out with a sharp, flat-edged iron tool.</span></p></div>
+<div class="keep"><h4>Struck to know</h4><p><span class="s" data-src="7687427a">A carver at the Centre’s workshop said they splash a little water on a stone to see its colour, red, green or black, and that whether it is hard or soft becomes known the moment it is struck with a tool.</span></p></div>
+<div class="keep"><h4>Broken, not scraped</h4><p><span class="s" data-src="7e4e9aa0">Hard stone fractures easily upon impact and chips away, another carver said, so that although carvers work it accordingly, its natural expression diminishes.</span> <span class="s" data-src="6165cb9b">The diagnostic study of Bhubaneswar’s cluster puts soft stone’s advantage the other way round: finer carving can be done on it with hand tools, which brings out the best in the craftsman.</span></p></div>
+<div class="keep"><h4>The lenses</h4><p><span class="s" data-src="4800f2a2">The wear science Agra’s page cites names the two ways a hard edge takes material off: a groove ploughed by plastic deformation, or brittle fracture, cracks running beneath the groove and lifting chips.</span> The lenses draw the groove in the sheets of the soft stones and the chip among the hard grains; the hardness of each grain against steel is <a class="kv-figref inline" href="#fig-micrographs" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>The strikers</h4><p>Mallet, hammer and chisel are traced from the carvers’ own photographs on one-inch grids, <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>, and drawn at one scale with each other. Which striker goes on which stone is <a class="kv-figref inline" href="#fig-mallet-hammer" data-fig-ref></a>; the order of the four stones and their names, <a class="kv-figref inline" href="#fig-stone-names" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 4 stones</summary><div class="fig-scroll" role="region" aria-label="The four stones, as a table" tabindex="0"><table><caption>One blow on four stones</caption><thead><tr><th scope="col">Stone</th><th scope="col">In the carvers’ order</th><th scope="col">Stone policy</th><th scope="col">Worked by</th><th scope="col">Striker drawn</th></tr></thead><tbody>
-<tr><th scope="row">Khadi</th><td>ultra soft, white</td><td>soft</td><td>scraping</td><td>wooden mallet</td></tr>
-<tr><th scope="row">Kochila</th><td>slightly harder, greenish</td><td>soft</td><td>scraping</td><td>wooden mallet</td></tr>
-<tr><th scope="row">Sahana</th><td>still harder, pinkish</td><td>semi-hard</td><td>chiselling out</td><td>iron hammer</td></tr>
-<tr><th scope="row">Muguni</th><td>hardest, black</td><td>hard</td><td>chiselling out</td><td>iron hammer</td></tr>
-</tbody></table></div></details>
+<p class="fig-tracing">Blocks traced from photographs: khadi from a pale block at the workshop, kochila from a chlorite schist specimen (GeoDIL 332, not from Odisha), sahana from the pink block of the Centre’s film, muguni from the base of a black stone piece at the workshop. Each is filled with the colour sampled from its photograph; no record names the stone of a Centre photograph, so the colours are samples, not identifications.</p>
 </div>
 </figure>
 </div>
