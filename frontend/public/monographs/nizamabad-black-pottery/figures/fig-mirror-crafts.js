@@ -4,15 +4,14 @@ BP.figure('fig-mirror-crafts', function (fig, kit) {
   var box = fig.querySelector('.mr-halves');
   if (!bar || !box) return;
   var buttons = Array.prototype.slice.call(bar.querySelectorAll('button[data-front]'));
-  var halves = Array.prototype.slice.call(box.querySelectorAll('.mr-half'));
+  var halves = Array.prototype.slice.call(fig.querySelectorAll('.mr-head'));
 
   function front(which, button) {
     buttons.forEach(function (other) { other.setAttribute('aria-pressed', String(other === button)); });
     halves.forEach(function (half) {
-      var mine = half.getAttribute('data-half') === which;
-      half.setAttribute('data-front', String(mine));
-      if (mine) box.insertBefore(half, box.firstChild);
+      half.setAttribute('data-front', String(half.getAttribute('data-half') === which));
     });
+    fig.classList.toggle('nbp-front', which === 'nbp');
     kit.say(which === 'nbp' ? 'Nizamabad in front: black clay, a silver of other metals.' : 'Bidri in front: black metal, real silver.');
   }
 

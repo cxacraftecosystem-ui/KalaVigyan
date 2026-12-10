@@ -1,40 +1,45 @@
 BP.figure('fig-thumb-work', function (fig, kit) {
   'use strict';
   var mover = fig.querySelector('.th-move');
-  var groove = fig.querySelector('.groove-full');
+  var cover = fig.querySelector('.th-cover');
   var replay = fig.querySelector('[data-replay]');
-  if (!mover || !groove || !replay) return;
-  var timer = null;
-  var length = groove.getTotalLength ? groove.getTotalLength() : 0;
+  if (!mover || !cover || !replay) return;
+  var START = 60;
+  var END = 328;
+  var SPAN = 190;
+  var frame = 0;
+
+  function place(t) {
+    var x = START + (END - START) * t;
+    cover.setAttribute('x', String(x));
+    cover.setAttribute('width', String(Math.max(0, END - x)));
+    mover.setAttribute('transform', 'translate(' + (-SPAN * (1 - t)) + ' 0)');
+  }
 
   function settle() {
-    mover.style.transform = '';
-    groove.style.transition = '';
-    groove.style.strokeDasharray = '';
-    groove.style.strokeDashoffset = '';
+    if (frame) window.cancelAnimationFrame(frame);
+    frame = 0;
+    cover.setAttribute('x', String(END));
+    cover.setAttribute('width', '0');
+    mover.setAttribute('transform', 'translate(0 0)');
   }
 
   function play() {
-    if (timer) window.clearTimeout(timer);
-    if (kit.reduced() || !length) {
+    if (kit.reduced()) {
       settle();
-      kit.say('The stroke is drawn finished: the groove is filled behind the thumb.');
+      kit.say('The stroke is drawn finished: the whole band is silver behind the thumb.');
       return;
     }
-    mover.style.transition = 'none';
-    groove.style.transition = 'none';
-    mover.style.transform = 'translateX(-190px)';
-    groove.style.strokeDasharray = length + ' ' + length;
-    groove.style.strokeDashoffset = String(length);
-    void mover.getBoundingClientRect();
-    mover.style.transition = '';
-    groove.style.transition = 'stroke-dashoffset 1.6s ease-in-out';
-    timer = window.setTimeout(function () {
-      mover.style.transform = '';
-      groove.style.strokeDashoffset = '0';
-      kit.say('The thumb presses the paste along the groove, and the groove fills behind it.');
-      timer = window.setTimeout(settle, 1800);
-    }, 40);
+    if (frame) window.cancelAnimationFrame(frame);
+    var began = null;
+    function step(now) {
+      if (began === null) began = now;
+      var t = Math.min(1, (now - began) / 1800);
+      place(t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
+      if (t < 1) frame = window.requestAnimationFrame(step);
+      else { frame = 0; kit.say('The thumb presses the paste along the band, and the silver comes up behind it.'); }
+    }
+    frame = window.requestAnimationFrame(step);
   }
 
   replay.addEventListener('click', play);
