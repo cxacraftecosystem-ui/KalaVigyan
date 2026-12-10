@@ -18,3 +18,34 @@ One lane, alone, from `fix-round3-brief.md` on `craft-lane/ksc-r3`, 2026-12-10. 
 | D13 | Fig. 44's ruler bar is gone. Below the grain panels, the weathered face is drawn in section to a millimetre scale bar: the top 2.4 mm a pale layer outlined in madder, lifting away at its end as a flake, the face before dashed, the face now solid, grains of the same key below; the legend and `desc` say so. | fixed |
 | D9 | Mysuru's block is a standing Vishnu in chloritic schist from the Keshava temple's outer wall at Somanathapura, traced from Ms Sarah Welch's Commons photograph (CC BY-SA 4.0) that Mysuru's page shows, tied to fact `0e52b18e`, credited in the notes. Varanasi stays drawn as the cut its sources name: no open photograph of a Varanasi soft stone jali was found on its page, Commons, Openverse or the Met's open collection, and the note says so. | Mysuru fixed; Varanasi stays, reason written |
 | D8 | Chapter 14 now counts 18 works (`chapter-counts.mjs` on this lane's stitch), with each field recording its own source after the lead's D1 fix. No new source was needed. | met |
+
+## Checking the layout myself
+
+The CI measure looks at page columns only, so every 1440 screen was measured with a script of the review's own rule (panel colour, 200 px or more on both sides of a drawing for 250 px of height, or 500 px on one side), then looked at chapter by chapter beside Bamboo's. Render 48502178123 found none left in any figure panel except the concept atlas (fixed in 8cdc27e3) and the differ board's tail (below). A second pass for a notes column ending 380 px or more early found none.
+
+## Sources for the lead
+
+None. No fact was proposed; the two photographs newly traced are credited where they are drawn: the gajasimha of about 1890 (Commons, public domain) in Fig. 2's "Traced from" note, and Ms Sarah Welch's Somanathapura relief (Commons, CC BY-SA 4.0) in the kin notes.
+
+## For the lead
+
+- The differ board (`19-differ.html`, `#fig-differ`) leaves about 520 × 715 px of its left column blank at its end at 1440 (`20-sources-3.png` @ y 5637 to `20-sources-4.png` @ y 353): its cards may not break, and the column balancer cannot fill the gap before a tall card. It was there in round 3 and the review passed the board; letting cards break between readings would close it at the cost of cards split across columns. Left as it is.
+- Raghunath Mohapatra's National Award "at 21" (The Hindu) and "at 22" (OdishaTV) stay in Fig. 58's note and on the differ board as the sources' dispute. They give his age, which the public-master rule does not list; the lead's call.
+- Fact `b2afe9a7` (Sudarshan Sahoo born in Puri in 1939, stone and wood) is no longer cited. Fact `992f50d5`'s first quote, which a reader opens from the Milton Keynes sentence, still carries the birth year: the source's words, kept by the lead's rule.
+
+## What remains, and why
+
+- D9: Varanasi's block stays drawn; no open photograph of a Varanasi soft stone jali was found.
+- D3: the arch piece's dancer inside the ring is drawn as a few contours: the openwork tangle of figure and beast does not resolve at 130 px. The other pieces read.
+
+## Renders
+
+| Run | Commit | Gates | Checks |
+|---|---|---|---|
+| 48502178123 | d0016793 | all hard gates pass; 98 figures, 844/844 cited, 168 sources, first load 1,439,474 B | blank 0, labels 0, targets 0, dark strokes 0, told twice 11 (masthead); my panel measure: the concept atlas and the differ board's tail |
+| 48506905297 | 8cdc27e3 | all hard gates pass; first load 1,409,645 B | blank 0, labels 0, targets 0, dark strokes 3 (lines on the lifted muguni fills, Fig. 5's hatched outline; fixed in 85c83f15), told twice 11 (masthead) |
+| **48508389581** | **85c83f15** | **all hard gates pass**: 98 figures, 844/844 cited, 168 sources, no console errors, no overflow, no accessibility failures, first load 1,409,541 B (after scroll 3,388,233), page 08ae75498c1de0f0 | **blank 0, labels 0, targets 0, dark strokes 0**, told twice 11 (all the masthead's sanctioned retelling); my panel measure: only the differ board's tail |
+
+## Tokens and minutes
+
+About 2 hours of wall time; three quick renders. One Opus agent, no subagents; tokens not metered in this session.
