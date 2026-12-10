@@ -318,6 +318,18 @@
         }
       ]
     },
+    "50399403-92e3-4de4-a910-4d99ecbbc80d": {
+      "text": "After Rajasthan's pneumoconiosis policy of 2019, 23,436 cases of silicosis were diagnosed among 192,143 persons screened, a prevalence of 12% among stone carving and stone mining workers.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "bcbb8e40-0caa-546f-b9e4-f6a9960dc8b6",
+          "quote": "The introduction of the pneumoconiosis policy in 2019 in Rajasthan led to the diagnosis of 23,436 cases of silicosis out of 192,143 persons screened, indicating a prevalence of 12% among stone carving and stone mining workers",
+          "locator": "Background, paragraph 3"
+        }
+      ]
+    },
     "c1e28bda-c19f-4b4b-bc2e-3641e73fc627": {
       "text": "Among 125 stone sculptors in rural Mahabalipuram, 33 (26.4%) had dyspnea, 25 (20%) cough and 17 (13.6%) sputum production.",
       "field": "OVERVIEW",
@@ -1147,6 +1159,23 @@
         }
       ]
     },
+    "19d0e9ff-adc9-4a9d-848d-76ab56ea31d3": {
+      "text": "For its carving pilot at Konark the ASI used its traditional stone artisans, who have worked on the Jagannath temple in Puri, the Raja Rani temple and the Khandagiri and Udayagiri caves in Bhubaneswar, and local artisans made the mouldings.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "1def5b72-6745-548b-a46c-8a52dd83da82",
+          "quote": "ASI used its traditional stone artisans who have been working on Jagannath temple in Puri, Raja Rani temple and Khandagiri Udayagiri caves in Bhubaneswar and the khondalite stones were procured from Tapang for the work.",
+          "locator": "paragraph 8"
+        },
+        {
+          "sourceId": "57084770-7deb-5ea1-b9f9-fb86d2d9f82e",
+          "quote": "Local artisans are busy making the mouldings for the section being restored.",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
     "4a7a5761-1923-4a9e-ba5a-43dbb73a5ed4": {
       "text": "Gaatha's documentation of Bhubaneswar's stone carvers says water is often used in carving to cool tools and reduce dust, producing slurry waste, a mixture of water and stone particles.",
       "field": "OVERVIEW",
@@ -1300,6 +1329,23 @@
           "sourceId": "5a01c9c2-f1ff-5c0a-90ed-2a4ea324cb55",
           "quote": "Pindwara, a small town in Sirohi district of Rajasthan, is the main hub for India's temple-building industry.",
           "locator": "paragraph 1"
+        }
+      ]
+    },
+    "4a95ef59-28b2-43d6-8553-df74de4e801d": {
+      "text": "In Rajasthan's stone-carving industry, cutting large blocks at straight angles by machine makes dust easier to handle with protective gear than carving with angle grinders, whose locally made machines spread after 2000 and Chinese machines after 2005.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "eb8bec24-b447-5a05-a8fe-58a04f0f9228",
+          "quote": "The introduction of locally made machines in the process of stone-carving became prominent after 2000. However, in and after 2005, almost every other firm started using Chinese machinery because of lower costs associated with the latter.",
+          "locator": "paragraph 15"
+        },
+        {
+          "sourceId": "eb8bec24-b447-5a05-a8fe-58a04f0f9228",
+          "quote": "The stone cutting in large blocks entails cutting at straight angles using machinery; therefore, the dust is easier to handle with protective gears as compared to the process of stone-carving, which uses angle grinders to give angular designs to the stones.",
+          "locator": "paragraph 15"
         }
       ]
     },
@@ -2106,6 +2152,23 @@
         }
       ]
     },
+    "a98b2d62-cae9-44c8-83b1-d62d447b054e": {
+      "text": "Sirohi district's health department counts over 1,650 of Pindwara's temple-building stone workers dying of silicosis, and a workers' rights centre estimates from death records that the crude death rate of working-age men in Pindwara block is over four times the state average.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "8eb187b5-9f95-5f38-9585-0565c74ce349",
+          "quote": "Using death records of the area, the Centre estimates that the crude death rate among working-age men in Pindwara block is over 4 times the state average.",
+          "locator": "paragraph 13"
+        },
+        {
+          "sourceId": "8eb187b5-9f95-5f38-9585-0565c74ce349",
+          "quote": "According to the Sirohi district's health department, over 1,650 of these temple-building workers are dying due to a fatal, untreatable lung disease.",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
     "acac7666-e3fc-48d7-99d5-7681e6794db9": {
       "text": "Skilled craftsmen usually carve the important parts, such as a statue's face, themselves, and the production units employ about 80-90 of them in the cluster, the diagnostic study estimates.",
       "field": "OVERVIEW",
@@ -2227,6 +2290,23 @@
           "sourceId": "5e853962-12a1-589f-9793-12a845bc2530",
           "quote": "a cross-sectional study among 125 stone sculptors in the rural areas of Mahabalipuram.",
           "locator": "Abstract, line 34"
+        }
+      ]
+    },
+    "fb75a15e-6555-4f6c-98aa-12750796a460": {
+      "text": "The ASI, which used to procure khondalite from Tapang through contractors for its 80 protected monuments in Odisha, most of them built with khondalite, faced a shortage of stones after the State government reserved the quarry.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "53fd4109-5220-5c0b-ac4a-74eedbb8bdbe",
+          "quote": "The Central conservation agency used to procure khondalite stones from Tapang through contractors but after the State government reserved it, it has been facing a shortage of stones.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "53fd4109-5220-5c0b-ac4a-74eedbb8bdbe",
+          "quote": "There are 80 ASI-protected monuments in Odisha and a majority of them are built with khondalite.",
+          "locator": "paragraph 2"
         }
       ]
     },
@@ -6227,6 +6307,23 @@
         }
       ]
     },
+    "0b3ee66a-2b3d-4d76-a990-d4e323fe9c50": {
+      "text": "The khondalite for the ASI's carved restoration of plain stones on the Konark Sun Temple's jagamohana was procured from the ancient quarry at Tapang.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "57084770-7deb-5ea1-b9f9-fb86d2d9f82e",
+          "quote": "Khondalite stones were procured from the ancient quarry at Tapang, Mr. Malik said.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "1def5b72-6745-548b-a46c-8a52dd83da82",
+          "quote": "ASI used its traditional stone artisans who have been working on Jagannath temple in Puri, Raja Rani temple and Khandagiri Udayagiri caves in Bhubaneswar and the khondalite stones were procured from Tapang for the work.",
+          "locator": "paragraph 8"
+        }
+      ]
+    },
     "a90e3188-de65-4919-af4c-fa4eb96d3e0a": {
       "text": "A craft study of the Dhakotha soapstone cluster in Kendujhar district says the several soapstone mines around Dhakotha made its craftsmen self-dependent for a continuous supply of raw material.",
       "field": "GEOGRAPHY",
@@ -7931,6 +8028,18 @@
         }
       ]
     },
+    "4941d490-0a69-4b43-ac30-34ceae2b75e6": {
+      "text": "Around 40 per cent of the northern and southern walls of the Konark Sun Temple's jagamohana have been fixed with plain stones, the New Indian Express reported in 2022.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "1def5b72-6745-548b-a46c-8a52dd83da82",
+          "quote": "Around 40 per cent of the northern and southern walls of the Jagamohan have been fixed with plain stones.",
+          "locator": "paragraph 9"
+        }
+      ]
+    },
     "ef9ce101-9755-4b0d-81f7-fc30f3f18c90": {
       "text": "At Konark the alasakanya, already fully mature, appears in such numbers that she gives an impression of a living dance in sculpture, which deeply impressed the minds of Odissi's creators.",
       "field": "HISTORY",
@@ -9159,6 +9268,40 @@
         }
       ]
     },
+    "7bb13584-0f1b-4cd8-86e9-a78819f47836": {
+      "text": "The ASI's pilot project to recreate carvings on the Konark Sun Temple's jagamohana began in 2019 with a study of the temple's stones and an analysis of its historic drawings and photographs from the 19th century onward.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "57084770-7deb-5ea1-b9f9-fb86d2d9f82e",
+          "quote": "The pilot project started in 2019 with a study of the stones at the temple and an analysis of the historic drawings and photos from the 19th century onwards.",
+          "locator": "paragraph 2"
+        }
+      ]
+    },
+    "1e1560e7-03f2-4d99-94a2-fc9ff95c55c2": {
+      "text": "The First Schedule of India's Occupational Safety, Health and Working Conditions Code of 2020 lists only the stone crushing industry among industries with hazardous processes, leaving out stone carving for temples.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "eb8bec24-b447-5a05-a8fe-58a04f0f9228",
+          "quote": "Yet, the First Schedule of OSHWCC only includes the stone crushing industry in the list of industries involving hazardous processes.",
+          "locator": "paragraph 16"
+        },
+        {
+          "sourceId": "eb8bec24-b447-5a05-a8fe-58a04f0f9228",
+          "quote": "The Occupational Safety, Health and Working Conditions Code, 2020 (OSHWCC) defines 'hazardous process' in Section 2 (za)",
+          "locator": "paragraph 16"
+        },
+        {
+          "sourceId": "eb8bec24-b447-5a05-a8fe-58a04f0f9228",
+          "quote": "Yet the stone-carving for constructing aesthetic temples has somehow failed to be associated with the hazardous occupations and hazardous industry.",
+          "locator": "paragraph 16"
+        }
+      ]
+    },
     "5def7714-12be-5d02-ba3a-f00e041ce04d": {
       "text": "The GI application calls Konark one of the most ancient places of stone carving and a centre of its origin, saying its artisans originate from Konark and nearby villages.",
       "field": "HISTORY",
@@ -9736,6 +9879,23 @@
           "sourceId": "996c4cfd-6b8e-5579-abdb-682765668a51",
           "quote": "For remaining seven crafts namely Stone Carving, Wood Carving, Patta & tasar Painting, Brass & Bell Metal, Dhokracasting, Applique & Tribal Jewellery maximum project cost will be Rs.1,00,000/-.",
           "locator": "1.6 Silpi Unnati Yojana, lines 700-703"
+        }
+      ]
+    },
+    "010cbf00-1778-4e57-a63b-33a02f8467bd": {
+      "text": "Under its revised conservation policy of 2014 the ASI may add carvings and mouldings to the plain stones at Konark, though it cannot redo broken sculptures, whereas the old policy of the 1920s mandated only plain slabs for damaged portions.",
+      "field": "HISTORY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "1def5b72-6745-548b-a46c-8a52dd83da82",
+          "quote": "Malik said as per the revised conservation policy, while ASI cannot redo the broken sculptures, it can add carvings and mouldings to plain stones.",
+          "locator": "paragraph 6"
+        },
+        {
+          "sourceId": "1def5b72-6745-548b-a46c-8a52dd83da82",
+          "quote": "This was not possible prior to 2014 as the old conservation policy that was framed in the 1920s mandated replacing the damaged portions of the monument with only plain slabs.",
+          "locator": "paragraph 6"
         }
       ]
     },
@@ -13068,6 +13228,28 @@
           "sourceId": "d2ab780d-463b-5dda-9ab2-5e3bb76fcb56",
           "quote": "The sculptors use the densest of granite and carve these exquisite pieces into them in order to ensure the sculptures' long life.",
           "locator": "Application 426, uniqueness, p. 14"
+        }
+      ]
+    },
+    "24825751-7af5-49da-b894-33af5c4047d8": {
+      "text": "At the Centre's field meeting a Tamil Nadu granite carver said female granite, found under the earth's surface, gives a bell sound when struck with metal and is used for idols, while male granite is used for pillars and temples.",
+      "field": "MATERIALS",
+      "page": "Mahabalipuram-Stone-Sculpture",
+      "citations": [
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "And the female granite will give bell sound when they hit the metals.",
+          "locator": "Meeting 2, 15 November 2026, B. Edited English transcript"
+        },
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "The male granite is used for pillars and temples and the female granites are used for idols.",
+          "locator": "Meeting 2, 15 November 2026, B. Edited English transcript"
+        },
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "Female granite was founded under the earth surface.",
+          "locator": "Meeting 2, 15 November 2026, B. Edited English transcript"
         }
       ]
     },
@@ -28192,6 +28374,19 @@
       "reliability": "A",
       "page": "Konark-Stone-Carving"
     },
+    "bcbb8e40-0caa-546f-b9e4-f6a9960dc8b6": {
+      "title": "Challenges and opportunities for silicosis prevention and control: need for a national health program on silicosis in India - Journal of Occupational Medicine and Toxicology",
+      "authors": [
+        "Rupani",
+        "Mihir P"
+      ],
+      "publisher": "SpringerLink",
+      "year": 2023,
+      "url": "https://link.springer.com/article/10.1186/s12995-023-00379-1?error=cookies_not_supported&code=67055e61-1996-4c75-8002-9b00fb2d9d0a",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
     "5e853962-12a1-589f-9793-12a845bc2530": {
       "title": "A Cross-sectional Study of Lung Functions and Respiratory Morbidity in Stone Sculptors in Rural Areas of Kanchipuram District",
       "authors": [
@@ -28383,6 +28578,30 @@
       "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
+    "1def5b72-6745-548b-a46c-8a52dd83da82": {
+      "title": "Eyesore no more, plain stone slabs at Konark temple to be bedecked with carvings",
+      "authors": [
+        "Diana Sahu"
+      ],
+      "publisher": "The New Indian Express",
+      "year": 2022,
+      "url": "https://www.newindianexpress.com/amp/story/states/odisha/2022/jul/10/eyesore-no-more-plain-stone-slabs-at-konark-temple-to-be-bedecked-with-carvings-2474932.html",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "57084770-7deb-5ea1-b9f9-fb86d2d9f82e": {
+      "title": "Restoring the Sun temple’s exquisite carvings",
+      "authors": [
+        "Damini Nath"
+      ],
+      "publisher": "The Hindu",
+      "year": 2022,
+      "url": "https://www.thehindu.com/news/national/recreating-the-sun-temples-exquisite-carvings/article65592686.ece",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
     "b65a42cf-e810-5eb5-b295-67027d605356": {
       "title": "Stone Carving, Bhubaneshwar - Craft Documentation | Research Archive Indian Handicrafts & Handloom",
       "authors": [],
@@ -28413,6 +28632,18 @@
       "url": "https://web.archive.org/web/20230519171544id_/https://crafts.odisha.gov.in/wp-content/uploads/2022/01/Activity-report-of-2019-20.pdf",
       "kind": "OTHER",
       "reliability": "B",
+      "page": "Konark-Stone-Carving"
+    },
+    "eb8bec24-b447-5a05-a8fe-58a04f0f9228": {
+      "title": "Why stone-carving industry in Rajasthan should be identified as hazardous",
+      "authors": [
+        "Dr Tanya Chaudhary"
+      ],
+      "publisher": "The Leaflet",
+      "year": 2021,
+      "url": "https://theleaflet.in/equality/why-stone-carving-industry-in-rajasthan-should-be-identified-as-hazardous",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
     "ead82ad5-ab8f-5932-8771-bc63f2ab56c7": {
@@ -28493,6 +28724,19 @@
       "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
+    "8eb187b5-9f95-5f38-9585-0565c74ce349": {
+      "title": "On May Day, India’s Temple Builders Demand Workplace Safety Against Silicosis",
+      "authors": [
+        "Priyanka Jain",
+        "Jibitesh Sahoo"
+      ],
+      "publisher": "science.thewire.in",
+      "year": 2026,
+      "url": "https://science.thewire.in/health/india-temple-builders-workers-silicosis-disease/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
     "fff9a10e-8057-59e2-a9c0-e0d642db4b42": {
       "title": "Raw material shortage hits stone-carving industry - OrissaPOST",
       "authors": [
@@ -28514,6 +28758,18 @@
       "publisher": "Zenodo",
       "year": 2011,
       "url": "https://zenodo.org/records/14435363",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "53fd4109-5220-5c0b-ac4a-74eedbb8bdbe": {
+      "title": "Not enough khondalite stones for repair of temples in Odisha",
+      "authors": [
+        "Express News Service"
+      ],
+      "publisher": "The New Indian Express",
+      "year": 2021,
+      "url": "https://www.newindianexpress.com/states/odisha/2021/Jun/09/not-enough-khondalite-stones-for-repair-of-temples-in-odisha-2313674.html",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Konark-Stone-Carving"
