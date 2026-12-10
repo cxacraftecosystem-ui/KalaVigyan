@@ -4,31 +4,55 @@
 #inside .in-line { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 #inside .in-thin { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 3; vector-effect: non-scaling-stroke; }
 #inside .in-khond { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#inside .in-khadi { fill: var(--dye-ksc-khadi); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#inside .in-koch { fill: var(--dye-ksc-kochila); }
 #inside .in-steel { fill: var(--ink-2); }
 #inside svg[data-fit] .in-ink { fill: var(--dye-lamp-black); font-weight: 600; paint-order: stroke; stroke: var(--dye-lime); stroke-width: 3px; stroke-linejoin: round; }
-#fig-micrographs { --fig-drawing-max: 480px; }
-#fig-micrographs .mg-lens { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
-#fig-micrographs .mg-soft { fill: none; stroke: var(--chart-emph); stroke-width: 3px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-micrographs { --fig-drawing-max: 520px; }
+#fig-micrographs .hs-zone { fill: var(--sunk); stroke: none; }
+#fig-micrographs .hs-rule { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-tick, #fig-micrographs .hs-rung { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-range { fill: none; stroke: var(--chart-emph); stroke-width: 5px; stroke-linecap: butt; }
+#fig-micrographs .hs-steel { fill: color-mix(in srgb, var(--dye-bidri-black) 55%, var(--dye-bidri-silver)); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-dash { stroke-dasharray: 3 3; }
+#fig-micrographs .hs-dot { fill: var(--dye-ksc-line); }
+#fig-micrographs .hs-open { fill: var(--ground); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-face { stroke: none; }
+#fig-micrographs .hs-khadi { fill: var(--dye-ksc-khadi); }
+#fig-micrographs .hs-kochila { fill: var(--dye-ksc-kochila); }
+#fig-micrographs .hs-sahana { fill: var(--dye-ksc-sahana); }
+#fig-micrographs .hs-muguni { fill: var(--dye-ksc-muguni); }
+#fig-micrographs .hs-hi { fill: var(--dye-lime); opacity: 0.3; }
+#fig-micrographs .hs-sh { fill: var(--dye-lamp-black); opacity: 0.22; }
+#fig-micrographs .hs-grain { fill: none; stroke-width: 0.9px; vector-effect: non-scaling-stroke; }
+#fig-micrographs .hs-grain-khadi, #fig-micrographs .hs-grain-sahana { stroke: var(--dye-ksc-muguni); opacity: 0.55; }
+#fig-micrographs .hs-grain-kochila, #fig-micrographs .hs-grain-muguni { stroke: var(--dye-ksc-khadi); opacity: 0.5; }
+#fig-micrographs .hs-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 #fig-edge { --fig-drawing-max: 480px; }
 #fig-edge .ed-grain { fill: var(--dye-ksc-muguni); stroke: none; }
 #fig-edge .ed-crack { fill: none; stroke: var(--dye-lamp-black); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
 #fig-edge .ed-chip { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-edge .ed-tool { fill: none; stroke: var(--ink-2); stroke-width: 7px; stroke-linecap: butt; }
 #fig-edge .ed-arc { fill: none; stroke: var(--chart-emph); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
-#fig-water-vein { --fig-drawing-max: 480px; }
-#fig-water-vein .wv-vein { fill: none; stroke: var(--dye-ksc-muguni); stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-water-vein .wv-thick { stroke-width: 7px; }
-#fig-water-vein .wv-thin { stroke: var(--dye-ksc-line); stroke-width: 2px; }
+#fig-water-vein { --fig-drawing-max: 520px; }
+#fig-water-vein .wv-stone { fill: var(--dye-ksc-khadi); }
+#fig-water-vein .wv-hi { fill: var(--dye-lime); opacity: 0.35; }
+#fig-water-vein .wv-sh { fill: var(--dye-lamp-black); opacity: 0.16; }
+#fig-water-vein .wv-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-water-vein .wv-murti { fill: none; stroke: var(--dye-ksc-muguni); stroke-width: 1px; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+#fig-water-vein .wv-vein { fill: none; stroke: var(--dye-ksc-kochila); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-water-vein .wv-thick { stroke-width: 7px; opacity: 0.85; }
+#fig-water-vein .wv-thin { stroke-width: 1.6px; }
+#fig-water-vein .wv-crack { fill: none; stroke: var(--madder); stroke-width: 1.4px; stroke-dasharray: 5 3; vector-effect: non-scaling-stroke; }
+#fig-water-vein .wv-steel { fill: color-mix(in srgb, var(--dye-bidri-black) 55%, var(--dye-bidri-silver)); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-water-vein .wv-hill { fill: var(--sunk); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-water-vein .wv-water { fill: none; stroke: var(--series-rain); stroke-width: 2.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-wet-test { --fig-drawing-max: 480px; }
-#fig-wet-test .wt-haze { fill: var(--dye-lime); opacity: 0.55; }
-#fig-wet-test .wt-vein { fill: none; stroke: var(--dye-ksc-khadi); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-wet-test .wt-sheen { fill: var(--dye-lime); opacity: 0.3; }
-#fig-wet-test .wt-oil { fill: var(--earth-1); opacity: 0.7; }
-#fig-wet-test .wt-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-wet-test { --fig-drawing-max: 520px; }
+#fig-wet-test .wt-stone { fill: var(--dye-ksc-kochila); }
+#fig-wet-test .wt-streak { fill: none; stroke: var(--dye-ksc-khadi); stroke-width: 1px; opacity: 0.55; vector-effect: non-scaling-stroke; }
+#fig-wet-test .wt-gloss { fill: var(--dye-lime); opacity: 0.16; }
+#fig-wet-test .wt-haze { fill: var(--dye-bidri-white); opacity: 0.62; }
+#fig-wet-test .wt-edge { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.3px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#fig-wet-test .wt-wipe { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 4 4; vector-effect: non-scaling-stroke; }
 #fig-wet-test .wt-ctl { display: grid; gap: 4px; max-width: 480px; margin: var(--space-4) auto 0; }
 #fig-wet-test .wt-ctl label { font: 600 var(--text-label)/1.35 var(--font-ui); color: var(--ink-1); }
 #fig-wet-test .wt-ctl input { width: 100%; min-height: var(--target); accent-color: var(--indigo); }
@@ -44,54 +68,128 @@
 <div class="rail"><span class="numeral" data-ch-no></span></div>
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
-<h2 class="t-h2" id="inside-h">Inside the stone: what softens it, and what an edge meets</h2>
+<h2 class="t-h2" id="inside-h">Inside the stone: sheets a steel edge can part, grains it cannot</h2>
 <p class="t-lede"><span class="s" data-src="e5c102d3">A craft study of Dhakotha in Kendujhar, ringed by soapstone mines, says soapstone holds talc, mica, chlorite, carbonate and amphibole, and is soft and craft-friendly because of its high talc.</span></p>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-micrographs" data-facts="e5c102d3 1e0c0f70 c82b8bc2 8347aebf 3688b867" aria-labelledby="fig-micrographs-t">
+<figure class="kv-fig wide" id="fig-micrographs" data-facts="748abd48 4c8dcb82 cd623aba 50c964d2 9aac0aa5 e5c102d3 1e0c0f70 2fe1f72e" aria-labelledby="fig-micrographs-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-micrographs-t">Four stones by what they hold, and what the sources say softens them</h3>
-<p class="chart-dek"><span class="s" data-src="1e0c0f70">K. S. Behera writes that khondalite, the principal building stone of Orissan temples, is easily workable because of its schistose structure and its soft graphite and felspar.</span></p>
+<h3 class="chart-title" id="fig-micrographs-t">Talc to quartz: where a steel edge stands among the stones’ minerals</h3>
+<p class="chart-dek"><span class="s" data-src="748abd48">The Orissa Review’s table of gemstones recorded in Orissa gives quartz (amethyst) a Mohs hardness of 7.0 and garnet 6.5 to 7.5.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 446" data-fit role="img" aria-labelledby="fig-micrographs-st fig-micrographs-sd"><title id="fig-micrographs-st">Four lenses, each listing a stone's minerals</title><desc id="fig-micrographs-sd">Soapstone of Dhakotha: talc, mica, chlorite, carbonate and amphibole, soft because of its talc. Khondalite: quartz, plagioclase, orthoclase, garnet and sillimanite, with graphite; workable for its schistose structure and its soft graphite and felspar. Chlorite of Konark's doorway: kept perfect by its extreme hardness and durability. Pyrophyllite: occurring as quartz-pyrophyllite schist.</desc>
-<circle class="mg-lens" cx="82" cy="78" r="64"/>
-<text class="lab strong" x="82" y="52" text-anchor="middle">talc</text><path class="mg-soft" d="M66 57 L98 57"/>
-<text class="lab" x="82" y="68" text-anchor="middle">mica</text><text class="lab" x="82" y="84" text-anchor="middle">chlorite</text><text class="lab" x="82" y="100" text-anchor="middle">carbonate</text><text class="lab" x="82" y="116" text-anchor="middle">amphibole</text>
-<text class="lab strong" x="82" y="164" text-anchor="middle">Soapstone</text><text class="lab" x="82" y="180" text-anchor="middle">soft: high talc</text><text class="lab" x="82" y="196" text-anchor="middle">Dhakotha</text>
-<circle class="mg-lens" cx="246" cy="78" r="64"/>
-<text class="lab" x="246" y="40" text-anchor="middle">quartz</text><text class="lab strong" x="246" y="56" text-anchor="middle">plagioclase</text><path class="mg-soft" d="M218 61 L274 61"/><text class="lab strong" x="246" y="74" text-anchor="middle">orthoclase</text><path class="mg-soft" d="M219 79 L273 79"/><text class="lab" x="246" y="92" text-anchor="middle">garnet</text><text class="lab" x="246" y="108" text-anchor="middle">sillimanite</text><text class="lab strong" x="246" y="124" text-anchor="middle">graphite</text><path class="mg-soft" d="M226 129 L266 129"/>
-<text class="lab strong" x="246" y="164" text-anchor="middle">Khondalite</text><text class="lab" x="246" y="180" text-anchor="middle">workable: schistose,</text><text class="lab" x="246" y="196" text-anchor="middle">soft graphite, felspar</text>
-<circle class="mg-lens" cx="82" cy="298" r="64"/>
-<text class="lab strong" x="82" y="302" text-anchor="middle">chlorite</text>
-<text class="lab strong" x="82" y="384" text-anchor="middle">Chlorite</text><text class="lab" x="82" y="400" text-anchor="middle">hard and durable:</text><text class="lab" x="82" y="416" text-anchor="middle">Konark’s doorway</text>
-<circle class="mg-lens" cx="246" cy="298" r="64"/>
-<text class="lab" x="246" y="294" text-anchor="middle">quartz</text><text class="lab" x="246" y="310" text-anchor="middle">pyrophyllite</text>
-<text class="lab strong" x="246" y="384" text-anchor="middle">Pyrophyllite</text><text class="lab" x="246" y="400" text-anchor="middle">a schist, with quartz;</text><text class="lab" x="246" y="416" text-anchor="middle">a soft stone</text>
-<text class="lab" x="8" y="440">Underlined: what its source says softens it.</text>
+<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 440" data-fit role="img" aria-labelledby="fig-micrographs-st fig-micrographs-sd"><title id="fig-micrographs-st">The four stones set against Mohs’s scale of hardness, with a steel file on it</title><desc id="fig-micrographs-sd">A vertical scale of Mohs hardness from 0 to 7. On it: talc at 1; a fingernail at 2.5, which just scratches soapstone; a knife blade at 5.5, which cannot scratch a rock that is not soapstone; a hardened steel file at 6.5, drawn as a chisel lying across the scale; quartz at 7; and garnet from 6.5 to 7.5. Above the file the band is shaded: harder than the steel. On the right, the four stones as small traced blocks, joined to the minerals their sources name. Khadi, soapstone, to talc at 1. Kochila, chlorite: no value in the sources. Sahana, khondalite, to garnet and quartz, and by a dashed line to its soft graphite and felspar, for which no value is given. Muguni, granite, to quartz at 7.</desc>
+<rect class="hs-zone" x="8" y="8" width="316" height="66"/>
+<text class="lab hs-zone-l" x="142" y="20">harder than the steel</text>
+<path class="hs-rule" d="M118 412 V16.8"/>
+<path class="hs-tick" d="M118 412 h6"/>
+<text class="ax" x="127" y="416">0</text>
+<path class="hs-tick" d="M118 360 h6"/>
+<text class="ax" x="127" y="364">1</text>
+<path class="hs-tick" d="M118 308 h6"/>
+<text class="ax" x="127" y="312">2</text>
+<path class="hs-tick" d="M118 256 h6"/>
+<text class="ax" x="127" y="260">3</text>
+<path class="hs-tick" d="M118 204 h6"/>
+<text class="ax" x="127" y="208">4</text>
+<path class="hs-tick" d="M118 152 h6"/>
+<text class="ax" x="127" y="156">5</text>
+<path class="hs-tick" d="M118 100 h6"/>
+<text class="ax" x="127" y="104">6</text>
+<path class="hs-tick" d="M118 48 h6"/>
+<text class="ax" x="127" y="52">7</text>
+<text class="ax" x="118" y="430" text-anchor="middle">Mohs</text>
+<path class="hs-rung " d="M106 360 H118"/>
+<text class="lab " x="103" y="364" text-anchor="end">talc 1</text>
+<path class="hs-rung " d="M106 282 H118"/>
+<text class="lab " x="103" y="286" text-anchor="end">fingernail 2.5</text>
+<path class="hs-rung " d="M106 126 H118"/>
+<text class="lab " x="103" y="130" text-anchor="end">knife blade 5.5</text>
+<path class="hs-rung strong" d="M106 48 H118"/>
+<text class="lab strong" x="103" y="52" text-anchor="end">quartz 7</text>
+<path class="hs-steel" d="M14 71.6 L14 76.4 L17 75.8 L98 75.8 L107.6 77.4 L107.6 70.6 L98 72.2 L17 72.2 Z"/>
+<text class="lab strong" x="14" y="94">steel file 6.5</text>
+<path class="hs-range" d="M114 74 V22"/>
+<text class="lab" x="103" y="26" text-anchor="end">garnet 6.5–7.5</text>
+<path class="hs-face hs-muguni" d="M188.1 62.6 L240.2 65.6 L244 72.4 L243.2 80 L187.3 72.8 L186 68.1 Z"/>
+<path class="hs-hi" d="M188.1 62.6 L240.2 65.6 L244 72.4 L186 68.1 Z"/>
+<path class="hs-grain hs-grain-muguni" d="M191.5 63.9 L202.5 64.4 L212.7 64.9"/>
+<path class="hs-grain hs-grain-muguni" d="M216.9 65.2 L227.9 65.6 L238.1 66.3"/>
+<path class="hs-grain hs-grain-muguni" d="M190.7 70.3 L212.7 71.5 L236.4 73.2"/>
+<path class="hs-edge" d="M188.1 62.6 L240.2 65.6 L244 72.4 L243.2 80 L187.3 72.8 L186 68.1 Z"/>
+<text class="lab strong" x="250" y="52">Muguni</text>
+<text class="lab" x="250" y="67">granite,</text>
+<text class="lab" x="250" y="82">quartz</text>
+<path class="hs-lead" d="M184 60 L142 48"/>
+<circle class="hs-dot" cx="140" cy="48" r="2.6"/>
+<path class="hs-face hs-sahana" d="M190.7 136.4 L198.9 132 L225.2 142.4 L238.9 155.7 L239.3 158.7 L222.6 172 L191.1 140.9 Z"/>
+<path class="hs-hi" d="M190.7 136.4 L198.9 132 L225.2 142.4 L238.9 155.7 L221.9 169.4 Z"/>
+<path class="hs-sh" d="M221.9 169.4 L238.9 155.7 L239.3 158.7 L222.6 172 Z"/>
+<path class="hs-grain hs-grain-sahana" d="M201.5 136.4 L202.6 138.7 L205.2 141.6 L207.4 143.1 L208.5 146.1 L210.4 147.6 L213.3 148.9 L216.3 149.9 L218.5 150.5"/>
+<path class="hs-grain hs-grain-sahana" d="M205.9 135 L205.9 137.9 L207.3 141.6 L208.1 143.5"/>
+<path class="hs-grain hs-grain-sahana" d="M211.1 135.7 L212.6 137.9 L214.8 140.1 L217 141.6 L220 143.9"/>
+<path class="hs-grain hs-grain-sahana" d="M205.9 150.5 L210.4 151.3 L214.8 151.3 L218.5 152.1 L223.7 153.6"/>
+<path class="hs-grain hs-grain-sahana" d="M210.4 153.5 L211.9 155.7 L214.8 157.3 L217.2 160.1"/>
+<path class="hs-edge" d="M190.7 136.4 L198.9 132 L225.2 142.4 L238.9 155.7 L239.3 158.7 L222.6 172 L191.1 140.9 Z"/>
+<text class="lab strong" x="250" y="144">Sahana</text>
+<text class="lab" x="250" y="159">khondalite,</text>
+<text class="lab" x="250" y="174">garnet</text>
+<path class="hs-lead" d="M184 152 L142 53.2"/>
+<circle class="hs-dot" cx="140" cy="53.2" r="2.6"/>
+<path class="hs-lead hs-dash" d="M184 164 L142 219.6"/>
+<circle class="hs-dot hs-open" cx="140" cy="219.6" r="2.6"/>
+<text class="lab" x="148" y="235.6">and soft graphite,</text><text class="lab" x="148" y="250.6">felspar: no value</text>
+<path class="hs-face hs-kochila" d="M186.1 310.2 L186 312.9 L186.4 314.7 L187.3 316.2 L187.3 318.8 L188.5 321.8 L188.8 324.2 L190 325.2 L190.4 326.1 L191.6 326.9 L198.4 327 L201 326.3 L206.9 326.1 L208.5 326.7 L211.7 326.8 L219.2 328 L226 327.6 L228.3 327 L229.5 325.6 L233.4 325.4 L234.2 324.8 L237.8 324.4 L239.7 323.5 L242 321.6 L243.2 318.7 L244 314.7 L243.6 309.9 L242.8 308.6 L242.4 305.8 L241.8 305.1 L240.1 297.7 L238 295.6 L233.2 294.6 L229.2 291.8 L227.9 291.4 L224 291.9 L214.3 292.1 L210.7 291.5 L202.3 291.1 L197.4 292.2 L196.1 292.9 L194.5 294.6 L194.4 295.4 L193.2 295.7 L190.3 298.6 L189.6 300.3 L190.8 300.4 L190.8 301.7 L189 301.8 L188.8 302.2 L188.8 303.5 L187.9 304.6 L187.2 308.5 Z"/>
+<path class="hs-grain hs-grain-kochila" d="M186.9 318.4 L215.7 294.6"/>
+<path class="hs-grain hs-grain-kochila" d="M227.8 309 L234.6 312.8"/>
+<path class="hs-grain hs-grain-kochila" d="M225.9 299.5 L232.3 298"/>
+<path class="hs-grain hs-grain-kochila" d="M191.9 311 L197.4 311"/>
+<path class="hs-grain hs-grain-kochila" d="M212 303.3 L217.2 304.5"/>
+<path class="hs-grain hs-grain-kochila" d="M194.7 306.8 L200 307"/>
+<path class="hs-grain hs-grain-kochila" d="M237.6 310 L242.6 314.2"/>
+<path class="hs-grain hs-grain-kochila" d="M217.4 307.6 L221.5 307.9"/>
+<path class="hs-edge" d="M186.1 310.2 L186 312.9 L186.4 314.7 L187.3 316.2 L187.3 318.8 L188.5 321.8 L188.8 324.2 L190 325.2 L190.4 326.1 L191.6 326.9 L198.4 327 L201 326.3 L206.9 326.1 L208.5 326.7 L211.7 326.8 L219.2 328 L226 327.6 L228.3 327 L229.5 325.6 L233.4 325.4 L234.2 324.8 L237.8 324.4 L239.7 323.5 L242 321.6 L243.2 318.7 L244 314.7 L243.6 309.9 L242.8 308.6 L242.4 305.8 L241.8 305.1 L240.1 297.7 L238 295.6 L233.2 294.6 L229.2 291.8 L227.9 291.4 L224 291.9 L214.3 292.1 L210.7 291.5 L202.3 291.1 L197.4 292.2 L196.1 292.9 L194.5 294.6 L194.4 295.4 L193.2 295.7 L190.3 298.6 L189.6 300.3 L190.8 300.4 L190.8 301.7 L189 301.8 L188.8 302.2 L188.8 303.5 L187.9 304.6 L187.2 308.5 Z"/>
+<text class="lab strong" x="250" y="300">Kochila</text>
+<text class="lab" x="250" y="315">chlorite,</text>
+<text class="lab" x="250" y="330">no value</text>
+<path class="hs-face hs-khadi" d="M198.3 369.7 L200.6 363.7 L211.2 360.8 L230.5 362.8 L231.7 400.8 L198.5 400.8 Z"/>
+<path class="hs-hi" d="M200.6 363.7 L211.2 360.8 L230.5 362.8 L221.8 364.6 Z"/>
+<path class="hs-sh" d="M221.8 364.6 L230.5 362.8 L231.7 400.8 L221.8 400.8 Z"/>
+<path class="hs-grain hs-grain-khadi" d="M204.4 367.5 L206.7 372 L205.9 377.3 L208.2 382.6 L207 388.7"/>
+<path class="hs-grain hs-grain-khadi" d="M214.2 369 L217.3 369.7 L218.8 373.5 L218 378.8"/>
+<path class="hs-grain hs-grain-khadi" d="M224.5 367.5 L225.2 373.5 L225 380.3 L225.8 387.2"/>
+<path class="hs-grain hs-grain-khadi" d="M201.4 390.2 L205.2 393.2 L209.7 394"/>
+<path class="hs-edge" d="M198.3 369.7 L200.6 363.7 L211.2 360.8 L230.5 362.8 L231.7 400.8 L198.5 400.8 Z"/>
+<text class="lab strong" x="250" y="372.8">Khadi</text>
+<text class="lab" x="250" y="387.8">soapstone,</text>
+<text class="lab" x="250" y="402.8">talc</text>
+<path class="hs-lead" d="M184 380.8 L142 360"/>
+<circle class="hs-dot" cx="140" cy="360" r="2.6"/>
 </svg></div>
 <div class="fig-notes">
-<div><h4>Weathered, then soft</h4><p><span class="s" data-src="8a849942">Jajpur district’s survey report says its khondalite is very suitable for sculpture carving because weathering has made it soft.</span></p></div>
-<div><h4>Hard, and kept perfect</h4><p><span class="s" data-src="8347aebf">An account Behera quotes says the finely polished chlorite slabs of Konark’s doorway kept their workmanship as perfect as if just from under the sculptor’s chisel, owing to the stone’s extreme hardness and durability.</span></p></div>
-<div><h4>Soapstone’s other qualities</h4><p><span class="s" data-src="e243acf1">The Dhakotha study lists soapstone as nonporous, nonabsorbent, a low conductor of electricity, heat resistant, of higher specific heat capacity and resistant to acids and alkalis.</span></p></div>
-<div><h4>Pyrophyllite</h4><p><span class="s" data-src="3688b867">The Orissa Review’s mineral survey describes pyrophyllite as a hydrous aluminium silicate occurring as quartz-pyrophyllite schist, with major deposits at Anjor, Balabhadrapur, Nitigotha, Madrangajodi, Roduan, Rampakot and Dalimpur in Keonjhar district.</span></p></div>
-<div class="keep"><h4>Not a micrograph</h4><p>No open thin section of Odisha’s carving stones was found, so each lens lists the minerals its source names, in no proportion. Khondalite’s list is Jajpur’s: <a class="kv-figref inline" href="#fig-khondalite" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>The scale, from two kin pages</h4><p><span class="s" data-src="4c8dcb82">Varanasi’s GI application, on the soft stone page, puts talc at 1 on the Mohs scale and calls soapstone soft because of it.</span> <span class="s" data-src="cd623aba">Common soapstone can just be scratched with a fingernail, it says, a hardness of 2.5.</span> <span class="s" data-src="50c964d2">A rock that a knife blade of 5.5 cannot scratch is not soapstone.</span> <span class="s" data-src="9aac0aa5">The geology text Agra’s page cites gives a hardened steel file 6.5 among the common tests of hardness.</span></p></div>
+<div class="keep"><h4>How much talc</h4><p><span class="s" data-src="ccc8e61f">Soapstone has no fixed hardness, Varanasi’s application adds, because its talc runs from as little as 30 per cent in architectural grades to as much as 80 per cent in carving grades.</span></p></div>
+<div class="keep"><h4>Khondalite, workable</h4><p><span class="s" data-src="1e0c0f70">K. S. Behera writes that khondalite, the principal building stone of Orissan temples, is easily workable because of its schistose structure and its soft graphite and felspar.</span> <span class="s" data-src="8a849942">Jajpur district’s survey report says its khondalite is very suitable for sculpture carving because weathering has made it soft.</span></p></div>
+<div class="keep"><h4>Hard, and kept</h4><p><span class="s" data-src="8347aebf">An account Behera quotes says the finely polished chlorite slabs of Konark’s doorway kept their workmanship as perfect as if just from under the sculptor’s chisel, owing to the stone’s extreme hardness and durability.</span> <span class="s" data-src="f7e28c63">The Dhakotha study calls the soft granite its turners use dark grey with a blackish tone, harder than soapstone and not suitable for carving, though ideal for Patthar Kundo turning.</span></p></div>
+<div class="keep"><h4>Granite, two kinds</h4><p><span class="s" data-src="2fe1f72e">The Orissa Review’s mineral survey says a granite’s fitness as dimension stone depends largely on its physical, chemical and mineralogical properties, and divides the state’s granites into acidic rocks of quartz, orthoclase, perthite, biotite, muscovite and garnet and basic rocks mainly of clinopyroxene and plagioclase.</span></p></div>
+<div class="keep"><h4>Where the soft stones lie</h4><p><span class="s" data-src="e05155a3">Keonjhar’s district survey report lists serpentinised dunites and talc schist among the district’s ultramafic rocks.</span> <span class="s" data-src="3688b867">The Orissa Review’s mineral survey describes pyrophyllite as a hydrous aluminium silicate occurring as quartz-pyrophyllite schist, with major deposits at Anjor, Balabhadrapur, Nitigotha, Madrangajodi, Roduan, Rampakot and Dalimpur in Keonjhar district.</span></p></div>
+<div class="keep"><h4>No thin section</h4><p>No open micrograph of Odisha’s carving stones was found, so the stones stand against the scale by the minerals their sources name. Khondalite’s full list is <a class="kv-figref inline" href="#fig-khondalite" data-fig-ref></a>; the stones close, <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 4 stones</summary><div class="fig-scroll" role="region" aria-label="The stones, as a table" tabindex="0"><table><caption>What each stone holds, and what softens it</caption><thead><tr><th scope="col">Stone</th><th scope="col">Minerals named</th><th scope="col">Soft or hard, by the source</th></tr></thead><tbody><tr><th scope="row">Soapstone, Dhakotha</th><td>talc, mica, chlorite, carbonate, amphibole</td><td>soft, from its high talc</td></tr><tr><th scope="row">Khondalite</th><td>quartz, plagioclase, orthoclase, garnet, sillimanite; graphite</td><td>easily workable: schistose, soft graphite and felspar; softened by weathering</td></tr><tr><th scope="row">Chlorite, Konark</th><td>chlorite</td><td>extreme hardness and durability</td></tr><tr><th scope="row">Pyrophyllite</th><td>quartz, pyrophyllite</td><td>a soft stone</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>All 6 values</summary><div class="fig-scroll" role="region" aria-label="The scale, as a table" tabindex="0"><table><caption>Hardness on Mohs’s scale</caption><thead><tr><th scope="col">Mineral or test</th><th scope="col">Mohs</th><th scope="col">Source</th></tr></thead><tbody><tr><th scope="row">Talc</th><td>1</td><td>Varanasi’s GI application</td></tr><tr><th scope="row">Fingernail, which just scratches soapstone</th><td>2.5</td><td>Varanasi’s GI application</td></tr><tr><th scope="row">Knife blade</th><td>5.5</td><td>Varanasi’s GI application</td></tr><tr><th scope="row">Hardened steel file</th><td>6.5</td><td>the geology text on Agra’s page</td></tr><tr><th scope="row">Garnet</th><td>6.5 to 7.5</td><td>Orissa Review</td></tr><tr><th scope="row">Quartz (amethyst)</th><td>7.0</td><td>Orissa Review</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-edge" data-facts="23fac351 748abd48" aria-labelledby="fig-edge-t">
+<figure class="kv-fig wide" id="fig-edge" data-facts="23fac351 748abd48 6d0f097b" aria-labelledby="fig-edge-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-edge-t">One edge, two angles: square on, it shatters; low, it cuts beneath</h3>
@@ -119,8 +217,8 @@
 <text class="lab" x="8" y="370">Mohs hardness from the Orissa Review’s gem table</text>
 </svg></div>
 <div class="fig-notes">
-<div><h4>Two hard grains</h4><p><span class="s" data-src="748abd48">The Orissa Review’s table of gemstones recorded in Orissa gives quartz (amethyst) a Mohs hardness of 7.0 and garnet 6.5 to 7.5.</span> Both are in khondalite’s list: <a class="kv-figref inline" href="#fig-khondalite" data-fig-ref></a>.</p></div>
-<div class="keep"><h4>Not found</h4><p>No source the page holds gives the hardness of the carvers’ chisel steel against these grains, so the drawing gives no edge a hardness. What the carvers say of hard stone under the blow: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>. The tagi’s own bevel: <a class="kv-figref inline" href="#fig-tagi-gunati" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Why the edge stops</h4><p><span class="s" data-src="6d0f097b">The rock-wear study Agra’s page cites finds the hardness gap between an abrasive and what it wears decisive: the wear rate drops suddenly once the material reaches about 0.8 of the abrasive’s hardness.</span> Steel against these grains is <a class="kv-figref inline" href="#fig-micrographs" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Not found</h4><p>No source the page holds gives the hardness of the carvers’ own chisels. What the carvers say of hard stone under the blow is <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>; the tagi’s own bevel, <a class="kv-figref inline" href="#fig-tagi-gunati" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
@@ -132,31 +230,41 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-water-vein" data-facts="8968cb01 8493a4b2" aria-labelledby="fig-water-vein-t">
+<figure class="kv-fig wide" id="fig-water-vein" data-facts="8968cb01 8493a4b2 4eb7ab32" aria-labelledby="fig-water-vein-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-water-vein-t">The water vein: where it is thick the block holds, where thin it splits</h3>
 <p class="chart-dek"><span class="s" data-src="8968cb01">An Odisha stone carver at the Centre’s workshop said a stone can split along a water vein under the pressure of work: where the vein is thick it holds, where thin it splits.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 330" data-fit role="img" aria-labelledby="fig-water-vein-st fig-water-vein-sd"><title id="fig-water-vein-st">Two blocks under the chisel, and the hill the carver likens a vein to</title><desc id="fig-water-vein-sd">Left, a block crossed by a thick vein, a chisel pressing on its top: it holds. Right, a block crossed by a thin vein: under the same pressure it has split open along the vein, its lower piece slipped away. Below, a hill with a channel running down it: the carver's likeness for a water vein, the way water gathered on a hill must flow.</desc>
-<text class="lab strong" x="82" y="14" text-anchor="middle">Thick: it holds</text>
-<path class="in-steel" d="M79 22 L85 22 L83 62 L81 62 Z"/>
-<path class="in-khadi" d="M16 62 L148 62 L148 206 L16 206 Z"/>
-<path class="wv-vein wv-thick" d="M16 102 Q70 128 148 178"/>
-<text class="lab strong" x="246" y="14" text-anchor="middle">Thin: it splits open</text>
-<path class="in-steel" d="M243 22 L249 22 L247 62 L245 62 Z"/>
-<path class="in-khadi" d="M180 62 L312 62 L312 138 Q256 112 180 100 Z"/>
-<path class="in-khadi" d="M186 114 Q262 126 318 152 L318 218 L186 218 Z"/>
-<path class="wv-vein wv-thin" d="M180 100 Q256 112 312 138"/>
-<text class="lab" x="8" y="232">the same pressure from the chisel on both</text>
-<path class="wv-hill" d="M20 316 Q90 246 164 252 Q236 258 308 316 Z"/>
-<path class="wv-water" d="M150 256 Q144 274 156 288 Q166 300 158 314"/>
-<text class="lab" x="196" y="284">a water channel:</text><text class="lab" x="196" y="300">water on a hill</text><text class="lab" x="196" y="316">must flow somewhere</text>
+<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 380" data-fit role="img" aria-labelledby="fig-water-vein-st fig-water-vein-sd"><title id="fig-water-vein-st">Two blocks with a murti pencilled in each, a vein across the neck, under the same pressure</title><desc id="fig-water-vein-sd">Left, a pale block with the murti pencilled inside it and a thick vein crossing at the murti’s neck; a chisel presses on its top and the block holds. Right, the same block and murti with a thin vein at the neck: under the same pressure it has split along the vein, and the part with the murti’s head has lifted away. Below, a hill with a channel down it: the carver’s likeness for a water vein, the way water gathered on a hill must flow. The blocks are traced from a pale block at the workshop and the murti from the page’s one tracing; the vein’s place is drawn to show the account, not measured.</desc>
+<text class="lab strong" x="82" y="16" text-anchor="middle">Thick vein: it holds</text>
+<text class="lab strong" x="246" y="16" text-anchor="middle">Thin vein: it splits</text>
+<text class="lab" x="82" y="34" text-anchor="middle">a chisel’s pressure</text>
+<text class="lab" x="246" y="34" text-anchor="middle">the same pressure</text>
+<path class="wv-stone" d="M30 133.1 L37.1 114.2 L70.2 105.2 L130.5 111.3 L134 230 L30.5 230 Z"/><path class="wv-hi" d="M37.1 114.2 L70.2 105.2 L130.5 111.3 L103.3 117 Z"/><path class="wv-sh" d="M103.3 117 L130.5 111.3 L134 230 L103.3 230 Z"/>
+<g transform="translate(39.8 91.8) scale(0.2)"><path class="wv-murti" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z M124 462 L125 548 C150 556 220 556 245 548 L243 462 Z M282.4 541.2 L228.3 554.2 L151.7 554.2 L97.6 541.2 L97.6 522.8 L151.7 509.8 L228.3 509.8 L282.4 522.8 Z M97.6 522.8 L97.6 541.2 L151.7 554.2 L228.3 554.2 L282.4 541.2 L282.4 522.8 L282.4 546.8 L282.4 565.2 L228.3 578.2 L151.7 578.2 L97.6 565.2 L97.6 546.8 Z M314.8 605.5 L242.3 621.7 L139.7 621.7 L67.2 605.5 L67.2 582.5 L139.7 566.3 L242.3 566.3 L314.8 582.5 Z M67.2 582.5 L67.2 605.5 L139.7 621.7 L242.3 621.7 L314.8 605.5 L314.8 582.5 L314.8 626.5 L314.8 649.5 L242.3 665.7 L139.7 665.7 L67.2 649.5 L67.2 626.5 Z"/></g>
+<path class="wv-vein wv-thick" d="M28 200.2 Q82 182.2 138 194.2"/>
+<path class="wv-edge" d="M30 133.1 L37.1 114.2 L70.2 105.2 L130.5 111.3 L134 230 L30.5 230 Z"/>
+<clipPath id="fig-water-vein-b-u"><path d="M184 50 L308 50 L302 194.2 Q246 182.2 192 200.2 Z"/></clipPath><clipPath id="fig-water-vein-b-l"><path d="M192 200.2 Q246 182.2 302 194.2 L308 240 L184 240 Z"/></clipPath>
+<g transform="translate(0 0)"><g clip-path="url(#fig-water-vein-b-l)"><path class="wv-stone" d="M194 133.1 L201.1 114.2 L234.2 105.2 L294.5 111.3 L298 230 L194.5 230 Z"/><path class="wv-hi" d="M201.1 114.2 L234.2 105.2 L294.5 111.3 L267.3 117 Z"/><path class="wv-sh" d="M267.3 117 L294.5 111.3 L298 230 L267.3 230 Z"/><g transform="translate(203.8 91.8) scale(0.2)"><path class="wv-murti" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z M124 462 L125 548 C150 556 220 556 245 548 L243 462 Z M282.4 541.2 L228.3 554.2 L151.7 554.2 L97.6 541.2 L97.6 522.8 L151.7 509.8 L228.3 509.8 L282.4 522.8 Z M97.6 522.8 L97.6 541.2 L151.7 554.2 L228.3 554.2 L282.4 541.2 L282.4 522.8 L282.4 546.8 L282.4 565.2 L228.3 578.2 L151.7 578.2 L97.6 565.2 L97.6 546.8 Z M314.8 605.5 L242.3 621.7 L139.7 621.7 L67.2 605.5 L67.2 582.5 L139.7 566.3 L242.3 566.3 L314.8 582.5 Z M67.2 582.5 L67.2 605.5 L139.7 621.7 L242.3 621.7 L314.8 605.5 L314.8 582.5 L314.8 626.5 L314.8 649.5 L242.3 665.7 L139.7 665.7 L67.2 649.5 L67.2 626.5 Z"/></g><path class="wv-edge" d="M194 133.1 L201.1 114.2 L234.2 105.2 L294.5 111.3 L298 230 L194.5 230 Z"/></g></g>
+<g transform="translate(7 -9) rotate(-5 298 190.2)"><g clip-path="url(#fig-water-vein-b-u)"><path class="wv-stone" d="M194 133.1 L201.1 114.2 L234.2 105.2 L294.5 111.3 L298 230 L194.5 230 Z"/><path class="wv-hi" d="M201.1 114.2 L234.2 105.2 L294.5 111.3 L267.3 117 Z"/><path class="wv-sh" d="M267.3 117 L294.5 111.3 L298 230 L267.3 230 Z"/><g transform="translate(203.8 91.8) scale(0.2)"><path class="wv-murti" d="M124 474 C120 462 108 452 100 446 C92 449 84 444 82 432 L80 300 C79 287 74 279 72 268 C70 242 78 222 90 210 C98 202 106 197 114 194 C112 170 118 150 132 138 C150 125 210 123 228 135 C244 147 251 170 250 194 C262 200 272 214 278 228 C285 244 286 258 284 270 C282 280 279 290 279 300 L276 432 C276 443 268 449 262 446 C254 452 246 462 243 474 Z M124 462 L125 548 C150 556 220 556 245 548 L243 462 Z M282.4 541.2 L228.3 554.2 L151.7 554.2 L97.6 541.2 L97.6 522.8 L151.7 509.8 L228.3 509.8 L282.4 522.8 Z M97.6 522.8 L97.6 541.2 L151.7 554.2 L228.3 554.2 L282.4 541.2 L282.4 522.8 L282.4 546.8 L282.4 565.2 L228.3 578.2 L151.7 578.2 L97.6 565.2 L97.6 546.8 Z M314.8 605.5 L242.3 621.7 L139.7 621.7 L67.2 605.5 L67.2 582.5 L139.7 566.3 L242.3 566.3 L314.8 582.5 Z M67.2 582.5 L67.2 605.5 L139.7 621.7 L242.3 621.7 L314.8 605.5 L314.8 582.5 L314.8 626.5 L314.8 649.5 L242.3 665.7 L139.7 665.7 L67.2 649.5 L67.2 626.5 Z"/></g><path class="wv-edge" d="M194 133.1 L201.1 114.2 L234.2 105.2 L294.5 111.3 L298 230 L194.5 230 Z"/></g></g>
+<path class="wv-vein wv-thin" d="M192 200.2 Q246 182.2 302 194.2"/>
+<path class="wv-crack" d="M192 200.2 Q246 182.2 302 194.2"/>
+<path class="wv-steel" d="M79.4 62 L84.6 62 L83.4 106 L80.6 106 Z"/>
+<path class="wv-steel" d="M243.4 62 L248.6 62 L247.4 106 L244.6 106 Z"/>
+<text class="lab" x="164" y="254" text-anchor="middle">the same pressure of work on both;</text>
+<text class="lab" x="164" y="269" text-anchor="middle">the vein runs at the murti’s neck</text>
+<path class="wv-hill" d="M12 372 Q80 296 150 300 Q190 303 214 372 Z"/>
+<path class="wv-water" d="M140 304 Q134 322 146 336 Q156 350 148 370"/>
+<text class="lab strong" x="224" y="318">the carver’s likeness:</text>
+<text class="lab" x="224" y="334">water on a hill</text>
+<text class="lab" x="224" y="349">must flow somewhere</text>
 </svg></div>
 <div class="fig-notes">
-<div><h4>A channel in the stone</h4><p><span class="s" data-src="8493a4b2">The carver explained a water vein in the stone as a water channel, like the path water gathering on a hill must find to flow away.</span></p></div>
-<div class="keep"><h4>Read further</h4><p>A piece broken along a vein is rejoined in <a class="kv-figref inline" href="#fig-repairs" data-fig-ref></a>, and a vein found before carving in <a class="kv-figref inline" href="#fig-slice-block" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>A channel in the stone</h4><p><span class="s" data-src="8493a4b2">The carver explained a water vein in the stone as a water channel, like the path water gathering on a hill must find to flow away.</span></p></div>
+<div class="keep"><h4>In Varanasi, the vein is the design</h4><p><span class="s" data-src="4eb7ab32">Varanasi’s soft stone craft, on its own page, is famous for designs made with the natural veins of the stone.</span></p></div>
+<div class="keep"><h4>Read further</h4><p>A piece broken along a vein is rejoined in <a class="kv-figref inline" href="#fig-repairs" data-fig-ref></a>; a vein found before carving, in <a class="kv-figref inline" href="#fig-slice-block" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
@@ -175,29 +283,23 @@
 <p class="chart-dek"><span class="s" data-src="6010b815">The GI journal says serpentine, the soft green stone got from kenthumundi, looks solid grey at first but turns translucent green when worked or washed.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-wet-test-st fig-wet-test-sd"><title id="fig-wet-test-st">One stone, four surfaces</title><desc id="fig-wet-test-sd">A swatch of stone in four states. As found, dry: solid grey, the colour hidden under a pale haze. Worked or washed: translucent green. Abraded with emery: its colour brought out, the pattern in its surface revealed and a sheen added. Oiled: in section, oil gone into the surface as a protective layer.</desc>
-<g class="wt-swatch"><rect class="in-koch" x="8" y="8" width="152" height="96"/><rect class="wt-haze" data-wet-haze x="8" y="8" width="152" height="96"/><rect class="wt-edge" x="8" y="8" width="152" height="96"/></g>
-<text class="lab strong" x="8" y="122">As found, dry</text><text class="lab" x="8" y="138">solid grey</text>
-<rect class="in-koch" x="168" y="8" width="152" height="96"/><rect class="wt-edge" x="168" y="8" width="152" height="96"/>
-<text class="lab strong" x="168" y="122">Worked or washed</text><text class="lab" x="168" y="138">translucent green</text>
-<rect class="in-koch" x="8" y="158" width="152" height="96"/><path class="wt-vein" d="M8 186 Q60 170 100 200 Q130 222 160 210 M8 230 Q48 214 90 240 M60 158 Q76 200 120 254"/><rect class="wt-sheen" x="8" y="166" width="152" height="18"/><rect class="wt-edge" x="8" y="158" width="152" height="96"/>
-<text class="lab strong" x="8" y="272">Abraded with emery</text><text class="lab" x="8" y="288">colour, pattern, sheen</text>
-<rect class="in-koch" x="168" y="186" width="152" height="68"/><rect class="wt-oil" x="168" y="186" width="152" height="12"/><rect class="wt-edge" x="168" y="186" width="152" height="68"/><text class="lab" x="168" y="176">in section</text>
-<text class="lab strong" x="168" y="272">Oiled</text><text class="lab" x="168" y="288">oil in the surface</text>
+<div class="fig-drawing"><svg class="in-svg" viewBox="0 0 328 240" data-fit role="img" aria-labelledby="fig-wet-test-st fig-wet-test-sd"><title id="fig-wet-test-st">A stone half wetted: green where wet, grey where dry</title><desc id="fig-wet-test-sd">A rough lump of stone, its outline traced from a chlorite schist specimen. At rest its left half has been wiped wet and shows its green; its right half is dry and solid grey under a pale haze. The colour is the page’s chlorite sample, standing in for serpentine, of which no photograph is held.</desc>
+<clipPath id="fig-wet-test-clip"><path d="M32.2 120.9 L31.9 133.2 L33.9 141.6 L38 148 L38 160 L43.2 173.7 L44.4 184.5 L50.2 189.5 L51.7 193.2 L57.5 197 L88.5 197.6 L100.1 194.4 L127 193.2 L134.5 196.2 L148.8 196.5 L183 202 L214.2 200.2 L224.4 197.6 L229.9 191.2 L248 190 L251.5 187.4 L267.8 185.4 L276.6 181.6 L287.1 172.8 L292.3 159.4 L296.1 141.3 L294.1 119.8 L290.9 113.6 L288.8 100.8 L286.2 97.6 L278.3 63.8 L268.7 54.4 L247.1 50 L228.8 36.9 L222.9 35.2 L205.1 37.5 L160.8 38.4 L144.5 35.8 L106.2 34 L83.8 39 L77.7 41.9 L70.7 50 L70.1 53.2 L64.8 54.7 L51.4 68.1 L48.5 76 L53.8 76.3 L53.8 82.1 L45.6 82.4 L44.4 84.5 L44.4 90.3 L40.3 95.5 L37.1 113.3 Z"/></clipPath><g clip-path="url(#fig-wet-test-clip)"><path class="wt-stone" d="M32.2 120.9 L31.9 133.2 L33.9 141.6 L38 148 L38 160 L43.2 173.7 L44.4 184.5 L50.2 189.5 L51.7 193.2 L57.5 197 L88.5 197.6 L100.1 194.4 L127 193.2 L134.5 196.2 L148.8 196.5 L183 202 L214.2 200.2 L224.4 197.6 L229.9 191.2 L248 190 L251.5 187.4 L267.8 185.4 L276.6 181.6 L287.1 172.8 L292.3 159.4 L296.1 141.3 L294.1 119.8 L290.9 113.6 L288.8 100.8 L286.2 97.6 L278.3 63.8 L268.7 54.4 L247.1 50 L228.8 36.9 L222.9 35.2 L205.1 37.5 L160.8 38.4 L144.5 35.8 L106.2 34 L83.8 39 L77.7 41.9 L70.7 50 L70.1 53.2 L64.8 54.7 L51.4 68.1 L48.5 76 L53.8 76.3 L53.8 82.1 L45.6 82.4 L44.4 84.5 L44.4 90.3 L40.3 95.5 L37.1 113.3 Z"/><path class="wt-streak" d="M35.9 158.1 L167.3 49.6"/><path class="wt-streak" d="M222.5 115.6 L253.3 132.9"/><path class="wt-streak" d="M213.8 72 L242.8 65.4"/><path class="wt-streak" d="M58.6 124.6 L83.7 124.7"/><path class="wt-streak" d="M150.2 89.5 L174.1 94.9"/><path class="wt-streak" d="M71.6 105.4 L95.4 106.5"/><path class="wt-streak" d="M266.8 119.8 L289.7 139.3"/><path class="wt-streak" d="M174.9 109 L193.7 110.6"/><path class="wt-streak" d="M141.7 41.9 L156.2 47.1"/><path class="wt-streak" d="M242.3 95.5 L254.6 121.3"/><path class="wt-streak" d="M144.4 144.2 L155.9 130.3"/><path class="wt-streak" d="M139.7 87.9 L150.3 89.8"/><rect class="wt-gloss" x="31.9" y="40" width="132.1" height="40"/><rect class="wt-haze" data-wet-haze data-x0="31.9" data-w="264.2" x="164" y="20" width="132.1" height="200"/></g><path class="wt-edge" d="M32.2 120.9 L31.9 133.2 L33.9 141.6 L38 148 L38 160 L43.2 173.7 L44.4 184.5 L50.2 189.5 L51.7 193.2 L57.5 197 L88.5 197.6 L100.1 194.4 L127 193.2 L134.5 196.2 L148.8 196.5 L183 202 L214.2 200.2 L224.4 197.6 L229.9 191.2 L248 190 L251.5 187.4 L267.8 185.4 L276.6 181.6 L287.1 172.8 L292.3 159.4 L296.1 141.3 L294.1 119.8 L290.9 113.6 L288.8 100.8 L286.2 97.6 L278.3 63.8 L268.7 54.4 L247.1 50 L228.8 36.9 L222.9 35.2 L205.1 37.5 L160.8 38.4 L144.5 35.8 L106.2 34 L83.8 39 L77.7 41.9 L70.7 50 L70.1 53.2 L64.8 54.7 L51.4 68.1 L48.5 76 L53.8 76.3 L53.8 82.1 L45.6 82.4 L44.4 84.5 L44.4 90.3 L40.3 95.5 L37.1 113.3 Z"/><path class="wt-wipe" d="M164 26 V214"/><text class="lab strong" x="20" y="16">Wetted: green shows</text><text class="lab strong" x="308" y="16" text-anchor="end">Dry: solid grey</text><text class="lab" x="164" y="232" text-anchor="middle">the colour of the chlorite sample stands in</text>
 </svg>
-<div class="wt-ctl"><label for="fig-wet-test-range">Wipe the dry stone with water</label><input id="fig-wet-test-range" type="range" min="0" max="100" step="5" value="0" aria-valuetext="dry"></div>
+<div class="wt-ctl"><label for="fig-wet-test-range">Wipe the stone with water</label><input id="fig-wet-test-range" type="range" min="0" max="100" step="5" value="50" aria-valuetext="half wet"></div>
 </div>
 <div class="fig-notes">
-<div><h4>The splash</h4><p>Carvers splash water on a stone to see its colour before they strike it: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>.</p></div>
-<div><h4>Emery</h4><p><span class="s" data-src="67517f45">The EPCH report says abrading with emery, a stone harder and rougher than the sculpture’s, brings out the colour of the stone, reveals patterns in its surface and adds a sheen.</span></p></div>
-<div><h4>Oil</h4><p><span class="s" data-src="d401d221">Sukhuapada’s carvers traditionally consolidate stone with natural oils such as neem or linseed, which penetrate the surface and make a protective layer against moisture, heat and pollution, a study says.</span></p></div>
-<div class="keep"><h4>The colour drawn</h4><p>No photograph of Odisha serpentine is held, so the swatch is drawn in the page’s chlorite sample, wet and dry. No source the page holds says why water shows the colour.</p></div>
+<div class="keep"><h4>The splash</h4><p>Carvers splash water on a stone to see its colour before they strike it: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Soapstone’s colours</h4><p><span class="s" data-src="6e184adc">In the Dhakotha soapstone cluster of Kendujhar, craftsmen use blackish grey, pink, orange, light green and dark green soapstone.</span> <span class="s" data-src="e243acf1">The Dhakotha study lists soapstone as nonporous, nonabsorbent, a low conductor of electricity, heat resistant, of higher specific heat capacity and resistant to acids and alkalis.</span></p></div>
+<div class="keep"><h4>Emery</h4><p><span class="s" data-src="67517f45">The EPCH report says abrading with emery, a stone harder and rougher than the sculpture’s, brings out the colour of the stone, reveals patterns in its surface and adds a sheen.</span> <span class="s" data-src="061239a4">Once the rough work is over, D’source records of Bhubaneswar, details are carved with finer tools and the stone polished, some stones to shine like a mirror.</span> <span class="s" data-src="4d876a1d">In Mahabalipuram, by its own page, the sculptor carves the ornament and the details of face and figure after polishing has brought out the granite’s own colour.</span></p></div>
+<div class="keep"><h4>Oil and herbs</h4><p><span class="s" data-src="d401d221">Sukhuapada’s carvers traditionally consolidate stone with natural oils such as neem or linseed, which penetrate the surface and make a protective layer against moisture, heat and pollution, a study says.</span> <span class="s" data-src="b4b12419">In some cases, Sharma writes, they use herbal extracts to prevent fungal growth and keep the stone’s texture.</span></p></div>
+<div class="keep"><h4>Water at the bench</h4><p><span class="s" data-src="7db143e9">Mahabalipuram’s carvers, by D’source on that page, sprinkle water often while carving to keep the work from heating.</span></p></div>
+<div class="keep"><h4>The colour drawn</h4><p>No photograph of Odisha’s serpentine is held, so the lump, traced from a chlorite schist specimen, is drawn in the page’s chlorite sample, grey under a dry haze and full where wetted. No source the page holds says why water shows the colour.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 4 surfaces</summary><div class="fig-scroll" role="region" aria-label="The surfaces, as a table" tabindex="0"><table><caption>One stone, four surfaces</caption><thead><tr><th scope="col">Surface</th><th scope="col">What shows</th></tr></thead><tbody><tr><th scope="row">As found</th><td>solid grey</td></tr><tr><th scope="row">Worked or washed</th><td>translucent green</td></tr><tr><th scope="row">Abraded with emery</th><td>colour brought out, patterns revealed, a sheen</td></tr><tr><th scope="row">Oiled</th><td>oil penetrates the surface, a protective layer</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
