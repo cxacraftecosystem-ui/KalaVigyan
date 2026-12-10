@@ -1,20 +1,6 @@
 {
   "schemaVersion": 1,
   "pictures": {
-    "azamgarh-wheat-harvest-field": {
-      "files": [
-        "azamgarh-wheat-harvest-field-500.jpg",
-        "azamgarh-wheat-harvest-field-960.jpg"
-      ],
-      "shows": "Sheaves in a harvested wheat field in Azamgarh district at dusk, 12 June 2010",
-      "author": "Pralhad258",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Farming_in_Azamgarh.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-09",
-      "changes": "cropped to the field, leaving out the people; resized"
-    },
     "bidri-huqqa-base-met": {
       "files": [
         "bidri-huqqa-base-met-500.jpg",
