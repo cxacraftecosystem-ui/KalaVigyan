@@ -1708,5 +1708,58 @@
   "apart": false,
   "byline": "T. N. Mukharji, Indian Museum, Calcutta; Superintendent of Government Printing, India",
   "year": 1895
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.68469/2015.68469.Report-Of-The-First-Indian-Industrial-Conference1905_djvu.txt": {
+  "kind": "conference report",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "The printed report of the First Indian Industrial Conference, Benares, with its papers, from the Indian Press, Allahabad; the archive copy is the Digital Library of India’s",
+  "apart": false,
+  "byline": "Indian Industrial Conference, Indian Press, Allahabad",
+  "year": 1906
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.91170/2015.91170.The-Asiatic-Review-Vol-18-No-54_djvu.txt": {
+  "kind": "journal article",
+  "grade": "B",
+  "group": "Journals and theses",
+  "reason": "An unsigned report in the Arts and Crafts Section of The Asiatic Review, the East India Association’s journal (new series, vol. 18, no. 54, April 1922)",
+  "apart": false,
+  "byline": "The Asiatic Review, London",
+  "year": 1922
+ },
+ "https://archive.org/stream/dli.csl.2379/2379_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "Industries Reorganization Committee, United Provinces; Superintendent, Printing and Stationery, Allahabad",
+  "year": 1934
+ },
+ "https://archive.org/stream/sim_american-ceramic-society-bulletin_1943-05-15_22_5/sim_american-ceramic-society-bulletin_1943-05-15_22_5_djvu.txt": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Journals and theses",
+  "reason": "The American Ceramic Society’s Bulletin, its Ceramic Abstracts abstracting S. S. Das, “Nizamabad pottery”, Transactions of the Indian Ceramic Society 1 (2), 112–22, 1942",
+  "apart": false,
+  "byline": "Bulletin of the American Ceramic Society, vol. 22, no. 5",
+  "year": 1943
+ },
+ "https://archive.org/stream/bk1297/1972%20-Indian%20Archaeology%201971-72%20A%20Review_record%20of%20death%20for%20Nur%20Mahammed%20%281297%29%20-D_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Archaeological Survey of India’s annual review of explorations and excavations",
+  "apart": false,
+  "byline": "Archaeological Survey of India, New Delhi"
+ },
+ "https://archive.org/stream/qona_indian-handicrafts-by-kamala-devi-chattopadhyaya-1963-new-delhi-allied-publishers/Indian%20Handicrafts%20By%20Kamala%20Devi%20Chattopadhyaya%201963%20New%20Delhi%20-%20Allied%20Publishers_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A book by a named author from a named publisher",
+  "apart": false,
+  "byline": "Kamaladevi Chattopadhyaya, Allied Publishers, New Delhi",
+  "year": 1963
  }
 }

@@ -1076,6 +1076,23 @@
         }
       ]
     },
+    "453e3126-8522-4d31-aac6-3687326e1165": {
+      "text": "A United Provinces committee on the reorganisation of industries found that Khurja, Nizamabad and Chunar each made its own style of artistic pottery, with designs, finish and material all unsuitable or unsatisfactory, and put the value of the three centres' production at perhaps no more than a few thousand rupees.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "a49d9615-346a-511b-b69c-f12d83e0541d",
+          "quote": "The present value of the production at all the three centres does not perhaps exceed a few thousand rupees",
+          "locator": "para. 45, Artistic pottery"
+        },
+        {
+          "sourceId": "a49d9615-346a-511b-b69c-f12d83e0541d",
+          "quote": "Khurja, Nizamabad and Chunar specialize in different styles of artistic pottery, but the designs, finish, material are all unsuitable",
+          "locator": "para. 45, Artistic pottery"
+        }
+      ]
+    },
     "6b38f82d-84f8-411a-9ba5-8bfa62243ab1": {
       "text": "A conference paper on Nizamabad's black pottery says its potters, known as Kumhars, are Hindus who use Prajapati as their surname, belonging to the Prajapati community listed among the Other Backward Classes.",
       "field": "OVERVIEW",
@@ -2410,6 +2427,38 @@
           "sourceId": "3052fd6b-0871-5f7e-ba27-ea22ddff3e07",
           "quote": "There were only 4 registered co-operative industrial units, located at Nizamabad,",
           "locator": "Chapter V, Industries, Pottery, lines 6124-6127"
+        }
+      ]
+    },
+    "c966cd7c-3045-43ad-ae35-dda283e04ade": {
+      "text": "The Asiatic Review found Nizamabad pottery among the striking exhibits of the United Provinces at the British Industries Fair in London, beside Moradabad brass and Nagina ebony work, and noted that the Government had set up an emporium at Lucknow for the collection, inspection, sale and export of the provinces' more artistic goods.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6",
+          "quote": "A visit to the British Industries Fair in London this year showed",
+          "locator": "Arts and Crafts Section, Indian Exhibits at the White City"
+        },
+        {
+          "sourceId": "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6",
+          "quote": "have established at Lucknow an emporium for the collection and inspection",
+          "locator": "Arts and Crafts Section, Indian Exhibits at the White City"
+        },
+        {
+          "sourceId": "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6",
+          "quote": "Other striking features were the Nagina ebony work and Nizamabad pottery",
+          "locator": "Arts and Crafts Section, Indian Exhibits at the White City"
+        },
+        {
+          "sourceId": "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6",
+          "quote": "Taking the United Provinces first, we were greatly struck by the Moradabad brass",
+          "locator": "Arts and Crafts Section, Indian Exhibits at the White City"
+        },
+        {
+          "sourceId": "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6",
+          "quote": "sale and export, of the more artistic goods manufactured in these provinces",
+          "locator": "Arts and Crafts Section, Indian Exhibits at the White City"
         }
       ]
     },
@@ -8713,6 +8762,28 @@
         }
       ]
     },
+    "e6bf8517-0123-493a-b560-178e5da04400": {
+      "text": "The United Provinces' industries committee named, among the difficulties of the artistic pottery of Khurja, Nizamabad and Chunar, the inability to make the body less fragile and less porous, and defective designs, appliances and technique, above all in firing temperatures.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "a49d9615-346a-511b-b69c-f12d83e0541d",
+          "quote": "Inability to improve the body composition so as to make the articles less fragile and less porous",
+          "locator": "para. 45 (i)"
+        },
+        {
+          "sourceId": "a49d9615-346a-511b-b69c-f12d83e0541d",
+          "quote": "Defective designs, appliances and technique, particularly in the matter of firing temperatures",
+          "locator": "para. 45 (iii)"
+        },
+        {
+          "sourceId": "a49d9615-346a-511b-b69c-f12d83e0541d",
+          "quote": "Khurja, Nizamabad and Chunar specialize in different styles of artistic pottery, but the designs, finish, material are all unsuitable",
+          "locator": "para. 45, Artistic pottery"
+        }
+      ]
+    },
     "8e3256e9-23d6-5881-8b4d-5bcea6e493b0": {
       "text": "The clay from the local ponds of Nizamabad is rich in mica.",
       "field": "MATERIALS",
@@ -11300,6 +11371,28 @@
         }
       ]
     },
+    "26f18db1-85d3-4934-ab7a-afb6e30ff3c5": {
+      "text": "A note on the industries of the United Provinces, printed in the report of the First Indian Industrial Conference, counts Azamgarh among the districts making art-pottery of some merit, its Nizamabad ware ornamented with designs in silver leaf on a black and, latterly, a reddish-brown surface.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "909d7669-6925-5d48-a8ee-cecf7fd9689c",
+          "quote": "To these may be added Moradabad, Azamgarh, Aligarh, and",
+          "locator": "p. 351, Pottery"
+        },
+        {
+          "sourceId": "909d7669-6925-5d48-a8ee-cecf7fd9689c",
+          "quote": "art-pottery of some merit",
+          "locator": "p. 351, Pottery"
+        },
+        {
+          "sourceId": "909d7669-6925-5d48-a8ee-cecf7fd9689c",
+          "quote": "In the Azamgarh or Nizamabad ware designs in silver leaf on a black, and latterly, reddish-brown surface form an",
+          "locator": "p. 352, Pottery"
+        }
+      ]
+    },
     "01c306d3-503a-4d83-ad56-350a6ad83e28": {
       "text": "A report of the Talukdars' agricultural exhibition at Lucknow found the Azimgarh pottery a monopoly of one family in one village of the district, who would teach no one else, so that buyers had to take what they could get.",
       "field": "HISTORY",
@@ -11549,6 +11642,38 @@
           "sourceId": "caa6c22b-46ba-5908-846f-6f07f1c7b6c8",
           "quote": "According to historical accounts the art of black pottery came from Gujarat. The ancestors of the potters had accompanied Abdul Farah Nizamabadi to the village during the reign of Emperor Alamgarh, 400 years ago.",
           "locator": "paragraph 5, line 6"
+        }
+      ]
+    },
+    "dd8d804d-827b-4c7f-b427-1a682489b6ec": {
+      "text": "Kamaladevi Chattopadhyaya's Indian Handicrafts calls Azamgarh pottery a unique type of Uttar Pradesh, easily breakable but striking, its silvery ornament etched on the dark surface after baking and rubbed in with mercury and tin, an artistic effect sought beyond mere aesthetic shapes.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "93e4a951-ead5-511c-9bd5-9d51a12f9998",
+          "quote": "type is the Azamgarh pottery in Uttar Pradesh. Though easily breakable it",
+          "locator": "Pottery"
+        },
+        {
+          "sourceId": "93e4a951-ead5-511c-9bd5-9d51a12f9998",
+          "quote": "sought to be produced, not content with mere aesthetic shapes",
+          "locator": "Pottery"
+        },
+        {
+          "sourceId": "93e4a951-ead5-511c-9bd5-9d51a12f9998",
+          "quote": "after baking and rubbing into it mercury and tin. Here an artistic effect is",
+          "locator": "Pottery"
+        },
+        {
+          "sourceId": "93e4a951-ead5-511c-9bd5-9d51a12f9998",
+          "quote": "has a striking appearance with a set background in which scintillating",
+          "locator": "Pottery"
+        },
+        {
+          "sourceId": "93e4a951-ead5-511c-9bd5-9d51a12f9998",
+          "quote": "silvery ornamentation is done by etching the pattern on the dark surface",
+          "locator": "Pottery"
         }
       ]
     },
@@ -11926,6 +12051,55 @@
           "sourceId": "cd50576c-cbd9-5002-a366-81058791eaf1",
           "quote": "There is no action from the Govt. till now to ensure a stable clay supply for the artisans. Potter's are relying on the Govt. to provide a solution for this challenge",
           "locator": "Challenges, lines 116-118"
+        }
+      ]
+    },
+    "ae51e53f-3295-4c9a-b8c8-8bd951558335": {
+      "text": "The American Ceramic Society's abstracts record a paper on Nizamabad pottery in the Transactions of the Indian Ceramic Society that described the pottery's history and process of manufacture, listed the ware's defects and advanced precautions and suggestions for its improvement.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "f3ec786f-b0a0-55d5-80f3-32bc0978e538",
+          "quote": "manufacture of the pottery are described. Defects of the ware are listed.",
+          "locator": "Ceramic Abstracts, Art and Archeology"
+        },
+        {
+          "sourceId": "f3ec786f-b0a0-55d5-80f3-32bc0978e538",
+          "quote": "Precautions and suggestions are advanced for the improvement of the ware",
+          "locator": "Ceramic Abstracts, Art and Archeology"
+        },
+        {
+          "sourceId": "f3ec786f-b0a0-55d5-80f3-32bc0978e538",
+          "quote": "The history and the process of",
+          "locator": "Ceramic Abstracts, Art and Archeology"
+        },
+        {
+          "sourceId": "f3ec786f-b0a0-55d5-80f3-32bc0978e538",
+          "quote": "Nizamabad pottery. S.S. Das. Trans. Indian Ceram.",
+          "locator": "Ceramic Abstracts, Art and Archeology"
+        }
+      ]
+    },
+    "9dbdbbef-f89c-475e-97c9-91002cdbad79": {
+      "text": "The Archaeological Survey's annual review records sherds of a fine variety of northern black polished ware collected from the mound at Ghosi, a tahsil headquarters in Azamgarh district.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e676233c-0696-5447-be03-3a16e9d77927",
+          "quote": "N.B.P. WARE, GHOSI, DISTRICT AZAMGARH",
+          "locator": "Explorations and excavations, Uttar Pradesh, item 54"
+        },
+        {
+          "sourceId": "e676233c-0696-5447-be03-3a16e9d77927",
+          "quote": "collected sherds of the N.B.P. Ware of a fine variety from the mound at Ghosi, a",
+          "locator": "Explorations and excavations, Uttar Pradesh, item 54"
+        },
+        {
+          "sourceId": "e676233c-0696-5447-be03-3a16e9d77927",
+          "quote": "Tahsil headquarters, in District Azamgarh",
+          "locator": "Explorations and excavations, Uttar Pradesh, item 54"
         }
       ]
     },
@@ -25829,6 +26003,21 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "a49d9615-346a-511b-b69c-f12d83e0541d": {
+      "title": "Report of the Industries Reorganization Committee, 1934",
+      "authors": [
+        "President J.P. Srivastava",
+        "Member W.L. Stampe",
+        "Member J.L. Sathe",
+        "Member J.C. Donaldson"
+      ],
+      "publisher": "Allahabad, Superintendent Printing and Stationary",
+      "year": 1934,
+      "url": "https://archive.org/stream/dli.csl.2379/2379_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "67b0d98e-2ef3-5417-9798-2b3b2304e0fe": {
       "title": "Black Pottery of Nizamabad, India",
       "authors": [
@@ -26216,6 +26405,18 @@
       "url": "https://censusindia.gov.in/nada/index.php/catalog/30946/download/34127/43626_1961_KHU.pdf",
       "kind": "OTHER",
       "reliability": "B",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "c581ed8e-4dc1-5229-88a7-dfb6cd222eb6": {
+      "title": "The Asiatic Review Vol 18 No 54",
+      "authors": [
+        "Not Available"
+      ],
+      "publisher": null,
+      "year": 1922,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.91170/2015.91170.The-Asiatic-Review-Vol-18-No-54_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
     "e6e00a4b-3c6f-562e-8205-5dc0835bed5b": {
@@ -27000,6 +27201,18 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "909d7669-6925-5d48-a8ee-cecf7fd9689c": {
+      "title": "Report Of The First Indian Industrial Conference(1905)",
+      "authors": [
+        "Not Available"
+      ],
+      "publisher": null,
+      "year": 1906,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.68469/2015.68469.Report-Of-The-First-Indian-Industrial-Conference1905_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "a37267e1-bee2-5de7-94de-6bc0b45fea07": {
       "title": "Papers And Proceedings Of The Talukdars Agricultural Meeting And Exhibition Held At Lucknow, 8th, 9th, And 10th March, 1881",
       "authors": [],
@@ -27016,6 +27229,18 @@
       "publisher": "legitquest.com",
       "year": 2014,
       "url": "https://www.legitquest.com/act/uttar-pradesh-minor-minerals-concession-thirty-seventh-amendment-rules-2014/BEA6",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "93e4a951-ead5-511c-9bd5-9d51a12f9998": {
+      "title": "Indian Handicrafts By Kamala Devi Chattopadhyaya 1963 New Delhi Allied Publishers",
+      "authors": [
+        "Allied Publishers"
+      ],
+      "publisher": null,
+      "year": null,
+      "url": "https://archive.org/stream/qona_indian-handicrafts-by-kamala-devi-chattopadhyaya-1963-new-delhi-allied-publishers/Indian%20Handicrafts%20By%20Kamala%20Devi%20Chattopadhyaya%201963%20New%20Delhi%20-%20Allied%20Publishers_djvu.txt",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
@@ -27040,6 +27265,28 @@
       "publisher": null,
       "year": 1957,
       "url": "https://archive.org/stream/ArtsAndCraftsOfIndiaAndPakistan/Arts%20and%20crafts%20of%20India%20and%20Pakistan_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "f3ec786f-b0a0-55d5-80f3-32bc0978e538": {
+      "title": "American Ceramic Society Bulletin 1943-05-15: Vol 22 Iss 5",
+      "authors": [],
+      "publisher": "American Ceramic Society",
+      "year": 1943,
+      "url": "https://archive.org/stream/sim_american-ceramic-society-bulletin_1943-05-15_22_5/sim_american-ceramic-society-bulletin_1943-05-15_22_5_djvu.txt",
+      "kind": "PAPER",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "e676233c-0696-5447-be03-3a16e9d77927": {
+      "title": "BK 1297 -Indian Archaeology 1971-72 A Review_record of death for Nur Mahammed",
+      "authors": [
+        "ASI Deshpande"
+      ],
+      "publisher": null,
+      "year": 1972,
+      "url": "https://archive.org/stream/bk1297/1972%20-Indian%20Archaeology%201971-72%20A%20Review_record%20of%20death%20for%20Nur%20Mahammed%20%281297%29%20-D_djvu.txt",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
