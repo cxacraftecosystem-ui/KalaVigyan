@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "site": "https://kalavigyan.vercel.app",
-  "read": "2026-12-09",
+  "read": "2026-12-10",
   "pages": [
     {
       "slug": "Konark-Stone-Carving",
@@ -46,6 +46,18 @@
         }
       ]
     },
+    "82a300d8-e63d-45bf-bcf8-a145af1ec633": {
+      "text": "A Balasore carver who leads a team on large works said in the Centre's expert–artisan session that directions are given by the master while the figure is shaped, otherwise it might go crooked, a chunk chip off or a piece break.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "Directions are given by the swami, otherwise it might get crooked, a chunk might chip off, or a piece might break off while working.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        }
+      ]
+    },
     "e5af9bbd-5cdb-4a8b-aaa6-8122b3fa5168": {
       "text": "A Dhakotha sculptor said only a few dozen people were still in the profession, and another said many artisans had switched to daily-wage labour owing to poor revenue.",
       "field": "OVERVIEW",
@@ -84,6 +96,23 @@
           "sourceId": "5a1b8be3-9047-5d88-aef2-c0a0d235cabe",
           "quote": "\"The customer squirms at high prices of hand-sculpted local products, so we offer them plaster-of-paris replicas that come at half the price. Naturally, they go for the cheaper ones.",
           "locator": "paragraph 3"
+        }
+      ]
+    },
+    "b619ebac-7273-4da3-8e87-96857840d487": {
+      "text": "A background note on silicosis from India's National Human Rights Commission proposes that every state form a separate Silicosis Board like the one set up by the Government of Orissa, since silicosis is a compensable injury.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "0b52a84a-284e-5628-8af1-6198234778ae",
+          "quote": "Therefore a separate Silicosis Board similar to the one set up by the Government of Orissa may be formed in every State.",
+          "locator": "lines 268-270"
+        },
+        {
+          "sourceId": "0b52a84a-284e-5628-8af1-6198234778ae",
+          "quote": "Silicosis is a compensable injury enlisted under the ESI Act and the Workmen's' Compensation Act.",
+          "locator": "lines 267-268"
         }
       ]
     },
@@ -440,6 +469,28 @@
         }
       ]
     },
+    "3f725e25-5f16-49f8-ae98-4027d9e59a1c": {
+      "text": "An Odisha stone carver at the Centre's workshop said carvers need the new stone-cutting machines but lack experience of them, because carving by hand has formed their habit, so taking up a machine needs instruction and a master guru.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
+          "quote": "So for that experience, a master guru is necessary.",
+          "locator": "6:18–7:02"
+        },
+        {
+          "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
+          "quote": "ता बाबू जने आमुको टिके अनुभवता कम अछि। जेहेतु आमे हाथरा खोदई करि करि अभिस्त बढ़ि जाऊ छी।",
+          "locator": "6:18–7:02"
+        },
+        {
+          "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
+          "quote": "Regarding that, our experience is a bit lacking. Because by continuously carving by hand, our habit has formed. So if we take up a machine, we will have to undergo instruction.",
+          "locator": "6:18–7:02"
+        }
+      ]
+    },
     "c2b816cd-5f65-4863-aa9f-50696f09384c": {
       "text": "An Odisha stone carver at the Centre's workshop said carvers wear gloves on their hands, and wear a soft jacket on top when the stone machine is running.",
       "field": "OVERVIEW",
@@ -466,6 +517,28 @@
           "sourceId": "0ecb275f-6fec-5fb7-8833-352d69867215",
           "quote": "Yes, using a mask, uh, using cloth too; putting on a mask, and wrapping cloth over the mask, only after wrapping the cloth can we work in the day shift.",
           "locator": "1:30–2:09"
+        }
+      ]
+    },
+    "1fa1188d-d55b-4622-8854-5ba5bac25133": {
+      "text": "An Odisha stone carver at the Centre's workshop said everyone now works with machines but carvers like him have not learned them and need to be taught, since with machines they could do better work and produce more as work declines.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f4a48375-2293-5c76-8a3f-037d3ac217a8",
+          "quote": "If we had machines, better work would come out for us, and we could produce more.",
+          "locator": "3:53–4:21"
+        },
+        {
+          "sourceId": "f4a48375-2293-5c76-8a3f-037d3ac217a8",
+          "quote": "सब machine काम कर रहे हैं, हम तो सीखे नहीं। हमें सिखाना दरकार, हमें मिलना दरकार। हम यदि ज्यादा-ज्यादा सब मिले, तो हम अच्छा काम और थोड़ा करने चाहते हैं। भी अधिक काम बाहर करें, क्योंकि कम ही जा रहा है काम। Machine-machine होने से हम लोगों के लिए अच्छा काम बाहर आता, अधिक हम production कर पाते।",
+          "locator": "3:53–4:21"
+        },
+        {
+          "sourceId": "f4a48375-2293-5c76-8a3f-037d3ac217a8",
+          "quote": "everyone is working with machines, but we haven't learned. We need to be taught, we need to receive it. If we get more and more of all this, we want to do somewhat better work. Also bring out more work, because work is declining.",
+          "locator": "3:53–4:21"
         }
       ]
     },
@@ -634,6 +707,40 @@
         }
       ]
     },
+    "e49a5fa2-7c97-4f80-ae2e-3e1c7b621659": {
+      "text": "An Odisha stone carver at the Centre's workshop said that for an 8-foot order the stone is cut to size and supplied by large machines, but this costs more, the retail price rises, and clients pull out on hearing it.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "790533c7-b2c0-5e5f-81fd-c4cd823f6631",
+          "quote": "When the expenditure increases, the retail price escalates for us. Consequently, the client says, 'This does not seem good.' No matter how much interest the client had, upon hearing the higher price, they pull out.",
+          "locator": "7:07–7:49"
+        },
+        {
+          "sourceId": "790533c7-b2c0-5e5f-81fd-c4cd823f6631",
+          "quote": "Suppose we have an order for 8 feet, we require that stone to be 8 feet, and they cut and supply it to us. Machines have emerged; large machines have now become common. So through those, we [cut] stone... but it incurs somewhat more cost.",
+          "locator": "7:07–7:49"
+        }
+      ]
+    },
+    "2a2392fd-a212-48e7-84c7-b7c4d7da9075": {
+      "text": "An Odisha stone carver at the Centre's workshop said that when there is no order, pieces are made in soft stone and kept at home, and are sometimes sold at exhibitions.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "76bf951b-968b-5086-8304-d68fb0a6eb4a",
+          "quote": "हाँ, order नहीं, order नहीं तो ठीक है जी, soft stone में काम होगा। इसको कुछ-कुछ बनाएंगे, रखेंगे घर पे। अ, कभी-कभी exhibition होता है, लेकिन exhibition में sale हो जाएगा।",
+          "locator": "10:08–10:23"
+        },
+        {
+          "sourceId": "76bf951b-968b-5086-8304-d68fb0a6eb4a",
+          "quote": "Yes, if there is no order, if there is no order then alright, work is done in soft stone. We make various things from it and keep them at home. Uh, sometimes there are exhibitions, and they get sold in exhibitions.",
+          "locator": "10:08–10:23"
+        }
+      ]
+    },
     "ba226258-d1d1-440f-8087-77ae401a6fc1": {
       "text": "An Odisha stone carver at the Centre's workshop said the hard rubbing of crevice work raises blisters and calluses on the hands and draws blood.",
       "field": "OVERVIEW",
@@ -648,6 +755,23 @@
           "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
           "quote": "Strength is needed, strength is needed; the hand gets blisters, calluses form.",
           "locator": "5:02–5:07"
+        }
+      ]
+    },
+    "8eb6a5ef-6efc-43ac-9c3f-d540d0f15564": {
+      "text": "An Odisha stone carver at the Centre's workshop said the stone comes from Khiching, where loads are also intercepted, and that at retail a 6-foot stone cost 1.5 lakh rupees.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "790533c7-b2c0-5e5f-81fd-c4cd823f6631",
+          "quote": "ଆମର Khiching ରୁ ଆସେ Khiching ରେ ବି ଧରୁଛନ୍ତି ବହୁତ Rate ଖୁଚୁରା ରେ ଗୋଟେ ଛଅ ଫୁଟିଆ ପଥର ଆସିଲା ଦେଢ ଲକ୍ଷ।",
+          "locator": "13:18–13:28"
+        },
+        {
+          "sourceId": "790533c7-b2c0-5e5f-81fd-c4cd823f6631",
+          "quote": "It comes from Khiching. In Khiching too they intercept shipments; the rates are exorbitant—at retail, a 6-foot stone cost 1.5 lakh [rupees].",
+          "locator": "13:18–13:28"
         }
       ]
     },
@@ -967,6 +1091,18 @@
           "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
           "quote": "8. Mayurbhanj Khiching Sukruli 200",
           "locator": "table, row 8"
+        }
+      ]
+    },
+    "f0bf86f4-ef0f-44e6-9ba6-fe24d0f936a1": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says its carvers still begin with a prayer asking Mother Earth's forgiveness for cutting the stone, and for not wasting any stone.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Even today the stone carvers of Bhubaneshwar begin with a prayer that first forgiveness from Mother Earth for cutting the stone and for not wasting the any stone.",
+          "locator": "paragraph 3"
         }
       ]
     },
@@ -1782,6 +1918,33 @@
         }
       ]
     },
+    "41cc6374-2a84-489c-923f-abc2991a494f": {
+      "text": "Odisha's draft Occupational Safety, Health and Working Conditions Rules of 2021 declare the manipulation of stone or any other material containing free silica, when carried on in a factory, a dangerous manufacturing process or operation.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "a183cd33-ad6a-5cd9-bf00-c5d87367cc6c",
+          "quote": "The following draft of certain rules",
+          "locator": "line 7"
+        },
+        {
+          "sourceId": "a183cd33-ad6a-5cd9-bf00-c5d87367cc6c",
+          "quote": "The following operations when carried on in any factory are declared to be dangerous manufacturing processes or operations under Section 82 of the code:",
+          "locator": "lines 1582-1584"
+        },
+        {
+          "sourceId": "a183cd33-ad6a-5cd9-bf00-c5d87367cc6c",
+          "quote": "Odisha Occupational Safety, Health and Working Conditions Rules, 2021.",
+          "locator": "line 41"
+        },
+        {
+          "sourceId": "a183cd33-ad6a-5cd9-bf00-c5d87367cc6c",
+          "quote": "xv. Manipulation of stone or any other material containing free silica.",
+          "locator": "line 1605"
+        }
+      ]
+    },
     "b6c996b6-2de4-435c-819d-5c31196a35f3": {
       "text": "Odisha's two-year stone carving training took 10 trainees a batch, the diagnostic study says, and a carver at the Centre's meeting recalled ten children joining every year.",
       "field": "OVERVIEW",
@@ -2502,6 +2665,28 @@
         }
       ]
     },
+    "b7372b37-ec7c-4dca-bd35-0551d4561f79": {
+      "text": "The diagnostic study of Bhubaneswar's stone carving cluster says stone of the required quality and quantity does not arrive in time, and units do not get the large stones they choose, which could make larger statues fetching better prices.",
+      "field": "OVERVIEW",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
+          "quote": "The production units do not get large size stones",
+          "locator": "line 858"
+        },
+        {
+          "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
+          "quote": "The raw materials of required quality and quantity are not available in time",
+          "locator": "line 857"
+        },
+        {
+          "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
+          "quote": "according to their choice which can be used for larger statues fetching better price.",
+          "locator": "line 859"
+        }
+      ]
+    },
     "1f556426-bf2a-4eb7-841b-789535f2993b": {
       "text": "The diagnostic study puts the state's stone carving artisans at 5620, with production of 688.26 lacs a year, and says the Directorate of Handicrafts identified stone carving as a craft with development potential.",
       "field": "OVERVIEW",
@@ -2677,6 +2862,45 @@
         }
       ]
     },
+    "c68b1ba2-cba5-4a3d-b2ea-d537400d0b2b": {
+      "text": "A Puri carver at the Centre's workshop counted four steps after the sketch: chiselling from one side, taking measurements again, laying the ornamental foundation, and making the fine ornaments of the design.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "Third, we will do ornamental foundation.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        },
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "Fourth design, we will make fine ornaments. We will work like this.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        },
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "So after chiseling, there is one, two, three, four like this. One side we chisel with a chisel. Again, we will take measurements.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        },
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "Like this, from one side we have to carve with the tagi, again uh uh uh taku will do measurement.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        }
+      ]
+    },
+    "8dac3ee7-7c8c-49bf-adb0-3358ab684161": {
+      "text": "A Puri carver at the Centre's workshop said that when a chisel's sharpness is lost it goes back to the sharpening stone, the ghasa.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "76bf951b-968b-5086-8304-d68fb0a6eb4a",
+          "quote": "And when the sharpness is lost, then on the sharpening stone... yes, yes, on ghasa (grinding). Just like that.",
+          "locator": "8:43–9:17"
+        }
+      ]
+    },
     "22b9dc08-3326-45ed-a1b5-86669715ef4d": {
       "text": "A study of Sukhuapada says the sheni, or chisel, comes in varieties for different intricate designs, among them gunati, dangi, muna, patuli, gunta and bambu sheni, the gunta sheni being used in stone cutting.",
       "field": "PROCESS",
@@ -2808,6 +3032,18 @@
         }
       ]
     },
+    "7a5b458c-a226-4118-a685-6bdb39104d45": {
+      "text": "An Odisha stone carver at the Centre's workshop said a mistake shows in the ornaments carved as small circular patterns along a drawn line: if a single bead or curve breaks off in the row, anyone would notice something is lacking.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "be45186b-42cb-5a22-99ff-3ec137a19f20",
+          "quote": "because we draw a line and carve ornaments in small circular patterns along it—so as circular patterns follow in a row, if a single bead or curve breaks off in between, even you would notice that something is lacking.",
+          "locator": "9:08–9:32"
+        }
+      ]
+    },
     "d52bf167-0909-4ffe-a711-aeeb82665d7b": {
       "text": "An Odisha stone carver at the Centre's workshop said a murti's ornaments and its garments take more time and are difficult, and are done with fine, slender tools.",
       "field": "PROCESS",
@@ -2858,6 +3094,21 @@
           "sourceId": "dc2a8e24-e827-559b-a34c-08b65b9b83a5",
           "quote": "using a hammer—and for soft stone, look, a wooden mallet is used. When it is hard stone, then another hammer is used—and this is a tagi (single-bevel chisel).",
           "locator": "9:07–11:15"
+        },
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Wooden Hammer: To hammer the Chesil while carving the stone.",
+          "locator": "paragraph 2"
+        },
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Iron Hammer: A tool used to carve hard stone in a vast area.",
+          "locator": "paragraph 3"
+        },
+        {
+          "sourceId": "75d306f8-1007-5154-a395-fbbc9cb5449d",
+          "quote": "While martula is a conventional iron hammer, a thuk-thuki or wooden mallet is used for working on softer stone and for intricate sections of the motifs.",
+          "locator": "paragraph 6"
         }
       ]
     },
@@ -3149,6 +3400,23 @@
         }
       ]
     },
+    "5dc81a87-4f31-4ba5-aca0-1f0ccd4011dd": {
+      "text": "An Odisha stone carver at the Centre's workshop, showing a figure, said a waist belt is first marked on the stone left standing, each design is then carved into it slowly, and sandpaper rubbed little by little makes it flat and smooth.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "542c4eb4-205b-5ca4-b223-5a6678f43fd2",
+          "quote": "This is a waist belt. That is, a belt tied around the waist; we have marked this waist belt here.",
+          "locator": "6:16–6:54"
+        },
+        {
+          "sourceId": "542c4eb4-205b-5ca4-b223-5a6678f43fd2",
+          "quote": "We marked it, and after carving all this out slowly, we will start carving each design on it. After finishing that, then there is sandpaper. With the help of this sandpaper, this paper, by rubbing it little by little like this, we will make it flat and smooth.",
+          "locator": "6:16–6:54"
+        }
+      ]
+    },
     "0451d4a5-a54e-587b-acaf-c97ce35736dd": {
       "text": "As filed, the GI application stated that computer-controlled cutters cannot yet improve upon works finished by hand.",
       "field": "PROCESS",
@@ -3192,6 +3460,83 @@
           "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
           "quote": "Artisan: No sir, it is not available in the market. It is right there where the blacksmiths work. They make it from blacksmiths. They make it, but we sit near them and whatever requirement we have, we tell them, sit near them and do it.",
           "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        }
+      ]
+    },
+    "6a56bf6e-c664-46d1-815f-725a86a02a37": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving calls the most interesting part of the creative process the moment when the artist chooses the stone piece to work on.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "The most interesting part of the creative process is when the artist chooses the stone piece to work on.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
+    "d8eff96b-1829-4d96-aced-c4436198c36c": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says rock is split by hammering metal chisels into it in a straight line at intervals and pouring water on it, so that the change between night and day temperatures splits it along the line.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Metal chisels are hammered in a straight line into the rock at intervals. Water is poured on to the rock to wet the stone. The change in night and day temperatures causes contraction and expansion and the rock gradually slits along the straight spike lines into the required shapes.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
+    "061239a4-e7a1-4119-89a7-7fe5911a2797": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says that once the rough work is over, details are carved with finer tools and the stone is polished, some stones to shine like a mirror.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Once the rough work is over, details are carved with finer tools and then the stone is polished. Some stones can be polished to shine like a mirror.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
+    "55f75063-ed03-42f8-938e-6b9358e4f62b": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says the stone is selected after checking whether any cracks exist, and only then is the basic shape identified.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Once the stone is selected by calculating and checking if any cracks exist, the basic shape is identified by the artesian keeping his concept in mind.",
+          "locator": "paragraph 3"
+        }
+      ]
+    },
+    "9984b9e5-3a7d-46ee-bc90-cde9443b3c5f": {
+      "text": "D'source's list of the Bhubaneswar carvers' tools and materials includes a red oxide solution with which stencils are drawn on the stone's surface before carving.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Red oxide solution: The stencils are drawn on the surface of the stone using red oxide solution, before carving.",
+          "locator": "paragraph 18"
+        }
+      ]
+    },
+    "967aae98-aa75-4660-8cc3-f75b0349a244": {
+      "text": "D'source's list of the Bhubaneswar carvers' tools includes a drilling machine, a spinning tool used to carve out the fine folding of the stone, and automated cutting machines for the bigger blocks.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Cutting Machine: Different types of automated cutting machines are used to cut the bigger stone blocks.",
+          "locator": "paragraph 6"
+        },
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Drilling Machine: A spinning tool used to carve out fine folding of the stone.",
+          "locator": "paragraph 7"
         }
       ]
     },
@@ -3275,6 +3620,59 @@
           "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
           "quote": "Then there is diamond tool, for hard stone work we order diamond tools from outside, get them delivered, and work with them slowly. It takes time, a lot of time. We do it slowly, slowly, taking four to five days. For hair, face, ears, it takes about seven to eight days.",
           "locator": "Recording 1, Verbatim English Dialogue"
+        }
+      ]
+    },
+    "3024d7bd-13d7-4ce7-b0b2-0eac59b182fb": {
+      "text": "In the Centre's expert–artisan session a hard-stone carver's step was rendered as matha, smoothing with a diamond, after which the piece is rubbed by hand, matha meaning cleaning it up.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "Diamond le matha bhi jaye (Diamond smoothing is also done), after matha (smoothing) it is rubbed with hands, and matha means cleaning it up.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        }
+      ]
+    },
+    "440342ef-f34f-4a7f-b250-80941a8d277a": {
+      "text": "In the Centre's expert–artisan session an Odisha stone carver said polishing is done by rubbing the piece with a polishing stone, a sandy stone ordered from outside.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "Polishing, polishing. There is a polishing stone ordered from outside, a sandy stone, and it is rubbed with that stone.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        }
+      ]
+    },
+    "2c47c1f6-0eca-47a4-863b-355f0ce21197": {
+      "text": "In the Centre's field meeting a Puri carver said the polish adds no colour to soft stone, it only polishes, and light sandpaper over it gives some more shine.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "After polishing, there is no color, it just gets polished.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        },
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "After polishing, we put some light sandpaper over it. After putting it, this gets some more shine.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        }
+      ]
+    },
+    "7cf25bf3-d518-435a-aab6-eaac7a237744": {
+      "text": "In the Centre's field meeting a Puri carver who works in both wood and stone said there is no difference between the two and the tools are also the same.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "Wood and stone, there is no difference between wood and stone. The tools are also the same.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
         }
       ]
     },
@@ -3427,9 +3825,24 @@
       "page": "Konark-Stone-Carving",
       "citations": [
         {
+          "sourceId": "d0afe802-a459-523a-ab9e-cff302960804",
+          "quote": "Whether the stone is hard or soft a sort of outline is first drawn on the stone which is already cut to the appropriate size. Once the outline is incised indicating the shape, the final figure is brought out by removing the unwanted portions.",
+          "locator": "paragraph 6"
+        },
+        {
+          "sourceId": "75d306f8-1007-5154-a395-fbbc9cb5449d",
+          "quote": "An outline of the figure is drawn on the stone after it is cut as a block of the required size. The outline is incised to mark the shape of the motif. The figure is then carved out by removing the redundant portions with the chisel.",
+          "locator": "paragraph 7"
+        },
+        {
           "sourceId": "2b86a4b3-3a78-568e-8f36-dbbda01e9755",
           "quote": "The process of doing is the basic design is traced on the stone and it is given a crude shape. The final carving is then carried out and the items are polished.",
           "locator": "G.I. Application Number 87, (J) Method of production, p. 61"
+        },
+        {
+          "sourceId": "b7c84201-0f35-50fc-a57c-ab404c273e36",
+          "quote": "Whether the stone is hard or soft, a sort of outline is first drawn on the stone which has already been cut to the appropriate size beforehand.Once the outline is incised indicating the shape, the final figure is brought out by removing the unwanted portions.",
+          "locator": "paragraph 11"
         }
       ]
     },
@@ -3442,6 +3855,23 @@
           "sourceId": "2b86a4b3-3a78-568e-8f36-dbbda01e9755",
           "quote": "Muscular definitions are further improved. Finally, all surfaces are meticulously finished.",
           "locator": "G.I. Application Number 87, (J) Method of production, Process, p. 61"
+        }
+      ]
+    },
+    "5ed98bd1-c086-415f-b685-f17c02cc2fa3": {
+      "text": "In the transcription of the Centre's expert–artisan session, the Puri carver's line on the sandstone used for sharpening says the sand coming out of the soft stone destroys the tool's sharpness completely, and it is then shone again with water.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "तो बालू लगने से वो बिल्कुल शार्प नष्ट हो जाएगा।",
+          "locator": "Recording 1, Authentic Spoken Transcript (Native Script)"
+        },
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "In between, sand comes out from inside the stone, inside the soft stone. So due to the sand, it becomes completely blunt and ruined. Then again we do shining in it by pouring water.",
+          "locator": "Recording 1, Verbatim English Dialogue"
         }
       ]
     },
@@ -3471,6 +3901,28 @@
           "sourceId": "2985919b-782c-55c3-bac5-2739c0dd56e1",
           "quote": "Whether the stone is hard or soft a sort of outline is first drawn on the stone which is already cut to the appropriate size. Once the outline is incised indicating the shape, the final figure is brought out by removing the unwanted portions.",
           "locator": "paragraph 2"
+        }
+      ]
+    },
+    "b3bd97fb-1dfe-45f6-bf75-bb40312b2085": {
+      "text": "Odisha stone carvers at the Centre's workshop said larger works in harder stone are carved standing up, and a big piece cannot be rotated, while smaller pieces of two or three feet are carved sitting, a small one turned in the hand, one carver sitting on a peedha.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "Peedha, just peedha. Sitting on the peedha, we do this also.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        },
+        {
+          "sourceId": "c0559ed0-aa3e-5ad2-ad71-0a740305f0ea",
+          "quote": "this is made by standing. This cannot be rotated. If it is a small one, we can rotate it with this hand and sit in one place and do it. But this is big, we cannot do anything. So then below, you rotate it yourself and do it.",
+          "locator": "Meeting 1, 14 November 2026, B. Edited English transcript"
+        },
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "For harder stones, larger works require standing up. For smaller works, you have to sit down—whether it's two or three feet—you have to sit and work.",
+          "locator": "Recording 1, Verbatim English Dialogue"
         }
       ]
     },
@@ -3598,6 +4050,23 @@
         }
       ]
     },
+    "1e6ee0fe-4a58-4950-b518-f47311061d3d": {
+      "text": "The EPCH report on the Bhubaneswar project says diamond pads mounted on water-cooled rotary air or electric sanders speed the finishing.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Also diamond pads mounted on water",
+          "locator": "line 533"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "cooled rotary air or electric sanders speed the finishing process.",
+          "locator": "line 534"
+        }
+      ]
+    },
     "0b2b9374-0d05-5676-b467-a9c243c6e7c4": {
       "text": "The EPCH report on the Bhubaneswar project says finer detailing takes up the majority of the carving time.",
       "field": "PROCESS",
@@ -3607,6 +4076,104 @@
           "sourceId": "f44ef485-6b9f-517a-9e79-42c96a55ce14",
           "quote": "Finer detailing takes up majority of the time of carving.",
           "locator": "important craft in this region"
+        }
+      ]
+    },
+    "40d6e32f-39d5-4ba1-8864-03bad3e3d5d5": {
+      "text": "The EPCH report on the Bhubaneswar project says powered pneumatic hammers place many thousands of impacts a minute on the end of the tool, letting the carver shave the stone with a smooth, consistent stroke.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Powered pneumatic hammers make the hard work easier. Progress",
+          "locator": "line 638"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "type of tool creates the ability to 'shave' the stone, providing a smooth and",
+          "locator": "line 642"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "as Cuturi) place many thousands of impacts per minute upon the end of the",
+          "locator": "line 640"
+        }
+      ]
+    },
+    "2d32c27e-672c-48dd-aa6c-cc8a55c5a16f": {
+      "text": "The EPCH report on the Bhubaneswar project says roughing out begins by knocking off large portions of stone with a point chisel, a hefty steel bar pointed at one end, and a pitching tool, a wedge-shaped chisel with a broad flat edge that splits the stone, both used with a mason's driving hammer.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "piece of steel with a point at one end and a broad striking surface at the",
+          "locator": "line 567"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "in combination with a masons driving hammer.",
+          "locator": "line 570"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "The pitching tool is useful for splitting",
+          "locator": "line 568"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "process. For this task s/he may select a point chisel, which is a long, hefty",
+          "locator": "line 566"
+        }
+      ]
+    },
+    "eec18b15-4c8e-439a-bb8b-6b58cf90945f": {
+      "text": "The EPCH report on the Bhubaneswar project says stone point tools rough out the surface, claw tools remove the peaks and troughs the earlier tools leave, and nickers split a stone by progressive strikes along a traced line until it breaks.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Stone point tools are used to rough out the surface of the stone.",
+          "locator": "line 632"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Stone claw tools are used to remove the peaks and troughs left from the",
+          "locator": "line 633"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Stone nickers are used to split stones by tracing a line along the stone",
+          "locator": "line 636"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "with progressive strikes until the stone breaks along the line.",
+          "locator": "line 637"
+        }
+      ]
+    },
+    "de193ae0-5634-4079-b764-949c7ad1c5c2": {
+      "text": "The EPCH report on the Bhubaneswar project says the carver must strike the end of the tool accurately, since the smallest miscalculation can damage the stone and the sculptor's hand.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "the stone, not to mention the sculptor's hand.",
+          "locator": "line 504"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "strike the end of the tool accurately; the smallest miscalculation can damage",
+          "locator": "line 503"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "He must be careful to",
+          "locator": "line 502"
         }
       ]
     },
@@ -3636,6 +4203,28 @@
           "sourceId": "f44ef485-6b9f-517a-9e79-42c96a55ce14",
           "quote": "Sanding is done on the structure to smooth the edges and to remove all the file marks. This can be carried out manually using a sand paper or same can be imposed on a smoothening plate.",
           "locator": "important craft in this region"
+        }
+      ]
+    },
+    "7a9fe33e-cb1a-4fc4-874c-6afcf256386a": {
+      "text": "The EPCH report says that in Bhubaneswar students of stone carving start with statues of the Buddha, trying to perfect complex hand gestures and facial expressions reflecting different mudras.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "students of stone carving start with his statues,trying to perfect complex hand gestures",
+          "locator": "line 286"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "In this land of the Buddha,even today",
+          "locator": "line 285"
+        },
+        {
+          "sourceId": "b633d3ab-13e7-5993-9c4f-59d3b4193f3d",
+          "quote": "Bhubaneswar is still a rich hub of stone carvings on sandstone.",
+          "locator": "line 278"
         }
       ]
     },
@@ -3672,6 +4261,23 @@
           "sourceId": "2b86a4b3-3a78-568e-8f36-dbbda01e9755",
           "quote": "every block of stone or marble demands a slightly different approach to the next piece because of its own unique nature.",
           "locator": "G.I. Application Number 87, (J) Method of production, p. 61"
+        }
+      ]
+    },
+    "0b704f58-e6bf-45d0-a5f7-0894b8b045ae": {
+      "text": "The Times of India reported that a Sukhuapada sculptor working on Ayodhya's Ram Mandir had carved out an elephant statue within a week.",
+      "field": "PROCESS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "53faff10-c039-5f7c-a17c-bc00ce2627c1",
+          "quote": "Sujit Maharana (38) has carved out an elephant statue within a week.",
+          "locator": "paragraph 12"
+        },
+        {
+          "sourceId": "53faff10-c039-5f7c-a17c-bc00ce2627c1",
+          "quote": "Like Subham, many other sculptors from Sukhuapada, located on the foothills of the Buddhist site of Lalitgiri, are working in Ayodhya since the past eight months.",
+          "locator": "paragraph 10"
         }
       ]
     },
@@ -3789,6 +4395,16 @@
           "sourceId": "30976c10-c037-5ca5-ac94-95072291cb3d",
           "quote": "Turning and polishing with a wooden lathe called Kunda, the craftsmen produce beautiful polished plates (thali), containers (gina, pathuri), cups and glasses.",
           "locator": "paragraph 12"
+        },
+        {
+          "sourceId": "b7c84201-0f35-50fc-a57c-ab404c273e36",
+          "quote": "Following the simple process of turning and polishing by using a local wooden lathe called Kunda, the craftsmen produce beautiful polished plates (Thali), containers (Gina, Pathuri), cups and glasses.",
+          "locator": "paragraph 14"
+        },
+        {
+          "sourceId": "75d306f8-1007-5154-a395-fbbc9cb5449d",
+          "quote": "Traditional stoneware utensils and bowls are produced by a simple process of turning & polishing on a kunda or lathe.",
+          "locator": "paragraph 11"
         }
       ]
     },
@@ -4154,6 +4770,18 @@
         }
       ]
     },
+    "b19d4e24-b4df-4308-abf2-3314c5b1508e": {
+      "text": "A Baleswar carver at the Centre's workshop named her repair materials: Araldite, fabric oil, and for soft stone a cut-paste adhesive.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
+          "quote": "Araldite, and we also use fabric oil. In soft stone, cut-paste is applied. We use this adhesive.",
+          "locator": "21:00–21:14"
+        }
+      ]
+    },
     "53987351-1a84-4131-9ff7-d699c51a3160": {
       "text": "A CBRI investigation found the Konark temple's block-type foundation 10.82 m deep, of layered Khandalite and Laterite stones over a dense sand stratum a further 11.5 m deep, 22.32 m in all.",
       "field": "MATERIALS",
@@ -4421,8 +5049,18 @@
       "citations": [
         {
           "sourceId": "d02ae82b-ab36-55e7-a163-9781f444baf1",
+          "quote": "No, no, this is solely diamond. This is different. This stone is different. But its joint welding has been done with brass.",
+          "locator": "4:47–4:56"
+        },
+        {
+          "sourceId": "d02ae82b-ab36-55e7-a163-9781f444baf1",
           "quote": "There is one thing we get that is not available here, but is available in Rajasthan: diamond tools. Diamond—brass brazing has been done in the middle of it, and small diamond particles are attached to it.",
           "locator": "4:10–4:45"
+        },
+        {
+          "sourceId": "f2e729d4-1dc7-51a6-a977-3dccc963a5fc",
+          "quote": "Tools from Rajasthan: With a diamond tip which helps in easy carving.",
+          "locator": "paragraph 4"
         }
       ]
     },
@@ -4512,6 +5150,35 @@
           "sourceId": "dc2a8e24-e827-559b-a34c-08b65b9b83a5",
           "quote": "There is a huge difference. What we used to get at least 15 to 20 years ago, that kind of stone is not available anymore.",
           "locator": "7:26–7:35"
+        }
+      ]
+    },
+    "07d6b8bd-8472-459a-848b-8bac6201c677": {
+      "text": "An Odisha stone carver at the Centre's workshop said the very beautiful stone that was once available has not vanished from the hills but is not extracted since the government's crackdown, and that stone does not come anymore.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "76bf951b-968b-5086-8304-d68fb0a6eb4a",
+          "quote": "नाहीं, न थीबो ना, थीबो पत्थर, थीबो ना। ताकू काडू नाहांती। ये से-- से बहुत सुंदर पत्थर थिला। एबे से पत्थर आउ आसुनी।",
+          "locator": "19:12–19:31"
+        },
+        {
+          "sourceId": "76bf951b-968b-5086-8304-d68fb0a6eb4a",
+          "quote": "did it vanish completely? No, wouldn't it be there, stone must be there, won't it be there? They are not extracting it. That was—that was very beautiful stone. Now that stone does not come anymore.",
+          "locator": "19:12–19:31"
+        }
+      ]
+    },
+    "8cca3962-8ffa-4818-bc34-1c63133e194c": {
+      "text": "An Odisha stone carver at the Centre's workshop said vehicle-loads of stone arrive and lie piled up, and a stone's structural grain or defect reveals itself only after it is sized, for not every stone can be sculpted.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "790533c7-b2c0-5e5f-81fd-c4cd823f6631",
+          "quote": "Numerous stones arrive, vehicle-loads of stone arrive and lie piled up. And after we size them, the stone's structural grain or defect reveals itself. Not every stone can be sculpted.",
+          "locator": "10:14–11:22"
         }
       ]
     },
@@ -4721,6 +5388,18 @@
         }
       ]
     },
+    "edb33abe-6c79-4f32-ad0e-d9406b4b8cf4": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says soft soapstone allows gentle, intricate carving, whereas sandstone, a fragile sedimentary rock of fine flattened sands and grains in layers, breaks easily and has to be touched with extreme care.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Soft soap stone allows for gentle, intricate carving whereas sandstone, a fragile sedimentary rock with layers of fine flattened sands and grains, has to be touched with extreme care as it breaks easily.",
+          "locator": "paragraph 1"
+        }
+      ]
+    },
     "427711a7-eb0a-4e72-b51c-0c338710e01d": {
       "text": "Deplastering showed the Jagannath temple had nine distinct thick layers of plaster, and the cracks and weaknesses found were repaired and replaced with newly carved stones, Patnaik writes.",
       "field": "MATERIALS",
@@ -4811,6 +5490,18 @@
         }
       ]
     },
+    "53f7dea1-58f5-4318-910c-cbb884cf4b91": {
+      "text": "In the Centre's expert–artisan session a Puri carver said the tool for granite is different and requires a diamond, and the session's English rendering has him say that brass is not used.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "b53d0c70-0eb7-55f0-9d18-8787efb219c7",
+          "quote": "The tool for granite is different. This requires a diamond. It's like... brass is not used, it requires a diamond.",
+          "locator": "Recording 1, Verbatim English Dialogue"
+        }
+      ]
+    },
     "3c23fc03-377c-583c-b0fa-8d1ff4b96d62": {
       "text": "In the GI specification, sand paper gives the product its finishing and makes the surface smooth.",
       "field": "MATERIALS",
@@ -4847,6 +5538,35 @@
           "sourceId": "5dc653e2-87db-5fff-92a2-579432f98cd8",
           "quote": "Dr Mitra had found through a study that rain water seepage into the closed interiors has been leading to formation of harmful moss due to dampness and this has been resulting in decomposition of khondalite stones used in the monument.",
           "locator": "paragraph 7"
+        }
+      ]
+    },
+    "fdbd30b7-c179-4476-a596-559b259a9f39": {
+      "text": "India's Minerals Yearbook says commercial talc may hold quartz, calcite, dolomite, magnesite, serpentine, chlorite, tremolite and anthophyllite as impurities, so the soft stones the carvers name can occur together in one talcose rock.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "Commercial talc may contain other minerals like quartz, calcite, dolomite, magnesite, serpentine, chlorite, tremolite and anthophyllite as impurities.",
+          "locator": "30-22-2, lines 31-33"
+        }
+      ]
+    },
+    "0538ff83-dd8e-4cd4-ab11-d96a2cee18b1": {
+      "text": "India's Minerals Yearbook says soapstone, with its high melting point of 1,630 °C, can be used in refractories and fire places, and is also quite useful in sculpturing.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "soapstone can be used in refractories and fire places. It is also quite useful in sculpturing.",
+          "locator": "30-22-4, lines 150-151"
+        },
+        {
+          "sourceId": "ac5e99e8-ecc0-5553-8f10-0ec7885745f3",
+          "quote": "Due to its high melting point (1,630 0C)",
+          "locator": "30-22-4, lines 149-150"
         }
       ]
     },
@@ -5010,6 +5730,18 @@
         }
       ]
     },
+    "b4b12419-2856-4298-9771-b441c1571102": {
+      "text": "Sharma writes that Sukhuapada's carvers in some cases use herbal extracts to prevent fungal growth and keep the stone's texture.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "fca8b5dd-b7f9-5c41-8b18-83d53b8575e2",
+          "quote": "In some cases, herbal extracts are used to prevent fungal growth and maintain the stone's texture.",
+          "locator": "p. 35, Stone Consolidation Methods"
+        }
+      ]
+    },
     "3179217e-83d5-41c6-ad9a-a5fbcbfb8886": {
       "text": "Sukhuapada's carvers acquire green limestone and pyrophyllite, a soft stone, from Keonjhar district, and bring red sandstone from the Bansipal area in Rajasthan, a study of the village says.",
       "field": "MATERIALS",
@@ -5126,6 +5858,18 @@
           "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
           "quote": "There are two types of stones used for making carvings- soft stone and sand stone. All household enterprises work with soft stone.",
           "locator": "lines 296-297"
+        }
+      ]
+    },
+    "f7e28c63-711b-4a50-9911-37cd10525d37": {
+      "text": "The Dhakotha soapstone craft study describes the soft granite its turners use as dark grey with a blackish tone, harder than soapstone and not suitable for carving, though ideal for Patthar Kundo turning.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "df09de81-4934-5cfe-83cb-9eb38a57ef0f",
+          "quote": "Visually dark grey with blackish tone in color composition. Grain marks are difficult to identify. Harder than soapstone. Not suitable for carving, but Ideal for Patthar Kundo.",
+          "locator": "Table 1, row 06, Soft Granite, lines 156-162"
         }
       ]
     },
@@ -5451,6 +6195,23 @@
           "sourceId": "6ff6703a-da99-50b9-a602-5cb49c048e97",
           "quote": "Probably from the Konarak Temple, Orissa.",
           "locator": "production, paragraph 17"
+        }
+      ]
+    },
+    "6165cb9b-2829-4c03-9a38-e7f3875c6ed5": {
+      "text": "The diagnostic study of Bhubaneswar's stone carving cluster says the advantage of soft stone over hard stone is that finer carvings can be done with hand tools, which brings out the best in the craftsman.",
+      "field": "MATERIALS",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
+          "quote": "The advantage of soft stone over hard stone is that finer carvings can be",
+          "locator": "line 309"
+        },
+        {
+          "sourceId": "898aa0f5-f9d6-5c06-a19f-4f520bfbb324",
+          "quote": "done using the hand tools which brings out the best in the craftsman.",
+          "locator": "line 310"
         }
       ]
     },
@@ -6147,6 +6908,59 @@
         }
       ]
     },
+    "3f13fe1f-d515-41fe-b510-74afef814d9c": {
+      "text": "Kendujhar district's survey report says 1,606,900 cubic metres of black granite, 18,044,200 of grey granite and 8,379,000 of green granite have been reported in the district.",
+      "field": "GEOGRAPHY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6d475ae6-0f9c-5842-a27e-45104bfd6334",
+          "quote": "1606900Cu.m. of black granite, 18044200Cu.m. of Grey granite and 8379000Cu.m. of Green granite have been reported in the district.",
+          "locator": "lines 228-229"
+        }
+      ]
+    },
+    "6de70a50-7336-4cec-8eb2-bdf25795c04f": {
+      "text": "Kendujhar district's survey report says laterite blocks are extensively used there as a very common building material.",
+      "field": "GEOGRAPHY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6d475ae6-0f9c-5842-a27e-45104bfd6334",
+          "quote": "Lateritite blocks are extensively used as a very common building material.",
+          "locator": "lines 244-245"
+        }
+      ]
+    },
+    "6af44ac6-9d1d-4278-a568-a02908638292": {
+      "text": "Kendujhar district's survey report traces the district's pyrophyllite along a 90 km belt from Rebna-Palasbahal in the south to Dhobakuchuda-Balabhadrapur in the north, as flakes with a typically soapy feel.",
+      "field": "GEOGRAPHY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6d475ae6-0f9c-5842-a27e-45104bfd6334",
+          "quote": "flakes, typically soapy feel and associated with pyrophyllite quartz schist",
+          "locator": "line 203"
+        },
+        {
+          "sourceId": "6d475ae6-0f9c-5842-a27e-45104bfd6334",
+          "quote": "The occurrences of pyrophyllite are stretched over a 90Km long belt extending from Rebna-Palasbahal in the south to Dhobakuchuda-Balabhadrapurr in the north.",
+          "locator": "lines 196-198"
+        }
+      ]
+    },
+    "e05155a3-bc39-487e-a7ee-bc7c9cc49e36": {
+      "text": "Keonjhar's district survey report lists serpentinised dunites and talc schist among the district's ultramafic rocks.",
+      "field": "GEOGRAPHY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6d475ae6-0f9c-5842-a27e-45104bfd6334",
+          "quote": "the ultramafites include enstatite, bonzite, pyroxenite, serpentinised dunites, talc schist, silicified dunites and chromitites with chromite loads.",
+          "locator": "lines 161-163"
+        }
+      ]
+    },
     "1f66491d-16d6-4f66-82b6-8796d693038c": {
       "text": "Keonjhar's district survey report records soapstone near Dholkata, Dalangpur, Suramundi, Kuladhamkuni, Sapghosara, Pithagola and Alanga, used locally for stoneware and statues, with an MgO content of 11.397 to 22%.",
       "field": "GEOGRAPHY",
@@ -6678,6 +7492,28 @@
           "sourceId": "24bce8ad-7d67-5858-878b-2ef7b5b26888",
           "quote": "It is a hydrous aluminium silicate used mainly in refractories making. Pyrophyllite occurs in the form of quartz-pyrophyllite schist associated with granite and also quartz reef.",
           "locator": "p. 9, Pyrophyllite, lines 598-601"
+        }
+      ]
+    },
+    "2fe1f72e-1021-4a61-9980-20487a1f2203": {
+      "text": "The Orissa Review's mineral survey says the suitability of the state's granites as dimension stone depends largely on their physical, chemical and mineralogical properties, and divides them into acidic rocks of quartz, orthoclase, perthite, biotite, muscovite and garnet and basic rocks mainly of clinopyroxene and plagioclase.",
+      "field": "GEOGRAPHY",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "24bce8ad-7d67-5858-878b-2ef7b5b26888",
+          "quote": "The dimension stones under the \"Granite\" category can be broadly divided into two types viz., acidic (composed of quartz, orthoclase, perthite, biotite, muscovite, garnet etc)",
+          "locator": "p. 7, Granite, lines 423-426"
+        },
+        {
+          "sourceId": "24bce8ad-7d67-5858-878b-2ef7b5b26888",
+          "quote": "The suitability of granites for utilization as dimension stones depends to a large extent on their physical, chemical and mineralogical properties.",
+          "locator": "p. 7, Granite, lines 420-423"
+        },
+        {
+          "sourceId": "24bce8ad-7d67-5858-878b-2ef7b5b26888",
+          "quote": "and basic rocks ( composed dominantly of clinopyroxene and plagioclase ).",
+          "locator": "p. 8, line 429"
         }
       ]
     },
@@ -9301,6 +10137,18 @@
         }
       ]
     },
+    "0e215496-3509-4877-99ac-310364ff525a": {
+      "text": "A Baleswar carver at the Centre's workshop said that by keeping one finished piece the carvers can reproduce it.",
+      "field": "DESIGN",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "f8c124fd-ae24-500b-8baf-aa537b72ffd6",
+          "quote": "And to paint the finished work, if we keep one piece, then we can reproduce it.",
+          "locator": "19:13–19:31"
+        }
+      ]
+    },
     "c0e5a4ec-e162-549e-8142-24ed413d7794": {
       "text": "A Millennium Post feature says the artisans' modern pieces include stoneware utensils such as cups, vessels and glasses, and items for puja.",
       "field": "DESIGN",
@@ -9447,6 +10295,33 @@
         }
       ]
     },
+    "d95abe00-19ba-46e0-9d7d-64eaedff6788": {
+      "text": "An Odisha stone carver at the Centre's workshop said he makes Radha-Krishna pieces meant for temples and festivals, and made a whole Radha-Krishna kunja in wood for a matha in Bhubaneswar, its eight sakhis turning around them on bearings.",
+      "field": "DESIGN",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "004a9647-c930-56e7-94c1-1ac5c075803e",
+          "quote": "ଆମେ ଗୋଟେ କାମ କରୁଛୁ ରାଧାକୃଷ୍ଣ ସେ ତ ମନ୍ଦିରର କାମ ପର୍ବପର୍ବାଣୀର କାମ",
+          "locator": "0:08–1:00"
+        },
+        {
+          "sourceId": "004a9647-c930-56e7-94c1-1ac5c075803e",
+          "quote": "I have also made the kunja (arbour pavilion) of Radha-Krishna in wood. It is at a matha (monastery) in Bhubaneswar.",
+          "locator": "0:08–1:00"
+        },
+        {
+          "sourceId": "004a9647-c930-56e7-94c1-1ac5c075803e",
+          "quote": "We make Radha-Krishna pieces, which are meant for temples and festivals.",
+          "locator": "0:08–1:00"
+        },
+        {
+          "sourceId": "004a9647-c930-56e7-94c1-1ac5c075803e",
+          "quote": "It has been made with a bearing system so that the gopis move around from all sides; all the ashtasakhi gopis rotate.",
+          "locator": "0:08–1:00"
+        }
+      ]
+    },
     "3e51cc98-95c2-4748-8896-de1bf37970dc": {
       "text": "An Odisha stone carver at the Centre's workshop said her carvings are for keeping in every home and doing puja, and a lotus above 12 inches can be kept in a temple.",
       "field": "DESIGN",
@@ -9520,6 +10395,23 @@
         }
       ]
     },
+    "29b719d3-d824-49a5-b1ec-67c45385d588": {
+      "text": "An Odisha stone carver at the Centre's workshop said the measure of a murti is not pleasing the public but that it attains its proper proportions and form and satisfies the karigars who made it, which is the greatest joy of their lives.",
+      "field": "DESIGN",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "883a77ef-9f8a-5da9-8afb-d2907705f6a2",
+          "quote": "ସେତେବେଳେ ଆମକୁ ଏତେ ଇଏ ନାହିଁ। କେହି ମପଚରି ଦଉ ଯଦି ମୂର୍ତ୍ତିଟି ଠିକ୍ ତାର ଭାଗ ବାପ ତାର ଇଏରେ ଗଠନରେ ଠିକ୍ ଆସିଯାଇଛି ଏବଂ ସର୍ବଶେଷରେ ଲୋକଙ୍କ ମନକୁ ନ ପାଇବା ଅପେକ୍ଷା କାରିଗର ଯେତେବେଳେ ଆମେ ନିଜେ ତିଆରି କରିଥିଲୁ ଆମ ମନକୁ ଯଦି ଏଇଟା ଭଲ ପାଇଯିବ ସେଇ ହଉଛି ଆମ ଜୀବନର ସବୁଠୁ ବଡ଼ ଖୁସି।",
+          "locator": "0:47–1:07"
+        },
+        {
+          "sourceId": "883a77ef-9f8a-5da9-8afb-d2907705f6a2",
+          "quote": "At that moment, we do not care about all that. Even if someone questions it, if the murti has attained proper proportions and form, and in the end, rather than pleasing the public, if it satisfies our own minds as karigars (artisans) who sculpted it, that is the greatest joy of our lives.",
+          "locator": "0:47–1:07"
+        }
+      ]
+    },
     "1807fae6-790b-4bc7-a1e3-1d4b772a7606": {
       "text": "An Odisha stone carver at the Centre's workshop said the outline is drawn directly on the stone, and a ruler is used only to find the centre line.",
       "field": "DESIGN",
@@ -9585,6 +10477,18 @@
           "sourceId": "0f61b624-645a-5f19-8d80-5de37098e412",
           "quote": "Between the wheels, the plinth of the temple is entirely decorated with reliefs of fantastic lions, musicians and dancers, and erotic groups.",
           "locator": "Outstanding Universal Value, brief synthesis, paragraph 31"
+        }
+      ]
+    },
+    "66cb376b-0472-4ca1-8949-4b800ed66f55": {
+      "text": "D'source's documentation of Bhubaneswar's stone carving says the artisan must plan in advance the shape of the face, the size of the smile and the right angle of the jewel that will adorn a carved image.",
+      "field": "DESIGN",
+      "page": "Konark-Stone-Carving",
+      "citations": [
+        {
+          "sourceId": "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453",
+          "quote": "Artisan needs to plan in advance the shape of the face, the size of the smile and the right angle of the jewel that will adorn a carved image.",
+          "locator": "paragraph 3"
         }
       ]
     },
@@ -26950,6 +27854,36 @@
       "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
+    "d0afe802-a459-523a-ab9e-cff302960804": {
+      "title": "Stone Carving Craft Of Odisha - Order Online From Odisha Shop",
+      "authors": [],
+      "publisher": "Odisha Shop",
+      "year": 2020,
+      "url": "https://web.archive.org/web/20250326085351id_/https://www.odishashop.com/art-handicraft-of-orissa/stone-carving/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "75d306f8-1007-5154-a395-fbbc9cb5449d": {
+      "title": "Stone Carving (Utkalika, the Odisha State Co-operative Handicraft Corporation)",
+      "authors": [],
+      "publisher": "Utkalika Odisha",
+      "year": 2023,
+      "url": "https://utkalikaodisha.com/stone-carving/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "b7c84201-0f35-50fc-a57c-ab404c273e36": {
+      "title": "Art & Culture | Khordha,",
+      "authors": [],
+      "publisher": "khordha.odisha.gov.in",
+      "year": 2023,
+      "url": "https://web.archive.org/web/20240715225649id_/https://khordha.odisha.gov.in/about-district/art-culture",
+      "kind": "WEB_PAGE",
+      "reliability": "B",
+      "page": "Konark-Stone-Carving"
+    },
     "57e0be39-b245-5942-8335-5054da83b176": {
       "title": "Exquisite carvings of Konark",
       "authors": [
@@ -27170,6 +28104,16 @@
       "reliability": "B",
       "page": "Konark-Stone-Carving"
     },
+    "b53d0c70-0eb7-55f0-9d18-8787efb219c7": {
+      "title": "4th Workshop expert–artisan interaction: artisan field dossier (verbatim transcription and English rendering of the 261-minute session)",
+      "authors": [],
+      "publisher": "Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform, IIT Kharagpur",
+      "year": 2026,
+      "url": "https://drive.google.com/file/d/1ExbwlH9BnxI636CuoY-zFxL3TacQlvre/view",
+      "kind": "OTHER",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
     "9f20a13b-e248-54cf-bd27-d0ff5d489b52": {
       "title": "Keonjhar sculpture art dying a slow death amid lockdown - OrissaPOST",
       "authors": [
@@ -27192,6 +28136,18 @@
       "url": "https://www.orissapost.com/iconic-konark-wheel-replicas-lose-sheen/",
       "kind": "WEB_PAGE",
       "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "0b52a84a-284e-5628-8af1-6198234778ae": {
+      "title": "Microsoft Word - Background Note on Silicosis",
+      "authors": [
+        "BACKGROUND NOTE"
+      ],
+      "publisher": null,
+      "year": 2014,
+      "url": "https://nhrc.nic.in/assets/uploads/activity_events/Background%20Note%20on%20Silicosis.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
       "page": "Konark-Stone-Carving"
     },
     "4f7b4d0f-0681-5002-845d-87ac530a057b": {
@@ -27273,6 +28229,18 @@
       "reliability": "A",
       "page": "Konark-Stone-Carving"
     },
+    "f8c124fd-ae24-500b-8baf-aa537b72ffd6": {
+      "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 17 November 2026",
+      "authors": [
+        "Draupadi Gedi"
+      ],
+      "publisher": "Field Repository",
+      "year": 2026,
+      "url": "https://kalavigyan.vercel.app/voices/664d8f9e-95a6-51d9-9f61-16d06bf29897",
+      "kind": "FIELD_TESTIMONY",
+      "reliability": "A",
+      "page": "Konark-Stone-Carving"
+    },
     "883a77ef-9f8a-5da9-8afb-d2907705f6a2": {
       "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 13 November 2026",
       "authors": [
@@ -27297,6 +28265,18 @@
       "reliability": "A",
       "page": "Konark-Stone-Carving"
     },
+    "f4a48375-2293-5c76-8a3f-037d3ac217a8": {
+      "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 14 November 2026",
+      "authors": [
+        "Draupadi Gedi"
+      ],
+      "publisher": "Field Repository",
+      "year": 2026,
+      "url": "https://kalavigyan.vercel.app/voices/203575ab-4262-5d40-aae7-e7059ff0114f",
+      "kind": "FIELD_TESTIMONY",
+      "reliability": "A",
+      "page": "Konark-Stone-Carving"
+    },
     "d02ae82b-ab36-55e7-a163-9781f444baf1": {
       "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 14 November 2026",
       "authors": [
@@ -27309,26 +28289,14 @@
       "reliability": "A",
       "page": "Konark-Stone-Carving"
     },
-    "f8c124fd-ae24-500b-8baf-aa537b72ffd6": {
+    "76bf951b-968b-5086-8304-d68fb0a6eb4a": {
       "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 17 November 2026",
       "authors": [
-        "Draupadi Gedi"
+        "Jambeswar Behera"
       ],
       "publisher": "Field Repository",
       "year": 2026,
-      "url": "https://kalavigyan.vercel.app/voices/664d8f9e-95a6-51d9-9f61-16d06bf29897",
-      "kind": "FIELD_TESTIMONY",
-      "reliability": "A",
-      "page": "Konark-Stone-Carving"
-    },
-    "f4a48375-2293-5c76-8a3f-037d3ac217a8": {
-      "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 14 November 2026",
-      "authors": [
-        "Draupadi Gedi"
-      ],
-      "publisher": "Field Repository",
-      "year": 2026,
-      "url": "https://kalavigyan.vercel.app/voices/203575ab-4262-5d40-aae7-e7059ff0114f",
+      "url": "https://kalavigyan.vercel.app/voices/9e09fc40-4938-5881-8fd7-1df7768cdeb8",
       "kind": "FIELD_TESTIMONY",
       "reliability": "A",
       "page": "Konark-Stone-Carving"
@@ -27343,16 +28311,6 @@
       "url": "https://kalavigyan.vercel.app/voices/fb99d4b8-e110-5302-bd6f-2bd3d7be2c96",
       "kind": "FIELD_TESTIMONY",
       "reliability": "A",
-      "page": "Konark-Stone-Carving"
-    },
-    "b53d0c70-0eb7-55f0-9d18-8787efb219c7": {
-      "title": "4th Workshop expert–artisan interaction: artisan field dossier (verbatim transcription and English rendering of the 261-minute session)",
-      "authors": [],
-      "publisher": "Centre of Excellence for Unified AI-Enabled Craft Ecosystem Platform, IIT Kharagpur",
-      "year": 2026,
-      "url": "https://drive.google.com/file/d/1ExbwlH9BnxI636CuoY-zFxL3TacQlvre/view",
-      "kind": "OTHER",
-      "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
     "636ea8b3-9465-59b2-acd4-7f33854b3099": {
@@ -27399,6 +28357,16 @@
       "publisher": "Sambad English",
       "year": 2016,
       "url": "https://sambadenglish.com/stone-sculptures-by-odia-craftsmen-to-attract-tourists-in-australia/",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "6b72bfe8-7fb6-51d7-a04b-cbc2dddb1453": {
+      "title": "Stone Carving - Bhubaneswar, Orissa: Making Process (D'source)",
+      "authors": [],
+      "publisher": "D'Source",
+      "year": 2016,
+      "url": "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/making-process",
       "kind": "WEB_PAGE",
       "reliability": "C",
       "page": "Konark-Stone-Carving"
@@ -27477,6 +28445,18 @@
       "url": "https://www.epch.in/sites/default/files/policies/Odisha-handicrafts-Policy.pdf",
       "kind": "OTHER",
       "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "a183cd33-ad6a-5cd9-bf00-c5d87367cc6c": {
+      "title": "Odisha Gazette Extraordinary No. 1003, 2 July 2021: Labour & E.S.I. Department notification, draft Odisha Occupational Safety, Health and Working Conditions Rules, 2021",
+      "authors": [
+        "Jyoti"
+      ],
+      "publisher": null,
+      "year": 2021,
+      "url": "https://labour.odisha.gov.in/sites/default/files/2021-07/1003_0.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
       "page": "Konark-Stone-Carving"
     },
     "958c0acd-5117-5e29-a66f-5a02604b3307": {
@@ -27622,16 +28602,26 @@
       "reliability": "A",
       "page": "Konark-Stone-Carving"
     },
-    "76bf951b-968b-5086-8304-d68fb0a6eb4a": {
-      "title": "Field interview, Shristi O Anusandhan 4th Toolkit Workshop for Stone Craft Tradition, 17 November 2026",
+    "f2e729d4-1dc7-51a6-a977-3dccc963a5fc": {
+      "title": "Tools and Raw Materials",
+      "authors": [],
+      "publisher": "D'Source",
+      "year": 2016,
+      "url": "https://dsource.in/resource/stone-carving-bhubaneswar-orissa/tools-and-raw-materials",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "53faff10-c039-5f7c-a17c-bc00ce2627c1": {
+      "title": "Temple: 150 From Odisha Bring Sculptures To Life At Ram Mandir | Bhubaneswar News - The Times of India",
       "authors": [
-        "Jambeswar Behera"
+        "Nov"
       ],
-      "publisher": "Field Repository",
-      "year": 2026,
-      "url": "https://kalavigyan.vercel.app/voices/9e09fc40-4938-5881-8fd7-1df7768cdeb8",
-      "kind": "FIELD_TESTIMONY",
-      "reliability": "A",
+      "publisher": "The Times of India",
+      "year": 2023,
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/150-from-odisha-bring-sculptures-to-life-at-ram-mandir/articleshow/105160413.cms",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Konark-Stone-Carving"
     },
     "3525efbc-af6d-5f01-b854-3c9a8663437a": {
@@ -27766,6 +28756,18 @@
       "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/core-drilling-of-konark-temple-wall-begins-ahead-of-sand-removal/articleshow/125820780.cms",
       "kind": "WEB_PAGE",
       "reliability": "C",
+      "page": "Konark-Stone-Carving"
+    },
+    "ac5e99e8-ecc0-5553-8f10-0ec7885745f3": {
+      "title": "Indian Minerals Yearbook 2020, Part III: Mineral Reviews, 30.22 Talc, Soapstone and Steatite",
+      "authors": [
+        "Indian Minerals"
+      ],
+      "publisher": null,
+      "year": 2021,
+      "url": "https://ibm.gov.in/writereaddata/files/07132021132729Talc%20Soapstone%20Steatite%202020.pdf",
+      "kind": "OTHER",
+      "reliability": "B",
       "page": "Konark-Stone-Carving"
     },
     "94780e33-9bad-52b7-af9c-0e787a1172b9": {
@@ -30190,18 +31192,6 @@
       "year": 2026,
       "url": "https://collections.vam.ac.uk/item/O15486/frieze-panel",
       "kind": "WEB_PAGE",
-      "reliability": "B",
-      "page": "Agra-Marble-Inlay"
-    },
-    "ac5e99e8-ecc0-5553-8f10-0ec7885745f3": {
-      "title": "Indian Minerals Yearbook 2020, Part III: Mineral Reviews, 30.22 Talc, Soapstone and Steatite",
-      "authors": [
-        "Indian Minerals"
-      ],
-      "publisher": null,
-      "year": 2021,
-      "url": "https://ibm.gov.in/writereaddata/files/07132021132729Talc%20Soapstone%20Steatite%202020.pdf",
-      "kind": "OTHER",
       "reliability": "B",
       "page": "Agra-Marble-Inlay"
     },
