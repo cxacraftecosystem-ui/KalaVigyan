@@ -20,12 +20,14 @@ BP.figure('fig-two-blacks', function (fig, kit) {
     });
   }
   function words() {
-    var sealed = fig.getAttribute('data-state') === 'sealed';
+    var state = fig.getAttribute('data-state');
+    var sealed = state === 'sealed';
+    var opened = state === 'opened';
     var iron = fig.getAttribute('data-iron') === 'on';
     var carbon = fig.getAttribute('data-carbon') === 'on';
-    var parts = [sealed ? 'Fired sealed.' : 'Fired with air.'];
-    if (iron) parts.push(sealed ? 'Iron shown as Fe₃O₄, black.' : 'Iron shown as Fe₂O₃, red in the paper’s words.');
-    if (carbon) parts.push(sealed ? 'Carbon shown at and under the outer surface.' : 'No carbon kept: the smoke leaves.');
+    var parts = [opened ? 'Air at the outer face: as the record tells of Black-and-Red Ware, the part the air reached turns red, the part it did not stays black.' : sealed ? 'Fired sealed.' : 'Fired with air.'];
+    if (iron) parts.push(opened ? 'Iron shown as Fe₂O₃, red, near the face, and as Fe₃O₄, black, deeper in.' : sealed ? 'Iron shown as Fe₃O₄, black.' : 'Iron shown as Fe₂O₃, red in the paper’s words.');
+    if (carbon && !opened) parts.push(sealed ? 'Carbon shown at and under the outer surface.' : 'No carbon kept: the smoke leaves.');
     if (!iron && !carbon) parts.push('Both blacks hidden.');
     return parts.join(' ');
   }

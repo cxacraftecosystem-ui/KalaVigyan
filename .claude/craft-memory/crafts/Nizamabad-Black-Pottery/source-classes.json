@@ -1196,5 +1196,235 @@
   "apart": true,
   "byline": "SWITCH-Asia",
   "year": 2010
+ },
+ "https://en.wikipedia.org/wiki/Matki_(earthen_pot)": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised",
+  "apart": false,
+  "byline": "Wikipedia contributors"
+ },
+ "https://digitalfire.com/article/firing:+what+happens+to+ceramic+ware+in+a+firing+kiln": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": true,
+  "byline": "Tony Hansen, Digitalfire Reference Library"
+ },
+ "https://ibm.gov.in/writereaddata/files/1712755880661694a8c51bdfullers_earth.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Indian Minerals Yearbook, a government report",
+  "apart": true,
+  "byline": "Indian Bureau of Mines, Ministry of Mines",
+  "year": 2024
+ },
+ "https://digitalfire.com/glossary/water+smoking": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": true,
+  "byline": "Tony Hansen, Digitalfire Reference Library"
+ },
+ "https://en.wikipedia.org/wiki/Quartz_inversion": {
+  "kind": "encyclopedia article",
+  "grade": "C",
+  "group": "Museums and references",
+  "reason": "Wikipedia article, continuously revised",
+  "apart": true,
+  "byline": "Wikipedia contributors"
+ },
+ "https://www.lkouniv.ac.in/site/writereaddata/siteContent/202004120808039318anil_kumar_Black_and_Red_Ware_3.pdf": {
+  "kind": "institution report",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "University lecture notes by a named teacher",
+  "apart": false,
+  "byline": "Anil Kumar, University of Lucknow",
+  "year": 2020
+ },
+ "https://cgcri.csircentral.net/939/": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "A CGCRI paper in the institute's repository",
+  "apart": true,
+  "byline": "Kedar Nath Maiti and others, CGCRI",
+  "year": 2003
+ },
+ "https://www.atsdr.cdc.gov/toxprofiles/tp60.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": true,
+  "byline": "Agency for Toxic Substances and Disease Registry (ATSDR)",
+  "year": 2005
+ },
+ "https://www.atsdr.cdc.gov/toxprofiles/tp46-c4.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": true,
+  "byline": "Agency for Toxic Substances and Disease Registry (ATSDR)",
+  "year": 2024
+ },
+ "https://www.atsdr.cdc.gov/toxfaqs/tfacts46.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government fact sheet",
+  "apart": true,
+  "byline": "Agency for Toxic Substances and Disease Registry (ATSDR)",
+  "year": 2024
+ },
+ "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government web page",
+  "apart": true,
+  "byline": "US Food and Drug Administration",
+  "year": 2024
+ },
+ "https://www.avestia.com/MCM2016_Proceedings/files/paper/ICMIE/111.pdf": {
+  "kind": "conference paper",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Conference paper",
+  "apart": true,
+  "byline": "Awadhesh Kumar and others",
+  "year": 2016
+ },
+ "https://web.archive.org/web/20250906115714/https://pmc.ncbi.nlm.nih.gov/articles/PMC3062020/": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal article in PubMed Central",
+  "apart": true
+ },
+ "https://doi.org/10.59436/jsiane.323.2583-2093": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal article",
+  "apart": true,
+  "byline": "Sandhya Choudhary",
+  "year": 2025
+ },
+ "https://www.sahapedia.org/life-of-bidri-600-years-of-survival": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Sahapedia essay by a named author",
+  "apart": true,
+  "byline": "Monisha Dhamodaran, Sahapedia"
+ },
+ "https://imp-art.org/articles/bidriware/": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Encyclopedia of art by a named publisher",
+  "apart": true,
+  "byline": "Impart Encyclopedia of Art (MAP Academy)",
+  "year": 2023
+ },
+ "https://en.wikisource.org/wiki/Geographical_Indications_of_Goods_(Registration_and_Protection)_Act,_1999": {
+  "kind": "statutes and rules",
+  "grade": "A",
+  "group": "Courts and law",
+  "reason": "An Act of Parliament",
+  "apart": true,
+  "byline": "Parliament of India",
+  "year": 1999
+ },
+ "https://www.thenewsminute.com/karnataka/exports-hit-declining-interest-karnataka-s-bidriware-artisans-struggle-earn-living-144528": {
+  "kind": "news or magazine article",
+  "grade": "C",
+  "group": "Community and press",
+  "reason": "Newspaper or magazine report",
+  "apart": true,
+  "byline": "Sanjana Deshpande, The News Minute",
+  "year": 2021
+ },
+ "https://pennds.org/archaeobib/items/show/22389": {
+  "kind": "journal article",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A bibliography record of La Niece's paper",
+  "apart": true,
+  "byline": "Susan La Niece"
+ },
+ "https://www.sahapedia.org/types-of-bidri-work": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Sahapedia essay by a named author",
+  "apart": true,
+  "byline": "Monisha Dhamodaran, Sahapedia"
+ },
+ "https://collections.vam.ac.uk/item/O77425/vessel-and-lid-unknown/": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Museum catalogue record",
+  "apart": true,
+  "byline": "Victoria and Albert Museum"
+ },
+ "https://doi.org/10.29121/shodhkosh.v4.i2cdsdad.2023.1080": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Journal article",
+  "apart": true,
+  "byline": "Amiksha Akshantala and others, ShodhKosh",
+  "year": 2024
+ },
+ "https://doi.org/10.5281/zenodo.17583090": {
+  "kind": "preprint",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A paper deposited on Zenodo",
+  "apart": true,
+  "byline": "Anitha Patil T. H.",
+  "year": 2025
+ },
+ "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/20": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The GI registry's own record",
+  "apart": true,
+  "byline": "Geographical Indications Registry, IP India"
+ },
+ "https://bulandshahar.nic.in/history/": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A district administration's page",
+  "apart": true,
+  "byline": "District Administration, Bulandshahr"
+ },
+ "https://techindiacsir.anusandhan.net/online/pottery-and-low-cost-earthen-wares-T-1279-tech.htm": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "CSIR's technology portal",
+  "apart": true,
+  "byline": "CSIR Technology Portal, Council of Scientific and Industrial Research"
+ },
+ "https://sansad.in/getFile/annex/270/AS240_m8Fgl9.pdf?source=pqars": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A minister's answer in Parliament",
+  "apart": true,
+  "byline": "Ministry of Commerce and Industry, Rajya Sabha",
+  "year": 2026
  }
 }

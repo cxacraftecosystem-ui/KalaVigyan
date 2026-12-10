@@ -62,6 +62,11 @@
 #fig-two-blacks[data-state="air"] .when-sealed { display: none; }
 #fig-two-blacks[data-iron="off"] .iron { display: none; }
 #fig-two-blacks[data-carbon="off"] .carbon { display: none; }
+#fig-two-blacks .when-opened { display: none; }
+#fig-two-blacks[data-state="opened"] .when-opened { display: inline; }
+#fig-two-blacks[data-state="opened"] .when-sealed, #fig-two-blacks[data-state="opened"] .carbon { display: none; }
+#fig-two-blacks .reox { fill: var(--turmeric-wash); fill-opacity: 0.75; }
+#fig-two-blacks .reox-line { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2; stroke-dasharray: 3 3; }
 #fig-carbon-sources .bk-photo { max-width: 260px; margin-inline: auto; }
 #fig-four-explanations .bk-cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
 #fig-four-explanations .bk-cards > div { min-width: 0; padding: var(--space-3) var(--space-4); border-inline-start: 2px solid var(--madder); background: var(--raised); border-radius: var(--radius-plate); }
@@ -73,6 +78,16 @@
 #fig-black-depth[data-scraped="true"] .notch { display: inline; }
 #fig-light-means-thin { --fig-drawing-max: 640px; }
 #fig-soak-sherd { --fig-drawing-max: 560px; }
+#fig-soak-sherd .raw, #fig-soak-sherd .heap { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-soak-sherd .shard { fill: var(--dye-nbp-black); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
+#fig-soak-sherd .shave { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-soak-sherd .nogo { fill: none; stroke: var(--madder); stroke-width: 2.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+#fig-soak-sherd .bk-svg + .bk-key + .bk-svg { margin-block-start: var(--space-5); }
+#fig-soak-sherd .lt-keys { margin-block: var(--space-3); }
+#fig-soak-sherd .lt-keys button { min-height: var(--target); min-width: var(--target); justify-content: center; }
+#fig-soak-sherd .lt-keys[hidden] { display: none; }
+#fig-soak-sherd .lt-dim { opacity: 0.2; }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-soak-sherd [data-part] { transition: opacity var(--dur-state) var(--ease-out); } }
 @media (min-width: 640px) { #fig-four-explanations .bk-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 768px) { #black .bk-pair { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } #fig-carbon-sources .bk-photo { max-width: none; align-self: stretch; }
 #fig-carbon-sources .bk-pair { align-items: stretch; }
@@ -89,7 +104,7 @@
 <h2 class="t-h2" id="black-h">Why black: carbon held at the surface, iron robbed of its oxygen</h2>
 <div class="bk-open">
 <div>
-<p class="t-lede"><span class="s" data-src="1e9271d5">A 2018 study in Current Science analysed the kabiz slip of Nizamabad’s black ware by EDX and SEM, beside ancient black wares from four sites in Uttar Pradesh.</span> <span class="s" data-src="c00b6645">It concludes that the organic material Nizamabad’s potters use supplies minerals that shape the finished pot and its finish.</span></p>
+<p class="t-lede"><span class="s" data-src="1e9271d5">A 2018 study in Current Science analysed the kabiz slip of Nizamabad’s black ware by EDX and SEM, beside ancient black wares from four sites in Uttar Pradesh.</span> What it concludes of the plants in the slip is told beside them in <a class="kv-figref inline" href="#fig-three-plants" data-fig-ref></a>.</p>
 </div>
 <figure class="plate" id="pic-nbp-glowing-matka"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-black-pots-in-glowing-matka-960.jpg 960w" sizes="(min-width: 1200px) 680px, 100vw" width="960" height="1707" alt="At night, looking into the opened matka: the pots inside are already black, pale lumps lie among them, and embers glow pink around the rim." loading="lazy" decoding="async"></div><figcaption><p class="cap">At night, the matka opened mid-fire: the pots already black, embers glowing round them.</p><p class="credit" data-credit="workshop-film-black-pots-in-glowing-matka"></p></figcaption></figure>
 </div>
@@ -97,7 +112,7 @@
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-two-blacks" data-state="sealed" data-iron="on" data-carbon="on" data-script="/monographs/nizamabad-black-pottery/figures/fig-two-blacks.js" data-facts="bdb177bb bc66969e 501ca26a 3a8c9f46" aria-labelledby="fig-two-blacks-t">
+<figure class="kv-fig wide" id="fig-two-blacks" data-state="sealed" data-iron="on" data-carbon="on" data-script="/monographs/nizamabad-black-pottery/figures/fig-two-blacks.js" data-facts="bdb177bb bc66969e 501ca26a 288f2a9a" aria-labelledby="fig-two-blacks-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-two-blacks-t">Two blacks in one wall: iron that loses its oxygen, and carbon caught at the surface</h3>
@@ -107,8 +122,8 @@
 <div class="fig-drawing">
 <div class="bk-svg">
 <svg viewBox="0 0 328 262" data-fit role="img" aria-labelledby="fig-two-blacks-st fig-two-blacks-sd">
-<title id="fig-two-blacks-st">A section through the pot's wall, fired with air or sealed</title>
-<desc id="fig-two-blacks-sd">A slab of the wall in section: the slip on the outer face at the left, the clay body behind it, the inside of the pot at the right. Iron grains are scattered through slip and body. Fired with air, they are ferric oxide, drawn hollow, and the smoke leaves. Fired sealed, the smoke stays, carbon monoxide and soot form, the iron grains become ferroso-ferric oxide, drawn filled black, and carbon gathers at and just under the outer surface, drawn as black dots, thinning inward.</desc>
+<title id="fig-two-blacks-st">A section through the pot's wall, fired with air, sealed, or with air at its face</title>
+<desc id="fig-two-blacks-sd">A slab of the wall in section, in three firings: with air, sealed, and sealed with air reaching the outer face, as the record tells of Black-and-Red Ware, where the grains near the face are drawn hollow, red, and those deeper in filled black. the slip on the outer face at the left, the clay body behind it, the inside of the pot at the right. Iron grains are scattered through slip and body. Fired with air, they are ferric oxide, drawn hollow, and the smoke leaves. Fired sealed, the smoke stays, carbon monoxide and soot form, the iron grains become ferroso-ferric oxide, drawn filled black, and carbon gathers at and just under the outer surface, drawn as black dots, thinning inward.</desc>
 <text class="lab strong" x="30" y="22" text-anchor="middle">outside</text>
 <text class="lab strong" x="72" y="40" text-anchor="middle">slip</text>
 <text class="lab strong" x="190" y="40" text-anchor="middle">clay body</text>
@@ -120,6 +135,7 @@
 <g class="iron reduced when-sealed"><path class="fe" d="M147.0 74.6 l4.2 4.2 l-4.2 4.2 l-4.2 -4.2 z"/><path class="fe" d="M102.7 128.2 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M100.2 124.8 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M166.3 64.3 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M164.7 168.7 l3.4 3.4 l-3.4 3.4 l-3.4 -3.4 z"/><path class="fe" d="M129.3 139.9 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M191.6 108.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M98.2 172.8 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M115.4 70.6 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M233.6 78.8 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M202.4 105.3 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M101.1 62.7 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M209.8 113.3 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M193.1 116.9 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M229.8 150.9 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/><path class="fe" d="M191.1 125.9 l4.6 4.6 l-4.6 4.6 l-4.6 -4.6 z"/><path class="fe" d="M218.4 93.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M110.8 111.3 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M116.7 122.2 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M207.6 159.4 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M244.1 97.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M194.6 134.1 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M237.8 184.4 l4.0 4.0 l-4.0 4.0 l-4.0 -4.0 z"/><path class="fe" d="M206.9 62.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M203.9 190.5 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M140.1 107.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M94.0 118.2 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M110.6 61.7 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M112.8 88.3 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M243.4 65.2 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M186.7 175.4 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M242.1 92.6 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M153.1 175.3 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M116.6 78.7 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/></g>
 <g class="when-air"><path class="arrow" d="M44 96 h-30 m8 -6 l-8 6 l8 6"/><path class="arrow" d="M14 150 h30 m-8 -6 l8 6 l-8 6"/><text class="lab" x="8" y="232">air in, smoke out</text></g>
 <g class="when-sealed"><path class="smoke" d="M18.0 170.0 c6.0 -10.0 -6.0 -20.0 0 -20.0 s6.0 -10.0 0 -20.0 s-6.0 -10.0 0 -20.0"/><path class="smoke" d="M40.0 176.0 c6.0 -10.7 -6.0 -21.3 0 -21.3 s6.0 -10.7 0 -21.3 s-6.0 -10.7 0 -21.3"/><text class="lab" x="8" y="232">smoke kept in: CO and soot</text></g>
+<g class="iron when-opened"><path class="fe" d="M102.7 128.2 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M100.2 124.8 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M98.2 172.8 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M115.4 70.6 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M101.1 62.7 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M110.8 111.3 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M116.7 122.2 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M94.0 118.2 l3.5 3.5 l-3.5 3.5 l-3.5 -3.5 z"/><path class="fe" d="M110.6 61.7 l4.4 4.4 l-4.4 4.4 l-4.4 -4.4 z"/><path class="fe" d="M112.8 88.3 l3.8 3.8 l-3.8 3.8 l-3.8 -3.8 z"/><path class="fe" d="M116.6 78.7 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/></g><g class="iron reduced when-opened"><path class="fe" d="M147.0 74.6 l4.2 4.2 l-4.2 4.2 l-4.2 -4.2 z"/><path class="fe" d="M166.3 64.3 l3.3 3.3 l-3.3 3.3 l-3.3 -3.3 z"/><path class="fe" d="M164.7 168.7 l3.4 3.4 l-3.4 3.4 l-3.4 -3.4 z"/><path class="fe" d="M129.3 139.9 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/><path class="fe" d="M191.6 108.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M233.6 78.8 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M202.4 105.3 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M209.8 113.3 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M193.1 116.9 l3.7 3.7 l-3.7 3.7 l-3.7 -3.7 z"/><path class="fe" d="M229.8 150.9 l3.6 3.6 l-3.6 3.6 l-3.6 -3.6 z"/><path class="fe" d="M191.1 125.9 l4.6 4.6 l-4.6 4.6 l-4.6 -4.6 z"/><path class="fe" d="M218.4 93.0 l4.8 4.8 l-4.8 4.8 l-4.8 -4.8 z"/><path class="fe" d="M207.6 159.4 l4.1 4.1 l-4.1 4.1 l-4.1 -4.1 z"/><path class="fe" d="M244.1 97.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M194.6 134.1 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M237.8 184.4 l4.0 4.0 l-4.0 4.0 l-4.0 -4.0 z"/><path class="fe" d="M206.9 62.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M203.9 190.5 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M140.1 107.0 l4.3 4.3 l-4.3 4.3 l-4.3 -4.3 z"/><path class="fe" d="M243.4 65.2 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M186.7 175.4 l4.5 4.5 l-4.5 4.5 l-4.5 -4.5 z"/><path class="fe" d="M242.1 92.6 l3.9 3.9 l-3.9 3.9 l-3.9 -3.9 z"/><path class="fe" d="M153.1 175.3 l4.7 4.7 l-4.7 4.7 l-4.7 -4.7 z"/></g><g class="when-opened"><rect class="reox" x="60" y="50" width="68" height="154"/><path class="reox-line" d="M128 50 v154"/><path class="arrow" d="M14 96 h30 m-8 -6 l8 6 l-8 6"/><text class="lab" x="8" y="232">air at the outer face, after</text></g>
 <text class="lab" x="320" y="252" text-anchor="end">grains not to scale</text>
 </svg>
 </div>
@@ -128,6 +144,7 @@
 <div class="bk-ctl" role="toolbar" aria-label="How it is fired">
 <button type="button" aria-pressed="false" data-state="air">Fired with air</button>
 <button type="button" aria-pressed="true" data-state="sealed">Fired sealed</button>
+<button type="button" aria-pressed="false" data-state="opened">Air at the face</button>
 </div>
 <div class="bk-ctl" role="toolbar" aria-label="Which black to show">
 <span class="bk-k">Show each black alone</span>
@@ -136,7 +153,8 @@
 </div>
 </div>
 <div class="fig-notes">
-<div><h4>Iron, reduced</h4><p><span class="s" data-src="bc66969e">The paper says this reduced iron makes the pots’ black lustre, calling it the reduction of Fe₂O₃ by carbon monoxide.</span> <span class="s" data-src="3a8c9f46">In the Current Science analysis, Nizamabad’s kabiz before firing held 5.24% iron, beside a high 17.06% silicon and traces of aluminium, magnesium, potassium and calcium.</span></p></div>
+<div><h4>Iron, reduced</h4><p><span class="s" data-src="bc66969e">The paper says this reduced iron makes the pots’ black lustre, calling it the reduction of Fe₂O₃ by carbon monoxide.</span> How much iron Nizamabad’s kabiz holds before the fire is on its specimen tag in <a class="kv-figref inline" href="#fig-sack-recipe" data-fig-ref></a>.</p></div>
+<div><h4>Air at the face</h4><p><span class="s" data-src="ee571570">Pottery Techniques in Peasant India says complete combustion, amply supplied with oxygen, gives the metals in clay their oxide colours and the pots turn grey or red, while smoky, incomplete combustion leaves carbon that reduces the oxides, and the pots become black.</span> <span class="s" data-src="288f2a9a">University of Lucknow lecture notes on Black-and-Red Ware say the parts of a pot that received no air in the kiln turned black in its reducing condition, while the parts exposed to air turned red in the oxidising one.</span> <span class="s" data-src="5ade142b">In the Keeladi study, the Red Slipped Ware gained slight weight at 600 to 800 °C, possibly from ferrous iron oxidising to Fe₂O₃, the hematite pigment of its red slip.</span></p></div>
 <div><h4>Where the CO comes from</h4><p><span class="s" data-src="501ca26a">In NIT Rourkela’s method, which an IANS report sets beside Nizamabad’s, wares heated in an air-starved chamber turn black because oil breaks down into carbon monoxide and soot.</span></p></div>
 <div><h4>The same iron, elsewhere</h4><p><span class="s" data-src="6222c268">Oaxaca’s barro negro takes its black from its own clay: under thick valley vegetation the alluvial sediment is starved of oxygen, and its red iron oxides turn black.</span></p></div>
 <div><h4>An old ware, three readings</h4><p><span class="s" data-src="06382062 bb574deb">For northern black polished ware, one study found about 13% Fe₂O₃ behind the black shade, and another put it down to magnetic Fe₃O₄.</span> <span class="s" data-src="39539d5c">A third held ferrous silicate chiefly responsible, perhaps helped by carbon and tarry matter in its pores.</span> <span class="s" data-src="c84a3503">Bimson found a razor cuts into its black but runs smoothly over Greek black gloss, and that it is fairly non-magnetic where the Greek black is magnetic.</span> <span class="s" data-src="245d5991">Harding, from four sherds, proposed a three-fold firing, oxidation, reduction and reoxidation, for its glossy slip.</span></p></div>
@@ -182,7 +200,7 @@
 <div class="fig-notes">
 <div><h4>Packed in the pot</h4><p><span class="s" data-src="882b97a4">Ceramics Technical describes the pieces stacked in an earthen pot, its spaces filled with wood, cow dung and sawdust, its mouth sealed, and the pot lowered into a wood-fired kiln.</span> <span class="s" data-src="64c9b010">Another report fires them with rice husks in an enclosed kiln.</span></p></div>
 <div><h4>Husk, sawdust, leaves</h4><p><span class="s" data-src="26593d09">AIACA’s craft note on Nizamabad’s pottery lists paddy husk, sawdust and dried leaves for the smoke-firing, beside a red ochre slip and mustard or til oil for sheen.</span></p></div>
-<div><h4>The oil</h4><p><span class="s" data-src="4107053e">Dobbs, in 1895, says the vessels are commonly smeared with mustard or linseed oil so that an oily substance permeates the clay.</span></p></div>
+<div><h4>The oil</h4><p>Dobbs’s oil, smeared on the vessels so that an oily substance permeates the clay, is told with the potters’ mustard oil in <a class="kv-figref inline" href="#fig-mustard-oil" data-fig-ref></a>.</p></div>
 <div><h4>Smudging</h4><p><span class="s" data-src="94330581">In the Pueblo way called smudging, pots are ringed with sheets of metal to cut the oxygen and smothered with damp manure, whose smoke fills the clay with carbon.</span></p></div>
 </div>
 </div></div>
@@ -201,11 +219,11 @@
 </figcaption>
 <div class="fig-body">
 <div class="bk-cards">
-<div><span class="kicker">Handmade in India, 2014</span><p><span class="s" data-src="3d543291">Handmade in India, quoted in Ceramics Technical, puts the black down to a clay slip and reduction firing.</span></p><p class="bk-names">Names both: <a href="#fig-two-blacks">carbon and iron</a></p></div>
-<div><span class="kicker">GI journal, 2015</span><p><span class="s" data-src="b88239b9">The GI journal says the dried pottery, polished with vegetable matter, creates a black oxide when fired, which gives its glowing black surface.</span></p><p class="bk-names">Names an oxide: <a href="#fig-two-blacks">the iron</a></p></div>
-<div><span class="kicker">The district’s page</span><p><span class="s" data-src="9c26d50e">The Azamgarh district page says that talented artisans later found how to add the black through ash and smoke.</span></p><p class="bk-names">Names smoke: <a href="#fig-two-blacks">the carbon</a></p></div>
-<div><span class="kicker">Birdwood, 1884</span><p><span class="s" data-src="4a922ee0">Birdwood’s Industrial Arts of India says the fine black of the Azimghar pottery was had by baking it with mustard oilseed cake.</span></p><p class="bk-names">Names a fuel: <a href="#fig-two-blacks">the carbon</a></p></div>
-<div><span class="kicker">Dobbs, 1895</span><p><span class="s" data-src="075e81c4">Dobbs calls Azamgarh’s black a burnt colour: an oily substance is made to permeate the clay, and the kiln sealed so that the smoke must leave its carbon in the oily cells.</span></p><p class="bk-names">Names carbon in the pores: <a href="#fig-two-blacks">the carbon</a></p></div>
+<div><span class="kicker">Handmade in India, 2014</span><p><span class="s" data-src="3d543291">Handmade in India, quoted in Ceramics Technical, puts the black down to a clay slip and reduction firing.</span></p><p class="bk-names">Names both blacks of <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a></p></div>
+<div><span class="kicker">GI journal, 2015</span><p><span class="s" data-src="b88239b9">The GI journal says the dried pottery, polished with vegetable matter, creates a black oxide when fired, which gives its glowing black surface.</span></p><p class="bk-names">Names an oxide: the iron of <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a></p></div>
+<div><span class="kicker">The district’s page</span><p><span class="s" data-src="9c26d50e">The Azamgarh district page says that talented artisans later found how to add the black through ash and smoke.</span></p><p class="bk-names">Names smoke: the carbon of <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a></p></div>
+<div><span class="kicker">Birdwood, 1884</span><p><span class="s" data-src="4a922ee0">Birdwood’s Industrial Arts of India says the fine black of the Azimghar pottery was had by baking it with mustard oilseed cake.</span></p><p class="bk-names">Names a fuel: the carbon of <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a></p></div>
+<div><span class="kicker">Dobbs, 1895</span><p><span class="s" data-src="075e81c4">Dobbs calls Azamgarh’s black a burnt colour: an oily substance is made to permeate the clay, and the kiln sealed so that the smoke must leave its carbon in the oily cells.</span></p><p class="bk-names">Names carbon in the pores: the carbon of <a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a></p></div>
 <div><span class="kicker">District gazetteer, 1911</span><p><span class="s" data-src="71285429">The 1911 gazetteer says the black was made by grinding black pebbles, mixing the powder with gum or paste and brushing it on the unbaked vessel, dark brown before the baking and black after.</span></p><p class="bk-names">Names a pigment, brushed on</p></div>
 </div>
 </div>
@@ -248,7 +266,7 @@
 </div>
 <div class="fig-notes">
 <div><h4>Iron sits deeper</h4><p><span class="s" data-src="bb9a5e96">In the same sherd iron was high in the core, 8.42%, while the slip held only 0.38 to 1.42%.</span> <span class="s" data-src="699ba35e">Across the samples, the study found more iron in northern black polished ware than in black-slipped ware, and less iron in the core than at the surface.</span></p></div>
-<div><h4>Black skin, grey heart</h4><p><span class="s" data-src="b7f6e8a4">Black-slipped ware, the study says, was turned on a fast wheel and given a smooth black slip on both faces, perhaps burnished to a gloss, over a grey or blackish-grey core.</span> <span class="s" data-src="a603ff5a">The study reads burnishing as giving that ware its smooth, shining face, and organic matter in the slip as adding lustre.</span> <span class="s" data-src="24bd9793">Set beside Nizamabad’s slip, the ancient black-slipped wares held carbon in fair quantity, a mean of 32 to 53%, where northern black polished ware held none.</span></p></div>
+<div><h4>Black skin, grey heart</h4><p><span class="s" data-src="b7f6e8a4">Black-slipped ware, the study says, was turned on a fast wheel and given a smooth black slip on both faces, perhaps burnished to a gloss, over a grey or blackish-grey core.</span> What the study says burnishing gave that ware is in <a class="kv-figref inline" href="#fig-sheen-survives" data-fig-ref></a>. <span class="s" data-src="24bd9793">Set beside Nizamabad’s slip, the ancient black-slipped wares held carbon in fair quantity, a mean of 32 to 53%, where northern black polished ware held none.</span></p></div>
 <div><h4>Fused, or layered</h4><p><span class="s" data-src="db9dab17">Under the microscope, northern black polished ware’s glossy surface was fused with its core, read as a fine slip applied before firing that broke down and fused.</span> <span class="s" data-src="506de0c7">Another pair of researchers saw two distinct layers there, as if two slips were applied.</span> <span class="s" data-src="30f27105">The British Museum’s laboratory suggests the ware was dipped unfired in an iron-rich suspension, likely a red earth, fired to 800 °C and cooled in a sealed, reducing kiln.</span></p></div>
 <div class="keep"><h4>Nizamabad’s own section</h4><p>How deep the black runs in a Nizamabad pot is among <a href="#not-measured">what nobody has measured</a>.</p></div>
 </div>
@@ -283,7 +301,7 @@
 </div>
 <div class="fig-notes">
 <div><h4>Orders lost</h4><p><span class="s" data-src="166cb45b">A coating done wrong lowers the quality of the firing, he said, and such faults bring trouble in selling and cancelled orders.</span></p></div>
-<div class="keep"><h4>How the kavish goes on</h4><p>Thick or thin, wet or dry: <a href="#fig-slip-faults">the slip’s faults</a>, and <a href="#fig-sack-recipe">what goes into a sack of it</a>.</p></div>
+<div class="keep"><h4>How the kavish goes on</h4><p>Thick or thin, wet or dry, the slip’s faults are in <a class="kv-figref inline" href="#fig-slip-faults" data-fig-ref></a>, and what goes into a sack of it in <a class="kv-figref inline" href="#fig-sack-recipe" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
@@ -293,15 +311,16 @@
 </figure>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-soak-sherd" data-facts="35dae65d e96ab13e" aria-labelledby="fig-soak-sherd-t">
+<figure class="kv-fig wide" id="fig-soak-sherd" data-script="/monographs/nizamabad-black-pottery/figures/fig-soak-sherd.js" data-facts="35dae65d e96ab13e 5cbeb3c4 0c7fe120" aria-labelledby="fig-soak-sherd-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-soak-sherd-t">Does it hold water? The potters and one writer disagree</h3>
+<h3 class="chart-title" id="fig-soak-sherd-t">Does it hold water, and can it ever go back to clay?</h3>
 <p class="chart-dek"><span class="s" data-src="35dae65d">A well-fired pot stays stable and durable, a potter said, while a low-fired tumbler used for drinking water develops a problem after some time.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
-<div class="bk-svg">
+<div class="fig-key lt-keys" role="toolbar" aria-label="Show one test" hidden><button type="button" aria-pressed="true" data-v="all" data-say="Two tests of a fired pot: does it hold water, and can it go back to clay?">Both</button><button type="button" aria-pressed="false" data-v="water" data-say="Does it hold water? A well-fired pot stays stable, a low-fired tumbler develops a problem in time, and one writer says the low-fired ware holds no liquid.">Hold water</button><button type="button" aria-pressed="false" data-v="clay" data-say="Back to clay: raw breakage and shavings are recycled; once fired past kaolinite’s change, the clay can never go back.">Back to clay</button></div>
+<div class="bk-svg" data-part="water">
 <svg viewBox="0 0 328 196" data-fit role="img" aria-labelledby="fig-soak-sherd-st fig-soak-sherd-sd">
 <title id="fig-soak-sherd-st">Three tumblers of water by three accounts</title>
 <desc id="fig-soak-sherd-sd">Left, a well-fired tumbler holding water, stable, in a potter's words. Middle, a low-fired tumbler holding water, which in his words develops a problem after some time. Right, a tumbler fired low, which in Kamaladevi Chattopadhyay's words is brittle and cannot hold any liquid, water drops falling beneath it.</desc>
@@ -317,11 +336,13 @@
 <text class="lab" x="272" y="188" text-anchor="middle">holds no liquid</text>
 </svg>
 </div>
-<p class="bk-key"><b>Left and middle:</b> a potter at the Centre’s workshop. <b>Right:</b> Kamaladevi Chattopadhyay. The hatched rule marks where the accounts differ.</p>
+<p class="bk-key" data-part="water"><b>Left and middle:</b> a potter at the Centre’s workshop. <b>Right:</b> Kamaladevi Chattopadhyay. The hatched rule marks where the accounts differ.</p>
+<div class="bk-svg" data-part="clay"><svg viewBox="0 0 328 168" data-fit role="img" aria-labelledby="fig-soak-sherd-st2 fig-soak-sherd-sd2"><title id="fig-soak-sherd-st2">Back to clay: raw breakage returns, a fired shard does not</title><desc id="fig-soak-sherd-sd2">Left, a raw broken piece and three curls of shavings from finishing, with an arrow back into a heap of clay: a potter at the Centre said these are recycled. Right, a black fired shard with an arrow towards the heap, struck through: what breaks in the firing is of no use, and a 2026 study says that once the kaolinite has lost its bound water the clay is permanently non-recyclable.</desc><text class="lab strong" x="60" y="16" text-anchor="middle">raw breakage</text><text class="lab strong" x="268" y="16" text-anchor="middle">fired shard</text><path class="raw" d="M34 34 L70 28 L80 50 L58 66 L30 58 Z"/><path class="shave" d="M38 80 q6 -8 12 0 q6 8 12 0 M44 92 q5 -7 10 0 q5 7 10 0 M52 104 q4 -6 8 0 q4 6 8 0"/><path class="shard" d="M252 32 L292 36 L286 62 L260 70 L248 54 Z"/><path class="heap" d="M120 140 C130 104 150 96 164 96 C178 96 198 104 208 140 Z"/><text class="lab" x="164" y="158" text-anchor="middle">the clay</text><path class="arrow" d="M82 70 C104 92 118 104 132 112 m-9 0 l9 0 l-3 -8"/><path class="arrow" d="M250 74 C228 94 214 104 200 112 m9 0 l-9 0 l3 -8"/><path class="nogo" d="M216 84 l16 16 M232 84 l-16 16"/><text class="lab" x="60" y="128" text-anchor="middle">recycled</text><text class="lab" x="268" y="112" text-anchor="middle">of no use:</text><text class="lab" x="268" y="128" text-anchor="middle">cannot go back</text></svg></div>
 </div>
 <div class="fig-notes">
-<div><h4>Brittle, she wrote</h4><p><span class="s" data-src="e96ab13e">Kamaladevi Chattopadhyay wrote that because the clay is fired at a low temperature, the ware becomes brittle and cannot hold any liquid.</span></p></div>
-<div><h4>Porous, at Keeladi</h4><p><span class="s" data-src="432d9cd8">In a thermal study of Keeladi’s pottery in Tamil Nadu, a red ware and the black-and-red ware lost the most weight early, 3.3 to 3.9%, read as greater porosity and water held.</span></p></div>
+<div data-part="water"><h4>Brittle, she wrote</h4><p><span class="s" data-src="e96ab13e">Kamaladevi Chattopadhyay wrote that because the clay is fired at a low temperature, the ware becomes brittle and cannot hold any liquid.</span></p></div>
+<div data-part="water"><h4>Porous, at Keeladi</h4><p><span class="s" data-src="432d9cd8">In a thermal study of Keeladi’s pottery in Tamil Nadu, a red ware and the black-and-red ware lost the most weight early, 3.3 to 3.9%, read as greater porosity and water held.</span> <span class="s" data-src="d5f0a034">A 2026 study of pottery technology focused on India says the first major firing typically produces porous biscuit ware that can then be glazed.</span></p></div>
+<div data-part="clay"><h4>No way back</h4><p><span class="s" data-src="0c7fe120">The same study says that as the chemically bound water is expelled, kaolinite turns into amorphous metakaolinite and the clay becomes permanently non-recyclable.</span> Raw breakage and shavings, which do go back into the clay, are in the potter’s words in <a class="kv-figref inline" href="#fig-kharad" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">

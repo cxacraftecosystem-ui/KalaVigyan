@@ -3,7 +3,7 @@ BP.figure('fig-water-ladder', function (fig, kit) {
   var bar = fig.querySelector('.fig-key[role="toolbar"]');
   if (!bar) return;
   var buttons = Array.prototype.slice.call(bar.querySelectorAll('button[data-state]'));
-  var words = {"wet": "Just thrown: wet and dark.", "damp": "Looks and feels dry, but can still hold plenty of water.", "dry": "Completely white: the potters’ sign that the pot is dry.", "": "All three rungs shown."};
+  var words = {"wet": "Just thrown: wet and dark.", "leather": "Leather-hard: neither very hard nor very wet, when a thrown pot is beaten.", "damp": "Looks and feels dry, but can still hold plenty of water.", "dry": "Completely white: the potters’ sign that the pot is dry.", "": "All four rungs shown."};
   function show(value, said) {
     if (value) fig.setAttribute('data-state', value); else fig.removeAttribute('data-state');
     buttons.forEach(function (button) {
