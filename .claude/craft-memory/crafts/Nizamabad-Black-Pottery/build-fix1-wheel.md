@@ -61,3 +61,72 @@ Copy-ready example (a black vase at scale 0.56):
 ```
 <g class="nbp-vase v-black" transform="translate(272.0 18.7) scale(0.560)"><path class="v-body" d="…v-body…"/><path class="v-lip" d="…v-lip…"/><path class="v-mouth" d="…v-mouth…"/><path class="v-band" d="…top border…"/><path class="v-band" d="…bottom border…"/><path class="v-band v-motif" d="…v-motif…"/></g>
 ```
+
+## Each defect and what was done
+
+| Defect | What was done |
+|---|---|
+| D9 | The vase and its band traced once from the 3072 × 4080 P1 original (above); in Fig. 30 (the band on the pot, on a light card), Fig. 1's nine vases, Fig. 2's inlaid pot and Fig. 3's shelf. Pushed first (900b3d8f) and messaged to the lead. |
+| D18 | Fig. 2: all thirteen pieces traced again from the Drive originals at 1200 px: vessels as symmetric profiles measured row by row, figures as smoothed outlines (GrabCut on the original, the green sheet and maroon cloth seeded as background), each with its features drawn by hand from gridded crops: mouths, lips, ribs, feet, the Shivling's rim and pillar rings, the elephant's cloth, bosses, ear, eye and leg rings, Ganesh's ears, eyes and trunk, the figures' turbans, eyes, earrings, collars, the pipe and the drum, the owl's ears, eyes, beak, painted belly and spiral, the bank's slot and painted face, the painted vase's arch and niche figure. Black bodies carry a fixed pale rim (D8). The makers' names are gone from the labels and the table (D4). |
+| D19 | Fig. 3: four table wares traced (a small cup on its saucer, a footed cup and a tumbler from the Centre's photograph of unfired pieces; a fired black plate from the film's step 14 still), each under the GI's word for it; the vases are dropped; the GI's other wares, never photographed, are named in one line. The shelf takes the traced vase. The elephant bank's caption drops the name (D2). |
+| D29 | Fig. 4 is the storyboard's fallback: the two records' words as two typographic plates, no drawn wall; the Wikipedia matka note is cut (D1). |
+| D30 | Fig. 6: the drawn roofline is dropped; the elephant from two sides (the side view was held and unplaced); no horse photograph exists, and the figure says so; the note runs full width under the pictures. |
+| D74 | Fig. 2's 7-inch price note is cut; Fig. 69 is linked. |
+| D38 | Chapter 5: 23 → 33 cited sentences, 13 → 16 works (two new A works: Gandon et al. 2020, PLOS ONE; Gandon et al. 2021, JAS Reports). Centring, opening, pulling, wall thinning, the pressure the potter can apply, wheel speeds and the 120 rpm threshold, the turning stick, the sutohi and chelni. |
+| D39 | Fig. 24: three hands traced from film frames (a palm holding a lump, from a new frame of step 1; a hand rubbing a slipped bottle, from Fig. 26's still; two hands holding a turned pot, from step 2's still), each with its note; the strike and the bhatti, which no usable still shows, are a note linking Figs. 37 and 34. The five pins and the vase are gone. |
+| D81 (Fig. 24) | The ")))" mark is gone. |
+| D40 | Fig. 22: the eight grid photographs cropped to their tools, each scaled by its own inch grid, laid on one 0–9 inch ruler (SVG `<image>` of the 500 px files); the silhouettes and the eight repeated cards are gone. Lengths measured again: blades 7.9 in, cutting strip 8.3 (thread to 15), triangular blade 6.7, hooked scraper 7.0, kalaam 5.0, whetstone 6.7 by 2.1, sutuha ring 2.1, soft stone 1.3 by 1.3 (the round-1 table had 7.8, 6.6, 6.5, 4.9, 6.0, 2.0 and 1.2 by 0.9). The credit is the Centre's field team (D2). |
+| D79 | Fig. 20: under each still, the matching step of the Centre's ten-step written process (ruled, dashed where none matches); at 1200 px the strip is five stills a row, the active one ringed. |
+| D80 | Fig. 22's grid lines stop above each label row; Fig. 23's "a day" is lifted clear of "4 days or more". |
+| D28 | Figs. 21 (drawing and photo side by side from 768 px), 22 (full width), 24 (three panels), 30, 32 and chapter 7's opener (the carving still cropped landscape, at the column's width). |
+| D3 | Fig. 21 takes a new frame of the electric wheel with no person (step 1 at 31:44.5). The film stills that showed the person in the white shirt and lanyard, or any face, are cropped to the hands and the work: steps 2, 4, 6, 9 and 12 in Fig. 20, chapter 7's opener; Fig. 28 (whose two stills showed him) is cut. The potter-at-electric-wheel, shaping-top-of-clay-cone and pot-held-in-cloth pictures are deleted with their credits entries. |
+| D2 | Deepak Prajapati is named only in Fig. 26's caption among my files. |
+| D4 | No maker's name in any sentence, caption or label of mine: Fig. 2's labels and table, Fig. 31's "a Nizamabad potter's account to Ceramics Technical (2014)", Fig. 32's caption. |
+| D5 | Fig. 25 draws only the act the sources state: the stone (traced from its grid photograph) pressed over the firm clay, rough ahead, smooth and shining behind; no flakes. The platelet reading is a dispute linked to Fig. 8. Notes: Dobbs's ghont pressed on the turning vessel, the second turn on the wheel as a lathe, the cutter, stone and cloth, oil on the stone, the NBPW leather finish. |
+| D6 | Fig. 27 rests on Bose (1942) and the Wealth of India (1944), both naming Nizamabad: the surface made smooth shines after firing with no glaze; Saraswati's graphite-and-burnish black of Andhra and Maharashtra and the Current Science BSW reading as Indian kin. The re-applied shine (oil and bake again, the lacquer shine, lacquer while hot) is drawn as its own hatched highlight on the third vase, apart from the surviving shine. 750 °C is a phrase linking Fig. 34. The drawing sits on a light card (D8). |
+| D11 | Chapter 6: 14 → 20 cited sentences, 12 → 15 works. Short of 24 by 4; searched and named in `research-fix1-wheel.md`. |
+| D12 | Fig. 28 is cut: no close crops at one scale exist in the film, and both its stills showed the person of D3. |
+| D82 | Chapter 6 opens on a new frame of step 5: hands working oil into a slipped pot, no face. Fig. 27's labels are rebuilt on separate lines. |
+| D21 | Fig. 32: the band cropped from the full-size original (new picture `workshop-decorative-pot-band-close`), the four parts outlined at rest from the D9 tracing with numbered markers, a numbered HTML key under the photograph, and a dek about flowing lines and floral patterns (0a189a35). |
+| D41 | Chapter 7: 23 → 28 cited sentences, 15 → 17 works: Nizamabad and Patan famous for engraving, the engraver's hands, crisp patterns cut leather-hard, Dobbs's naqqashi chisel and pebble, the potter's wife incising. |
+| D83 | Fig. 29 draws only two points: the kalaam's (traced from its grid) and the film's metal point (drawn from the step 6 still); the needle, twig and pebble are named in a note, not drawn; each label on one line. The kalaam photograph is now only on Fig. 22's ruler. |
+| D8 | Figs. 27, 30 and 31 sit on a fixed light card with fixed inks; Fig. 2 and 3's black bodies carry a fixed pale rim; Fig. 24's hands are outlined in the line token. |
+| D1 | The one Wikipedia sentence in my chapters (the matka, Fig. 4) is cut. |
+
+## For other lanes
+
+- **fire** (`01-answer.html`): Fig. 1 already carries the traced vase (D9); keep the `d` attributes if Fig. 1 is redrawn.
+- **fire** (`08-fire.html`): Fig. 37's title and Fig. 24's link to it now read "a test no recording holds"; Fig. 55 was traced from `workshop-film-potter-at-electric-wheel`, now deleted (D3), so retrace from an adult's still or draw hands and stool only.
+- **people** (`19-differ.html`): `d6c2bbc9` (lacquer while hot) is now cited in its home, Fig. 27; the differ board should name it and link Fig. 27 rather than cite it again. `6053e60d` and `d0f32d6e` live in Fig. 27.
+- **people** (`credits.json`): the field grid photographs and the film stills I placed are credited to the Centre in their captions; author lines are yours.
+- **all lanes**: the vase paths are in "The traced vase" above and in `traced-vase.json`.
+
+## For the lead
+
+- `pictures.md` still lists the three deleted pictures (D3) and the uncropped stills; update it.
+- Kept `workshop-decorative-pot-inlaid-band-vikash-prajapati` (P1 whole) for the people and silver lanes' Figs. 66 and 86; my Fig. 32 now places the band crop instead.
+- New works of this lane: 2 (Gandon et al. 2020 and 2021), plus the fire lane's Bose 1942 and Wealth of India 1944 cited in Fig. 27. Short of 6 by 2 (the readable A/B sources on Indian burnished ware were not reachable; see the research file).
+
+## Sources for the lead
+
+`source-classes.json`
+```json
+{
+  "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {"kind": "journal article", "grade": "A", "group": "Journals and theses", "reason": "Peer-reviewed journal article (DOI 10.1016/j.jasrep.2021.102987), read at its author copy", "apart": false, "byline": "Enora Gandon, Thelma Coyle, Frédéric Pous, Franck Buloup and Reinoud J. Bootsma, Journal of Archaeological Science: Reports", "year": 2021},
+  "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0239362&type=printable": {"kind": "journal article", "grade": "A", "group": "Journals and theses", "reason": "Peer-reviewed journal article, CC BY", "apart": false, "byline": "Enora Gandon, Tetsushi Nonaka, John A. Endler, Thelma Coyle and Reinoud J. Bootsma, PLOS ONE", "year": 2020},
+  "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt": {"kind": "book", "grade": "B", "group": "Books and monographs", "reason": "Technical book by a named author and publisher", "apart": false, "byline": "H. N. Bose, Ceramic Publishing House, Bhagalpur", "year": 1942},
+  "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt": {"kind": "reference work", "grade": "B", "group": "Museums and references", "reason": "Government reference work (CSIR)", "apart": false, "byline": "Council of Scientific and Industrial Research (B. N. Sastri, ed.)", "year": 1944}
+}
+```
+
+`source-titles.json`
+```json
+{
+  "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {"title": "A preliminary study of rotation velocity regulation in pottery wheel-throwing: fieldwork with Indian potters using the low-inertia kick-wheel", "byline": "Gandon, Coyle, Pous, Buloup and Bootsma, Journal of Archaeological Science: Reports", "year": 2021, "href": "https://doi.org/10.1016/j.jasrep.2021.102987"},
+  "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0239362&type=printable": {"title": "Traditional craftspeople are not copycats: potter idiosyncrasies in vessel morphogenesis", "byline": "Gandon, Nonaka, Endler, Coyle and Bootsma, PLOS ONE", "year": 2020, "href": "https://doi.org/10.1371/journal.pone.0239362"},
+  "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt": {"title": "Modern Pottery Manufacture", "byline": "H. N. Bose", "year": 1942},
+  "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt": {"title": "The Wealth of India: Industrial Products, Part II", "byline": "Council of Scientific and Industrial Research", "year": 1944}
+}
+```
+
+Dobbs's monograph (1895) and Saraswati's Pottery Techniques in Peasant India (1966) are held works; my new facts cite them at the addresses already held (`archive.org/stream/in.ernet.dli.2015.107101/...` and `ia600105.us.archive.org/.../tribal.potterytechnique0000baid_djvu.txt`).

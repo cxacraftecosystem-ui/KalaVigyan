@@ -33,15 +33,30 @@ Wave 1: 11 published, 8 refused (6 NOVELTY, never re-sent; 2 QUOTES, re-sent onc
 | Key | Proposal | Field | Chapter, home | Source (work) | Outcome |
 |---|---|---|---|---|---|
 | 031 | 2303aa8a-701a-4f66-80ab-b564a5d9a446 | PROCESS | 6, Fig. 25 | Dobbs 1895 (held) | a quote under 20 characters; re-sent as 031b |
-| 031b | 4929378f-87a7-46af-948f-aa802038bf49 | PROCESS | 6, Fig. 25 | Dobbs 1895 | |
-| 032 | d4ca0cc7-21b7-4959-9c52-831faa0785a8 | PROCESS | 6, Fig. 25 | Dobbs 1895 | |
-| 033 | 7408de98-6ddc-4247-a1bc-b48414b959cc | MATERIALS | 5, Fig. 22 | Dobbs 1895 | |
-| 034 | f5e8c7ab-63ca-4afb-8d28-4a2ef2b8d83d | PROCESS | 5, Fig. 21 | Dobbs 1895 | |
-| 035 | fe47aef6-be00-4e4a-9c72-48603e548ef1 | PROCESS | 5, Fig. 23 | Dobbs 1895 | |
-| 036 | e62b5500-db5e-4bf2-9d3c-c6f448965554 | DESIGN | 7, Fig. 29 | Dobbs 1895 | |
-| 037 | 70e10e75-eac6-4f32-a64c-7f1251644a36 | SOCIETY | 7, Fig. 30 | Dobbs 1895 | |
-| 038 | 8677bace-4185-4d25-bc7e-ea727bc65b79 | MATERIALS | 6, Fig. 25 | Saraswati 1966 | |
-| 010b | 46c46240-2fca-45d5-bbe0-ad4509291d23 | PROCESS | 2, Fig. 2 | Gandon et al. 2020 | |
-| 018b | 063709f1-fabf-4c0f-863d-75599bfd7264 | PROCESS | 7, Fig. 29 | Saraswati 1966 | |
+| 031b | 4929378f-87a7-46af-948f-aa802038bf49 | PROCESS | 6, Fig. 25 | Dobbs 1895 | REFUSED, QUOTES (1895 not in a quote); re-sent as 031c |
+| 032 | d4ca0cc7-21b7-4959-9c52-831faa0785a8 | PROCESS | 6, Fig. 25 | Dobbs 1895 | PUBLISHED fd6a6178 |
+| 033 | 7408de98-6ddc-4247-a1bc-b48414b959cc | MATERIALS | 5, Fig. 22 | Dobbs 1895 | PUBLISHED f297cf48 |
+| 034 | f5e8c7ab-63ca-4afb-8d28-4a2ef2b8d83d | PROCESS | 5, Fig. 21 | Dobbs 1895 | PUBLISHED 39b459ad |
+| 035 | fe47aef6-be00-4e4a-9c72-48603e548ef1 | PROCESS | 5, Fig. 23 | Dobbs 1895 | PUBLISHED 5f09938f |
+| 036 | e62b5500-db5e-4bf2-9d3c-c6f448965554 | DESIGN | 7, Fig. 29 | Dobbs 1895 | PUBLISHED f9ece54a |
+| 037 | 70e10e75-eac6-4f32-a64c-7f1251644a36 | SOCIETY | 7, Fig. 30 | Dobbs 1895 | PUBLISHED b54ef788 |
+| 038 | 8677bace-4185-4d25-bc7e-ea727bc65b79 | MATERIALS | 6, Fig. 25 | Saraswati 1966 | REFUSED, NOVELTY (stays) |
+| 010b | 46c46240-2fca-45d5-bbe0-ad4509291d23 | PROCESS | 2, Fig. 2 | Gandon et al. 2020 | PUBLISHED d101f59c |
+| 018b | 063709f1-fabf-4c0f-863d-75599bfd7264 | PROCESS | 7, Fig. 29 | Saraswati 1966 | PUBLISHED cf80f0d3 |
 
 Facts found by the fire lane for Fig. 27 (D6): `6053e60d` (Bose, Modern Pottery Manufacture, 1942) and `d0f32d6e` (CSIR, The Wealth of India, Industrial Products part 2, 1944).
+| 031c | 61fc237e-f94f-4005-b1fc-7f6ef7a4fecd | PROCESS | 6, Fig. 25 | Dobbs 1895 | PUBLISHED 80b1995b |
+
+Wave 2: 9 published (with 010b, 018b and 031c), 1 refused (038, NOVELTY), 2 QUOTES refusals fixed.
+
+## Where each new fact lives
+
+- Chapter 2, Fig. 2 ("A money-bank from the wheel"): `d101f59c`, `e89b105b`.
+- Chapter 5: Fig. 21 `380f20f7`, `895b7b04`, `a343d703`, `00d89d8a`, `8a3ad1b2`, `39b459ad`; Fig. 22 `f297cf48`; Fig. 23 `ec7ac6a8`, `b42b6bc5`, `5f09938f`.
+- Chapter 6: Fig. 25 `80b1995b`, `fd6a6178`; Fig. 27 `fde01886`, and the fire lane's `6053e60d` and `d0f32d6e`.
+- Chapter 7: Fig. 29 `f9ece54a`, `cf80f0d3`; Fig. 30 `39808a0b`, `b54ef788`; Fig. 31 `9761cd13`.
+
+## Searched and not found (chapter 6's gap)
+
+- Burnishing and sheen against firing temperature for a named Indian black or burnished ware (G11): OpenAlex, Crossref, CORE and DOAJ for NBPW and black-slipped ware burnish, lustre and firing; Sharmin and Okada 2012 (Ancient Asia) unreadable at every address; NBPW: A Technological Enigma (Asian Perspectives 2024) unreadable at Project MUSE; S. S. Rai 2016 (Zenodo) refused as octet-stream; Thongjao pottery 2025 (robots.txt). The oil's part in the smoke (G10): none beyond Dobbs and Birdwood, both held.
+- Refused for NOVELTY and not re-sent: 015, 016, 020, 021, 038 (burnishing in general, the cloth rub, the ghont as a smooth stone, ochre and mica).

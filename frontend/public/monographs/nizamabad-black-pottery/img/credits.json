@@ -357,7 +357,7 @@
         "workshop-decorative-pot-band-close-960.jpg"
       ],
       "shows": "The silver band of a black pot close up: zigzag borders above and below, a rosette, leaves and a curved bud, 17 September 2026",
-      "author": "the Centre, IIT Kharagpur, 2026; piece by Vikash Prajapati",
+      "author": "the Centre, IIT Kharagpur, 2026",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
@@ -533,6 +533,20 @@
       "retrieved": "2026-12-09",
       "changes": "frame at 0:28.775 of the film's step 3 (kabiz and matka preparation); cropped; resized"
     },
+    "workshop-film-clay-pot-in-palm": {
+      "files": [
+        "workshop-film-clay-pot-in-palm-500.jpg",
+        "workshop-film-clay-pot-in-palm-960.jpg"
+      ],
+      "shows": "A small clay pot held in an open palm, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 31:52 of the film's step 1 (soil refining, filtering and shaping); cropped to the hand; resized"
+    },
     "workshop-film-digging-furnace-pit": {
       "files": [
         "workshop-film-digging-furnace-pit-500.jpg",
@@ -671,7 +685,7 @@
       "source": "https://drive.google.com/file/d/1RiUKxukHqfuUSNxBQSFQPnpz1MwHyUO2/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 3:30.675 of the film whose file is titled \"Deepak (Lead+Zinc+Mercury addition on the encraved area of the pots)\"; resized"
+      "changes": "frame at 3:30.675 of the Centre's film of the lead, zinc and mercury fill; resized"
     },
     "workshop-film-finished-pieces-on-sheet": {
       "files": [
@@ -897,6 +911,20 @@
       "retrieved": "2026-12-09",
       "changes": "frame at 3:29.325 of the film's step 13 (silver inlay work with Zn, Pb, Hg); resized"
     },
+    "workshop-film-rubbing-pot-in-cloth": {
+      "files": [
+        "workshop-film-rubbing-pot-in-cloth-500.jpg",
+        "workshop-film-rubbing-pot-in-cloth-960.jpg"
+      ],
+      "shows": "Hands rub a slipped pot wrapped in a cloth, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1WV-PuvjxAoixCdg-94NEEGvojuXvWUB-/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:40.6 of the film's step 5 (oil coating and polishing); cropped to the hands, leaving out the face; resized"
+    },
     "workshop-film-rubbing-slipped-pot-with-cloth": {
       "files": [
         "workshop-film-rubbing-slipped-pot-with-cloth-500.jpg",
@@ -909,7 +937,7 @@
       "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:47.175 of the film whose file is titled \"Deepak (Adding mustard oil on the pots for shining)\", the same footage as step 5 (oil coating and polishing); resized"
+      "changes": "frame at 0:47.175 of the Centre's film of the mustard oil, the same footage as step 5 (oil coating and polishing); resized"
     },
     "workshop-film-sealed-matka-under-tile": {
       "files": [
@@ -979,7 +1007,7 @@
       "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:17.825 of the film whose file is titled \"Deepak (Adding mustard oil on the pots for shining)\", the same footage as step 5 (oil coating and polishing); resized"
+      "changes": "frame at 0:17.825 of the Centre's film of the mustard oil, the same footage as step 5 (oil coating and polishing); resized"
     },
     "workshop-film-smoke-at-sealed-furnace": {
       "files": [
@@ -1036,6 +1064,20 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "frame at 6:43.400 of the film's step 7 (getting ready for the firing); the same footage as the natural furnace film's step 3; resized"
+    },
+    "workshop-film-turned-bottle-in-hands": {
+      "files": [
+        "workshop-film-turned-bottle-in-hands-500.jpg",
+        "workshop-film-turned-bottle-in-hands-960.jpg"
+      ],
+      "shows": "Two hands hold a turned, unfired bottle to look it over, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:06.4 of the film's step 2 (trimming and surface smoothing); cropped to the hands, leaving out the person; resized"
     },
     "workshop-film-turned-pot-in-hands": {
       "files": [

@@ -10,7 +10,7 @@ BP.figure('fig-ghont-particles', function (fig, kit) {
   function draw(sx) {
     var prof = rough.map(function (p) { return [p[0], p[0] < sx ? 131 : p[1]]; });
     body.setAttribute('d', 'M20 131 ' + prof.map(function (p) { return 'L' + p[0] + ' ' + p[1]; }).join(' ') + ' L308 200 L20 200 Z');
-    sheen.setAttribute('d', sx > 22 ? 'M20 129 H' + sx : 'M20 129 H20');
+    sheen.setAttribute('d', sx > 22 ? 'M20 134 H' + sx : 'M20 134 H20');
     stone.setAttribute('transform', 'translate(' + sx + ' 0)');
   }
   input.addEventListener('input', function () {
