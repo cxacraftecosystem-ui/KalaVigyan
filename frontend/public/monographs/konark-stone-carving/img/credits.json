@@ -771,47 +771,47 @@
       "retrieved": "2026-12-09",
       "changes": "cropped; resized"
     },
-    "workshop-draupadi-gedi-badge-and-stone-powder": {
+    "workshop-draupadi-gedi-chisel-upright-in-relief": {
       "files": [
-        "workshop-draupadi-gedi-badge-and-stone-powder-500.jpg",
-        "workshop-draupadi-gedi-badge-and-stone-powder-960.jpg"
+        "workshop-draupadi-gedi-chisel-upright-in-relief-500.jpg",
+        "workshop-draupadi-gedi-chisel-upright-in-relief-960.jpg"
       ],
-      "shows": "Draupadi Gedi's badge, the carver's hands and the grey relief amid white stone powder and chisels on the green sheet, 16 November 2026",
-      "author": "the Centre, IIT Kharagpur, 2026",
+      "shows": "A hand holds a chisel upright in the grey stone relief Draupadi Gedi is carving, the relief on its block amid white stone chips and long chisels on the green sheet, 16 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1nsmJlJy1P3worO310gixckzVQfnr_KMn/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the original (20261116_112933.jpg) to the hand, the chisel and the relief, leaving out the body and the clothes; resized"
+    },
+    "workshop-draupadi-gedi-relief-in-stone-powder": {
+      "files": [
+        "workshop-draupadi-gedi-relief-in-stone-powder-500.jpg",
+        "workshop-draupadi-gedi-relief-in-stone-powder-960.jpg"
+      ],
+      "shows": "The grey stone relief Draupadi Gedi is carving, on its block amid the white powder and chips cut from it, long chisels beside it on the green sheet, 16 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1HdOmN3EHhS5QNP_ZVjACrYMlHXcLpkip/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the original (20261116_115015.jpg) to the relief and its powder, leaving out the carver; resized"
+    },
+    "workshop-draupadi-gedi-two-hands-on-relief": {
+      "files": [
+        "workshop-draupadi-gedi-two-hands-on-relief-500.jpg",
+        "workshop-draupadi-gedi-two-hands-on-relief-960.jpg"
+      ],
+      "shows": "Two hands steady the grey stone relief Draupadi Gedi is carving, on its block amid white stone powder, long chisels beside it on the green sheet, 16 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1P0jB4D6twRB_bHvpKHJfBTN2GcGOt5iK/view",
       "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
-    "workshop-draupadi-gedi-hand-chisel-relief": {
-      "files": [
-        "workshop-draupadi-gedi-hand-chisel-relief-500.jpg",
-        "workshop-draupadi-gedi-hand-chisel-relief-960.jpg"
-      ],
-      "shows": "A hand holds a chisel upright in the grey stone relief Draupadi Gedi is carving, the relief on its block amid white stone powder and long chisels, 16 November 2026",
-      "author": "the Centre, IIT Kharagpur, 2026; relief by Draupadi Gedi",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1K5EBZveDqGcM48NWlIwWBXrksaXoZV0n/view",
-      "via": "the Centre's project Drive",
       "retrieved": "2026-12-10",
-      "changes": "cropped to the hand, the chisel and the relief, leaving out the face and the body; resized"
-    },
-    "workshop-draupadi-gedi-mallet-and-chisel": {
-      "files": [
-        "workshop-draupadi-gedi-mallet-and-chisel-500.jpg",
-        "workshop-draupadi-gedi-mallet-and-chisel-960.jpg"
-      ],
-      "shows": "Draupadi Gedi's hands with a wooden mallet and a chisel on a grey stone relief, stone powder on the green sheet, 16 November 2026",
-      "author": "the Centre, IIT Kharagpur, 2026",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1QZo3cvdxGvsHv8gm7cr5YQlnv-cfBFsm/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
+      "changes": "cropped from the original (20261116_113806.jpg) to the hands and the relief, leaving out the badge, the body and the clothes; resized"
     },
     "workshop-film-black-stone-openwork-figure": {
       "files": [
