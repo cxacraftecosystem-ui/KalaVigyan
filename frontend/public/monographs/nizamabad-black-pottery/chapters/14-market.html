@@ -30,7 +30,7 @@
 #fig-who-checks { --fig-drawing-max: 460px; }
 #fig-who-checks .wc-card { fill: #ECEAE3; }
 #fig-who-checks .wc-ink { fill: var(--dye-nbp-black); }
-#fig-who-checks .wc-lead { fill: none; stroke: var(--dye-nbp-kabiz); stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+#fig-who-checks .wc-lead { fill: none; stroke: #6E6A64; stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
 #fig-who-checks .wc-dot { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-black); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-who-checks .wc-ol { margin: 0; padding-inline-start: 1.4em; }
 #fig-who-checks .wc-ol li { margin-bottom: 4px; }
@@ -40,7 +40,7 @@
 #fig-price-ruler .pr-ink { fill: var(--dye-nbp-black); }
 #fig-price-ruler .pr-guide { stroke: var(--chart-grid); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-price-ruler .pr-range { fill: var(--chart-series); }
-@media (min-width: 1024px) { #fig-price-ruler .pr-three { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: start; } #fig-price-ruler .pr-pots { grid-row: span 2; align-self: center; } #fig-price-ruler .pr-three > svg { max-width: 560px; } }
+@media (min-width: 1024px) { #fig-price-ruler .pr-three { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } #fig-price-ruler .pr-pots { grid-column: 1 / -1; max-width: 520px; } #fig-price-ruler .pr-three > svg.pr-rows { max-width: 100%; } }
 #fig-roads-to-buyers { --fig-drawing-max: 720px; }
 #fig-roads-to-buyers .mp-land { fill: var(--map-land); stroke: var(--map-coast); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
 #fig-roads-to-buyers .mp-state { fill: none; stroke: var(--map-border-state); stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
@@ -176,22 +176,22 @@
 </svg>
 <svg class="pr-rows" viewBox="0 0 328 228" data-fit role="img" aria-labelledby="fig-price-ruler-rt fig-price-ruler-rd"><title id="fig-price-ruler-rt">Now, in rupees</title><desc id="fig-price-ruler-rd">slightly inferior: 10–20 less; well finished: 80; 7-inch pot, plain: 100 to 150; 7-inch pot, carved: 300; to a local trader: 300; most sales: 500 to 2,000. The scale is logarithmic.</desc>
 <text class="lab strong" x="0" y="16">Now, in rupees</text>
-<line class="pr-guide" x1="184" y1="44.0" x2="318" y2="44.0"/>
+
 <text class="lab" x="0" y="48.0">slightly inferior</text><text class="lab strong" x="176" y="48.0" text-anchor="end">10–20 less</text>
 <rect class="pr-range" x="190.0" y="40.0" width="5.0" height="8" rx="4"/>
-<line class="pr-guide" x1="184" y1="72.0" x2="318" y2="72.0"/>
+
 <text class="lab" x="0" y="76.0">well finished</text><text class="lab strong" x="176" y="76.0" text-anchor="end">80</text>
 <circle class="mark-e" cx="199.4" cy="72.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="100.0" x2="318" y2="100.0"/>
+
 <text class="lab" x="0" y="104.0">7-inch pot, plain</text><text class="lab strong" x="176" y="104.0" text-anchor="end">100 to 150</text>
 <rect class="pr-range" x="206.7" y="96.0" width="13.3" height="8" rx="4"/>
-<line class="pr-guide" x1="184" y1="128.0" x2="318" y2="128.0"/>
+
 <text class="lab" x="0" y="132.0">7-inch pot, carved</text><text class="lab strong" x="176" y="132.0" text-anchor="end">300</text>
 <circle class="mark" cx="242.6" cy="128.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="156.0" x2="318" y2="156.0"/>
+
 <text class="lab" x="0" y="160.0">to a local trader</text><text class="lab strong" x="176" y="160.0" text-anchor="end">300</text>
 <circle class="mark" cx="242.6" cy="156.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="184.0" x2="318" y2="184.0"/>
+
 <text class="lab" x="0" y="188.0">most sales</text><text class="lab strong" x="176" y="188.0" text-anchor="end">500 to 2,000</text>
 <rect class="band" x="259.4" y="178.0" width="45.4" height="12"/>
 <line class="ax-l" x1="184" y1="202" x2="318" y2="202"/>
@@ -203,22 +203,22 @@
 </svg>
 <svg class="pr-rows" viewBox="0 0 328 228" data-fit role="img" aria-labelledby="fig-price-ruler-at fig-price-ruler-ad"><title id="fig-price-ruler-at">Then, in annas</title><desc id="fig-price-ruler-ad">hukka, 1888: 4; small flower vase, 1883–84: 5; covered cup, 1888: 6; 2 milk jugs, 1895: 7; flower vase, 1888, 1895: 10; large teapot, 1883–84: 12.</desc>
 <text class="lab strong" x="0" y="16">Then, in annas</text>
-<line class="pr-guide" x1="184" y1="44.0" x2="318" y2="44.0"/>
+
 <text class="lab" x="0" y="48.0">hukka, 1888</text><text class="lab strong" x="176" y="48.0" text-anchor="end">4</text>
 <circle class="mark" cx="222.3" cy="44.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="72.0" x2="318" y2="72.0"/>
+
 <text class="lab" x="0" y="76.0">small flower vase, 1883–84</text><text class="lab strong" x="176" y="76.0" text-anchor="end">5</text>
 <circle class="mark" cx="231.9" cy="72.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="100.0" x2="318" y2="100.0"/>
+
 <text class="lab" x="0" y="104.0">covered cup, 1888</text><text class="lab strong" x="176" y="104.0" text-anchor="end">6</text>
 <circle class="mark" cx="241.4" cy="100.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="128.0" x2="318" y2="128.0"/>
+
 <text class="lab" x="0" y="132.0">2 milk jugs, 1895</text><text class="lab strong" x="176" y="132.0" text-anchor="end">7</text>
 <circle class="mark" cx="251.0" cy="128.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="156.0" x2="318" y2="156.0"/>
+
 <text class="lab" x="0" y="160.0">flower vase, 1888, 1895</text><text class="lab strong" x="176" y="160.0" text-anchor="end">10</text>
 <circle class="mark-e" cx="279.7" cy="156.0" r="4.5"/>
-<line class="pr-guide" x1="184" y1="184.0" x2="318" y2="184.0"/>
+
 <text class="lab" x="0" y="188.0">large teapot, 1883–84</text><text class="lab strong" x="176" y="188.0" text-anchor="end">12</text>
 <circle class="mark" cx="298.9" cy="184.0" r="4.5"/>
 <line class="ax-l" x1="184" y1="202" x2="318" y2="202"/>

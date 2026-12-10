@@ -57,7 +57,7 @@ Lane people, 2026-12-10, alone on `craft-lane/nbp-people` (worktree `C:/dev/IIT/
 | 18 Reading | 104 / 30 | 104 / 32 | 80 / 25 |
 | Differ board | 48 / 46 | 48 / 48 | 44 / 44 |
 
-**The page's works of its own:** 104 in the source list, 7 of them encyclopaedia entries (other lanes' chapters), so 97 without them, CAMEO and Digitalfire each counted once: A 16, B 58, C 23. Round 1's 99 came to about 85 by the same count; the thirteen interviews, which the stitch had folded into four by date, give nine of the gain, and three new museums and the 1881 papers the rest.
+**The page's works of its own:** 104 in the source list before the fire lane's merge, 7 of them encyclopaedia entries, so 97 without them (A 16, B 58, C 23); after merging the fire lane, 103 with 2 encyclopaedia entries, so 101 (A 14, B 64, C 23), CAMEO and Digitalfire each counted once. Round 1's 99 came to about 85 by the same count; the thirteen interviews, which the stitch had folded into four by date, give nine of the gain, and three new museums and the 1881 papers the rest.
 
 ## Sources for the lead
 
@@ -74,6 +74,17 @@ None outside my files: the new sources' classes and titles are already in `sourc
 ## Quick renders
 
 - 48476121113 (`6054d09d`): every gate green (109 figures, 779 of 779 cited, no console error, no overflow, accessibility clean, first load 1.26 MB). Checks: blank columns 0, small labels 0, small targets 0; dark strokes 10, all on the what-if's light cards (madder coil and outlines, which turn pale in dark mode) and Fig. 68's leader, fixed after; told twice 7, the masthead's sanctioned retelling.
+
+- 48477489760 (`3f5ab072`): every gate green; blank columns, small labels and small targets 0; dark strokes 14, all strokes on fills (cards with translucent fills, which the check composites over the dark panel, and leaders ending on the black vase), fixed after with opaque card fills, a pale rim on the what-if's black vases and kabiz leaders in Fig. 68; told twice 7, the masthead's retelling.
+- 48478994384 (`2ea3a755`): Fig. 69 in two columns, the kin and documents scales one at a time, the what-if at 14 sentences.
+- 48479879740 (`aab36b34`): after merging the fire lane; see the report for its gates.
+
+## The lead's items after the fire lane's merge
+
+- Its nine sources classed and titled in `source-classes.json` and `source-titles.json` (one-space indent, LF); the 1881 papers kept with their full title; the two undated references (Wealth of India, KVIC's Pottery Profile) given `"year": null` in the classes so no scan date shows.
+- `workshop-stall-inlaid-vases`: "and a peacock" dropped from its `shows`.
+- The kiln card: a fifth reading, "A sealed iron vessel", IANS 2025 (`cd2b686a`), in the source's words.
+- `01c306d3`: placed in Fig. 65's ledger as the 1881 card.
 
 ## What remains, and why
 
