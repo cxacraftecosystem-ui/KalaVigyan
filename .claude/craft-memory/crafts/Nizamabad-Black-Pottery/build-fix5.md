@@ -64,6 +64,27 @@ Every `changes` line of the 74 workshop pictures is rewritten in one form: "fram
 
 Nothing else on the page is changed. Leaving the dropper bottle out of Fig. 21's step-13 tile loses nothing the caption states ("The inlay with zinc, lead and mercury, in the film's title").
 
+## Quick renders
+
+| Run | Commit | Gates | Checks |
+|---|---|---|---|
+| 48611413137 | d22063f6 | all six pass (109 figures; 862 of 862 cited, 153 sources, none unresolved; console 0; overflow none; accessibility clean; first load 1,534,766 B) | blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 5 (the masthead's sanctioned retellings d21e6e77, c3e06062, 98c4bb03, ab7b2a60, 56c5ab09) |
+| 48615047213 | 64de19f2 | all six pass (109 figures; 862 of 862 cited, 153 sources, none unresolved; console 0; overflow none; accessibility clean; first load 1,534,788 B, after scrolling 4,197,125 B) | blank columns 0, small labels 0, small targets 0, dark strokes 0, told twice 5 (the same sanctioned five) |
+
+**Looked at by eye.** Each recut picture was found on the screens by matching its file:
+- **Render 1, at 1440 light:**
+  - Fig. 21's fourteen step tiles (chapter 5);
+  - Fig. 25's Eye;
+  - Fig. 26's four stations (chapter 6);
+  - Fig. 33's pit, matka, packed mouth and sealed matka, and Fig. 39's kiln (chapter 8);
+  - the ceramic cloth;
+  - chapter 10's opener, the granules and the silvered vase;
+  - chapter 15's opener and Fig. 73.
+- **Render 1, at 360 light and 360 dark:** the Eye, the cloth station, chapter 10's opener, chapter 15's opener, the pit and the matka in its pit.
+- **Render 2, at 1440 light and 360 dark:** Fig. 73's new bottle tile.
+
+Every picture keeps its hands and its work. The cloth station's still is small (165x195) and soft when scaled up, but it reads as the pot, the hands and the cloth. No label clips and no layout breaks. The only layout changes are a few px in each picture's height.
+
 ## The people rule, file by file
 
 | # | File (sizes now) | Chapter | Frame or original | Box (old, source px) | Top | Right | Bottom | Left | Result |
