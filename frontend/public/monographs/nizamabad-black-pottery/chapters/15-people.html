@@ -88,7 +88,8 @@
 }
 @media print { #people .fig-key, #fig-learning .lr-slide { display: none; } #fig-how-many[data-on] .hm-card { opacity: 1; } }
 @media (min-width: 1024px) {
-#fig-work-stops .fig-dn { grid-template-columns: minmax(0, 480px) minmax(0, 1fr); column-gap: var(--space-6); align-items: start; }
+#fig-work-stops { --fig-drawing-max: 500px; }
+#fig-work-stops .fig-dn { grid-template-columns: minmax(0, 500px) minmax(0, 1fr); column-gap: var(--space-6); align-items: center; }
 #fig-work-stops .fig-notes { columns: 1; }
 }
 </style>
