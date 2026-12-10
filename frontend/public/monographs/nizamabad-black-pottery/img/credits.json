@@ -1,0 +1,1298 @@
+{
+  "schemaVersion": 1,
+  "pictures": {
+    "bidri-huqqa-base-met": {
+      "files": [
+        "bidri-huqqa-base-met-500.jpg",
+        "bidri-huqqa-base-met-960.jpg"
+      ],
+      "shows": "Base for a water pipe (huqqa) with poetry and flowers: zinc alloy, cast, engraved and inlaid with silver and brass (bidri ware), India, early 18th century, Metropolitan Museum of Art 2003.271",
+      "author": "The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.metmuseum.org/art/collection/search/454601",
+      "via": "The Met Open Access",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "bidri-pan-box-met": {
+      "files": [
+        "bidri-pan-box-met-500.jpg",
+        "bidri-pan-box-met-960.jpg"
+      ],
+      "shows": "Bidri box for holding pan: zinc alloy, cast, engraved and inlaid with silver and brass, Bidar, early to mid 17th century, Metropolitan Museum of Art 1996.3a, b",
+      "author": "The Metropolitan Museum of Art",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.metmuseum.org/art/collection/search/453366",
+      "via": "The Met Open Access",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-blades-grid-5ba4d5a0f64b": {
+      "files": [
+        "field-blades-grid-5ba4d5a0f64b-500.jpg"
+      ],
+      "shows": "A small hooked blade set in a handle bound with black tape, its wooden end bare, on the A3 one-inch grid (the record's Blades), 2026-09-16; about 7.9 in long, blade to wooden end (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/5ba4d5a0-f64b-58bc-b4b7-3885f14b56c5",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-cutting-tool-grid-8b3f81f136e7": {
+      "files": [
+        "field-cutting-tool-grid-8b3f81f136e7-500.jpg"
+      ],
+      "shows": "The cutting tool: a clay-smeared wooden strip with a thread wound at one end and trailing from it, on the A3 one-inch grid, 2026-09-15; the strip about 7.8 in long and 0.5 in wide; the thread trails to about 15 in on the grid (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/8b3f81f1-36e7-57d0-87e1-c54c6bb7e17a",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-kalaam-grid-b8c31be8521f": {
+      "files": [
+        "field-kalaam-grid-b8c31be8521f-500.jpg"
+      ],
+      "shows": "The kalaam, a slender double-pointed dark metal tool, on the A3 one-inch grid, 2026-09-16; about 4.9 in long (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/b8c31be8-521f-5afa-89c6-d7c7b43a1f00",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-scraper-hooked-grid-b78cf2e53cf5": {
+      "files": [
+        "field-scraper-hooked-grid-b78cf2e53cf5-500.jpg"
+      ],
+      "shows": "The hooked scraper lying on the A3 one-inch grid (the record's height grid for Scrapper), 2026-09-15; about 6.5 in long (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/b78cf2e5-3cf5-5c57-aa0e-b689f278737f",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-scraper-triangular-grid-0c4ad2dfb3f5": {
+      "files": [
+        "field-scraper-triangular-grid-0c4ad2dfb3f5-500.jpg"
+      ],
+      "shows": "A triangular rusted metal blade on the A3 one-inch grid (the record's measured-from photo for Scrapper), 2026-09-15; about 6.6 in long and 1.0 in wide at its broad end (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/0c4ad2df-b3f5-505e-9ab1-c726417835c6",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-soft-stone-grid-a4f0ea75a36d": {
+      "files": [
+        "field-soft-stone-grid-a4f0ea75a36d-500.jpg"
+      ],
+      "shows": "The soft stone, a smooth pale pebble, on the A3 one-inch grid, 2026-09-15; about 1.2 in long and 0.9 in wide (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/a4f0ea75-a36d-58ed-8dfe-5d4b1c284383",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-sutuha-ring-grid-7305e59776a1": {
+      "files": [
+        "field-sutuha-ring-grid-7305e59776a1-500.jpg"
+      ],
+      "shows": "One ring of the sutuha on the A3 one-inch grid, from above, 2026-09-15; about 2.0 in across (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/7305e597-76a1-5312-908f-f64cd92b6f89",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "field-whetstone-top-grid-f67bd6f75f34": {
+      "files": [
+        "field-whetstone-top-grid-f67bd6f75f34-500.jpg"
+      ],
+      "shows": "The whetstone from above on the A3 one-inch grid, a worn groove along its face (the record's length and breadth grid for Whetstone), 2026-09-16; about 6.0 in long and 2.1 in wide (measured from the Centre's grid photograph)",
+      "author": "the Centre’s field team, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur field documentation",
+      "licenceUrl": null,
+      "source": "https://kalavigyan.vercel.app/api/field-voices/images/f67bd6f7-5f34-5376-8d07-7da60712fbab",
+      "via": "Field Repository",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "khavda-pottery-ludia-kutch": {
+      "files": [
+        "khavda-pottery-ludia-kutch-500.jpg",
+        "khavda-pottery-ludia-kutch-960.jpg"
+      ],
+      "shows": "Khavda pottery from Ludia village, Kutch, Gujarat: red plates, pots and cups painted with patterns, on shelves",
+      "author": "VinPrasad",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Khavda_pottery_from_Ludia_village_in_Gujarat.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "longpi-pottery-manipur": {
+      "files": [
+        "longpi-pottery-manipur-500.jpg",
+        "longpi-pottery-manipur-960.jpg"
+      ],
+      "shows": "A black Longpi pot with its lid, from Manipur",
+      "author": "Atcelsius",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Longpi_pottery.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "nbpw-fragment-sonkh-mathura": {
+      "files": [
+        "nbpw-fragment-sonkh-mathura-500.jpg",
+        "nbpw-fragment-sonkh-mathura-960.jpg"
+      ],
+      "shows": "A fragment of Northern Black Polished Ware, 500 to 100 BCE, from Sonkh, in the Government Museum, Mathura",
+      "author": "Biswarup Ganguly",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fragment_-_Northern_Black_Polished_Ware_-_500-100_BCE_-_Sonkh_-_Showcase_6-15_-_Prehistory_and_Terracotta_Gallery_-_Government_Museum_-_Mathura_2013-02-24_6458.JPG",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "nbpw-fragments-kausambi-rajghat": {
+      "files": [
+        "nbpw-fragments-kausambi-rajghat-500.jpg",
+        "nbpw-fragments-kausambi-rajghat-960.jpg"
+      ],
+      "shows": "Fragments of Northern Black Polished Ware from Kausambi and Rajghat, Uttar Pradesh, about 500 to 400 BC, British Museum",
+      "author": "Zunkir",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:NBPW_fragments_BM.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "nizamabad-black-clay-pottery-commons": {
+      "files": [
+        "nizamabad-black-clay-pottery-commons-500.jpg",
+        "nizamabad-black-clay-pottery-commons-960.jpg"
+      ],
+      "shows": "Black lidded pots and jars with silver patterns, set among plants; the Commons file describes them as Nizamabad black clay pottery, 2020",
+      "author": "Aishik Rehman",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Nizamabad_black_clay_pottery.png",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "converted from PNG to JPEG; resized"
+    },
+    "san-ildefonso-black-on-black-bowl": {
+      "files": [
+        "san-ildefonso-black-on-black-bowl-500.jpg",
+        "san-ildefonso-black-on-black-bowl-960.jpg"
+      ],
+      "shows": "A San Ildefonso Pueblo black-on-black bowl by Maria Martinez and Popovi Da, matte designs on a polished black body, exhibited at the Field Museum",
+      "author": "Ancheta Wis at English Wikipedia",
+      "licence": "CC BY-SA 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source": "https://commons.wikimedia.org/wiki/File:SanIldefonsoBowl1.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "tamsa-river-mau": {
+      "files": [
+        "tamsa-river-mau-500.jpg",
+        "tamsa-river-mau-960.jpg"
+      ],
+      "shows": "A river between low banks, which the Commons file names the Tamsa at Mau, Uttar Pradesh, 27 June 2025",
+      "author": "Annuraja1801",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamsa_river_mau.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-decorative-pot-band-close": {
+      "files": [
+        "workshop-decorative-pot-band-close-500.jpg",
+        "workshop-decorative-pot-band-close-960.jpg"
+      ],
+      "shows": "The silver band of a black pot close up: zigzag borders above and below, a rosette, leaves and a curved bud, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the full-size original to the band; resized"
+    },
+    "workshop-decorative-pot-vase": {
+      "files": [
+        "workshop-decorative-pot-vase-500.jpg",
+        "workshop-decorative-pot-vase-960.jpg"
+      ],
+      "shows": "A black pot with a band of silver flowers, leaves and zigzag borders around its shoulder, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the full-size original to the pot; resized"
+    },
+    "workshop-decorative-pot-shoulder": {
+      "files": [
+        "workshop-decorative-pot-shoulder-500.jpg",
+        "workshop-decorative-pot-shoulder-960.jpg"
+      ],
+      "shows": "The neck and shoulder of a black pot, its band of silver flowers and leaves between zigzag borders, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the full-size original to the neck, shoulder and band; resized"
+    },
+    "workshop-elephant-side-view": {
+      "files": [
+        "workshop-elephant-side-view-500.jpg",
+        "workshop-elephant-side-view-960.jpg"
+      ],
+      "shows": "A black elephant figure with modelled trappings, side view, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1JNAh2nCYQ5NG-7MMN-T5J31E-ITaySQy/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-elephant": {
+      "files": [
+        "workshop-elephant-500.jpg",
+        "workshop-elephant-960.jpg"
+      ],
+      "shows": "A black elephant figure, its trappings modelled in relief, three-quarter view, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1faD-BP6_7i_2vRTxr534SDmI5lhCjQKQ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-film-adding-siai-with-stick": {
+      "files": [
+        "workshop-film-adding-siai-with-stick-500.jpg",
+        "workshop-film-adding-siai-with-stick-960.jpg"
+      ],
+      "shows": "A hand pushes pale lumps in with a stick among the black pots in the open matka, embers glowing at its side",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1_VJuX-2Hf4bisH2bP_PhWLjhkmN2NncA/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:49.650 of the film's step 10 (applying more siai for blackening); cropped to the hand, the stick and the matka, leaving out the person standing over it; resized"
+    },
+    "workshop-film-black-pots-beside-matka": {
+      "files": [
+        "workshop-film-black-pots-beside-matka-500.jpg",
+        "workshop-film-black-pots-beside-matka-960.jpg"
+      ],
+      "shows": "Black pots set on the earth beside the opened matka, more inside it, a hand at the edge",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1E08vBcdwkqcZaGMxrRnA5hv0BVtnL3Qm/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:44.400 of the film's step 11 (the finished products taken out of the matka); cropped to the matka, the pots and a hand, leaving out the people beside it; resized"
+    },
+    "workshop-film-black-pots-in-glowing-matka": {
+      "files": [
+        "workshop-film-black-pots-in-glowing-matka-500.jpg",
+        "workshop-film-black-pots-in-glowing-matka-960.jpg"
+      ],
+      "shows": "At night, the opened matka: black pots inside with pale lumps among them, embers glowing pink around it",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1_VJuX-2Hf4bisH2bP_PhWLjhkmN2NncA/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 2:01.600 of the film's step 10 (applying more siai for blackening), with no person in it; resized"
+    },
+    "workshop-film-black-pots-in-opened-matka": {
+      "files": [
+        "workshop-film-black-pots-in-opened-matka-500.jpg",
+        "workshop-film-black-pots-in-opened-matka-960.jpg"
+      ],
+      "shows": "Black pots inside the opened matka, two hands lifting a lid and a pot out",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1E08vBcdwkqcZaGMxrRnA5hv0BVtnL3Qm/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:10.325 of the film's step 11 (the finished products taken out of the matka); cropped to the hands and the matka, leaving out the person lifting the pots; resized"
+    },
+    "workshop-film-black-vases-on-carpet": {
+      "files": [
+        "workshop-film-black-vases-on-carpet-500.jpg",
+        "workshop-film-black-vases-on-carpet-960.jpg"
+      ],
+      "shows": "Black vases and bottles laid on a carpet for cleaning, their surfaces glossy",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZonuN2jV8VHFwldvKYmUqN93bhL-XUTr/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:24.175 of the film's step 12 (cleaning the surfaces for the silver inlay); cropped to the vases on the carpet, leaving out the person cleaning them; resized"
+    },
+    "workshop-film-clay-coated-matka-on-grass": {
+      "files": [
+        "workshop-film-clay-coated-matka-on-grass-500.jpg",
+        "workshop-film-clay-coated-matka-on-grass-960.jpg"
+      ],
+      "shows": "A large round pot coated all over in wet clay, lying on the grass",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RsPrh-h29NOI-1cujkNlzDBpsZv_0Zjn/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:42.000 of the film's step 3 (kabiz and matka preparation); cropped to the coated pot on the grass, leaving out the person who coated it; resized"
+    },
+    "workshop-film-clay-pot-in-palm": {
+      "files": [
+        "workshop-film-clay-pot-in-palm-500.jpg",
+        "workshop-film-clay-pot-in-palm-960.jpg"
+      ],
+      "shows": "A small clay pot held in an open palm, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 31:52 of the film's step 1 (soil refining, filtering and shaping); cropped to the hand and the pot, leaving out the potter; resized"
+    },
+    "workshop-film-digging-furnace-pit": {
+      "files": [
+        "workshop-film-digging-furnace-pit-500.jpg",
+        "workshop-film-digging-furnace-pit-960.jpg"
+      ],
+      "shows": "The earth of a grassy yard broken open where the pit is being dug",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1cv-5oE_mrka-WouSCpWq_w_x4P9wEG2o/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:12.000 of the natural furnace film, step 1; cropped to the dug earth, leaving out the digger; resized"
+    },
+    "workshop-film-dipping-pot-in-slip": {
+      "files": [
+        "workshop-film-dipping-pot-in-slip-500.jpg",
+        "workshop-film-dipping-pot-in-slip-960.jpg"
+      ],
+      "shows": "A hand dips a dried grey pot into a bucket of brown slip; dipped cylinders stand on a cloth behind",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:53.025 of the film's step 4 (kabiz coating); cropped to the hand, the bucket and the pots, leaving out the potter; resized"
+    },
+    "workshop-film-dropper-bottle-and-metal-on-plate": {
+      "files": [
+        "workshop-film-dropper-bottle-and-metal-on-plate-500.jpg",
+        "workshop-film-dropper-bottle-and-metal-on-plate-960.jpg"
+      ],
+      "shows": "Fingers work silvery metal on a black plate; a clear plastic box of crumpled paper beside it",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RP2IQX89bHMFnIoHpzecOnCOvD4pu7wC/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:25.325 of the film's step 13 (silver inlay work with Zn, Pb, Hg); cropped to the hand, the plate and the box, leaving out the people at work; resized"
+    },
+    "workshop-film-dung-cake-on-lid": {
+      "files": [
+        "workshop-film-dung-cake-on-lid-500.jpg",
+        "workshop-film-dung-cake-on-lid-960.jpg"
+      ],
+      "shows": "A dung cake laid on the tile lid of the sealed matka; slipped pots stand on a board behind, a hand at the edge",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1zSHGDOUwv-chFXq5w3faeJJ_ZJXoZ0CP/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:36.125 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; cropped to the lid, the pots and the fingers, leaving out the people at work; resized"
+    },
+    "workshop-film-dung-in-bowl-in-electric-kiln": {
+      "files": [
+        "workshop-film-dung-in-bowl-in-electric-kiln-500.jpg",
+        "workshop-film-dung-in-bowl-in-electric-kiln-960.jpg"
+      ],
+      "shows": "Inside the electric kiln: black pots and a steel bowl filled with crumbled dung",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1VBlBFrPOWKi_PKudVVO3vbMA2ymBwssz/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 0:22.525 of the electric furnace film, step 4, with no person in it; resized"
+    },
+    "workshop-film-electric-fired-pots-on-floor": {
+      "files": [
+        "workshop-film-electric-fired-pots-on-floor-500.jpg",
+        "workshop-film-electric-fired-pots-on-floor-960.jpg"
+      ],
+      "shows": "Pots from the electric kiln on the floor, black outsides, some with reddish-brown insides, a hand lifting one",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1VBlBFrPOWKi_PKudVVO3vbMA2ymBwssz/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:27.600 of the electric furnace film, step 4; cropped to the pots and a hand, leaving out the people beside them; resized"
+    },
+    "workshop-film-electric-kiln-glowing": {
+      "files": [
+        "workshop-film-electric-kiln-glowing-500.jpg",
+        "workshop-film-electric-kiln-glowing-960.jpg"
+      ],
+      "shows": "The electric kiln opened, its inside glowing red round the black pots and a steel bowl",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1hRDFdMQJHGbFcqGPzcUXS01V5NbnAuSG/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 6:46.500 of the electric furnace film, step 3, with no person in it; resized"
+    },
+    "workshop-film-electric-wheel-and-motor": {
+      "files": [
+        "workshop-film-electric-wheel-and-motor-500.jpg"
+      ],
+      "shows": "The workshop's electric wheel: clay spinning on its head, its switches, and the motor beneath, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 31:44.500 of the film's step 1 (soil refining, filtering and shaping); cropped to the wheel, leaving out the potter"
+    },
+    "workshop-film-elephant-money-bank-silvered": {
+      "files": [
+        "workshop-film-elephant-money-bank-silvered-500.jpg",
+        "workshop-film-elephant-money-bank-silvered-960.jpg"
+      ],
+      "shows": "The black elephant-headed money bank on the floor, an Om sign and lines of silver on its head and trunk, a hand on it",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RiUKxukHqfuUSNxBQSFQPnpz1MwHyUO2/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:30.675 of the Centre's film of the lead, zinc and mercury fill rubbed into the carved lines of the pots; cropped to the hand, the money bank and the floor, leaving out the people at work; resized"
+    },
+    "workshop-film-finished-pieces-on-sheet": {
+      "files": [
+        "workshop-film-finished-pieces-on-sheet-500.jpg",
+        "workshop-film-finished-pieces-on-sheet-960.jpg"
+      ],
+      "shows": "Finished black pieces, vases, bottles, plates and figures, laid out on a green sheet and a carpet",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1JxxqZzz46qvo4MPE-AMReSe3Y8og0TXV/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:45.275 of the film's step 14 (final cleaning after the silver inlay); cropped to the pieces, leaving out the person crouching beside them; resized"
+    },
+    "workshop-film-furnace-under-ceramic-cloth": {
+      "files": [
+        "workshop-film-furnace-under-ceramic-cloth-500.jpg",
+        "workshop-film-furnace-under-ceramic-cloth-960.jpg"
+      ],
+      "shows": "The furnace covered with the yellow ceramic cloth in the yard, bricks at its mouth",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 4:58.000 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to the furnace, leaving out the people beside it; resized"
+    },
+    "workshop-film-incising-diamond-outline": {
+      "files": [
+        "workshop-film-incising-diamond-outline-500.jpg"
+      ],
+      "shows": "Fingertips hold a fine metal point that incises a double outline in the brown slip of a bottle, the lines pale",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1jo37MUNWGt437fslF_H2fXPsPBzFUqrU/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:59.000 of the film's step 6 (carving, engraving, nakkashi, continued); cropped to the fingers, the point and the bottle, leaving out the carver"
+    },
+    "workshop-film-inlaid-vase-and-plain-bottle": {
+      "files": [
+        "workshop-film-inlaid-vase-and-plain-bottle-500.jpg",
+        "workshop-film-inlaid-vase-and-plain-bottle-960.jpg"
+      ],
+      "shows": "The finished black vase with its silver flower beside a plain black bottle on a green sheet",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1JxxqZzz46qvo4MPE-AMReSe3Y8og0TXV/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:14.075 of the film's step 14 (final cleaning after the silver inlay), with no person in it; resized"
+    },
+    "workshop-film-inlaid-vase-in-palm": {
+      "files": [
+        "workshop-film-inlaid-vase-in-palm-500.jpg",
+        "workshop-film-inlaid-vase-in-palm-960.jpg"
+      ],
+      "shows": "A black vase with a silver flower and leaves, held in a palm",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1JxxqZzz46qvo4MPE-AMReSe3Y8og0TXV/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:59.600 of the film's step 14 (final cleaning after the silver inlay); cropped to the hand and the vase, leaving out the people behind it; resized"
+    },
+    "workshop-film-inlay-on-elephant-money-bank": {
+      "files": [
+        "workshop-film-inlay-on-elephant-money-bank-500.jpg"
+      ],
+      "shows": "Hands hold a black elephant-headed money bank, an Om sign and lines of silver on its head and trunk",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RiUKxukHqfuUSNxBQSFQPnpz1MwHyUO2/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:02.000 of the Centre's film of the lead, zinc and mercury fill rubbed into the carved lines of the pots; cropped to the hands and the money bank, leaving out the person holding it"
+    },
+    "workshop-film-iron-sheet-over-matka": {
+      "files": [
+        "workshop-film-iron-sheet-over-matka-500.jpg",
+        "workshop-film-iron-sheet-over-matka-960.jpg"
+      ],
+      "shows": "An iron sheet laid over the matka, embers glowing beneath its edge, smoke above",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1_VJuX-2Hf4bisH2bP_PhWLjhkmN2NncA/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:35.800 of the film's step 10 (applying more siai for blackening); cropped to the sheet and the embers, leaving out the person feeding the fire; resized"
+    },
+    "workshop-film-laying-ceramic-cloth": {
+      "files": [
+        "workshop-film-laying-ceramic-cloth-500.jpg",
+        "workshop-film-laying-ceramic-cloth-960.jpg"
+      ],
+      "shows": "A hand presses a yellow ceramic cloth down over the sealed matka, dung cakes on a tile beside it",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:03.375 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to one hand, the cloth and the furnace, leaving out the people at work; resized"
+    },
+    "workshop-film-loading-electric-kiln": {
+      "files": [
+        "workshop-film-loading-electric-kiln-500.jpg",
+        "workshop-film-loading-electric-kiln-960.jpg"
+      ],
+      "shows": "A hand sets a steel bowl among the slipped pots in the open electric kiln",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1miQtnyg8zKfI0AgqC4OQBrvmlXhmbvHH/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:06.500 of the electric furnace film, step 1; cropped to the hand and the kiln, leaving out the person loading it; resized"
+    },
+    "workshop-film-loading-pots-into-matka": {
+      "files": [
+        "workshop-film-loading-pots-into-matka-500.jpg",
+        "workshop-film-loading-pots-into-matka-960.jpg"
+      ],
+      "shows": "A hand sets slipped pots inside the matka, amid dung cakes",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:25.050 of the film's step 7 (getting ready for the firing); the same footage as the natural furnace film's step 3; cropped to the hand and the matka, leaving out the person loading it; resized"
+    },
+    "workshop-film-matka-packed-with-pots": {
+      "files": [
+        "workshop-film-matka-packed-with-pots-500.jpg",
+        "workshop-film-matka-packed-with-pots-960.jpg"
+      ],
+      "shows": "The matka sits in its pit, ringed with dung cakes and flaking clay plaster, its mouth packed with brown slipped pots",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:30.625 of the film's step 7 (getting ready for the firing); the same footage as the natural furnace film's step 3; cropped to the matka, leaving out the person loading it; resized"
+    },
+    "workshop-film-matka-set-in-pit": {
+      "files": [
+        "workshop-film-matka-set-in-pit-500.jpg",
+        "workshop-film-matka-set-in-pit-960.jpg"
+      ],
+      "shows": "The empty matka set into its pit, plastered round with clay and dung cakes, bricks at its foot",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1hqLZCOppYrVPyJxMHMqwwox1c-UeYaZz/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:03.275 of the natural furnace film, step 2; cropped to the matka and the pit, leaving out the person standing over it; resized"
+    },
+    "workshop-film-rubbing-inlay-into-vase": {
+      "files": [
+        "workshop-film-rubbing-inlay-into-vase-500.jpg",
+        "workshop-film-rubbing-inlay-into-vase-960.jpg"
+      ],
+      "shows": "Hands hold a black vase with its carved pattern over a plate of silvery granules; a dropper bottle behind",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RP2IQX89bHMFnIoHpzecOnCOvD4pu7wC/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:29.325 of the film's step 13 (silver inlay work with Zn, Pb, Hg); cropped to the hands, the vase and the plate, leaving out the people at work; resized"
+    },
+    "workshop-film-sealed-matka-under-tile": {
+      "files": [
+        "workshop-film-sealed-matka-under-tile-500.jpg"
+      ],
+      "shows": "The matka under its tile lid, its body plastered with clay over dung cakes, bricks at its foot, fingertips at the tile's edge",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1zSHGDOUwv-chFXq5w3faeJJ_ZJXoZ0CP/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:36.375 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; cropped to the lid, the matka and the bricks, leaving out the person leaning over it"
+    },
+    "workshop-film-silvery-granules-on-plate": {
+      "files": [
+        "workshop-film-silvery-granules-on-plate-500.jpg",
+        "workshop-film-silvery-granules-on-plate-960.jpg"
+      ],
+      "shows": "Silvery granules on a black plate under a fingertip; above it the base of a black vase held in the hands",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RP2IQX89bHMFnIoHpzecOnCOvD4pu7wC/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:46.250 of the film's step 13 (silver inlay work with Zn, Pb, Hg); cropped to the hands, the plate and the base of the vase, leaving out the people at work; resized"
+    },
+    "workshop-film-slip-dipped-pots-on-cloth": {
+      "files": [
+        "workshop-film-slip-dipped-pots-on-cloth-500.jpg",
+        "workshop-film-slip-dipped-pots-on-cloth-960.jpg"
+      ],
+      "shows": "Five freshly dipped pots and cylinders standing on a cloth",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 1:10.000 of the film's step 4 (kabiz coating), with no person in it; resized"
+    },
+    "workshop-film-slipped-pots-set-out": {
+      "files": [
+        "workshop-film-slipped-pots-set-out-500.jpg"
+      ],
+      "shows": "Brown slipped bottles, a vase and cups set out on a cloth after the oiling, no one in the frame",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:36.000 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the pots on the cloth, leaving out the potter"
+    },
+    "workshop-film-smoke-at-sealed-furnace": {
+      "files": [
+        "workshop-film-smoke-at-sealed-furnace-500.jpg",
+        "workshop-film-smoke-at-sealed-furnace-960.jpg"
+      ],
+      "shows": "Smoke rises at the base of the sealed matka as a hand works clay into its plaster; a bucket of clay slurry below",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:39.675 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to the hand, the furnace and the bucket, leaving out the person at work; resized"
+    },
+    "workshop-film-smouldering-fuel-on-tile": {
+      "files": [
+        "workshop-film-smouldering-fuel-on-tile-500.jpg",
+        "workshop-film-smouldering-fuel-on-tile-960.jpg"
+      ],
+      "shows": "Fuel smoulders on a tile beside a second tile, smoke drifting over the grass, bricks and pipes behind",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "frame at 0:26.475 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to the fire, leaving out the person tending it; resized"
+    },
+    "workshop-film-thrown-pots-on-stand": {
+      "files": [
+        "workshop-film-thrown-pots-on-stand-500.jpg"
+      ],
+      "shows": "Freshly thrown grey pots, bottles and cups on a small wooden stand beside the wheel, a fingertip at the corner",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 36:42.250 of the film's step 1 (soil refining, filtering and shaping); cropped to the stand and the pots, leaving out the people beside it"
+    },
+    "workshop-film-turned-bottle-in-hands": {
+      "files": [
+        "workshop-film-turned-bottle-in-hands-500.jpg",
+        "workshop-film-turned-bottle-in-hands-960.jpg"
+      ],
+      "shows": "Two hands hold a turned, unfired bottle to look it over, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:06.400 of the film's step 2 (trimming and surface smoothing); cropped to the hands and the bottle, leaving out the people around them; resized"
+    },
+    "workshop-film-vase-silvered-over-pattern": {
+      "files": [
+        "workshop-film-vase-silvered-over-pattern-500.jpg",
+        "workshop-film-vase-silvered-over-pattern-960.jpg"
+      ],
+      "shows": "A hand on a black vase silvered over its carved flowers, laid on its side over the plate of silvery granules, on newspaper",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RP2IQX89bHMFnIoHpzecOnCOvD4pu7wC/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 7:26.000 of the film's step 13 (silver inlay work with Zn, Pb, Hg); cropped to the hand, the vase, the plate and the newspaper, leaving out the people at work; resized"
+    },
+    "workshop-film-thumb-on-inlaid-pot": {
+      "files": [
+        "workshop-film-thumb-on-inlaid-pot-500.jpg",
+        "workshop-film-thumb-on-inlaid-pot-960.jpg"
+      ],
+      "shows": "A thumb presses on a small black pot with a silvered flower, the fingers round it; a plate of silvery granules beside, on newspaper, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1RP2IQX89bHMFnIoHpzecOnCOvD4pu7wC/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 8:36.000 of the film's step 13 (silver inlay work with Zn, Pb, Hg), twelve seconds before the frame the drawing's thumb is traced from; cropped to the hand, the pot, the plate and the newspaper, leaving out the people at work; resized"
+    },
+    "workshop-flower-vase": {
+      "files": [
+        "workshop-flower-vase-500.jpg",
+        "workshop-flower-vase-960.jpg"
+      ],
+      "shows": "A plain black flower vase, conical below a narrow neck, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/14uGIrXnP8I3if4GQdsv3AgY20pQteCYN/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the vase on its sheet, leaving out the far table; resized"
+    },
+    "workshop-ganesh-money-bank-back-slot": {
+      "files": [
+        "workshop-ganesh-money-bank-back-slot-500.jpg",
+        "workshop-ganesh-money-bank-back-slot-960.jpg"
+      ],
+      "shows": "The black Ganesh figure from behind, a coin slot cut in the back of its head, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/11yhosiiVD7Wa_gPKUVTD_cpH7KDpXTQn/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the figure, leaving out a person behind it; resized"
+    },
+    "workshop-ganesh-money-bank": {
+      "files": [
+        "workshop-ganesh-money-bank-500.jpg",
+        "workshop-ganesh-money-bank-960.jpg"
+      ],
+      "shows": "A black Ganesh figure, its head on a rounded egg-shaped body, front view, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1-5jM8bCUM3tbTHiivMv5UxoY5L2UUz64/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-owl-figurine-painted": {
+      "files": [
+        "workshop-owl-figurine-painted-500.jpg",
+        "workshop-owl-figurine-painted-960.jpg"
+      ],
+      "shows": "A black owl figure painted with orange eyes and a yellow belly with a black spiral, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1PeUW6HGmGbURQ39vUz8CLu2J6j9HlP2h/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-painted-vase": {
+      "files": [
+        "workshop-painted-vase-500.jpg",
+        "workshop-painted-vase-960.jpg"
+      ],
+      "shows": "A black bottle-vase with a painted yellow and orange arch framing a small figure, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1CjUuSSWIKiahzmQPYSTLUNClRUIobDGW/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-plain-black-vase": {
+      "files": [
+        "workshop-plain-black-vase-500.jpg",
+        "workshop-plain-black-vase-960.jpg"
+      ],
+      "shows": "A plain black vase, its body tapering to a short neck, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1XRVeWaiggK9Xui2L_cT8ceWwEsgnQMqb/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the vase on its sheet, leaving out the far table; resized"
+    },
+    "workshop-plain-round-pot": {
+      "files": [
+        "workshop-plain-round-pot-500.jpg",
+        "workshop-plain-round-pot-960.jpg"
+      ],
+      "shows": "A plain round black pot with a short neck, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1hMlAAOvgmsvLHBn0PTIcYz1IAGK2kWw7/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the pot on its sheet, leaving out the far table; resized"
+    },
+    "workshop-prakriti-cup": {
+      "files": [
+        "workshop-prakriti-cup-500.jpg",
+        "workshop-prakriti-cup-960.jpg"
+      ],
+      "shows": "A black cone-shaped vessel with ribbed bands at its mouth and base (the file's \"prakriti cup\"), 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1a6X8pPCn1Jts7BojTrVKGSOQ_A-9JV9h/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the piece on its sheet, leaving out the far table; resized"
+    },
+    "workshop-round-money-bank-painted-face": {
+      "files": [
+        "workshop-round-money-bank-painted-face-500.jpg",
+        "workshop-round-money-bank-painted-face-960.jpg"
+      ],
+      "shows": "A round black money bank with a coin slot and a painted cat's face, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1AKuLMc6r3Tp5pMnUBKtuL8aPLxES9TC7/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "cropped to the money bank, leaving out a person at the corner; resized"
+    },
+    "workshop-seated-drummer-figure": {
+      "files": [
+        "workshop-seated-drummer-figure-500.jpg",
+        "workshop-seated-drummer-figure-960.jpg"
+      ],
+      "shows": "A seated figure in a turban playing a drum, its surface a silvery grey, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16ItH55D0KLz3PBvXQQxfJfad4qnhHqkW/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-shivling": {
+      "files": [
+        "workshop-shivling-500.jpg",
+        "workshop-shivling-960.jpg"
+      ],
+      "shows": "A black Shivling on a footed base, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1XSIzrr-5kJENAO3irfdZcKRCvyJphdwD/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the piece on its sheet, leaving out the far table; resized"
+    },
+    "workshop-snake-charmer": {
+      "files": [
+        "workshop-snake-charmer-500.jpg",
+        "workshop-snake-charmer-960.jpg"
+      ],
+      "shows": "A black seated figure in a turban and earrings playing a pipe (the file's \"saperu or snake charmer\"), 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by a Nizamabad potter",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1g17GRuFDJbV5cBAiiLSTDvCc__X_an9P/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-09",
+      "changes": "resized"
+    },
+    "workshop-stall-inlaid-vases": {
+      "files": [
+        "workshop-stall-inlaid-vases-500.jpg",
+        "workshop-stall-inlaid-vases-960.jpg"
+      ],
+      "shows": "Two black vases on the workshop's stall, inlaid with silver flowers and leaves, 16 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EJsRFCKlxX3lsc_vGx4I3j7_bOCJHCDa/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the two vases, leaving out the stall-keeper; resized"
+    },
+    "workshop-unfired-pots-close": {
+      "files": [
+        "workshop-unfired-pots-close-500.jpg",
+        "workshop-unfired-pots-close-960.jpg"
+      ],
+      "shows": "Unfired buff-grey vases, small pots and a lamp with cut-out flowers on a wall and the ground, closer, 18 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1WnpilCMypV2pyw1BbZM3KfnQFs-6IwgN/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the pots and the wall, leaving out the path's edge; resized"
+    },
+    "mango-plate-botanical-magazine": {
+      "files": [
+        "mango-plate-botanical-magazine-500.jpg"
+      ],
+      "shows": "The mango tree, Mangifera indica, in a nineteenth-century plate: leaves, flowers and fruit",
+      "author": "Walter Hood Fitch, del. et lith., The Botanical Magazine",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Botanical_Magazine._Mango.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
+    },
+    "bamboo-plate-roxburgh-coromandel": {
+      "files": [
+        "bamboo-plate-roxburgh-coromandel-500.jpg",
+        "bamboo-plate-roxburgh-coromandel-960.jpg"
+      ],
+      "shows": "A bamboo's leafy shoot and flowering spikes, in a plate from William Roxburgh's Plants of the Coast of Coromandel",
+      "author": "William Roxburgh, Plants of the Coast of Coromandel (1795-1819); scan by the Biodiversity Heritage Library",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:18th_century_illustration_flora_of_the_coast_of_Coromandel_Coast_India_Plants_Fruits_Flowers_(10).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
+    },
+    "adhatoda-painting-malabar-nut": {
+      "files": [
+        "adhatoda-painting-malabar-nut-500.jpg",
+        "adhatoda-painting-malabar-nut-960.jpg"
+      ],
+      "shows": "Justicia adhatoda, the Malabar nut, in a painting by an Indian artist: leafy shoot, flowers and fruit",
+      "author": "an unknown Indian artist",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_nut_tree_-_Unknown_-_19_1927_2_43.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
+    },
+    "workshop-film-hands-loading-matka": {
+      "files": [
+        "workshop-film-hands-loading-matka-500.jpg",
+        "workshop-film-hands-loading-matka-960.jpg"
+      ],
+      "shows": "Two hands set slipped pots into the clay matka before the firing, a third pot held above it",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:30.000 of the film's step 7 (getting ready for the firing); cropped to the hands and the matka, leaving out the people at work; resized"
+    },
+    "workshop-stall-pieces": {
+      "files": [
+        "workshop-stall-pieces-500.jpg",
+        "workshop-stall-pieces-960.jpg"
+      ],
+      "shows": "The workshop’s stall: black figures and pots, painted pieces in cellophane, small black lamps and a row of green turtle figures on a green sheet, 16 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; pieces by Nizamabad potters",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1OL3cz-01QRKMu3C_iSbTc4uzPxGwRBwf/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the pieces, leaving out the stall-keeper; resized"
+    },
+    "workshop-film-hands-holding-turned-bottle": {
+      "files": [
+        "workshop-film-hands-holding-turned-bottle-500.jpg"
+      ],
+      "shows": "Two hands hold a turned, unfired bottle, its surface smoothed",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ELRfsXlF7bs_ZND0DKR4KetxSRya_SdL/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:48.795 of the film's step 2 (trimming and surface smoothing, continued); cropped to the hands and the bottle, leaving out the people around them"
+    },
+    "workshop-film-hands-setting-pot-in-matka": {
+      "files": [
+        "workshop-film-hands-setting-pot-in-matka-500.jpg",
+        "workshop-film-hands-setting-pot-in-matka-960.jpg"
+      ],
+      "shows": "A hand sets a small pot inside the clay matka, set in its pit among dung cakes; a second hand on the ground",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:30.000 of the film's step 7 (getting ready for the firing); cropped to the hands and the matka, leaving out the people at work; resized"
+    },
+    "workshop-film-pot-rubbed-in-cloth-hands": {
+      "files": [
+        "workshop-film-pot-rubbed-in-cloth-hands-500.jpg"
+      ],
+      "shows": "Clay-grey hands rub a small unfired pot held in a white cloth, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1HQuBp6aAPvrkSXd-U1VqIjNSsSbYGRq5/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:14.000 of the film's step 2 (trimming, surface smoothing, polishing); cropped to the cloth, the pot and the hands, leaving out the potter"
+    },
+    "workshop-film-slip-bucket-and-dipped-pots": {
+      "files": [
+        "workshop-film-slip-bucket-and-dipped-pots-500.jpg",
+        "workshop-film-slip-bucket-and-dipped-pots-960.jpg"
+      ],
+      "shows": "A bucket of brown slip, five dipped cylinders on a cloth and a clay-coated round pot behind, no one in the frame, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:05.000 of the film's step 4 (kabiz coating); cropped to the bucket, the cloth and the pots, leaving out the potter; resized"
+    },
+    "workshop-film-turned-pots-and-shavings": {
+      "files": [
+        "workshop-film-turned-pots-and-shavings-500.jpg"
+      ],
+      "shows": "Turned, unfired grey pots set out on a green sheet beside the wheel, among the clay shavings of the trimming, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:26.000 of the film's step 2 (trimming and surface smoothing); cropped to the sheet, the pots and the shavings, leaving out the potter and the people watching"
+    },
+    "workshop-film-oiled-pots-set-out": {
+      "files": [
+        "workshop-film-oiled-pots-set-out-500.jpg",
+        "workshop-film-oiled-pots-set-out-960.jpg"
+      ],
+      "shows": "A hand lays an oiled brown dish among oiled bottles, vases and cups on a cloth, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:38.000 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the hand and the pots, leaving out the potter; resized"
+    },
+    "workshop-film-turned-pots-close": {
+      "files": [
+        "workshop-film-turned-pots-close-500.jpg"
+      ],
+      "shows": "Turned, unfired grey pots on the green sheet by the wheel, their walls smooth, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:28.000 of the film's step 2 (trimming and surface smoothing); cropped to the pots on the sheet, leaving out the potter; resized"
+    },
+    "workshop-film-oiled-bottles-close": {
+      "files": [
+        "workshop-film-oiled-bottles-close-500.jpg"
+      ],
+      "shows": "Oiled brown bottles, a vase, cups and lamps on a cloth, no one in the frame, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:17.825 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the oiled pots, leaving out the potter"
+    },
+    "workshop-film-oiled-bottle-set-down": {
+      "files": [
+        "workshop-film-oiled-bottle-set-down-500.jpg"
+      ],
+      "shows": "A hand sets an oiled brown bottle down by its neck, against a white wall, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:58.300 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the hand and the bottle, leaving out the potter"
+    },
+    "workshop-film-carved-vase-held-up": {
+      "files": [
+        "workshop-film-carved-vase-held-up-500.jpg"
+      ],
+      "shows": "A vase carved with flowers and leaves through its brown slip, the cut lines pale, held by its neck and foot, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1kZ8HeGli9m6be9YX-0h0C-AzFBeMllVn/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:43.000 of the film's step 6 (carving and engraving, nakkashi); cropped to the vase and the fingers, leaving out the carver"
+    },
+    "workshop-film-sealed-lid-with-dung-cake": {
+      "files": [
+        "workshop-film-sealed-lid-with-dung-cake-500.jpg",
+        "workshop-film-sealed-lid-with-dung-cake-960.jpg"
+      ],
+      "shows": "The square tile lid over the matka's mouth, its edges sealed with clay, a dung cake on top and slipped pots on a board behind, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1zSHGDOUwv-chFXq5w3faeJJ_ZJXoZ0CP/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:21.000 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; cropped to the lid and the matka, leaving out the people at work; resized"
+    },
+    "workshop-film-hand-setting-thrown-pot": {
+      "files": [
+        "workshop-film-hand-setting-thrown-pot-500.jpg",
+        "workshop-film-hand-setting-thrown-pot-960.jpg"
+      ],
+      "shows": "A clay-covered hand sets a freshly thrown pot down on a board beside the wheel, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 3:36.000 of the film's step 1 (soil refining, filtering and shaping); cropped to the hand, the pot and the board, leaving out the potter; resized"
+    },
+    "workshop-film-hands-dipping-pot-in-slip": {
+      "files": [
+        "workshop-film-hands-dipping-pot-in-slip-500.jpg",
+        "workshop-film-hands-dipping-pot-in-slip-960.jpg"
+      ],
+      "shows": "Two hands lower an unfired pot into a bucket of brown slip, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:00.000 of the film's step 4 (kabiz coating); cropped to the hands and the bucket, leaving out the potter; resized"
+    },
+    "workshop-film-hand-holding-oiled-bottle": {
+      "files": [
+        "workshop-film-hand-holding-oiled-bottle-500.jpg"
+      ],
+      "shows": "A hand holds up an oiled brown bottle by its neck against a white wall, September 2026",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1l3x4oKI18Yt3m9L-gQohpb3N1ZvIJsxJ/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:54.000 of the Centre's film of mustard oil rubbed on the pots for shine, the same footage as step 5 (oil coating and polishing); cropped to the hand and the bottle, leaving out the potter"
+    }
+  }
+}
