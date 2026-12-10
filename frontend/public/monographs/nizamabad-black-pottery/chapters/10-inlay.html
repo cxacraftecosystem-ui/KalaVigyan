@@ -32,7 +32,7 @@
 #inlay .hl-dot { fill: var(--dye-lime); }
 #inlay .big { font-size: 20px; }
 #fig-amalgam .in-plates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); align-items: start; }
-#fig-amalgam .in-plates .plate .ph { aspect-ratio: 4 / 5; }
+#fig-amalgam .in-plates .plate .ph { aspect-ratio: 4 / 3; }
 #fig-amalgam .in-plates #pic-inlay-money-bank .ph img { object-position: 50% 50%; }
 #fig-groove-filled { --fig-drawing-max: 760px; }
 #fig-groove-filled .fig-drawing { max-width: var(--fig-drawing-max); margin-inline: auto; }
@@ -64,7 +64,7 @@
 #fig-eight-recipes .ep-legend .l-on { background: var(--dye-nbp-black); border: 1px solid var(--dye-nbp-line); }
 #fig-eight-recipes .ep-legend .l-off { border: 1px dashed var(--rule-strong); }
 #fig-eight-recipes .ep-legend .l-gone { border: 1px solid var(--madder); background: linear-gradient(to bottom, transparent 45%, var(--madder) 45% 58%, transparent 58%); }
-#fig-amalgam .in-draw .plate .ph { aspect-ratio: 1 / 1; }
+#fig-amalgam .in-draw .plate .ph { aspect-ratio: 4 / 3; }
 #fig-amalgam .in-draw .plate .ph img { object-position: 50% 62%; }
 #fig-thumb-work .th-ground { fill: var(--dye-nbp-black); }
 #fig-thumb-work .th-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
@@ -97,12 +97,11 @@
 #inlay .in-open { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
 #inlay .in-draw { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
 #fig-eight-recipes .ep-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-#fig-amalgam .in-plates { grid-template-columns: minmax(0, 1fr); }
+#fig-amalgam .in-draw.in-draw-2 { grid-template-columns: minmax(0, 1fr); }
+#fig-amalgam .in-draw-2 > svg { max-width: 600px; margin-inline: auto; }
+#fig-eight-recipes .ep-list > li:last-child { grid-column: span 2; }
 #fig-inlay-rare .rare-svg svg.rare-narrow { display: none; }
 #fig-inlay-rare .rare-svg svg.rare-wide { display: block; }
-}
-@media (min-width: 1200px) {
-#fig-eight-recipes .ep-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 </style>
 <div class="kv-wrap kv-chapter">
@@ -159,9 +158,11 @@
 </div>
 <div class="fig-notes">
 <div><h4>Rubbed in with the thumbs</h4><p><span class="s" data-src="d21e6e77">The Centre’s written process for its 2026 workshop calls the silver inlay the final touch: a metallic paste of zinc and mercury, or a lead-mercury blend, rubbed into the carved grooves with the thumbs, where the silver-coloured alloy settles.</span></p></div>
+<div><h4>Cleaned first</h4><p><span class="s" data-src="9207f477">The GI journal says that after the first baking the pieces are washed with powdered vegetable matter.</span> The black surface is wiped clean before the inlay in step 12 of <a class="kv-figref inline" href="#fig-fourteen-steps" data-fig-ref></a>.</p></div>
 <div><h4>Washed to a line</h4><p><span class="s" data-src="209d014e">The filled designs are washed with water and polished, so that the silvery powder sticks and shows a silvery hue against the black.</span></p></div>
 <div><h4>Why it stays</h4><p><span class="s" data-src="2f9e0e27">In the account given to Ceramics Technical, the zinc settles in the thin openings, and the etchings do not lose their shine with time.</span> <span class="s" data-src="1535038e">A Mysore report of 1911 on the Allahabad Exhibition found the silver designs durable, the floral designs standing out in pleasant relief against the black ground.</span></p></div>
-<div class="keep"><h4>Not measured</h4><p>No source gives a groove’s width or depth, so the sections are drawn unscaled: <a href="#not-measured">what nobody has measured</a>. The black surface is cleaned before the inlay in step 12 of <a class="kv-figref inline" href="#fig-fourteen-steps" data-fig-ref></a>.</p></div>
+<div><h4>Bidri’s groove, the mirror</h4><p><span class="s" data-src="31b59f80">In bidri, engraving to the required depth, khodna, is done with fine pointed chisels struck with a hammer.</span> <span class="s" data-src="011210bc">Its teh nashin sets a thick inlay of silver or gold in deep engravings, flush with the surface.</span></p></div>
+<div class="keep"><h4>Not measured</h4><p>No source gives a groove’s width or depth, so the sections are drawn unscaled: <a href="#not-measured">what nobody has measured</a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
@@ -266,6 +267,7 @@
 </div>
 </div>
 <div class="fig-notes">
+<div><h4>Bidri’s metal, beaten thin too</h4><p><span class="s" data-src="8ced89db">For bidri, silver bars are made into wire or sheet by a goldsmith and thinned further by the bidri workers themselves.</span></p></div>
 <div><h4>What an amalgam is</h4><p><span class="s" data-src="8fc060f6">CAMEO defines an amalgam as an alloy of mercury with another metal, such as tin, silver or lead, and says mercury readily combines with other metals to form a soft amalgam.</span></p></div>
 <div class="keep"><h4>Not measured</h4><p>No analysis of a Nizamabad paste or a filled groove is held, so the steps are drawn without proportion; every account’s metals are in <a class="kv-figref inline" href="#fig-eight-recipes" data-fig-ref></a>, and the gap in <a href="#not-measured">what nobody has measured</a>.</p></div>
 <div class="keep"><h4>What it asks of the body</h4><p>What mercury, lead and zinc do to the makers and to the people who eat from the pots is the next chapter’s, from <a class="kv-figref inline" href="#fig-table-shelf" data-fig-ref></a> on.</p></div>

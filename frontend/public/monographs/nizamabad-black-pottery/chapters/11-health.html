@@ -37,9 +37,9 @@
 #fig-table-shelf .plate .ph img { aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 45%; }
 #fig-low-stool { --fig-drawing-max: 560px; }
 #fig-low-stool .wh-top { fill: var(--dye-nbp-clay); stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#fig-low-stool .wh-edge, #fig-low-stool .wh-ring { fill: none; stroke: var(--dye-mud); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-low-stool .wh-edge, #fig-low-stool .wh-ring { fill: none; stroke: var(--dye-kut); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-low-stool .clay { fill: var(--dye-mud); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-low-stool .hand { fill: var(--dye-mud-wet); stroke: var(--dye-nbp-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+#fig-low-stool .hand { fill: var(--dye-pink-edge); stroke: var(--dye-nbp-black); stroke-width: 1.4px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #fig-low-stool .fing { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
 #fig-exposure { --fig-drawing-max: 520px; }
 #fig-exposure .ex-path { fill: none; stroke: var(--chart-emph); stroke-width: 2px; vector-effect: non-scaling-stroke; stroke-linecap: round; }
@@ -51,11 +51,11 @@
 #fig-exposure[data-on] .ex-g { opacity: 0.2; }
 #fig-exposure[data-on="breath"] .ex-g[data-k="breath"], #fig-exposure[data-on="skin"] .ex-g[data-k="skin"], #fig-exposure[data-on="clothes"] .ex-g[data-k="clothes"], #fig-exposure[data-on="food"] .ex-g[data-k="food"] { opacity: 1; }
 #fig-fingerprint { --fig-drawing-max: 520px; }
-#fig-fingerprint .worn { fill: none; stroke: var(--ink-3); }
-#fig-fingerprint .worn-line { stroke: var(--ink-3); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .worn { fill: none; stroke: var(--dye-nbp-black); }
+#fig-fingerprint .worn-line { stroke: var(--dye-nbp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-fingerprint .glove { fill: none; stroke: var(--ink-2); stroke-width: 1.4px; stroke-dasharray: 7 4; vector-effect: non-scaling-stroke; }
-#fig-fingerprint .paste { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-fingerprint .crack { fill: none; stroke: var(--madder); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .paste { fill: var(--dye-nbp-silver); stroke: var(--dye-nbp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#fig-fingerprint .crack { fill: none; stroke: var(--dye-madder); stroke-width: 2px; vector-effect: non-scaling-stroke; }
 #fig-fingerprint[data-on] .fp-m { opacity: 0.2; }
 #fig-fingerprint[data-on="tip"] .fp-m[data-k="tip"], #fig-fingerprint[data-on="skin"] .fp-m[data-k="skin"], #fig-fingerprint[data-on="ridges"] .fp-m[data-k="ridges"], #fig-fingerprint[data-on="glove"] .fp-m[data-k="glove"], #fig-fingerprint[data-on="cure"] .fp-m[data-k="cure"] { opacity: 1; }
 #fig-low-stool { --fig-drawing-max: 400px; }
@@ -205,7 +205,7 @@
 <path class="earth" d="M8 170 L320 170 L320 292 L8 292 Z"/>
 <path class="matka" d="M96 170 C82 200 84 246 112 270 C134 288 194 288 216 270 C244 246 246 200 232 170"/>
 <path class="blanket" d="M70 168 C100 130 228 130 258 168 L264 182 C230 170 98 170 64 182 Z"/>
-<g><circle class="ash" cx="96" cy="112" r="2.4"/><circle class="ash" cx="120" cy="92" r="2"/><circle class="ash" cx="150" cy="104" r="2.6"/><circle class="ash" cx="186" cy="86" r="2"/><circle class="ash" cx="214" cy="108" r="2.4"/><circle class="ash" cx="240" cy="90" r="2"/><circle class="ash" cx="168" cy="66" r="2"/><circle class="ash" cx="132" cy="58" r="1.8"/><circle class="ash" cx="206" cy="52" r="1.8"/></g>
+<g><circle class="ash" cx="96" cy="112" r="2.4"/><circle class="ash" cx="120" cy="92" r="2"/><circle class="ash" cx="150" cy="104" r="2.6"/><circle class="ash" cx="186" cy="86" r="2"/><circle class="ash" cx="214" cy="108" r="2.4"/><circle class="ash" cx="240" cy="90" r="2"/><circle class="ash" cx="168" cy="66" r="2"/><circle class="ash" cx="132" cy="58" r="1.8"/></g>
 <text class="lab strong" x="10" y="20">Ash flies: masks</text><text class="lab" x="10" y="36">so it is not breathed in</text>
 <text class="lab strong" x="196" y="20">Ash and blanket:</text><text class="lab strong" x="196" y="36">gloves</text><text class="lab" x="196" y="52">the skin itches</text><text class="lab" x="196" y="68">and breaks out</text>
 <path class="lead" d="M300 134 L262 168"/><text class="lab" x="318" y="128" text-anchor="end">the ceramic blanket</text>
