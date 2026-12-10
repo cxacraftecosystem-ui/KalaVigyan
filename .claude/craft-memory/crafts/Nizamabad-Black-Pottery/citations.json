@@ -654,6 +654,40 @@
         }
       ]
     },
+    "f2f1fdb1-99f4-4e29-ae9a-1c2a958130c8": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said shaping covers the hands in clay and long work changes their skin, and that gloves made for it could be worn to shape the pots too.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "While shaping the pottery and pots, clay gets all over our hands. Working for a long time, the skin also becomes like that; a difference appears between this skin and that skin.",
+          "locator": "12:02–12:46"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "If some gloves were made like that, we could wear them to make pots and shape them.",
+          "locator": "12:02–12:46"
+        }
+      ]
+    },
+    "3b7644fe-438f-4e8c-babf-7f80e5b13f14": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop said sitting at the work brings lower back pain and a paunch, for those who sit 8 hours a day.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6b297ee8-de15-5c13-aba7-abac4e85f0e5",
+          "quote": "In the back. Lower back pain. A belly also develops. I mean, from sitting and working, a paunch and all comes out.",
+          "locator": "0:46–0:53"
+        },
+        {
+          "sourceId": "6b297ee8-de15-5c13-aba7-abac4e85f0e5",
+          "quote": "For those who sit for 8 hours daily, it happens.",
+          "locator": "1:05–1:08"
+        }
+      ]
+    },
     "bb1acd85-e00b-4206-b310-69da3ea15504": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said some customers hesitate over the lead, and some refuse to buy once told what the pot contains.",
       "field": "OVERVIEW",
@@ -1801,6 +1835,57 @@
         }
       ]
     },
+    "7d67d6ee-2c0a-4913-ab36-3e5e9a5c6b91": {
+      "text": "In the Paschim Medinipur study, 60% of the male and 40% of the female pottery workers were overweight, and 5% of the women obese.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "The results revealed that the 40% of male and 55% of female workers were within normal range but 60% of male and 40% of female workers were overweight and 5% of females were obese.",
+          "locator": "Abstract"
+        },
+        {
+          "sourceId": "cd7cd4e7-3dd3-5609-b397-985d3e782efa",
+          "quote": "Eighty potters were chosen at random from Paschim Medinipur district of West Bengal for this study.",
+          "locator": "Abstract"
+        }
+      ]
+    },
+    "6ef89537-10c1-4a27-b246-d07c1ede1f22": {
+      "text": "In the Pottery Town study, the potters' and statue makers' RULA and REBA posture scores averaged between 5 and 9, a medium to high risk.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "Rapid Upper Limb Assessment (RULA) and Rapid Entire Body Assessment (REBA) scores averaged between 5-9, indicating medium to high risk.",
+          "locator": "line 4, Abstract"
+        },
+        {
+          "sourceId": "c4941ac5-da71-55f6-9649-244d9718b13e",
+          "quote": "This study aims to evaluate the ergonomic and anthropometric problems encountered by the potters' community of Pottery Town, Bengaluru.",
+          "locator": "line 4, Abstract"
+        }
+      ]
+    },
+    "7c71250d-757d-44c2-b9e2-5fbb2f2f8558": {
+      "text": "In the same study 94% of the Bidri workers had moderate to severe chronic generalized gingivitis.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "d7667601-94a9-57bd-8486-3c73b1366720",
+          "quote": "94% were diagnosed with moderate to severe chronic generalized gingivitis",
+          "locator": "Abstract, Results"
+        },
+        {
+          "sourceId": "d7667601-94a9-57bd-8486-3c73b1366720",
+          "quote": "A total of eighty patients participated in this study.",
+          "locator": "Abstract, Methodology"
+        }
+      ]
+    },
     "8603daab-4ec9-4440-96da-21dacdaa917c": {
       "text": "India's standard IS 9806 sets permissible limits for lead and cadmium release from ceramic foodware, earthenware glazed or not included, against hazards from improperly formulated, applied and fired glazes and decorations.",
       "field": "OVERVIEW",
@@ -2347,6 +2432,23 @@
           "sourceId": "64fdc837-0660-5504-b887-401b61a9cea4",
           "quote": "The most commonly reported clinical symptoms among the artisans included burning or watery eyes (58%), headaches (58%), anxiety (51.9%), muscle aches (47.3%), stomach cramps or pain (43.5%) and increased tiredness (38.2%).",
           "locator": "Results"
+        }
+      ]
+    },
+    "e4388ae7-0a6b-4571-8d31-6c71480cfcd1": {
+      "text": "The District Census Handbook of Azamgarh District lists, in its index of non-agricultural occupations, 649 potters and makers of earthenware, 550 men and 99 women.",
+      "field": "OVERVIEW",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Index of Non-agticulturai Occupations",
+          "locator": "Index of Non-agricultural Occupations"
+        },
+        {
+          "sourceId": "e6e00a4b-3c6f-562e-8205-5dc0835bed5b",
+          "quote": "Potters and makers of earthenware 649 550 99",
+          "locator": "Index of Non-agricultural Occupations, code 4.41; persons, males, females"
         }
       ]
     },
@@ -3015,6 +3117,18 @@
         }
       ]
     },
+    "a60a92f4-ff36-4c68-bfc0-a6d67fd0d5fd": {
+      "text": "A Nizamabad black potter at the Centre's 2026 workshop gave the Hindi name of the dung cake used for firing as उपला (upla).",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "और firing के लिए वो क्या होता है उपला बोलते हैं",
+          "locator": "0:48-0:54"
+        }
+      ]
+    },
     "166cb45b-2e20-4e03-8553-fac8488de288": {
       "text": "A Nizamabad black potter at the Centre's 2026 workshop said a coating done wrong lowers the quality of the firing, and such faults bring trouble in selling and cancelled orders.",
       "field": "PROCESS",
@@ -3039,8 +3153,23 @@
       "citations": [
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बैठने के बाद इसको हम छान देते हैं नेट से कपड़े से",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "बाल्टी में इसको घोल देंगे। उस पेस्ट को घोलने के बाद उसको रख देंगे। जैसे एक रात तक रख देंगे। आठ घंटा सात घंटा रख देंगे।",
+          "locator": "13:23-15:12, in Hindi"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Taking that, we do the coating by dipping.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसके बाद ओखली होती है। ओखली में डालकर थोड़ा सा पानी डालकर इसको कूटते हैं।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3051,6 +3180,11 @@
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
           "quote": "Putting it in the okhli and adding a little water, we pound it.",
           "locator": "13:23–15:12"
+        },
+        {
+          "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
+          "quote": "उसको लेकर हम कोटिंग करते हैं डुबाकर।",
+          "locator": "13:23-15:12, in Hindi"
         },
         {
           "sourceId": "dd14cfa8-137a-5608-8518-ca3a4f0b3ec8",
@@ -3100,6 +3234,16 @@
         },
         {
           "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "आकार देने के बाद अब उसको हम लोग एक room temperature पर रख देते हैं सूखने के लिए। उसके अगले दिन हम लोग एक मिट्टी का base बनाते हैं। उस पर बर्तन को रखकर छिलाई करते हैं, खराद करते हैं।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
+          "quote": "उसमें हमारे कुछ औजार लगते हैं। उसका नाम सुतुवा, घोंट, छोलनी।",
+          "locator": "0:49-2:51, in Hindi"
+        },
+        {
+          "sourceId": "ddf0a02b-e539-5e08-92cb-238c24f0d6d7",
           "quote": "After shaping, we now keep it at room temperature to dry. The next day, we make a clay base. Placing the vessel on that, we scrape and turn it.",
           "locator": "0:49–2:51"
         }
@@ -3112,6 +3256,11 @@
       "citations": [
         {
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "कंडा इस्तेमाल करते हैं लेकिन कंडा बड़ा होता है। लेकिन ये मतलब हमारे बर्तन को कहीं पे नहीं तक जाना है तो नहीं जा पाएगा। ये छोटा size में तो ये कहीं नीचे तक चला जाता है।",
+          "locator": "11:01-11:09, in Hindi"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "So that is why we use this goat dung. We can use it; we can use kanda too.",
           "locator": "11:10–11:14"
         },
@@ -3119,6 +3268,11 @@
           "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
           "quote": "We use kanda. We use kanda, but kanda is large. If it needs to reach all the way down around our pots, it won't be able to reach. This is small in size, so it goes all the way down.",
           "locator": "11:01–11:09"
+        },
+        {
+          "sourceId": "3326cc3b-fcdf-5c84-b4c8-dad8b099a4f5",
+          "quote": "तो इसलिए हम ये बकरी की पोट्टी यानी use करते हैं।",
+          "locator": "11:10-11:14, in Hindi"
         }
       ]
     },
@@ -3878,6 +4032,18 @@
         }
       ]
     },
+    "a391580b-dbb8-495b-90b3-80228451f622": {
+      "text": "In IICD's account the pieces are taken out the next day, once the temperature has returned to normal.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "2e2b4997-6b97-5a66-87d0-fa85a9d393d1",
+          "quote": "The product is taken out the next day when the temperature becomes normal.",
+          "locator": "paragraph 22, The Reduction"
+        }
+      ]
+    },
     "ca3c9e28-d304-4b6a-b132-e18eebc724bd": {
       "text": "In IICD's account, the forms are thrown on the potter's wheel, turned in the semi-dried stage to remove excess clay, burnished with a smooth stone, rubbed with muslin and Sun-dried.",
       "field": "PROCESS",
@@ -4074,6 +4240,23 @@
           "sourceId": "dc8782f4-f312-502c-8783-2ec50cc830e4",
           "quote": "Kavis, a colour made using clay and water, is applied and the pottery is then left to dry.",
           "locator": "line 11"
+        }
+      ]
+    },
+    "c4717def-ee2f-4ade-a938-6fb7e9dc4bbe": {
+      "text": "In that account the jar is covered all round with two layers of dung-cakes up to its neck and then with a thick layer of earth and ash, and the sun-dried articles are packed inside with dung-cake pieces under a lid.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "The sun-dried articles are placed in the jar with a good packing of dung cake pieces. The mouth of the jar is closed with a lid.",
+          "locator": "p. 129, Firing under reduction atmosphere"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "The jar is placed in the pit and covered all round with two layers of dung-cakes upto the neck of the jar and covered by a thick layer of earth and ash.",
+          "locator": "p. 129, Firing under reduction atmosphere"
         }
       ]
     },
@@ -4398,6 +4581,23 @@
           "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
           "quote": "The pot should not be very hard, nor should it be very wet; either of the conditions may cause spoilage of the pot during beating.",
           "locator": "p. 56, paragraphs 2032-2035"
+        }
+      ]
+    },
+    "e61a3fda-e26c-48ff-9502-10e90e570bc4": {
+      "text": "Pottery Techniques in Peasant India says only small articles can be fired in the north-western jar, from which they come out shining jet black once it has cooled.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "When the pot cools down, the articles are removed. They will be shining jet black. Obviously, only small articles can be fired by this method.",
+          "locator": "p. 129, Firing under reduction atmosphere"
+        },
+        {
+          "sourceId": "e3d2b655-214c-5856-87d0-bf894182e2cf",
+          "quote": "The potters of North-western India know a slightly different method when they have to make black polished ornamental wares.",
+          "locator": "p. 129, Firing under reduction atmosphere"
         }
       ]
     },
@@ -6725,6 +6925,28 @@
           "sourceId": "4b45c12f-00f2-5c70-a5c6-1722f7dd0073",
           "quote": "amalgams e.g. Nizamabad pottery",
           "locator": "p. 73"
+        }
+      ]
+    },
+    "7abe6f56-9be0-4348-92a9-70603186dc7c": {
+      "text": "The United Provinces' Cottage Industries Sub-Committee reported that Khurja's glazed pottery was fired in locally made up-draught furnaces at most 900 degrees C, raised to 1,200 degrees C in the improved government furnaces.",
+      "field": "CHEMISTRY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "af8bc2d8-f7c5-5c64-8d30-dca0ee7e297c",
+          "quote": "The maximum temperature is 900 degree C.",
+          "locator": "para. 48 (i)"
+        },
+        {
+          "sourceId": "af8bc2d8-f7c5-5c64-8d30-dca0ee7e297c",
+          "quote": "organize the potters of Khurja for the production of utility articles",
+          "locator": "para. 48 (ii)"
+        },
+        {
+          "sourceId": "af8bc2d8-f7c5-5c64-8d30-dca0ee7e297c",
+          "quote": "firing temperature has been raised to 1,200 degree C.",
+          "locator": "para. 48 (ii)"
         }
       ]
     },
@@ -10487,6 +10709,23 @@
         }
       ]
     },
+    "17a5b77a-2402-4467-b4a9-e9a243122ec1": {
+      "text": "The Imperial Gazetteer of India says the sheep of Azamgarh District were kept chiefly for wool and manure and its goats for milk and flesh, while buffaloes were largely used to supply milk because the cattle bred locally were inferior.",
+      "field": "GEOGRAPHY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "30119746-e5fc-578f-b440-8e7747718e9b",
+          "quote": "The cattle bred locally are inferior, and buffaloes are largely used to supply milk.",
+          "locator": "vol. VI, Azamgarh District, Agriculture, p. 158"
+        },
+        {
+          "sourceId": "30119746-e5fc-578f-b440-8e7747718e9b",
+          "quote": "Sheep are chiefly kept for wool and manure, and goats for milk and flesh.",
+          "locator": "vol. VI, Azamgarh District, Agriculture, p. 158"
+        }
+      ]
+    },
     "00b3fedc-9261-5c08-be82-dd99a34ca3d8": {
       "text": "The October 2013 application form named the whole of Azamgarh and Mau districts as the product's geographical area.",
       "field": "GEOGRAPHY",
@@ -11206,6 +11445,18 @@
           "sourceId": "f0ed4971-4fd5-5755-bee6-d6729b7ce6c8",
           "quote": "In 1905, there is a certificate for good work given by the British for a product made from Azamgarh using the Naqqashi technique. It was hugely popular then.",
           "locator": "paragraph 6"
+        }
+      ]
+    },
+    "440183d3-d0cd-4396-82a9-3333cce445e7": {
+      "text": "Crooke's account of the Kumhar potters names Azamgarh among the towns where the potter makes toys and images of the gods as well as various kinds of ornamental pottery.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "4fb85d8b-c771-5f35-a474-e4bd28205c79",
+          "quote": "Azamgarh, he makes various kinds of ornamental pottery, toys, images of the gods, and the like.",
+          "locator": "vol. III, Kumhar, section 6, p. 340"
         }
       ]
     },
@@ -25933,6 +26184,18 @@
       "reliability": "B",
       "page": "Nizamabad-Black-Pottery"
     },
+    "e6e00a4b-3c6f-562e-8205-5dc0835bed5b": {
+      "title": "District Census Handbook Uttar Pradesh 35- Azamgarh District",
+      "authors": [
+        "Govt. Of India"
+      ],
+      "publisher": null,
+      "year": 1955,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.15622/2015.15622.District-Census-Handbook-Uttar-Pradesh-35--Azamgarh-District_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "2e2b4997-6b97-5a66-87d0-fa85a9d393d1": {
       "title": "Insights on Black Pottery By Master Craftsperson at IICD – Design Institute in India, Arts and Design Colleges & Schools in India -IICD",
       "authors": [
@@ -26128,6 +26391,18 @@
       "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
+    "e3d2b655-214c-5856-87d0-bf894182e2cf": {
+      "title": "Pottery Techniques In Peasant India",
+      "authors": [
+        "Baidyanath Saraswati"
+      ],
+      "publisher": "Anthropological Survey Of India Government Of India",
+      "year": 1966,
+      "url": "https://ia600105.us.archive.org/10/items/tribal.potterytechnique0000baid/tribal.potterytechnique0000baid_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "4b45c12f-00f2-5c70-a5c6-1722f7dd0073": {
       "title": "Commercial Directory (Department of Industries and Commerce, United Provinces, 1941)",
       "authors": [
@@ -26254,18 +26529,6 @@
       "year": 2014,
       "url": "https://www.currentscience.ac.in/Volumes/106/03/0428.pdf",
       "kind": "PAPER",
-      "reliability": "A",
-      "page": "Nizamabad-Black-Pottery"
-    },
-    "e3d2b655-214c-5856-87d0-bf894182e2cf": {
-      "title": "Pottery Techniques In Peasant India",
-      "authors": [
-        "Baidyanath Saraswati"
-      ],
-      "publisher": "Anthropological Survey Of India Government Of India",
-      "year": 1966,
-      "url": "https://ia600105.us.archive.org/10/items/tribal.potterytechnique0000baid/tribal.potterytechnique0000baid_djvu.txt",
-      "kind": "BOOK",
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
