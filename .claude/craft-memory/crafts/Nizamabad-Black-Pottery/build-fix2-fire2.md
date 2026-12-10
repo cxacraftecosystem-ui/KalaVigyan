@@ -66,8 +66,19 @@ New works of the page's own (A or B), cited: the Cottage Industries Sub-Committe
 
 ## Quick renders
 
-(below)
+- **48499939967** on 03b4e18d: figures, citations (835 of 835), console, overflow and weight (first load 1.50 MB) pass; accessibility failed on one link (Fig. 33's link in Fig. 40's caption, indigo on the light card in dark mode). Checks: blank columns 0, labels 0, targets 0, told twice 7 (the masthead's sanctioned retelling), thin dark strokes 22 (13 mine: Fig. 1's lime lip lines and hidden sealed-vase lines, two leaders over skin in Figs. 54 and 55, Fig. 55's row rules, Fig. 40's straw, Fig. 35's ticks on the heat bar, Fig. 1's divider). Seen by eye: Fig. 35's labels clipped at 360, Fig. 38 inverting in dark mode, Fig. 55's column heads crowding at 360. All fixed.
+- **48502119264** on 3bdf94fb (after merging the craft branch with tail2): all six gates pass (843 of 843 cited, 144 sources, 109 figures, first load 1.50 MB). Blank columns 0, labels 0, targets 0, told twice 6 (the masthead's), thin dark strokes 10, one mine (Fig. 40's straw, a specificity slip), fixed.
+- **48503481926** on 21ca49f6, the last render of this lane: all six gates pass (843 of 843 cited, 144 sources, 109 figures, accessibility clean, first load 1.50 MB). On my chapters: blank columns 0, labels 0, targets 0, thin dark strokes 0 (9 on the page, none mine), told twice 1 (`d21e6e77`, the masthead's sanctioned retelling of Fig. 47).
 
 ## What remains, and why
 
-(below)
+- **Chapter 11 at 33 of 34.** Three more proposals were refused by NOVELTY (the village pots' safety, the Paschim Medinipur potters' general health, the bidri workers' periodontitis) and two by the gate's judgement that a Centre line was too general (no common medicine). No source naming Nizamabad's or an Uttar Pradesh potter's health was found; a Moradabad brass-workers' lung study (Annals of African Medicine 2023) could not be quoted naming Moradabad in the fetched text.
+- **Chapter 9 at 33 of 36 and chapter 10 at 31 of 34.** Not in this round's research row; chapter 10 lost CAMEO's sentence at the lead's request.
+- **Five new works asked, four found.** The fifth would have to be another A or B study of Indian potters' or inlay workers' exposure; the Imperial Gazetteer's Azamgarh line is a candidate for tail2's chapters.
+- **D19.** The dots are about 5 px, not 6, at 360: at 6 px mercury's fifteen dots would overlap in its cell.
+- **Fig. 55's hands** are traced from the still by picked points; the fingers are drawn as one hand with finger lines, knuckle and tip marks, not each finger as a separate outline.
+- **The Centre's films** carry no transcribed speech, so the review's "six sentences from the furnace films" came from the archive instead; every firing line in the written process and the interviews is already held.
+
+## Tokens and minutes
+
+About four hours of wall time in one session, alone; tokens not metered in this session. KalaVigyan: 26 proposals (16 published), about 30 source reads.
