@@ -15,20 +15,6 @@
       "retrieved": "2026-12-09",
       "changes": "cropped to the field, leaving out the people; resized"
     },
-    "bamboo-leaves-bambusa-textilis": {
-      "files": [
-        "bamboo-leaves-bambusa-textilis-500.jpg",
-        "bamboo-leaves-bambusa-textilis-960.jpg"
-      ],
-      "shows": "Leaves and culms of Bambusa textilis (weaver's bamboo) at Keanae, Maui, Hawaii, 30 March 2011",
-      "author": "Forest and Kim Starr",
-      "licence": "CC BY 3.0 US",
-      "licenceUrl": "https://creativecommons.org/licenses/by/3.0/us/",
-      "source": "https://commons.wikimedia.org/wiki/File:Starr-110330-3987-Bambusa_textilis-leaves-Garden_of_Eden_Keanae-Maui_(24785443970).jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
     "bidri-huqqa-base-met": {
       "files": [
         "bidri-huqqa-base-met-500.jpg",
@@ -225,20 +211,6 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
-    "justicia-adhatoda-flowering": {
-      "files": [
-        "justicia-adhatoda-flowering-500.jpg",
-        "justicia-adhatoda-flowering-960.jpg"
-      ],
-      "shows": "Justicia adhatoda in flower, in a park in Lisbon, Portugal, 12 March 2023",
-      "author": "Krzysztof Ziarnek, Kenraiz",
-      "licence": "CC BY-SA 4.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Justicia_adhatoda_kz01.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-09",
-      "changes": "resized"
-    },
     "khavda-pottery-ludia-kutch": {
       "files": [
         "khavda-pottery-ludia-kutch-500.jpg",
@@ -266,20 +238,6 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-09",
       "changes": "resized"
-    },
-    "mango-tree-bark": {
-      "files": [
-        "mango-tree-bark-500.jpg",
-        "mango-tree-bark-960.jpg"
-      ],
-      "shows": "The bark of a mango tree's trunk (place not recorded), 24 October 2012",
-      "author": "Vinayaraj",
-      "licence": "CC BY-SA 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Mango_tree_bark.jpg",
-      "via": "Wikimedia Commons",
-      "retrieved": "2026-12-09",
-      "changes": "cropped; resized"
     },
     "nbpw-fragment-sonkh-mathura": {
       "files": [
@@ -860,14 +818,14 @@
         "workshop-film-pounding-in-small-mortar-500.jpg",
         "workshop-film-pounding-in-small-mortar-960.jpg"
       ],
-      "shows": "A man seated on a concrete edge pounds with a pestle in a small mortar, seen from above",
+      "shows": "Two hands pound with a pestle in a small mortar, seen from above",
       "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
       "source": "https://drive.google.com/file/d/1RsPrh-h29NOI-1cujkNlzDBpsZv_0Zjn/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 1:33.400 of the film's step 3 (kabiz and matka preparation); resized"
+      "changes": "frame at 1:33.400 of the film's step 3 (kabiz and matka preparation); cropped to the hands and the mortar; resized"
     },
     "workshop-film-rubbing-inlay-into-vase": {
       "files": [
@@ -1302,6 +1260,47 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "resized"
+    },
+    "mango-plate-botanical-magazine": {
+      "files": [
+        "mango-plate-botanical-magazine-500.jpg"
+      ],
+      "shows": "The mango tree, Mangifera indica, in a nineteenth-century plate: leaves, flowers and fruit",
+      "author": "Walter Hood Fitch, del. et lith., The Botanical Magazine",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:The_Botanical_Magazine._Mango.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
+    },
+    "bamboo-plate-roxburgh-coromandel": {
+      "files": [
+        "bamboo-plate-roxburgh-coromandel-500.jpg",
+        "bamboo-plate-roxburgh-coromandel-960.jpg"
+      ],
+      "shows": "A bamboo's leafy shoot and flowering spikes, in a plate from William Roxburgh's Plants of the Coast of Coromandel",
+      "author": "William Roxburgh, Plants of the Coast of Coromandel (1795-1819); scan by the Biodiversity Heritage Library",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:18th_century_illustration_flora_of_the_coast_of_Coromandel_Coast_India_Plants_Fruits_Flowers_(10).jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
+    },
+    "adhatoda-painting-malabar-nut": {
+      "files": [
+        "adhatoda-painting-malabar-nut-500.jpg",
+        "adhatoda-painting-malabar-nut-960.jpg"
+      ],
+      "shows": "Justicia adhatoda, the Malabar nut, in a painting by an Indian artist: leafy shoot, flowers and fruit",
+      "author": "an unknown Indian artist",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "source": "https://commons.wikimedia.org/wiki/File:Malabar_nut_tree_-_Unknown_-_19_1927_2_43.jpg",
+      "via": "Wikimedia Commons",
+      "retrieved": "2026-12-10",
+      "changes": null
     }
   }
 }
