@@ -103,4 +103,19 @@ New works of the page's own, published and cited: Jane Perryman, *Traditional Po
 ## Quick renders
 
 - **48476549998** on e65bcbd0: all six gates pass (first load 1.20 MB). Checks: blank columns 1 (Fig. 49's drawing column beside its two stacked stills); labels 0; targets 0; thin dark strokes 14, all mine (outlines and veins in the line token on a clay or skin fill, Fig. 54's marks on the newly pale thumb, Fig. 37's mid line); told twice 7, all the masthead's sanctioned retelling. Seen by eye at 1440 light and 360 dark: Fig. 1's red-ochre hatch reads as the reddish brown; black vases keep a pale rim in dark mode; Fig. 46's "recycled" sat on its arrow; Fig. 48's tiles crowded at four columns; Fig. 55's hands read as blobs in mud brown; an ash dot sat on Fig. 56's label.
-- **48477832195** on a72190d4: every one of those fixed (fixed dark inks on materials, Fig. 49's stills under the drawing side by side, Fig. 48 back to three columns with the last card spanning two, hands in skin with black outline, the dot moved, the label moved).
+- **48477832195** on a72190d4: all six gates pass (first load 1.28 MB). Blank columns 0, labels 0, targets 0, told twice 7 (the masthead's), thin dark strokes 5 (Fig. 1's red vase lip and mouth, Fig. 38's cloth folds). Fig. 49's stills now sit side by side under the drawing; Fig. 48 is back to three columns with the last card spanning two.
+- **48478962829** on cd59e18f: the five strokes fixed (a pale lip on the red vase, 2 px folds); the last render of this lane.
+
+## What remains, and why
+
+- **Sentence targets.** Ch. 8 39 of 45, ch. 9 33 of 36, ch. 10 32 of 34, ch. 11 21 of 34. Ch. 8, 9 and 11 lost sentences to the cuts the review asked for (Wikipedia, Digitalfire's general notes, kin side research, general toxicology, silica). Nine further proposals from the new works were refused by NOVELTY or DUPLICATE (the gate counts Perryman's and the directory's firing details as already held). Ch. 11 has no further Nizamabad-specific health source in reach (searched: the scholarly registries for mercury, lead and musculoskeletal studies naming Nizamabad, Azamgarh or Uttar Pradesh potters; archive.org full text for Nizamabad with mercury, health, smoke).
+- **Works.** Seven new works published and cited in my chapters (Perryman, the UP Commercial Directory, the Mysore 1911 report, Bose, KVIC's Pottery Profile, Mukharji 1883, UP Tourism's Crafts of Varanasi); three more published for wheel and people (CSIR's Wealth of India, Bose's shine, the Talukdars' 1881 papers). Two expected works (Kamaladevi 1963, the Industrial Conference 1905) were refused as not new. So eight A/B works reach the page only if wheel cites `d0f32d6e` or people cites `01c306d3`.
+- **D9 in Fig. 54.** Fig. 54's thumb is a pad-side view, not the side view traced from S13 for Figs. 50 and 53; left as drawn, its description no longer claims the tracing.
+- **D50.** Fig. 52's table wares are measured from the Centre's photographs of the unfired wares, not the wheel lane's Fig. 3 tracings, which were not pushed in this round.
+- **D52 and D3.** Fig. 55 shows hands only, traced from the hands still, so the low seat, the chair and the posture are words in the notes, not a drawing.
+- **Fig. 42.** Its inputs are drawn as forms, not traced from photographs.
+- **Ch. 1's notes.** The lede's differs block and Fig. 1's notes hold no picture; the chapter has 8 sentences against its 6.
+
+## Tokens and minutes
+
+About 5 hours of wall time in one session, most of it research by hand (archive.org full-text search found the nine new works) and three quick renders; tokens not metered in this session.
