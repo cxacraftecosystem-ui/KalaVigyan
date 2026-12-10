@@ -1,5 +1,13 @@
 <section class="kv-ch" id="work" data-label="The work: what the carvers make" data-rail="Work" aria-labelledby="work-h">
 <style>
+.kv-mast:has(~ #work) .kv-mast-lede { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 10px; }
+.kv-mast:has(~ #work) .kv-mast-lede > .t-lede, .kv-mast:has(~ #work) .kv-mast-lede > .mast-parts { flex: 1 1 100%; }
+.kv-mast:has(~ #work) .mast-act { margin: 20px 0 0; }
+.kv-mast:has(~ #work) .mast-act [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
+@media (min-width: 1024px) {
+  .kv-mast:has(~ #work) #pic-ksc-buddha-head .ph { aspect-ratio: auto; }
+  .kv-mast:has(~ #work) #pic-ksc-buddha-head .ph img { height: auto; }
+}
 #work .fig-body svg { display: block; width: 100%; height: auto; margin-inline: auto; }
 #work .ld { fill: none; stroke: var(--dye-ksc-line); stroke-width: 0.9; }
 #work .tr-stone { fill: var(--dye-ksc-khondalite); stroke: var(--dye-ksc-line); stroke-width: 0.7; stroke-linejoin: round; }

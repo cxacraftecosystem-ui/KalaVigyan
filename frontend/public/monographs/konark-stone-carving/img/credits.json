@@ -1092,6 +1092,20 @@
       "via": "Wikimedia Commons",
       "retrieved": "2026-12-10",
       "changes": "resized"
+    },
+    "workshop-buddha-head-alone-on-carpet": {
+      "files": [
+        "workshop-buddha-head-alone-on-carpet-500.jpg",
+        "workshop-buddha-head-alone-on-carpet-960.jpg"
+      ],
+      "shows": "A carved stone Buddha head on its stepped base, standing alone on a patterned carpet at the workshop, 18 November 2026",
+      "author": "the Centre, IIT Kharagpur, 2026",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1-ketOa3CBSv0c_xv6ilfF8dMt7n8WACv/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped to the piece; resized"
     }
   }
 }
