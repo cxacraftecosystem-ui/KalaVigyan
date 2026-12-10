@@ -960,5 +960,13 @@
   "reason": "The Odisha Gazette's notification of the draft Occupational Safety, Health and Working Conditions Rules",
   "apart": false,
   "byline": "Labour & E.S.I. Department, Government of Odisha"
+ },
+ "https://ibm.gov.in/writereaddata/files/07132021132729Talc%20Soapstone%20Steatite%202020.pdf": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Indian Bureau of Mines' yearbook review of talc, soapstone and steatite, 2020",
+  "apart": false,
+  "byline": "Indian Bureau of Mines"
  }
 }
