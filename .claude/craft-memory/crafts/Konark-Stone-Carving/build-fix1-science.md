@@ -8,7 +8,7 @@ Branch `craft-lane/ksc-science`, worktree `C:/dev/IIT/kvb-ksc-science`, 2026-12-
 |---|---|
 | **D3** Fig. 1 icons | Rebuilt. Four blocks traced from held photographs (khadi from the workshop's pale block, kochila from the chlorite schist specimen, sahana from the film's pink block, muguni from the base of the black stone piece), each filled in its sampled token with a speckle filter, its top lit and its side shaded, and its own veins or foliation traced on it. The wooden mallet and the iron hammer are cut from their Fig. 40 grid photographs by contour (OpenCV on the mask, simplified), scaled by each grid's inches, and drawn at one scale with each other and with a chisel traced from the chisel grid photograph; each strikes the chisel along its axis. Each block carries what the blow did (khadi: groove and curl of powder, powder at its foot; kochila: a shaved flake; sahana: a notch and a chip; muguni: crater, cracks, a chunk and a fragment). Each strike has a lens: sheets parting before the edge on the soft stones, the edge stopped against grains with a crack round them on the hard ones, from Agra's wear fact `4800f2a2` and Fig. 13's scale. Under the drawing, a row of four photographs of the stones themselves, close (`ksc-lens-*`: the workshop's pale block, Konark's chlorite Surya, Konark khondalite in the Indian Museum, Khiching's temple stone), each captioned without naming a Centre stone. Labels sit left of the strikers; each note is `keep`; the strike toolbar is inside the drawing; the floating "All 4 stones" table is gone (the drawing's desc holds every value). |
 | **D26** (ch. 1's half) | The opener no longer retells masthead sentence 3: the lede is D'source's soapstone against sandstone (`edb33abe`). `17301c64` stays in its home, Fig. 1's notes, in other words. The masthead's half is the work lane's. |
-| **D4** ch. 1, 4, 5 | See "Research" below: ch. 1 4 → 7 sentences, 6 → 12 works; ch. 4 17 → 32, 9 → 17; ch. 5 9 → 21, 6 → 13+. |
+| **D4** ch. 1, 4, 5 | See "Research" below: ch. 1 4 → 7 sentences, 6 → 12 works; ch. 4 17 → 32, 9 → 17; ch. 5 9 → 21, 6 → 15. |
 | **D5** Fig. 13 empty lenses | No open micrograph of an Odisha carving stone exists that the searches found (log: Commons, Openverse, scholarly; one CC BY Boringpadar paper read, its plates are ore). The storyboard's fallback taken: "draw the cited fact another way". Fig. 13 (id kept, `fig-micrographs`, since ch. 14 and 16 link it) is now the chapter's scale: Mohs from 0 to 7 with talc 1, a fingernail 2.5, a knife 5.5, a hardened steel file 6.5 (drawn as the traced chisel lying on the scale), quartz 7 and garnet 6.5 to 7.5, the band above the file shaded "harder than the steel"; the four traced stones on the right joined to the minerals their sources name (kochila: "no value"). The kin values are labelled as Varanasi's GI and the geology text on Agra's page. |
 | **D9** Fig. 16 | Rests half wiped (range at 50): green where wet, grey under a dry haze; the swatch is the chlorite schist's traced lump; the note says plainly that chlorite's colour stands in for serpentine. The "in section", emery and oil panels are cut; those facts are notes. Script reads `data-x0`/`data-w`. |
 | **D12** Fig. 18 icon ring | One block (traced from the film's pink block) drawn four times, the test on the block each time: 1 look (veins read, three pebbles dashed, unseen), 2 wet (half wetted), 3 strike (chisel, notch, chip), 4 turn (faces 1 and 2 numbered, 3 and 4 below and behind, an arrow about the long axis). |
@@ -31,13 +31,13 @@ Figs. 14, 17, 19, 20 keep their drawings; 14 lost its Mohs note to Fig. 13 and g
 
 ## Research
 
-Proposals `ksc-fix1-science-001` to `-022`: **11 published, 11 refused** (9 NOVELTY, 1 DUPLICATE of another lane's same D'source line, and one transcript line the gate read as covered). Kin facts cited as labelled comparisons: 17 (`research-fix1-science.md`).
+Proposals `ksc-fix1-science-001` to `-022`: **11 published, 11 refused** (10 NOVELTY, 1 DUPLICATE of another lane's same D'source line). Kin facts cited as labelled comparisons: 18 (`research-fix1-science.md`).
 
 | Chapter | Sentences before → after (target) | Works before → after (target) |
 |---|---|---|
 | 1 The answer | 4 → 7 (6) | 6 → 12 (7) |
 | 4 Inside the stone | 17 → 32 (28) | 9 → 17 (12) |
-| 5 Reading a block | 9 → 21 (23) | 6 → 14 (12) |
+| 5 Reading a block | 9 → 21 (23) | 6 → 15 (12) |
 
 **Ch. 5 stays 2 sentences short (named gap).** Every stone-judging line in the Centre's transcripts that is not held was sent (001, 002, 003, 005, 007, 008) and refused by NOVELTY as covered by the held transcript facts; the 261-minute session and the Mohapatra interaction hold no further judging lines; the DI study, the EPCH report, OrissaPOST's quality reports and the GI journal's archived copy were read for selection and quality lines, and what they hold is held. No source outside the Centre's record found describes how an Odisha carver judges a block.
 
@@ -67,9 +67,14 @@ Proposals `ksc-fix1-science-001` to `-022`: **11 published, 11 refused** (9 NOVE
 
 | Run | Commit | Gates | Checks on my chapters |
 |---|---|---|---|
-| 48461153700 | 015accb5 | (below) | (below) |
+| 48461153700 | 015accb5 | all pass (99 figures, 750 of 750 cited, 147 sources, 0 console errors, no overflow, no accessibility failure, first load 1.32 MB) | blank 0, small labels 0, targets 0, dark strokes 26 (all in my figures: outlines on light stone, grain at reduced opacity, translucent overlays above the grain), told twice 9 (the masthead's) |
+| 48462656096 | 3bf43541 | all pass | dark strokes 10; Fig. 18 wide and narrow; Fig. 21's labels clipped at 360 (seen in the screens) |
+| 48463690056 | 164ddd75 | all pass | dark strokes 2 (a lens grain on muguni, the wet-test streaks) |
+| **48464497391** | **6f976bfb** | **all pass**: 99 figures, 753 of 753 cited, 148 sources, 0 console errors, no overflow, no accessibility failure, first load 1.31 MB (3.29 MB after scrolling, accepted) | **blank 0, small labels 0, targets 0, dark strokes 0; told twice 9, all the masthead's sanctioned retelling** |
 
 ## What remains, and why
+
+- The page's own works: this lane adds one (D'source); the other five new works come through kin facts.
 
 - Ch. 5 two sentences short of 23 (named above).
 - Fig. 15's drag (move the murti to dodge the vein) and Fig. 1's mallet/hammer swap are not built; both figures are complete at rest.
@@ -77,4 +82,4 @@ Proposals `ksc-fix1-science-001` to `-022`: **11 published, 11 refused** (9 NOVE
 
 ## Tokens and minutes
 
-About three hours of wall time, one agent. Tokens: roughly 1.3 million read (the brief, review, skill, lessons, storyboard sections, the chapters, citations, transcripts, sources read through the MCP, screenshots and previews) and about 110,000 written; the session's own meter is the authority. Gate cost of 22 proposals: about $0.10.
+About three and a half hours of wall time, one agent, four quick renders. Tokens: roughly 1.3 million read (the brief, review, skill, lessons, storyboard sections, the chapters, citations, transcripts, sources read through the MCP, screenshots and previews) and about 110,000 written; the session's own meter is the authority. Gate cost of 22 proposals: about $0.10.
