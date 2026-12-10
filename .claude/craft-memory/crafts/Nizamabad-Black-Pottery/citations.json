@@ -6685,6 +6685,28 @@
         }
       ]
     },
+    "bb24426d-46cc-4a10-ae6d-40bfcf1db227": {
+      "text": "Pottery Techniques in Peasant India says that in West Bengal red ochre is sometimes mixed into a fluid made by boiling catechu, brought from Magah in Bihar, with soda.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "In West Bengal, red ochre is sometimes",
+          "locator": "p. 66, Slipping, paragraph 2477"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "(catechu imported from Magah in Bihar) and soda.",
+          "locator": "p. 66, Slipping, paragraph 2479"
+        },
+        {
+          "sourceId": "6228f9dd-37c3-5f3a-8979-43bcc9bc5020",
+          "quote": "thoroughly mixed in a fluid prepared by boiling maghaikhayer",
+          "locator": "p. 66, Slipping, paragraph 2478"
+        }
+      ]
+    },
     "d03a8a34-c418-4d2d-8858-81af0eb10e45": {
       "text": "Pottery Techniques in Peasant India says that, excepting some alluvial clay, there is hardly any other type of clay which can be used straightaway for pottery.",
       "field": "MATERIALS",
@@ -7083,6 +7105,23 @@
           "sourceId": "76fb3309-c3ba-56e5-8cf5-7a7c496464e7",
           "quote": "Traces of mica platelets, aligning themselves parallel to the surface of the slip was not found, which has been suggested as a reason for the glossy surface by Gills and Urch.",
           "locator": "p. 433, the SEM images"
+        }
+      ]
+    },
+    "3013cfb5-ac52-40fb-b4a6-42693c296d13": {
+      "text": "Watt's 1891 Dictionary of the Economic Products of India says mango bark is employed for tanning in the Dacca district and Bankura, and mango leaves similarly by the poorer classes in Oudh.",
+      "field": "MATERIALS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "26ec39f2-fbe2-575c-b7b9-4777229e2380",
+          "quote": "The bark is employed for tanning in the Dacca district and Bankura",
+          "locator": "Mangifera indica, Dye, Tan, and Mordant, paragraph 9713"
+        },
+        {
+          "sourceId": "26ec39f2-fbe2-575c-b7b9-4777229e2380",
+          "quote": "the leaves are similarly employed by the poorer classes in Oudh.",
+          "locator": "Mangifera indica, Dye, Tan, and Mordant, paragraph 9714"
         }
       ]
     },
@@ -23983,6 +24022,18 @@
       "url": "https://archive.org/stream/cu31924010093056/cu31924010093056_djvu.txt",
       "kind": "BOOK",
       "reliability": "A",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "26ec39f2-fbe2-575c-b7b9-4777229e2380": {
+      "title": "Dictionary Of The Economic Products Of India Vol-v (linum To Oyster)",
+      "authors": [
+        "Watt George"
+      ],
+      "publisher": null,
+      "year": 1891,
+      "url": "https://archive.org/stream/in.ernet.dli.2015.206830/2015.206830.Dictionary-Of_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
       "page": "Nizamabad-Black-Pottery"
     },
     "93459fdf-a72d-55c6-b5f9-44fa473f2a4c": {
