@@ -22,21 +22,35 @@ Keys `nbp-fix2-fire2-NNN`. Sources found by archive.org full-text search (`servi
 
 | Key | Proposal | Chapter, home | Statement (short) | Outcome, fact id |
 |---|---|---|---|---|
-| 001 | b273826e | 8, Fig. 40 | Sub-Committee: closed pitchers, a layer of soot | |
-| 002 | f345eb96 | 11, Fig. 52 | Sub-Committee: very fragile, merely for show, vases not for water | |
-| 003 | adf54b12 | 11, Fig. 53 | Sub-Committee: Khurja's high lead glazes replaced by lead-free | |
-| 004 | 2e093495 | 11, Fig. 52 | Sub-Committee: village clay pots safe from the health point of view | |
-| 005 | f69b9da7 | 11, Fig. 55 | Bengaluru: lower back 72%, neck and shoulders 58%, wrists | |
-| 006 | 559a6d3d | 11, Fig. 55 | Bengaluru: poor seating 80%, lighting 65% | |
-| 007 | ddce658e | 11, Fig. 55 | Paschim Medinipur: MSD in 60% or more, neck to knee | |
-| 008 | fdc988d4 | 11, Fig. 55 | Paschim Medinipur: lower classes; good health, occupational problems | |
-| 009 | a7b94bfc | 11, Fig. 53 | Bidri workers: handmade tools; copper, silver, lead | |
-| 010 | bb65b77a | 11, Fig. 53 | Bidri workers: 94% gingivitis | |
-| 011 | 4ed7c02f | 11, Fig. 55 | Centre: lower back and a paunch, 8 hours' sitting | |
-| 012 | cda5cdcb | 11, Fig. 54 | Centre: no medicine every home keeps | |
-| 013 | f733a722 | 11, Fig. 54 | Centre: clay changes the hands' skin; gloves for shaping | |
-| 014 | eb73fea3 | 8, Fig. 40 | PTPI: north-western India's jar, mud and dung, two layers of cakes | |
-| 015 | 83c34db5 | 8, Fig. 40 | PTPI: cakes to the neck, earth and ash; articles packed under a lid | |
-| 016 | ddb9f77a | 8, Fig. 40 | PTPI: lid opened at red heat, dung thrown in, sealed | |
-| 017 | e860e0d5 | 8, Fig. 40 | PTPI: shining jet black; only small articles | |
-| 018 | 2624aa23 | 8, Fig. 35 | Indian Art at Delhi: confined smoke and a smoke-making material | |
+| 001 | b273826e | 8, Fig. 40 | Sub-Committee: closed pitchers, a layer of soot || PUBLISHED f2c41f34 |
+| 002 | f345eb96 | 11, Fig. 52 | Sub-Committee: very fragile, merely for show, vases not for water || PUBLISHED a35e18ad |
+| 003 | adf54b12 | 11, Fig. 53 | Sub-Committee: Khurja's high lead glazes replaced by lead-free || PUBLISHED 918ae891 |
+| 004 | 2e093495 | 11, Fig. 52 | Sub-Committee: village clay pots safe from the health point of view || REFUSED, NOVELTY (earthenware safe already held) |
+| 005 | f69b9da7 | 11, Fig. 55 | Bengaluru: lower back 72%, neck and shoulders 58%, wrists || PUBLISHED 16b4fa21 |
+| 006 | 559a6d3d | 11, Fig. 55 | Bengaluru: poor seating 80%, lighting 65% || PUBLISHED 8f46722e |
+| 007 | ddce658e | 11, Fig. 55 | Paschim Medinipur: MSD in 60% or more, neck to knee || PUBLISHED b8c1363e |
+| 008 | fdc988d4 | 11, Fig. 55 | Paschim Medinipur: lower classes; good health, occupational problems || REFUSED, NOVELTY |
+| 009 | a7b94bfc | 11, Fig. 53 | Bidri workers: handmade tools; copper, silver, lead || PUBLISHED d5da1dd2 |
+| 010 | bb65b77a | 11, Fig. 53 | Bidri workers: 94% gingivitis || PUBLISHED 7c71250d |
+| 011 | 4ed7c02f | 11, Fig. 55 | Centre: lower back and a paunch, 8 hours' sitting || PUBLISHED 3b7644fe |
+| 012 | cda5cdcb | 11, Fig. 54 | Centre: no medicine every home keeps || REFUSED, NOVELTY (too general) |
+| 013 | f733a722 | 11, Fig. 54 | Centre: clay changes the hands' skin; gloves for shaping || PUBLISHED f2f1fdb1 |
+| 014 | eb73fea3 | 8, Fig. 40 | PTPI: north-western India's jar, mud and dung, two layers of cakes || REFUSED, NOVELTY |
+| 015 | 83c34db5 | 8, Fig. 40 | PTPI: cakes to the neck, earth and ash; articles packed under a lid || PUBLISHED c4717def |
+| 016 | ddb9f77a | 8, Fig. 40 | PTPI: lid opened at red heat, dung thrown in, sealed || REFUSED, NOVELTY (Perryman holds it) |
+| 017 | e860e0d5 | 8, Fig. 40 | PTPI: shining jet black; only small articles || REFUSED, NOVELTY; re-sent as 019 |
+| 018 | 2624aa23 | 8, Fig. 35 | Indian Art at Delhi: confined smoke and a smoke-making material || REFUSED, DUPLICATE of db3b6553 |
+
+## Proposals (batches 2 and 3, 2026-12-10 07:43 and 07:53 UTC)
+
+| Key | Proposal | Chapter, home | Statement (short) | Outcome, fact id |
+|---|---|---|---|---|
+| 019 | 8646fc9f | 8, Fig. 40 | PTPI: only small articles in the north-western jar; shining jet black | PUBLISHED e61a3fda (sources differ with cca7886a, 10f7a6bc, eae71def) |
+| 020 | 652da4ee | 8, Fig. 35 (kin tick) | Sub-Committee: Khurja's up-draught furnaces at most 900 °C, 1,200 °C improved | PUBLISHED 7abe6f56 |
+| 021 | 0366c32b | 8 | IICD: the pit, cakes, matkas, lid, cakes on top | REFUSED, NOVELTY |
+| 022 | a5a230e9 | 8, Fig. 34 | IICD: taken out the next day, temperature back to normal | PUBLISHED a391580b (sources differ with 2e99f4ea) |
+| 023 | 016c2f2f | 11, Fig. 55 | Bengaluru: RULA and REBA 5 to 9, medium to high risk | PUBLISHED 6ef89537 |
+| 024 | f05e4119 | 11, Fig. 55 | Paschim Medinipur: 60% of men, 40% of women overweight | PUBLISHED 7d67d6ee |
+| 025 | 7a3bb70d | 11 | Bidri workers: 31% periodontitis | REFUSED, NOVELTY |
+
+Held but unplaced facts now cited: a5bef19b (Indian Art at Delhi: confined smoke of cow dung), 66ac6918 (silicosis 15% in Gujarat's pottery workers), 55fa988b (Khavda's potters: dust, gas, smoke), a28c3fb9 and 05731ab3 (Ghurni's clay-doll sculptors).

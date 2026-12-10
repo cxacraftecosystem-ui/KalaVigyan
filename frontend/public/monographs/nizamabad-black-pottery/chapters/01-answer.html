@@ -24,10 +24,11 @@
 #answer .v-clay .v-body { fill: var(--dye-nbp-clay); }
 #answer .v-clay .v-lip, #answer .v-clay .v-mouth { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; }
 #answer .v-red .v-body { fill: url(#fig-close-the-lid-red); stroke: var(--dye-red-ochre); stroke-width: 2.2px; }
-#answer .v-red .v-lip, #answer .v-red .v-mouth { fill: none; stroke: var(--dye-lime); stroke-width: 1px; }
+#answer .v-red .v-lip, #answer .v-red .v-mouth { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; }
+#fig-close-the-lid[data-state="open"] .when-sealed .v-lip, #fig-close-the-lid[data-state="open"] .when-sealed .v-mouth, #fig-close-the-lid[data-state="open"] .when-sealed .v-band { stroke: var(--dye-nbp-black); }
 #fig-close-the-lid .an-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 #fig-close-the-lid .an-row > * { min-width: 0; }
-#answer .fx-light { --ground: var(--dye-lime); --raised: var(--dye-cloth); --sunk: var(--dye-lime-edge); --rule: var(--dye-lime-edge); --rule-strong: color-mix(in srgb, var(--dye-nbp-black) 40%, var(--dye-lime)); --ink-1: var(--dye-nbp-black); --ink-2: color-mix(in srgb, var(--dye-nbp-black) 80%, var(--dye-lime)); --ink-3: color-mix(in srgb, var(--dye-nbp-black) 62%, var(--dye-lime)); --dye-nbp-line: var(--dye-nbp-black); --chart-axis-text: color-mix(in srgb, var(--dye-nbp-black) 72%, var(--dye-lime)); --chart-axis-line: color-mix(in srgb, var(--dye-nbp-black) 55%, var(--dye-lime)); padding: var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-card); background: var(--dye-lime); color: var(--ink-1); }
+#answer .fx-light { --ground: var(--dye-lime); --raised: var(--dye-cloth); --sunk: var(--dye-lime-edge); --rule: var(--dye-lime-edge); --rule-strong: color-mix(in srgb, var(--dye-nbp-black) 60%, var(--dye-lime)); --indigo: var(--dye-indigo); --indigo-hover: var(--dye-indigo-deep); --on-indigo: var(--dye-lime); --ink-1: var(--dye-nbp-black); --ink-2: color-mix(in srgb, var(--dye-nbp-black) 80%, var(--dye-lime)); --ink-3: color-mix(in srgb, var(--dye-nbp-black) 62%, var(--dye-lime)); --dye-nbp-line: var(--dye-nbp-black); --chart-axis-text: color-mix(in srgb, var(--dye-nbp-black) 72%, var(--dye-lime)); --chart-axis-line: color-mix(in srgb, var(--dye-nbp-black) 55%, var(--dye-lime)); padding: var(--space-3); border: 1px solid var(--rule-strong); border-radius: var(--radius-card); background: var(--dye-lime); color: var(--ink-1); }
 #fig-close-the-lid .an-draw svg { display: block; width: 100%; height: auto; max-width: 440px; margin-inline: auto; }
 #fig-close-the-lid .an-photo { max-width: 300px; margin-inline: auto; }
 #fig-close-the-lid .red-ground { fill: var(--dye-nbp-clay); }

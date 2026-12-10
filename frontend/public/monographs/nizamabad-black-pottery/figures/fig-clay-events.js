@@ -6,8 +6,8 @@ BP.figure('fig-clay-events', function (fig, kit) {
   var glow = fig.querySelector('[data-glow]');
   var marker = fig.querySelector('[data-marker]');
   var marks = Array.prototype.slice.call(fig.querySelectorAll('.ev'));
-  var top = 56;
-  var foot = 446;
+  var top = 50;
+  var foot = 418;
   var per = (foot - top) / 1000;
   var restY = foot - 800 * per;
   function show(value, announce) {
