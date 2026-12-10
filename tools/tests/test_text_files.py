@@ -34,6 +34,7 @@ def test_latin1_text_is_refused() -> None:
 def test_registered_binary_suffixes_are_skipped() -> None:
     assert check("frontend/fonts/inter.woff2", b"\x00\xff\r\n") == []
     assert check("public/IMAGE.PNG", b"\x89PNG\r\n\x1a\n") == []
+    assert check("frontend/public/monographs/craft/audio/clip.m4a", b"\x00\x00\x00\x20ftypM4A \r\n") == []
 
 
 def test_unregistered_binary_content_is_refused() -> None:
