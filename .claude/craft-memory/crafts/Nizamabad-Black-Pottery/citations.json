@@ -4474,6 +4474,23 @@
         }
       ]
     },
+    "7b09f3bd-b16e-4879-bd10-910f8ba2dbc5": {
+      "text": "Perryman saw a Nizamabad engraver cut designs into the polished pots with an improvised tool, an umbrella spoke sharpened to a point.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "sitting on the wall outside his house absorbed in engraving designs on the polished pots, pausing from time to time to smoke his chillum which stands beside him.",
+          "locator": "p. 69"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "His improvised tool was once an umbrella spoke which has been sharpened to a point.",
+          "locator": "p. 69"
+        }
+      ]
+    },
     "84bd0fe3-53c7-5b79-b94b-14c7a312cc2d": {
       "text": "Potters dig clay from ponds in summer, during the dry months of April and May, and store it at home for use through the year.",
       "field": "PROCESS",
@@ -13222,6 +13239,23 @@
           "sourceId": "87360fe0-d19a-563e-9e38-c0a7de3c66d8",
           "quote": "For design, he takes inspiration from the Internet, movies, and the customers.",
           "locator": "paragraph 19"
+        }
+      ]
+    },
+    "2897eb63-bf8f-46b7-b678-f9bafa82d602": {
+      "text": "In Perryman's account the Nizamabad engraver draws freehand, sometimes traditional geometric designs and sometimes floral motifs of his own invention, and the needle's lines are left undisturbed by the fine clay.",
+      "field": "DESIGN",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "The needle moves across the surface like a dream, the engraved lines undisturbed by the fine clay",
+          "locator": "p. 69"
+        },
+        {
+          "sourceId": "435a4aae-53e5-544b-abd7-4f7b5a206fcb",
+          "quote": "He draws freehand, sometimes using traditional geometric designs and sometimes the floral motifs which are his inventions but always with an intuitive sense of spacing and proportion.",
+          "locator": "p. 69"
         }
       ]
     },
