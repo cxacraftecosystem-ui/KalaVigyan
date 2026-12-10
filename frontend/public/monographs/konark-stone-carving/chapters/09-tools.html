@@ -3,12 +3,24 @@
 #tools .tl-svg { display: block; width: 100%; height: auto; }
 #tools .tl-steel { fill: var(--ink-2); }
 #tools .tl-steel-o { fill: var(--ink-2); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#tools .tl-wood { fill: var(--raised); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
-#tools .tl-iron { fill: var(--ink-1); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #tools .tl-line { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#tools .tl-dim { fill: none; stroke: var(--chart-axis-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #tools .tl-emph { fill: none; stroke: var(--chart-emph); stroke-width: 2.4px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#tools .tl-arrow { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.4px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#tools .tl-plate { fill: var(--dye-cloth); stroke: var(--dye-lime-edge); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#tools .tl-grid { fill: none; stroke: var(--dye-lime-edge); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#tools .tl-wood-pale { fill: var(--dye-harda-dry); stroke: var(--dye-kut); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#tools .tl-wood-dark { fill: var(--dye-mud); stroke: var(--dye-kut); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#tools .tl-iron-o, #tools .tl-iron-k, #tools .tl-steel-k { fill: var(--dye-bidri-black); stroke: var(--dye-kut); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#tools .tl-blade-k { fill: var(--dye-lamp-black); stroke: var(--dye-kut); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#tools .tl-braze { fill: var(--dye-turmeric); stroke: var(--dye-kut); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#tools .tl-carbide { fill: var(--dye-bidri-silver); stroke: var(--dye-kut); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#tools .tl-edge-k { fill: none; stroke: var(--dye-lamp-black); stroke-width: 2px; vector-effect: non-scaling-stroke; }
+#tools .tl-dia { fill: var(--dye-quartz-white); stroke: var(--dye-lamp-black); stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+#tools .tl-dim-k { fill: none; stroke: var(--dye-kut); stroke-width: 1px; vector-effect: non-scaling-stroke; }
+#tools .tl-lens-bg { fill: var(--dye-cloth); }
+#tools .tl-lens { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.4px; vector-effect: non-scaling-stroke; }
+#tools .tl-lead { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1px; stroke-dasharray: 3 2; vector-effect: non-scaling-stroke; }
+#tools svg[data-fit] .lab.tl-ink { fill: var(--dye-kut); }
+#tools .tl-differ { fill: url(#fig-ghasa-hatch); }
 #fig-two-kits .tk-kit + .tk-kit { margin-top: var(--space-5); }
 #fig-two-kits .tk-h { margin-bottom: var(--space-2); font: 600 var(--text-label)/1.3 var(--font-ui); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
 #fig-two-kits { --u: 20px; }
@@ -26,19 +38,14 @@
 #fig-two-kits .tk-note { margin-top: var(--space-3); font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
 #fig-two-kits .tk-l b { display: block; color: var(--ink-1); font-weight: 600; }
 #fig-tagi-gunati { --fig-drawing-max: 480px; }
-#fig-mallet-hammer { --fig-drawing-max: 420px; }
-#fig-blacksmith { --fig-drawing-max: 560px; }
-#fig-blacksmith .bs-heat { fill: var(--chart-emph); opacity: 0.85; }
+#fig-mallet-hammer { --fig-drawing-max: 460px; }
+#fig-blacksmith { --fig-drawing-max: 520px; }
 #fig-ghasa { --fig-drawing-max: 520px; }
 #fig-ghasa .gh-stone { fill: var(--sunk); stroke: var(--dye-ksc-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
 #fig-ghasa .gh-grit { fill: var(--ink-3); }
 #fig-ghasa .gh-water { fill: none; stroke: var(--series-rain); stroke-width: 2px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-#fig-ghasa .gh-plate { max-width: 220px; margin: var(--space-5) auto 0; }
-#fig-ghasa .gh-plate .ph img { display: block; width: 100%; height: auto; }
-#fig-diamond-brass { --fig-drawing-max: 480px; }
-#fig-diamond-brass .db-brass { fill: var(--dye-turmeric); stroke: var(--dye-ksc-line); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-diamond-brass .db-dia { fill: var(--dye-quartz-white); stroke: var(--dye-lamp-black); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-#fig-diamond-brass .db-lens { fill: none; stroke: var(--dye-ksc-line); stroke-width: 1.2px; stroke-dasharray: 4 3; vector-effect: non-scaling-stroke; }
+#fig-ghasa .gh-hatch { stroke: var(--chart-differ); stroke-width: 1.4px; }
+#fig-diamond-brass { --fig-drawing-max: 520px; }
 </style>
 <div class="kv-wrap kv-chapter">
 <div class="spread">
@@ -60,46 +67,49 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
-<div class="tk-kit"><h4 class="tk-h" id="fig-two-kits-jb">Jambeswar Behera’s kit</h4><div class="tk-band" role="toolbar" aria-labelledby="fig-two-kits-jb"><button class="tk-t" type="button" aria-pressed="false" data-len="11.0" style="--pw:7.692;--ph:13.662;--x:2.338;--y:1.2;--w:3.738;--h:10.985"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-500.jpg" srcset="/monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-500.jpg 500w, /monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="An iron hammer with a wooden handle on the one-inch grid, its square head at the top." loading="lazy" decoding="async"></span><span class="tk-l"><b>Hammer</b> <span>about 11.0 in</span></span></button>
+<div class="tk-kit"><h4 class="tk-h" id="fig-two-kits-jb">Jambeswar Behera’s kit</h4><div class="tk-band" role="toolbar" aria-labelledby="fig-two-kits-jb"><button class="tk-t" type="button" aria-pressed="false" data-len="10.7" style="--pw:7.692;--ph:13.662;--x:2.338;--y:1.2;--w:3.738;--h:10.985"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-500.jpg" srcset="/monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-500.jpg 500w, /monographs/konark-stone-carving/img/field-iron-hammer-grid-a281ef5ca3ab-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="An iron hammer with a wooden handle on the one-inch grid, its square head at the top." loading="lazy" decoding="async"></span><span class="tk-l"><b>Hammer</b> <span>about 10.7 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="3.9" style="--pw:4.444;--ph:7.893;--x:1.111;--y:3.244;--w:1.067;--h:3.867"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-compass-grid-1d3b7d134866-500.jpg" srcset="/monographs/konark-stone-carving/img/field-compass-grid-1d3b7d134866-500.jpg 500w, /monographs/konark-stone-carving/img/field-compass-grid-1d3b7d134866-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A small compass with two steel points and a dark hinge." loading="lazy" decoding="async"></span><span class="tk-l"><b>Compass</b> <span>about 3.9 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="7.5" style="--pw:5.814;--ph:10.326;--x:1.977;--y:1.163;--w:1.977;--h:7.5"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-diamond-blade-chisels-grid-aca2a2c42b4b-500.jpg" srcset="/monographs/konark-stone-carving/img/field-diamond-blade-chisels-grid-aca2a2c42b4b-500.jpg 500w, /monographs/konark-stone-carving/img/field-diamond-blade-chisels-grid-aca2a2c42b4b-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Two slender rods with flat heads, one tipped with a narrow dark blade, the other with a flat edge." loading="lazy" decoding="async"></span><span class="tk-l"><b>Diamond blade chisels</b> <span>about 7.5 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="9.7" style="--pw:6.849;--ph:12.164;--x:1.507;--y:1.849;--w:3.767;--h:9.685"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-both-side-carving-chisels-grid-94c7960b3796-500.jpg" srcset="/monographs/konark-stone-carving/img/field-both-side-carving-chisels-grid-94c7960b3796-500.jpg 500w, /monographs/konark-stone-carving/img/field-both-side-carving-chisels-grid-94c7960b3796-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Four long dark flat bars, three straight and one tapering to a point." loading="lazy" decoding="async"></span><span class="tk-l"><b>Both-side carving chisels</b> <span>about 9.7 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="9.4" style="--pw:6.536;--ph:11.608;--x:1.699;--y:0.915;--w:2.614;--h:9.438"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-sculpting-tools-both-side-grid-3abd47bc970a-500.jpg" srcset="/monographs/konark-stone-carving/img/field-sculpting-tools-both-side-grid-3abd47bc970a-500.jpg 500w, /monographs/konark-stone-carving/img/field-sculpting-tools-both-side-grid-3abd47bc970a-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Three long flat steel tools that widen at both ends." loading="lazy" decoding="async"></span><span class="tk-l"><b>Both-side sculpting tools</b> <span>about 9.4 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="7.5" style="--pw:7.143;--ph:12.686;--x:1.357;--y:3.214;--w:2.929;--h:7.529"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-chisel-set-grid-935638f586d0-500.jpg" srcset="/monographs/konark-stone-carving/img/field-chisel-set-grid-935638f586d0-500.jpg 500w, /monographs/konark-stone-carving/img/field-chisel-set-grid-935638f586d0-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Three shaping chisels lying side by side, each with a flat edge." loading="lazy" decoding="async"></span><span class="tk-l"><b>Chisel set</b> <span>about 7.5 in</span></span></button></div></div>
-<div class="tk-kit"><h4 class="tk-h" id="fig-two-kits-dg">Draupadi Gedi’s kit</h4><div class="tk-band" role="toolbar" aria-labelledby="fig-two-kits-dg"><button class="tk-t" type="button" aria-pressed="false" data-len="11.5" style="--pw:9.091;--ph:16.145;--x:1.909;--y:2.418;--w:5.273;--h:11.455"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-500.jpg" srcset="/monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-500.jpg 500w, /monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A pale wooden mallet: a block head across the top of a long round handle." loading="lazy" decoding="async"></span><span class="tk-l"><b>Wooden mallet</b> <span>about 11.5 in</span></span></button>
+<div class="tk-kit"><h4 class="tk-h" id="fig-two-kits-dg">Draupadi Gedi’s kit</h4><div class="tk-band" role="toolbar" aria-labelledby="fig-two-kits-dg"><button class="tk-t" type="button" aria-pressed="false" data-len="11.3" style="--pw:9.091;--ph:16.145;--x:1.909;--y:2.418;--w:5.273;--h:11.455"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-500.jpg" srcset="/monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-500.jpg 500w, /monographs/konark-stone-carving/img/field-wooden-mallet-grid-056d71731965-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A pale wooden mallet: a block head across the top of a long round handle." loading="lazy" decoding="async"></span><span class="tk-l"><b>Wooden mallet</b> <span>about 11.3 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="7.0" style="--pw:6.173;--ph:10.963;--x:2.654;--y:3.185;--w:1.111;--h:7.012"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-engineering-divider-7e17fa1f6f87-500.jpg" srcset="/monographs/konark-stone-carving/img/field-engineering-divider-7e17fa1f6f87-500.jpg 500w, /monographs/konark-stone-carving/img/field-engineering-divider-7e17fa1f6f87-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A brass divider, one leg ending in a steel point, the other holding a pencil." loading="lazy" decoding="async"></span><span class="tk-l"><b>Divider</b> <span>about 7.0 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="12.3" style="--pw:8.065;--ph:14.323;--x:2.823;--y:0.968;--w:1.21;--h:12.339"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-filer-grid-5eef384b06b0-500.jpg" srcset="/monographs/konark-stone-carving/img/field-filer-grid-5eef384b06b0-500.jpg 500w, /monographs/konark-stone-carving/img/field-filer-grid-5eef384b06b0-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A long rusted flat file with a narrow tang." loading="lazy" decoding="async"></span><span class="tk-l"><b>Filer</b> <span>about 12.3 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="9.8" style="--pw:11.682;--ph:20.748;--x:0.935;--y:3.271;--w:9.766;--h:8.411"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-fine-sculpting-chisels-grid-b1245afd92ca-500.jpg" srcset="/monographs/konark-stone-carving/img/field-fine-sculpting-chisels-grid-b1245afd92ca-500.jpg 500w, /monographs/konark-stone-carving/img/field-fine-sculpting-chisels-grid-b1245afd92ca-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Ten thin dark rods of different lengths lying in rows." loading="lazy" decoding="async"></span><span class="tk-l"><b>Fine sculpting chisels</b> <span>about 9.8 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="8.1" style="--pw:7.143;--ph:12.686;--x:1.429;--y:2.857;--w:3.643;--h:8.086"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-engraving-tools-grid-40cf15314cd0-500.jpg" srcset="/monographs/konark-stone-carving/img/field-engraving-tools-grid-40cf15314cd0-500.jpg 500w, /monographs/konark-stone-carving/img/field-engraving-tools-grid-40cf15314cd0-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="Four engraving tools: a pointed one with a painted collar, two with square flat heads and a thin one." loading="lazy" decoding="async"></span><span class="tk-l"><b>Engraving tools</b> <span>about 8.1 in</span></span></button>
 <button class="tk-t" type="button" aria-pressed="false" data-len="9.3" style="--pw:7.576;--ph:13.455;--x:1.485;--y:1.591;--w:4.803;--h:9.318"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-l-scale-4244cc243d66-500.jpg" srcset="/monographs/konark-stone-carving/img/field-l-scale-4244cc243d66-500.jpg 500w, /monographs/konark-stone-carving/img/field-l-scale-4244cc243d66-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A steel L-shaped square marked in inches and centimetres." loading="lazy" decoding="async"></span><span class="tk-l"><b>L scale</b> <span>about 9.3 in</span></span></button>
-<button class="tk-t" type="button" aria-pressed="false" data-len="9.7" style="--pw:7.143;--ph:12.686;--x:1.929;--y:2.114;--w:2.143;--h:9.743"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-500.jpg" srcset="/monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-500.jpg 500w, /monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A flat paint brush with pale bristles, a tin ferrule and a black handle." loading="lazy" decoding="async"></span><span class="tk-l"><b>Brush</b> <span>about 9.7 in</span></span></button></div></div>
+<button class="tk-t" type="button" aria-pressed="false" data-len="9.7" style="--pw:7.143;--ph:12.686;--x:1.929;--y:2.114;--w:2.143;--h:9.743"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-500.jpg" srcset="/monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-500.jpg 500w, /monographs/konark-stone-carving/img/field-brush-grid-7da9e15d0624-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A flat paint brush with pale bristles, a tin ferrule and a black handle." loading="lazy" decoding="async"></span><span class="tk-l"><b>Brush</b> <span>about 9.7 in</span></span></button>
+<button class="tk-t" type="button" aria-pressed="false" data-len="6.2" style="--pw:6.098;--ph:10.83;--x:1.55;--y:1.95;--w:2.2;--h:6.25"><span class="tk-ph"><img src="/monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-500.jpg" srcset="/monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-500.jpg 500w, /monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-960.jpg 960w" sizes="(min-width: 1200px) 420px, 240px" width="500" height="888" alt="A dark grey rectangular stone block, about 2 inches by 6, on the one-inch grid." loading="lazy" decoding="async"></span><span class="tk-l"><b>Seal stone</b> <span>about 6.2 in</span></span></button></div></div>
 <p class="tk-note">Every tool at one scale: the squares behind are inches, and each photograph’s own grid matches them. Press a tool to see its whole photograph.</p>
 </div>
 <div class="fig-notes">
 <div><h4>The GI’s other tools</h4><p><span class="s" data-src="bf8b2a9b">The GI application also lists a ghasa stone for sharpening, a hand saw, an ouha (file), a rounder (compass), a hand drill, triangular, flat, half round and round files, and tools named tanki, guntha, tuli and muna.</span> No source the page holds glosses tuli.</p></div>
 <div><h4>Big tools and small</h4><p><span class="s" data-src="3895c912">In the Centre’s field meeting a carver said the big, thick tools called Munna are beaten with a hammer, while the smaller work is done with diamonds.</span></p></div>
+<div><h4>One kit for wood and stone</h4><p><span class="s" data-src="7cf25bf3">A Puri carver who works in both wood and stone said at the Centre’s field meeting that there is no difference between the two, and the tools are the same.</span></p></div>
 <div><h4>Sheni, the chisels of Sukhuapada</h4><p><span class="s" data-src="22b9dc08">A study of Sukhuapada says the sheni, or chisel, comes in varieties for different intricate designs, among them gunati, dangi, muna, patuli, gunta and bambu sheni, the gunta sheni being used in stone cutting.</span> <span class="s" data-src="49b46ce3">Its carvers also custom-make their own tools, and the modern sheni in use include the 1 doriya and 1/2 doriya diamond sheni, the tarang muna, the lajji and the patuli muna.</span></p></div>
-<div><h4>A lathe of wood</h4><p><span class="s" data-src="02ea570a">In the Dhakotha soapstone cluster of Kendujhar, Patthar Kundo turning is done on a wooden lathe the craft community built itself, by two craftsmen: one rolls its axis one way and back with a pulling rope while the other cuts the stone with carving tools.</span> <span class="s" data-src="906820dc">The shaped stone is fixed to the lathe’s turning bar with melted Kulsum glue from the Kusum tree, <i>Schleichera oleosa</i>, heated before turning for a stronger bond and again after turning to unglue the turned form.</span></p></div>
-<div class="keep"><h4>The photographs</h4><p>Photographs by Jambeswar Behera (18 November 2026) and Draupadi Gedi (13 November 2026), via the Field Repository; lengths measured from each photograph’s grid. The record’s own names are kept; the sandpaper and the seal stone are in <a class="kv-figref inline" href="#fig-finish" data-fig-ref></a> and <a class="kv-figref inline" href="#fig-ghasa" data-fig-ref></a>.</p></div>
+<div><h4>A lathe of wood</h4><p><span class="s" data-src="e6d389a4">On a wooden lathe called kunda, Odisha’s craftsmen turn and polish stone plates (thali), containers (gina, pathuri), cups and glasses.</span> <span class="s" data-src="02ea570a">In the Dhakotha soapstone cluster of Kendujhar, Patthar Kundo turning is done on a wooden lathe the craft community built itself, by two craftsmen: one rolls its axis one way and back with a pulling rope while the other cuts the stone with carving tools.</span> <span class="s" data-src="906820dc">The shaped stone is fixed to the lathe’s turning bar with melted Kulsum glue from the Kusum tree, <i>Schleichera oleosa</i>, heated before turning for a stronger bond and again after turning to unglue the turned form.</span></p></div>
+<div class="keep"><h4>The photographs</h4><p>Photographs by Jambeswar Behera (18 November 2026) and Draupadi Gedi (13 November 2026), via the Field Repository; lengths measured from each photograph’s grid. The record’s own names are kept, the seal stone’s among them; its use is not recorded. The sandpaper is in <a class="kv-figref inline" href="#fig-finish" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 13 tools</summary><div class="fig-scroll" role="region" aria-label="The tools, as a table" tabindex="0"><table><caption>The two kits, measured from their grids</caption><thead><tr><th scope="col">Tool, the record’s name</th><th scope="col">Kit</th><th scope="col">Longest side</th></tr></thead><tbody>
-<tr><th scope="row">Hammer</th><td>Jambeswar Behera</td><td>11.0 in</td></tr>
+<details class="fig-table"><summary>All 14 tools</summary><div class="fig-scroll" role="region" aria-label="The tools, as a table" tabindex="0"><table><caption>The two kits, measured from their grids</caption><thead><tr><th scope="col">Tool, the record’s name</th><th scope="col">Kit</th><th scope="col">Longest side</th></tr></thead><tbody>
+<tr><th scope="row">Hammer</th><td>Jambeswar Behera</td><td>10.7 in</td></tr>
 <tr><th scope="row">Compass</th><td>Jambeswar Behera</td><td>3.9 in</td></tr>
 <tr><th scope="row">Diamond blade chisels</th><td>Jambeswar Behera</td><td>7.5 in</td></tr>
 <tr><th scope="row">Both-side carving chisels</th><td>Jambeswar Behera</td><td>9.7 in</td></tr>
 <tr><th scope="row">Both-side sculpting tools</th><td>Jambeswar Behera</td><td>9.4 in</td></tr>
 <tr><th scope="row">Chisel set</th><td>Jambeswar Behera</td><td>7.5 in</td></tr>
-<tr><th scope="row">Wooden mallet</th><td>Draupadi Gedi</td><td>11.5 in</td></tr>
+<tr><th scope="row">Wooden mallet</th><td>Draupadi Gedi</td><td>11.3 in</td></tr>
 <tr><th scope="row">Divider</th><td>Draupadi Gedi</td><td>7.0 in</td></tr>
 <tr><th scope="row">Filer</th><td>Draupadi Gedi</td><td>12.3 in</td></tr>
 <tr><th scope="row">Fine sculpting chisels</th><td>Draupadi Gedi</td><td>9.8 in</td></tr>
 <tr><th scope="row">Engraving tools</th><td>Draupadi Gedi</td><td>8.1 in</td></tr>
 <tr><th scope="row">L scale</th><td>Draupadi Gedi</td><td>9.3 in</td></tr>
 <tr><th scope="row">Brush</th><td>Draupadi Gedi</td><td>9.7 in</td></tr>
+<tr><th scope="row">Seal stone</th><td>Draupadi Gedi</td><td>6.2 in</td></tr>
 </tbody></table></div></details>
 </div>
 </figure>
@@ -125,6 +135,8 @@
 <div class="fig-notes">
 <div><h4>The tagi in a carver’s hands</h4><p><span class="s" data-src="c24e7073">In the Centre’s field meeting a carver said the tagi, indented on one side and with an edge on one side, is struck quite softly with a wooden or iron hammer.</span></p></div>
 <div><h4>Struck right</h4><p><span class="s" data-src="8f6618df">An Odisha stone carver at the Centre’s workshop said that if the guna is not struck properly, its sharpness will be ruined.</span></p></div>
+<div><h4>Point, pitch, claw</h4><p><span class="s" data-src="2d32c27e">The EPCH report on the Bhubaneswar project says roughing out begins with a point chisel, a hefty steel bar pointed at one end, and a pitching tool, a wedge-shaped chisel with a broad flat edge that splits the stone, both driven by a mason’s hammer.</span> <span class="s" data-src="eec18b15">It adds that point tools rough out the surface, claw tools take off the peaks and troughs the earlier tools leave, and nickers split a stone by strikes along a traced line until it breaks.</span></p></div>
+<div><h4>The same edges in kin crafts</h4><p><span class="s" data-src="ce42ae67">At Agra, whose marble inlay is a kin craft, the GI names the cold chisel tanki, which cuts the raw slab to its basic shape, and the flat chisel chheeni, which carves the fine details.</span> <span class="s" data-src="e231384e">At Mahabalipuram, another kin, wide-edged and point-edged chisels called uli carve the granite.</span> <span class="s" data-src="f49dc7f0">There a stone of the desired shape is first levelled with a chisel called palamunai uli, before the figure is marked.</span></p></div>
 <div class="keep"><h4>Gunati, or a try square?</h4><p>The GI glosses gunati as a double sided chisel; one workshop transcript glosses it as a try square, and <a class="kv-figref inline" href="#fig-differ" data-fig-ref></a> sets the two side by side. How an edge’s angle decides what it does: <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
@@ -140,61 +152,75 @@
 <figure class="kv-fig wide" id="fig-mallet-hammer" data-facts="6de2355b" aria-labelledby="fig-mallet-hammer-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-mallet-hammer-t">Wood on soft stone, iron on hard: the two strikers, measured</h3>
+<h3 class="chart-title" id="fig-mallet-hammer-t">Wood on soft stone, iron on hard: the two strikers, traced and measured</h3>
 <p class="chart-dek"><span class="s" data-src="6de2355b">An Odisha stone carver at the Centre’s workshop said a wooden mallet is used on soft stone and a different hammer on hard stone.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer at one scale</title><desc id="fig-mallet-hammer-sd">Drawn from the two grid photographs at one scale, 20 units to the inch. The wooden mallet, about 11.5 inches long, its block head about 5 inches across. The iron hammer, about 11.0 inches long, its head about 3.5 inches across. The mallet for soft stone, the hammer for hard.</desc>
-<rect class="tl-wood" x="20" y="30" width="98" height="48" rx="3"/><rect class="tl-wood" x="59" y="78" width="20" height="178" rx="4"/>
-<rect class="tl-iron" x="196" y="44" width="70" height="35" rx="2"/><rect class="tl-wood" x="220" y="79" width="22" height="177" rx="4"/>
-<path class="tl-dim" d="M134 30 L134 256 M129 30 L139 30 M129 256 L139 256 M282 44 L282 256 M277 44 L287 44 M277 256 L287 256 M20 20 L118 20 M20 15 L20 25 M118 15 L118 25 M196 34 L266 34 M196 29 L196 39 M266 29 L266 39"/>
-<text class="lab" x="69" y="12" text-anchor="middle">about 5 in</text><text class="lab" x="231" y="26" text-anchor="middle">about 3.5 in</text>
-<text class="lab" x="140" y="146">11.5 in</text><text class="lab" x="288" y="160">11.0</text><text class="lab" x="288" y="174">in</text>
-<text class="lab strong" x="69" y="276" text-anchor="middle">wooden mallet</text><text class="lab" x="69" y="292" text-anchor="middle">soft stone</text>
-<text class="lab strong" x="231" y="276" text-anchor="middle">iron hammer</text><text class="lab" x="231" y="292" text-anchor="middle">hard stone</text>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 344" data-fit role="img" aria-labelledby="fig-mallet-hammer-st fig-mallet-hammer-sd"><title id="fig-mallet-hammer-st">The wooden mallet and the iron hammer, traced from their grid photographs at one scale</title><desc id="fig-mallet-hammer-sd">Both strikers traced from the field team's photographs on one-inch grids and drawn on a one-inch grid at one scale. The wooden mallet, 5.1 inches across its block head and 11.3 inches long, for soft stone. The iron hammer, 3.6 inches across its iron head and 10.7 inches long on its wooden handle, for hard stone.</desc>
+<rect class="tl-plate" x="8" y="8" width="308" height="286"/>
+<path class="tl-grid" d="M8 8 V294 M30 8 V294 M52 8 V294 M74 8 V294 M96 8 V294 M118 8 V294 M140 8 V294 M162 8 V294 M184 8 V294 M206 8 V294 M228 8 V294 M250 8 V294 M272 8 V294 M294 8 V294 M316 8 V294 M8 8 H316 M8 30 H316 M8 52 H316 M8 74 H316 M8 96 H316 M8 118 H316 M8 140 H316 M8 162 H316 M8 184 H316 M8 206 H316 M8 228 H316 M8 250 H316 M8 272 H316 M8 294 H316"/>
+<path class="tl-wood-pale" d="M33.3 41.3 L31.9 42.1 L30.8 44.2 L30.6 49 L30.2 49.4 L30 50.8 L30 58.5 L30.6 59.6 L30.8 62.7 L31.3 63.1 L31.3 70 L30.8 71.5 L31.5 72.3 L31.9 75 L32.5 75.4 L32.7 76 L32.7 80.6 L32.3 82.3 L32.3 84.4 L32.7 84.6 L32.9 85.6 L35.8 89.4 L36.9 89.4 L37.9 90.2 L38.3 90 L41.5 90.8 L50.8 92.1 L51 92.9 L51.5 93.1 L55.4 92.9 L59.2 93.1 L59.8 93.5 L65.4 93.5 L66.3 92.9 L68.5 92.3 L69.4 91.3 L70.4 90.8 L71.5 92.1 L71.7 95 L73.1 95.6 L72.5 98.3 L71.9 98.8 L72.3 100.6 L72.3 103.8 L71.9 104.2 L71.9 104.8 L72.5 105 L72.9 105.8 L72.9 111.9 L74.2 122.3 L74.2 126.9 L74.8 131.9 L75.8 150.8 L75.8 172.9 L76.7 173.5 L76.7 181 L77.3 192.1 L77.3 212.7 L77.9 213.1 L77.7 221.9 L78.1 244 L77.5 245 L76.3 245 L74.8 246.3 L74.8 247.3 L74 248.3 L74 254.8 L72.7 256 L72.5 267.7 L72.9 270 L74 271 L73.8 276 L74.2 276.5 L74.2 277.3 L76 279.2 L77.3 279.4 L77.5 280.4 L78.1 280.8 L78.3 282.7 L77.7 285.8 L77.9 287.9 L79 288.3 L84.2 288.3 L90.6 287.5 L94 285.2 L94.4 279.8 L94.2 272.9 L94.6 264.8 L94.2 264.4 L94 122.9 L94.6 94.8 L95 94.4 L100.4 94.6 L109.4 94.2 L124.2 94.2 L128.1 93.3 L130.4 93.3 L131 92.9 L135.2 92.7 L136.9 92.3 L137.7 90.4 L139 88.8 L139.2 86.3 L140 85 L140 81.3 L140.6 80 L141.3 75.4 L141.3 72.9 L141.9 69.6 L142.5 52.9 L141.9 49.4 L141.9 47.3 L141.5 46.9 L141.3 45.4 L139.2 43.8 L122.7 41.7 L121 41.9 L119.2 41.5 L107.5 40.6 L89.4 40.4 L82.5 40 L46 40 L43.1 40.4 L39.4 40.4 Z"/>
+<path class="tl-wood-dark" d="M248.1 69.4 L250.8 70.5 L251.5 218.9 L251.1 269.7 L250.6 271.4 L249.4 272.9 L245 274.6 L241.8 274.6 L234.9 273.9 L228.4 272 L225.6 270 L225 265.5 L227.3 115.6 L228 72.3 L228.4 71.6 L231.9 70 L233.7 69.3 Z"/>
+<path class="tl-iron-o" d="M278.1 45.8 L278.4 49.9 L278.1 62.4 L276.7 69.1 L274.9 73 L273.7 74.2 L235.6 82.5 L228.2 82.5 L209.5 79.5 L207.1 78.6 L203.9 76.5 L202.5 74.9 L201.2 71 L200.4 64.5 L200 46 L200.5 43.3 L225 40.7 L231.4 40.2 L245.1 40 L253.2 40.2 L277.2 41.9 L277.6 42.6 Z"/>
+<path class="tl-dim-k" d="M30 28 H142.5 M30 23 V33 M142.5 23 V33 M200 28 H278.4 M200 23 V33 M278.4 23 V33 M110 40 V288.3 M105 40 H115 M105 288.3 H115 M186 40 V274.6 M181 40 H191 M181 274.6 H191"/>
+<text class="lab tl-ink" x="86.3" y="22" text-anchor="middle">5.1 in</text>
+<text class="lab tl-ink" x="239.2" y="22" text-anchor="middle">3.6 in</text>
+<text class="lab tl-ink" x="116" y="130">11.3 in</text>
+<text class="lab tl-ink" x="180" y="214" text-anchor="end">10.7 in</text>
+<text class="lab tl-ink" x="300" y="286" text-anchor="end">squares: 1 in</text>
+<text class="lab strong" x="86.3" y="318" text-anchor="middle">wooden mallet</text><text class="lab" x="86.3" y="334" text-anchor="middle">soft stone</text>
+<text class="lab strong" x="239.2" y="318" text-anchor="middle">iron hammer</text><text class="lab" x="239.2" y="334" text-anchor="middle">hard stone</text>
 </svg></div>
 <div class="fig-notes">
+<div class="keep"><h4>What a blow does</h4><p>What one blow of each striker does to the four stones: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>. Why a chisel held upright shatters stone and one held low cuts under it: <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>.</p></div>
+<div><h4>Agra’s hatora</h4><p><span class="s" data-src="121bdb9c">At Agra, a kin craft, the GI names the hammer hatora, which drives the chisel through raw marble for both sculpting and carving.</span></p></div>
 <div><h4>A shallower stroke</h4><p><span class="s" data-src="989843ee">Gaatha’s documentation of Bhubaneswar’s carvers says the figure is refined with a claw chisel, struck with a shallower stroke usually with a wooden mallet, and that rifflers make details such as folds of clothing or locks of hair.</span></p></div>
-<div class="keep"><h4>Measured, not weighed</h4><p>Lengths are measured from each striker’s grid photograph in <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>; no source the page holds gives their weights, or the force of either blow. What each blow does to the four stones: <a class="kv-figref inline" href="#fig-one-blow" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Traced, not weighed</h4><p>Each striker is traced from its grid photograph in <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a> and measured there. No source the page holds gives their weights, or the force of either blow.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, measured from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>about 11.5 in</td><td>about 5 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>about 11.0 in</td><td>about 3.5 in</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>Both strikers</summary><div class="fig-scroll" role="region" aria-label="The strikers, as a table" tabindex="0"><table><caption>The two strikers, traced from their grid photographs</caption><thead><tr><th scope="col">Striker</th><th scope="col">For</th><th scope="col">Length</th><th scope="col">Head across</th></tr></thead><tbody><tr><th scope="row">Wooden mallet</th><td>soft stone</td><td>11.3 in</td><td>5.1 in</td></tr><tr><th scope="row">Iron hammer</th><td>hard stone</td><td>10.7 in</td><td>3.6 in</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-blacksmith" data-facts="de63b40f ead50a54 956cecbd" aria-labelledby="fig-blacksmith-t">
+<figure class="kv-fig wide" id="fig-blacksmith" data-facts="956cecbd" aria-labelledby="fig-blacksmith-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-blacksmith-t">Made by the blacksmith, with the carver at his side</h3>
+<h3 class="chart-title" id="fig-blacksmith-t">Made by the blacksmith: one chisel, two ways to give it an edge</h3>
 <p class="chart-dek"><span class="s" data-src="de63b40f">Odisha stone carvers at the Centre’s workshop said a specialised chisel reaches the workshop only when a blacksmith makes and supplies it, and that in Puri the blacksmith is one family of five brothers.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 250" data-fit role="img" aria-labelledby="fig-blacksmith-st fig-blacksmith-sd"><title id="fig-blacksmith-st">One chisel in four states, bar to bench</title><desc id="fig-blacksmith-sd">One chisel in four states. An iron bar. Forged by the blacksmith, its end drawn out to an edge, the carver sitting by to say what he needs. Heat treated, as the modern high carbon steel tools are, the treated end marked; no source gives the temperatures. At the workshop, made to the carver's word.</desc>
-<rect class="tl-steel" x="30" y="24" width="22" height="150"/>
-<path class="tl-steel" d="M112 24 L134 24 L134 150 L123 178 L112 150 Z"/>
-<path class="tl-steel" d="M194 24 L216 24 L216 150 L205 178 L194 150 Z"/><path class="bs-heat" d="M194 128 L216 128 L216 150 L205 178 L194 150 Z"/>
-<path class="tl-steel" d="M276 24 L298 24 L298 150 L287 178 L276 150 Z"/>
-<path class="tl-arrow" d="M60 100 L100 100 M94 94 L100 100 L94 106 M142 100 L182 100 M176 94 L182 100 L176 106 M224 100 L264 100 M258 94 L264 100 L258 106"/>
-<text class="lab strong" x="41" y="200" text-anchor="middle">iron bar</text>
-<text class="lab strong" x="123" y="200" text-anchor="middle">forged</text><text class="lab" x="123" y="216" text-anchor="middle">the carver</text><text class="lab" x="123" y="232" text-anchor="middle">sits by</text>
-<text class="lab strong" x="205" y="200" text-anchor="middle">heat treated</text><text class="lab" x="205" y="216" text-anchor="middle">no temperature</text><text class="lab" x="205" y="232" text-anchor="middle">in the sources</text>
-<text class="lab strong" x="287" y="200" text-anchor="middle">at the</text><text class="lab strong" x="287" y="216" text-anchor="middle">workshop</text>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 300" data-fit role="img" aria-labelledby="fig-blacksmith-st fig-blacksmith-sd"><title id="fig-blacksmith-st">One shaping chisel traced at true size, and its edge as the two kinds of modern chisel make it</title><desc id="fig-blacksmith-sd">A shaping chisel from a carver's kit, traced from its photograph on a one-inch grid: 7.2 inches long and 0.5 inch across, its working edge at the right. Two lenses magnify the edge. In the first, the edge is one piece of high carbon steel, forged and heat treated. In the second, a slot is cut in the end and a harder carbide insert is brazed into it, for a longer-wearing edge. No source gives the heats or the colours of temper of Odisha's chisels, so none is drawn.</desc>
+<rect class="tl-plate" x="8" y="8" width="308" height="66"/>
+<path class="tl-grid" d="M8 8 V74 M30 8 V74 M52 8 V74 M74 8 V74 M96 8 V74 M118 8 V74 M140 8 V74 M162 8 V74 M184 8 V74 M206 8 V74 M228 8 V74 M250 8 V74 M272 8 V74 M294 8 V74 M316 8 V74 M8 8 H316 M8 30 H316 M8 52 H316 M8 74 H316"/>
+<path class="tl-iron-o" d="M182.6 42 L178.2 41.5 L178 41.1 L174.3 41 L171.8 40.3 L169.2 40.3 L168.5 39.8 L150.9 39.2 L150.7 38.9 L147.8 39 L144.5 38.5 L138.3 38.7 L136.8 38.5 L136.3 38 L135.8 38.4 L120.7 37.9 L120.3 37.1 L119.6 37.5 L116.3 37.5 L113.5 37.1 L111.7 37.4 L109.8 37.2 L109.6 36.9 L100.6 36.7 L96 36.2 L95.9 35.9 L95.2 36.4 L93.2 36.1 L87.5 36.2 L81.8 35.4 L78.2 35.7 L73.1 35.1 L67.9 35.3 L66.4 34.8 L65.7 35.1 L61.2 34.8 L52.6 34.9 L46.8 34.4 L36.9 34.4 L36.3 34.9 L30.2 35.7 L26.1 35.7 L25.5 35.4 L24.7 35.7 L24 36.7 L24 39.2 L24.3 39.8 L25.5 40.3 L45.9 41.6 L46.1 42 L70.3 42.6 L70.5 42.9 L72.3 42.6 L79.3 43.1 L89 43.1 L95 43.4 L95.2 43.8 L95.9 43.4 L118.6 44.1 L119.6 44.6 L120.1 44.3 L139.6 44.4 L143.7 44.7 L143.8 45.1 L145 44.7 L148.9 45.2 L167.7 45.2 L168.2 45.6 L168.4 45.2 L178.7 45.2 L182.8 44.9 Z"/>
+<path class="tl-dim-k" d="M24 64 H182.8 M24 59 V69 M182.8 59 V69"/>
+<text class="lab tl-ink" x="103.4" y="24" text-anchor="middle">7.2 in, traced</text>
+<text class="lab tl-ink" x="188.8" y="44">edge</text>
+<path class="tl-lead" d="M176.8 46 L118 88 M180.8 46 L220 88"/>
+<defs><clipPath id="fig-blacksmith-c1"><circle cx="88" cy="150" r="61"/></clipPath><clipPath id="fig-blacksmith-c2"><circle cx="240" cy="150" r="61"/></clipPath></defs><circle class="tl-lens-bg" cx="88" cy="150" r="62"/><circle class="tl-lens-bg" cx="240" cy="150" r="62"/>
+<g clip-path="url(#fig-blacksmith-c1)"><path class="tl-steel-k" d="M26 134 H106 L132 139 V161 L106 166 H26 Z"/></g><g clip-path="url(#fig-blacksmith-c2)">
+<path class="tl-steel-k" d="M178 134 H262 L268 138 V162 L262 166 H178 Z"/><path class="tl-braze" d="M246 140 H268 V160 H246 Z"/><path class="tl-carbide" d="M249 143 H284 L291 150 L284 157 H249 Z"/></g><circle class="tl-lens" cx="88" cy="150" r="62"/><circle class="tl-lens" cx="240" cy="150" r="62"/>
+<text class="lab strong" x="88" y="232" text-anchor="middle">high carbon steel</text>
+<text class="lab" x="88" y="248" text-anchor="middle">forged, heat treated</text>
+<text class="lab strong" x="240" y="232" text-anchor="middle">carbide tipped</text>
+<text class="lab" x="240" y="248" text-anchor="middle">insert brazed in a slot</text>
 </svg></div>
 <div class="fig-notes">
+<div><h4>Two modern edges</h4><p><span class="s" data-src="956cecbd">The EPCH report names two main modern stone carving chisels: heat treated high carbon steel tools, generally forged, and tungsten carbide tipped tools with carbide inserts brazed in for a harder, longer-wearing edge.</span></p></div>
 <div><h4>Not in the market</h4><p><span class="s" data-src="ead50a54">A carver from Puri said the guna tikki and tagi are not sold in the market but made by blacksmiths, the carvers sitting by them to say what they need.</span> <span class="s" data-src="9be9508a">At Sukhuapada too the traditional tools are of iron, handcrafted by local blacksmiths, most of them customised and made as needed, each with its own name, a study of the village says.</span></p></div>
-<div><h4>Forged and hardened</h4><p><span class="s" data-src="956cecbd">The EPCH report names two main modern stone carving chisels: heat treated high carbon steel tools, generally forged, and tungsten carbide tipped tools with carbide inserts brazed in for a harder, longer-wearing edge.</span></p></div>
-<div class="keep"><h4>Not found</h4><p>No source the page holds gives the heats, the quench or the temper of Odisha’s chisels, so the drawing marks the treated end and gives it no colour of temper.</p></div>
+<div><h4>Tools that heat</h4><p><span class="s" data-src="addcc357">At Varanasi, whose soft stone jali is a kin craft, the GI says carvers sprinkle water on the stone as they work, because constant chiselling makes the tools heat up.</span></p></div>
+<div class="keep"><h4>The heats</h4><p>No source the page holds gives the heats, the quench or the colours of temper of Odisha’s chisels, so the lenses draw only what the report names. Iron forged for Konark’s beams: <a class="kv-figref inline" href="#fig-iron-stone" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 4 states</summary><div class="fig-scroll" role="region" aria-label="The states, as a table" tabindex="0"><table><caption>One chisel, bar to bench</caption><thead><tr><th scope="col">State</th><th scope="col">What the sources say</th></tr></thead><tbody><tr><th scope="row">Iron bar</th><td>traditional tools are of iron</td></tr><tr><th scope="row">Forged</th><td>made by blacksmiths, the carvers sitting by</td></tr><tr><th scope="row">Heat treated</th><td>modern high carbon steel tools are heat treated, generally forged; no temperature given</td></tr><tr><th scope="row">At the workshop</th><td>a specialised chisel arrives only when a blacksmith makes and supplies it</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>The chisel and its two edges</summary><div class="fig-scroll" role="region" aria-label="The chisel, as a table" tabindex="0"><table><caption>One shaping chisel, traced, and the two modern edges</caption><thead><tr><th scope="col">Part</th><th scope="col">What is drawn</th></tr></thead><tbody><tr><th scope="row">The chisel</th><td>traced from the chisel set’s photograph: 7.2 in long, 0.5 in across</td></tr><tr><th scope="row">First edge</th><td>heat treated high carbon steel, generally forged</td></tr><tr><th scope="row">Second edge</th><td>tungsten carbide tipped: carbide inserts brazed in for a harder, longer-wearing edge</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
@@ -203,36 +229,34 @@
 <figure class="kv-fig wide" id="fig-ghasa" data-facts="a9b2a526" aria-labelledby="fig-ghasa-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
-<h3 class="chart-title" id="fig-ghasa-t">On the ghasa: sand to sharpen, water to shine</h3>
+<h3 class="chart-title" id="fig-ghasa-t">On the ghasa: a worn edge, sand, then water</h3>
 <p class="chart-dek"><span class="s" data-src="a9b2a526">In the Centre’s field meeting a carver from Puri said tools are sharpened on a sandstone, becoming completely sharp with sand applied, and are then shone by applying water.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 230" data-fit role="img" aria-labelledby="fig-ghasa-st fig-ghasa-sd"><title id="fig-ghasa-st">A chisel's edge in three states on the sharpening stone</title><desc id="fig-ghasa-sd">Three views of a chisel's edge on a sandstone. Before: the edge worn round. With sand applied: completely sharp. Then with water: shone.</desc>
-<rect class="gh-stone" x="8" y="150" width="312" height="40" rx="3"/>
-<path class="tl-steel" d="M40 30 L74 30 L74 130 Q74 146 57 146 Q40 146 40 130 Z"/>
-<path class="tl-steel" d="M146 30 L180 30 L180 128 L163 148 L146 128 Z"/>
-<circle class="gh-grit" cx="140" cy="156" r="1.6"/><circle class="gh-grit" cx="152" cy="158" r="1.6"/><circle class="gh-grit" cx="172" cy="156" r="1.6"/><circle class="gh-grit" cx="186" cy="158" r="1.6"/><circle class="gh-grit" cx="160" cy="162" r="1.6"/>
-<path class="tl-steel" d="M252 30 L286 30 L286 128 L269 148 L252 128 Z"/>
-<path class="gh-water" d="M232 158 Q246 152 260 158 Q274 164 288 158 Q300 153 310 158"/>
-<path class="tl-emph" d="M256 60 L256 118"/>
-<text class="lab strong" x="57" y="212" text-anchor="middle">worn</text>
-<text class="lab strong" x="163" y="212" text-anchor="middle">with sand:</text><text class="lab" x="163" y="226" text-anchor="middle">completely sharp</text>
-<text class="lab strong" x="269" y="212" text-anchor="middle">with water:</text><text class="lab" x="269" y="226" text-anchor="middle">shone</text>
-</svg>
-<figure class="plate gh-plate" id="pic-ksc-seal-stone">
-<div class="ph"><img src="/monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-500.jpg" srcset="/monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-500.jpg 500w, /monographs/konark-stone-carving/img/field-seal-stone-grid-18fe0388b956-960.jpg 960w" sizes="220px" width="500" height="888" alt="A dark grey rectangular stone block, about 2 inches by 6, lying on a printed grid of one-inch squares." loading="lazy" decoding="async"></div>
-<figcaption><p class="cap">The stone Draupadi Gedi’s kit records as a seal stone, on its one-inch grid; the record does not say what it is used for.</p><p class="credit" data-credit="field-seal-stone-grid-18fe0388b956"></p></figcaption>
-</figure>
-</div>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 250" data-fit role="img" aria-labelledby="fig-ghasa-st fig-ghasa-sd"><title id="fig-ghasa-st">A chisel's edge in three states on the sharpening stone</title><desc id="fig-ghasa-sd">Three views of a chisel's edge on a sandstone, the ghasa. First, the edge with its sharpness lost, worn round. Second, rubbed with the sand that comes out of the stone: the field meeting's dossier says it becomes completely sharp, the 261-minute session's transcription that it becomes completely blunt, so the state is hatched as a place where the sources differ. Third, shone with water.</desc>
+<defs><pattern id="fig-ghasa-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(135)"><path class="gh-hatch" d="M0 0 V6"/></pattern></defs>
+<rect class="tl-differ" x="118" y="187" width="92" height="9"/>
+<rect class="gh-stone" x="8" y="150" width="312" height="34" rx="3"/>
+<path class="tl-steel-o" d="M40 26 L74 26 L74 126 Q74 142 57 142 Q40 142 40 126 Z"/>
+<path class="tl-steel-o" d="M146 26 L180 26 L180 124 L163 146 L146 124 Z"/>
+<circle class="gh-grit" cx="140" cy="157" r="1.8"/><circle class="gh-grit" cx="152" cy="160" r="1.8"/><circle class="gh-grit" cx="172" cy="156" r="1.8"/><circle class="gh-grit" cx="186" cy="159" r="1.8"/><circle class="gh-grit" cx="160" cy="164" r="1.8"/><circle class="gh-grit" cx="178" cy="166" r="1.8"/>
+<path class="tl-steel-o" d="M252 26 L286 26 L286 124 L269 146 L252 124 Z"/>
+<path class="gh-water" d="M232 160 Q246 154 260 160 Q274 166 288 160 Q300 155 312 160"/>
+<path class="tl-emph" d="M256 56 L256 114"/>
+<text class="lab strong" x="57" y="206" text-anchor="middle">sharpness</text><text class="lab" x="57" y="222" text-anchor="middle">lost</text>
+<text class="lab strong" x="164" y="206" text-anchor="middle">with sand:</text><text class="lab" x="164" y="222" text-anchor="middle">sharp, or</text><text class="lab" x="164" y="238" text-anchor="middle">blunt?</text>
+<text class="lab strong" x="269" y="206" text-anchor="middle">with water:</text><text class="lab" x="269" y="222" text-anchor="middle">shone</text>
+</svg></div>
 <div class="fig-notes">
-<div><h4>A stone for sharpening</h4><p><span class="s" data-src="a2cb93f5">The diagnostic study of the Bhubaneswar cluster lists among the carvers’ tools the mottam, an angle scale, the batali, a chisel, and a combination stone for sharpening tools.</span> The GI’s ghasa stone is in its list of tools: <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>.</p></div>
-<div class="keep"><h4>Sharp or blunt?</h4><p>A second recording of the same meeting may say the tool becomes completely blunt, not sharp; until the recording is heard again, the page keeps the field meeting’s transcript.</p></div>
+<div><h4>When the edge is lost</h4><p><span class="s" data-src="8dac3ee7">A Puri carver at the Centre’s workshop said that when a chisel’s sharpness is lost, it goes back to the sharpening stone, the ghasa.</span> <span class="s" data-src="a2cb93f5">The diagnostic study of the Bhubaneswar cluster lists among the carvers’ tools the mottam, an angle scale, the batali, a chisel, and a combination stone for sharpening tools.</span></p></div>
+<div><h4>Sharp, or blunt?</h4><p><span class="s" data-src="5ed98bd1">The expert–artisan session’s transcription of the same carver’s words says the sand coming out of the soft stone destroys the tool’s sharpness completely, before it is shone again with water.</span> The two readings stand in <a class="kv-figref inline" href="#fig-differ" data-fig-ref></a>.</p></div>
+<div class="keep"><h4>Read it</h4><p>The 135° lines in the middle state mean the sources differ. The GI’s ghasa stone is in its list of tools under <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 3 states</summary><div class="fig-scroll" role="region" aria-label="The states, as a table" tabindex="0"><table><caption>An edge on the sandstone</caption><thead><tr><th scope="col">Step</th><th scope="col">The edge</th></tr></thead><tbody><tr><th scope="row">Before</th><td>worn</td></tr><tr><th scope="row">Sand applied</th><td>completely sharp</td></tr><tr><th scope="row">Water applied</th><td>shone</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>All 3 states</summary><div class="fig-scroll" role="region" aria-label="The states, as a table" tabindex="0"><table><caption>An edge on the sandstone</caption><thead><tr><th scope="col">Step</th><th scope="col">The edge, in each transcription</th></tr></thead><tbody><tr><th scope="row">Before</th><td>its sharpness lost</td></tr><tr><th scope="row">Sand applied</th><td>completely sharp (the field meeting’s dossier); completely blunt and ruined (the 261-minute session)</td></tr><tr><th scope="row">Water applied</th><td>shone</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
@@ -245,27 +269,37 @@
 <p class="chart-dek"><span class="s" data-src="1a5b0092">An Odisha stone carver at the Centre’s workshop said diamond tools, small diamond particles joined by brass brazing, are not available locally but are available in Rajasthan.</span></p>
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
-<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 260" data-fit role="img" aria-labelledby="fig-diamond-brass-st fig-diamond-brass-sd"><title id="fig-diamond-brass-st">The working end of a diamond tool, magnified</title><desc id="fig-diamond-brass-sd">Left, a diamond tool's rod with its working end. Right, that end magnified: a steel core, a layer of brass brazing over it, and small diamond particles set in the brass, standing out of it.</desc>
-<rect class="tl-steel" x="40" y="20" width="16" height="170"/>
-<path class="db-brass" d="M38 190 L58 190 L58 222 L38 222 Z"/>
-<circle class="db-lens" cx="48" cy="206" r="26"/>
-<path class="tl-line" d="M72 196 L150 120 M72 220 L150 236"/>
-<rect class="tl-steel" x="200" y="20" width="60" height="140"/>
-<path class="db-brass" d="M180 140 L280 140 L280 236 L180 236 Z"/>
-<rect class="tl-steel" x="200" y="140" width="60" height="70"/>
-<path class="db-dia" d="M184 228 L192 216 L200 226 L194 238 Z M210 230 L218 220 L228 228 L220 240 Z M238 228 L248 218 L256 228 L248 238 Z M264 226 L272 216 L280 226 L274 236 Z M174 196 L184 188 L188 200 L180 206 Z M276 184 L286 178 L288 190 L280 194 Z M174 160 L184 152 L188 164 L180 170 Z M276 154 L284 148 L288 160 L280 164 Z"/>
-<text class="lab" x="270" y="60">steel</text><text class="lab" x="100" y="150">brass brazing</text><text class="lab" x="100" y="166">(drawn yellow)</text><text class="lab" x="100" y="250">diamond particles</text>
+<div class="fig-drawing"><svg class="tl-svg" viewBox="0 0 328 296" data-fit role="img" aria-labelledby="fig-diamond-brass-st fig-diamond-brass-sd"><title id="fig-diamond-brass-st">The two diamond blade chisels traced at true size, their tips magnified</title><desc id="fig-diamond-brass-sd">The record's two diamond blade chisels, traced from their photograph on a one-inch grid and laid tip to the right: one 7.3 inches long, one 6.6 inches. Both tips are joined in a gold-coloured metal, as the photograph shows. The left lens magnifies the shorter chisel's flat tip, its end gold-coloured with a dark edge. The right lens magnifies the longer chisel's tip: a narrow dark blade set into the rod in a gold-coloured joint. The dots on the blade are diamond particles as the carver describes the tool; the photograph cannot show them.</desc>
+<rect class="tl-plate" x="8" y="8" width="308" height="88"/>
+<path class="tl-grid" d="M8 8 V96 M30 8 V96 M52 8 V96 M74 8 V96 M96 8 V96 M118 8 V96 M140 8 V96 M162 8 V96 M184 8 V96 M206 8 V96 M228 8 V96 M250 8 V96 M272 8 V96 M294 8 V96 M316 8 V96 M8 8 H316 M8 30 H316 M8 52 H316 M8 74 H316 M8 96 H316"/>
+<path class="tl-iron-o" d="M32.5 34.7 L32.8 32.6 L34 31.3 L35.2 31.3 L36.1 32.5 L49 32.2 L49.2 31.9 L49.7 32.2 L80.1 31.7 L88.5 31.8 L89 31.5 L93 31.5 L93.2 31.3 L93.5 31.5 L114.7 31.3 L115.3 31 L121.1 31.1 L121.4 31.5 L120.6 32.2 L123.1 32.3 L126.9 31.8 L127.3 31.3 L128.3 31.3 L129 31.8 L132.2 31.3 L132.2 31.8 L131.3 31.8 L131.3 32.1 L134.3 32.1 L133.8 31.5 L134.1 31.1 L135.3 31.1 L136.1 31.8 L136.6 31.4 L138.6 31.5 L140.8 31 L144.6 31 L145.5 31.9 L152.6 31.5 L154.4 31.9 L154.6 31.7 L156.7 31.7 L157.6 30.9 L158.8 30.7 L159.2 30.3 L173.8 30.3 L174.8 30.6 L176 30.2 L177.9 30.2 L178.8 30.9 L180.2 30.9 L180.3 31.7 L191.1 31.5 L191.7 30.9 L193.3 30.9 L193.7 32.5 L193.6 33.3 L179.2 33.4 L172.7 34.3 L115.7 35.3 L115.5 35.5 L115 35.3 L36.8 36.3 L36.1 37.3 L35.6 37.3 L35.2 37.8 L34.3 37.8 L33.5 37.1 L32.8 36.1 Z"/>
+<path class="tl-iron-o" d="M33.1 63.6 L33.6 62 L34.3 61.3 L35.6 61.3 L36.4 62.1 L50.8 62.3 L56.4 62 L102.7 61.9 L103.4 62.9 L118.7 62.8 L119 63.1 L123.5 63.1 L124.5 62.8 L134.6 62.8 L134.3 61.7 L159.1 61.7 L159.6 61.5 L159.8 61.7 L166.3 61.9 L167.1 60.9 L177.4 60.9 L178.2 61.3 L179 66.5 L178.8 66.8 L167.5 66.5 L166.3 65.9 L99.5 65.7 L94.7 65.9 L94.6 66.1 L94.1 65.9 L36.1 66.1 L35.2 67.1 L34 67.1 L33.2 66.1 Z"/>
+<path class="tl-braze" d="M174.5 31.6 H179.2 V36.4 H174.5 Z"/>
+<path class="tl-braze" d="M173.2 61 H178.5 V67 H173.2 Z"/>
+<text class="lab tl-ink" x="199.7" y="38">7.3 in</text>
+<text class="lab tl-ink" x="184.9" y="68">6.6 in</text>
+<path class="tl-lead" d="M175.2 69 L118 110 M188.4 38 L234 109"/>
+<defs><clipPath id="fig-diamond-brass-c1"><circle cx="90" cy="172" r="63"/></clipPath><clipPath id="fig-diamond-brass-c2"><circle cx="240" cy="172" r="63"/></clipPath></defs>
+<circle class="tl-lens-bg" cx="90" cy="172" r="64"/><circle class="tl-lens-bg" cx="240" cy="172" r="64"/>
+<g clip-path="url(#fig-diamond-brass-c1)"><path class="tl-iron-k" d="M17.4 161 H61 L68.9 155 H132.2 V189 H68.9 L61 183 H17.4 Z"/><path class="tl-braze" d="M97.9 155 H129.6 V189 H97.9 Z"/><path class="tl-edge-k" d="M130.9 155 V189"/></g><g clip-path="url(#fig-diamond-brass-c2)"><path class="tl-iron-k" d="M147.6 160 H183.2 V184 H147.6 Z"/><path class="tl-braze" d="M183.2 159 H211 V185 H183.2 Z"/><path class="tl-blade-k" d="M211 163 H290.2 L298.1 172 L290.2 181 H211 Z"/><path class="tl-dia" d="M263.8 163.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M271.7 174.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M279.6 166.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M284.9 175.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M290.2 164.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M255.8 176.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M275.6 169.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/><path class="tl-dia" d="M292.8 172.4 l2.6 2.6 l-2.6 2.6 l-2.6 -2.6 Z"/></g>
+<circle class="tl-lens" cx="90" cy="172" r="64"/><circle class="tl-lens" cx="240" cy="172" r="64"/>
+<text class="lab strong" x="90" y="256" text-anchor="middle">flat tip</text>
+<text class="lab" x="90" y="272" text-anchor="middle">gold-coloured end</text>
+<text class="lab strong" x="240" y="256" text-anchor="middle">narrow blade</text>
+<text class="lab" x="240" y="272" text-anchor="middle">gold-coloured joint</text>
+<text class="lab" x="240" y="288" text-anchor="middle">dots: diamond, as told</text>
 </svg></div>
 <div class="fig-notes">
-<div><h4>Slow work</h4><p>How slowly a diamond tool works hard stone, and where on a murti its days go, is mapped in <a class="kv-figref inline" href="#fig-time-map" data-fig-ref></a>.</p></div>
-<div><h4>A master to teach</h4><p><span class="s" data-src="a65a496a">Another said using new machines would need a few days of training from a master, but they have not found artisans who can teach them.</span></p></div>
-<div class="keep"><h4>Drawn from words</h4><p>No source the page holds shows a section of the tool, so the drawing places the parts only as the carver names them: diamond particles, joined by brass. The diamond blade chisels themselves: <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>.</p></div>
+<div><h4>Granite needs the diamond</h4><p><span class="s" data-src="53f7dea1">A Puri carver said in the Centre’s expert–artisan session that the tool for granite is different and needs a diamond, and the session’s English rendering has him say brass is not used.</span> That reading and the brass of the dek stand together in <a class="kv-figref inline" href="#fig-differ" data-fig-ref></a>.</p></div>
+<div><h4>Why diamond</h4><p><span class="s" data-src="ed48e60e">A USGS bulletin cited on the Agra Marble Inlay page puts diamond at a hardness of 10 and corundum, the hardest mineral known next to it, at 9.</span> <span class="s" data-src="a6187186">A study of ornamental stones cited on the same page adds that diamond, the hardest gem material, is somewhat friable and liable to chip.</span> The quartz and garnet in the hard stones, and their hardness: <a class="kv-figref inline" href="#fig-edge" data-fig-ref></a>.</p></div>
+<div><h4>A master to teach</h4><p><span class="s" data-src="a65a496a">Another carver said using new machines would need a few days of training from a master, but they have not found artisans who can teach them.</span></p></div>
+<div class="keep"><h4>What is drawn</h4><p>Both chisels are traced from their grid photograph in <a class="kv-figref inline" href="#fig-two-kits" data-fig-ref></a>; the gold-coloured joints are where the photograph shows them. How slowly the diamond works, and where its days go: <a class="kv-figref inline" href="#fig-time-map" data-fig-ref></a>.</p></div>
 </div>
 </div></div>
 <div class="fig-foot">
 <p class="fig-status" data-fig-status role="status"></p>
 <p class="src-line" data-src-line></p>
-<details class="fig-table"><summary>All 3 parts</summary><div class="fig-scroll" role="region" aria-label="The parts, as a table" tabindex="0"><table><caption>A diamond tool, as the carver describes it</caption><thead><tr><th scope="col">Part</th><th scope="col">The carver’s words</th></tr></thead><tbody><tr><th scope="row">Diamond</th><td>small diamond particles are attached to it</td></tr><tr><th scope="row">Brass</th><td>brass brazing has been done in the middle of it</td></tr><tr><th scope="row">Where from</th><td>not available here, but available in Rajasthan</td></tr></tbody></table></div></details>
+<details class="fig-table"><summary>Both chisels</summary><div class="fig-scroll" role="region" aria-label="The chisels, as a table" tabindex="0"><table><caption>The two diamond blade chisels, traced from their grid photograph</caption><thead><tr><th scope="col">Chisel</th><th scope="col">Length</th><th scope="col">Its tip, as photographed</th></tr></thead><tbody><tr><th scope="row">Longer</th><td>7.3 in</td><td>a narrow dark blade, set into the rod in a gold-coloured joint</td></tr><tr><th scope="row">Shorter</th><td>6.6 in</td><td>a flat tip, its end gold-coloured, with a dark edge</td></tr></tbody></table></div></details>
 </div>
 </figure>
 </div>
