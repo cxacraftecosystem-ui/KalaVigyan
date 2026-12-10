@@ -4,9 +4,9 @@ BP.figure('fig-fifty-designs', function (fig, kit) {
   var keys = bar ? Array.prototype.slice.call(bar.querySelectorAll('button')) : [];
   if (!keys.length) return;
   var words = {
-    leaf: 'Plants and foliage: the flower and the large leaves between the borders.',
+    leaf: 'Plants and foliage: the leaves, the bud and the rosettes between the borders.',
     border: 'Wavy lines: the zigzag line above the band and the one below it.',
-    circle: 'Circles: the rings at the heart of the flower.'
+    circle: 'Circles: the ring at the heart of the rosette.'
   };
   var current = '';
   function show(v) {
