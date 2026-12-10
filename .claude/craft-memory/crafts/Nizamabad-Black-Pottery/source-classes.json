@@ -1440,5 +1440,32 @@
   "apart": false,
   "byline": "Juri Kalita and Nirmala Devi, History of Science and Technology",
   "year": 2026
+ },
+ "https://archive.org/stream/wbsl.3110/3110_djvu.txt": {
+  "kind": "exhibition papers",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Published papers and proceedings of a public exhibition at Lucknow, 1881",
+  "apart": false,
+  "byline": "Talukdars of Oudh, London Printing Press, Lucknow",
+  "year": 1881
+ },
+ "https://web.archive.org/web/20260303184044/https://womenshistory.si.edu/blog/fragments-ancient-pottery-inspired-maria-martinez": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A museum’s own published account",
+  "apart": false,
+  "byline": "Smithsonian American Women’s History Museum",
+  "year": 2025
+ },
+ "https://museums.iastate.edu/news/blackware-pottery-maria-martinez": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A university museum’s own published account",
+  "apart": false,
+  "byline": "University Museums, Iowa State University",
+  "year": 2020
  }
 }

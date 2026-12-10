@@ -1302,6 +1302,76 @@
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
       "changes": "resized"
+    },
+    "workshop-film-hands-throwing-on-wheel": {
+      "files": [
+        "workshop-film-hands-throwing-on-wheel-500.jpg",
+        "workshop-film-hands-throwing-on-wheel-960.jpg"
+      ],
+      "shows": "Two clay-covered hands draw up the neck of a pot on the head of an electric wheel",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 17:30.000 of the film’s step 1 (soil refining, filtering and shaping); cropped to the hands; resized"
+    },
+    "workshop-film-hands-holding-turned-bottle": {
+      "files": [
+        "workshop-film-hands-holding-turned-bottle-500.jpg",
+        "workshop-film-hands-holding-turned-bottle-960.jpg"
+      ],
+      "shows": "Two hands hold a turned, unfired bottle, its surface smoothed",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ELRfsXlF7bs_ZND0DKR4KetxSRya_SdL/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 2:50.000 of the film’s step 2 (trimming and surface smoothing, continued); cropped to the hands; resized"
+    },
+    "workshop-film-hands-dipping-cup-in-slip": {
+      "files": [
+        "workshop-film-hands-dipping-cup-in-slip-500.jpg",
+        "workshop-film-hands-dipping-cup-in-slip-960.jpg"
+      ],
+      "shows": "A hand lowers an unfired cup into a tub of brown slip, slipped cups set out on a cloth behind",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:28.000 of the film’s step 4 (kabiz coating); cropped to the hands; resized"
+    },
+    "workshop-film-hands-rubbing-with-cloth": {
+      "files": [
+        "workshop-film-hands-rubbing-with-cloth-500.jpg",
+        "workshop-film-hands-rubbing-with-cloth-960.jpg"
+      ],
+      "shows": "Two hands rub a slipped pot with a cloth on a lap",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1WV-PuvjxAoixCdg-94NEEGvojuXvWUB-/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 1:40.000 of the film’s step 5 (oil coating and polishing); cropped to the hands; resized"
+    },
+    "workshop-film-hands-setting-pot-in-matka": {
+      "files": [
+        "workshop-film-hands-setting-pot-in-matka-500.jpg",
+        "workshop-film-hands-setting-pot-in-matka-960.jpg"
+      ],
+      "shows": "A hand sets a small pot inside the clay matka, set in its pit among bricks",
+      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1dDR1midaQM_TlLRuNey6q1q_O55AP82A/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:30.000 of the film’s step 7 (getting ready for the firing); cropped to the hands; resized"
     }
   }
 }

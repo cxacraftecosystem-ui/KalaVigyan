@@ -5021,6 +5021,28 @@
         }
       ]
     },
+    "a16404ec-e113-4365-aa37-1933eb84de61": {
+      "text": "Uttar Pradesh Tourism's Crafts of Varanasi says the pots made near Nizamabad are baked with rice husk, and that they are reheated several times to get the quality they need.",
+      "field": "PROCESS",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "bdd08d52-fcdf-5227-beff-63f9f52040ea",
+          "quote": "they are then baked with rice husk that gives them",
+          "locator": "Black Pottery"
+        },
+        {
+          "sourceId": "bdd08d52-fcdf-5227-beff-63f9f52040ea",
+          "quote": "Made near Nizamabad of Azamgarh district, this craft is made with the local soil of the local land.",
+          "locator": "Black Pottery"
+        },
+        {
+          "sourceId": "bdd08d52-fcdf-5227-beff-63f9f52040ea",
+          "quote": "they are reheated several times to get the",
+          "locator": "Black Pottery"
+        }
+      ]
+    },
     "3d61759f-83f8-5bad-b476-f5bccc10d56f": {
       "text": "A broken sherd shows a grey-black core between lighter surfaces.",
       "field": "PROCESS",
@@ -10372,6 +10394,28 @@
           "sourceId": "67b0d98e-2ef3-5417-9798-2b3b2304e0fe",
           "quote": "A hundreds years ago, the Nawab of Azamgarh on a visit to the Kingdom of Kutch, received an exquisite artefact of black pottery as a souvenir from the King.",
           "locator": "lines 22-25"
+        }
+      ]
+    },
+    "01c306d3-503a-4d83-ad56-350a6ad83e28": {
+      "text": "A report of the Talukdars' agricultural exhibition at Lucknow found the Azimgarh pottery a monopoly of one family in one village of the district, who would teach no one else, so that buyers had to take what they could get.",
+      "field": "HISTORY",
+      "page": "Nizamabad-Black-Pottery",
+      "citations": [
+        {
+          "sourceId": "a37267e1-bee2-5de7-94de-6bc0b45fea07",
+          "quote": "The manufacture of this pottery is a monopoly enjoyed by one family in a village in the Azimgarh",
+          "locator": "Pottery exhibits"
+        },
+        {
+          "sourceId": "a37267e1-bee2-5de7-94de-6bc0b45fea07",
+          "quote": "The members of this family will not initiate others into the",
+          "locator": "Pottery exhibits"
+        },
+        {
+          "sourceId": "a37267e1-bee2-5de7-94de-6bc0b45fea07",
+          "quote": "purchasers must take what they can get",
+          "locator": "Pottery exhibits"
         }
       ]
     },
@@ -25314,6 +25358,18 @@
       "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
+    "bdd08d52-fcdf-5227-beff-63f9f52040ea": {
+      "title": "Crafts Of Varanasi",
+      "authors": [
+        "UP Tourism"
+      ],
+      "publisher": null,
+      "year": 2018,
+      "url": "https://archive.org/stream/crafts-of-varanasi/Crafts%20of%20Varanasi_djvu.txt",
+      "kind": "WEB_PAGE",
+      "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
     "75287ae6-f409-5655-9872-f4e1ca541207": {
       "title": "Thermogravimetric and Differential Scanning Calorimetric Analysis of Archaeological Pottery Samples from Keeladi, Tamil Nadu, India",
       "authors": [
@@ -25709,6 +25765,16 @@
       "url": "https://collections.vam.ac.uk/item/O449318",
       "kind": "OTHER",
       "reliability": "C",
+      "page": "Nizamabad-Black-Pottery"
+    },
+    "a37267e1-bee2-5de7-94de-6bc0b45fea07": {
+      "title": "Papers And Proceedings Of The Talukdars Agricultural Meeting And Exhibition Held At Lucknow, 8th, 9th, And 10th March, 1881",
+      "authors": [],
+      "publisher": "London Printing Press, Lucknow",
+      "year": 1881,
+      "url": "https://archive.org/stream/wbsl.3110/3110_djvu.txt",
+      "kind": "BOOK",
+      "reliability": "A",
       "page": "Nizamabad-Black-Pottery"
     },
     "02660aea-5e1a-52e8-917f-35889718dc3b": {
