@@ -229,7 +229,7 @@
   "reason": "Government report",
   "apart": false,
   "byline": "P. P. Bhatnagar, Census of India 1961",
-  "year": 2014
+  "year": null
  },
  "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/techno-file--bisque-firing": {
   "kind": "web article",
@@ -398,7 +398,8 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "apart": false,
-  "byline": "Wikipedia contributors"
+  "byline": "Wikipedia contributors",
+  "hide": true
  },
  "https://en.wikipedia.org/wiki/Nizamabad_black_clay_pottery": {
   "kind": "encyclopedia article",
@@ -422,7 +423,8 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors"
+  "byline": "Wiktionary contributors",
+  "hide": true
  },
  "https://en.wiktionary.org/wiki/भट्ठी": {
   "kind": "dictionary entry",
@@ -430,7 +432,8 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors"
+  "byline": "Wiktionary contributors",
+  "hide": true
  },
  "https://gaatha.org/Craft-of-India/khavda-pottery-kutch-gujarat/": {
   "kind": "web article",
@@ -445,9 +448,10 @@
   "kind": "journal article",
   "grade": "A",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Peer-reviewed journal article, CC BY",
   "apart": false,
-  "byline": "Juri Kalita"
+  "byline": "Juri Kalita and Nirmala Devi, History of Science and Technology",
+  "year": 2026
  },
  "https://ia600506.us.archive.org/9/items/black-pottery-of-nizamabad/Black%20Pottery%20Report%20by%20Mahek_djvu.txt": {
   "kind": "student report",
@@ -500,7 +504,8 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "year": 2024
+  "year": 2023,
+  "byline": "S. Basu, S. Das, A. Dey, G. Paul and S. Sahu, Indian Journal of Physiology and Allied Sciences"
  },
  "https://invest.up.gov.in/wp-content/uploads/2021/11/press-release-16nov21-3.pdf": {
   "kind": "government web page",
@@ -573,10 +578,10 @@
   "byline": "Anna O. Shepard, Carnegie Institution of Washington"
  },
  "https://scholar-event.s3.amazonaws.com/uploads/digital_content/asset/13483/Black_Pottery_of_Nizamabad__India_3.pdf": {
-  "kind": "conference paper",
-  "grade": "A",
+  "kind": "conference paper, no venue named",
+  "grade": "C",
   "group": "Scholarship",
-  "reason": "Conference paper",
+  "reason": "A paper posted on a conference platform with no venue, proceedings or review named; the site grades it C",
   "apart": false,
   "byline": "Arman Ovla",
   "year": 2023
@@ -807,7 +812,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "IJFMR",
+  "byline": "Farozan and Deepika Kumari, International Journal for Multidisciplinary Research",
   "year": 2024
  },
  "https://www.ijfmr.com/papers/2025/6/64118.pdf": {
@@ -816,7 +821,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "IJFMR",
+  "byline": "Vinod Wankar, K. Venkat Rao and Manoj Sharma, International Journal for Multidisciplinary Research",
   "year": 2025
  },
  "https://www.ijsdr.org/papers/IJSDR2406092.pdf": {
@@ -825,7 +830,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "Themyaola Luiram, IJSDR",
+  "byline": "LR Worchuirin Kazingmei, International Journal of Scientific Development and Research",
   "year": 2024
  },
  "https://www.incredibleindia.gov.in/en/uttar-pradesh/nizamabad-black-pottery": {
@@ -1425,6 +1430,15 @@
   "reason": "A minister's answer in Parliament",
   "apart": true,
   "byline": "Ministry of Commerce and Industry, Rajya Sabha",
+  "year": 2026
+ },
+ "https://hst-journal.com/index.php/hst/article/download/833/559": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article, CC BY",
+  "apart": false,
+  "byline": "Juri Kalita and Nirmala Devi, History of Science and Technology",
   "year": 2026
  }
 }
