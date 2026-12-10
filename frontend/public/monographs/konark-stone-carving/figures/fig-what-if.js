@@ -6,7 +6,7 @@ BP.figure('fig-what-if', function (fig, kit) {
   function draw() {
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(!!on[b.getAttribute('data-w')])); });
     Array.prototype.forEach.call(fig.querySelectorAll('svg g[data-w]'), function (g) { g.setAttribute('data-on', on[g.getAttribute('data-w')] ? 'true' : 'false'); });
-    Array.prototype.forEach.call(fig.querySelectorAll('.wi-now li[data-w]'), function (li) { li.hidden = !on[li.getAttribute('data-w')]; });
+    Array.prototype.forEach.call(fig.querySelectorAll('.wi-now li[data-w]'), function (li) { li.setAttribute('data-on', on[li.getAttribute('data-w')] ? 'true' : 'false'); });
     if (svg) {
       svg.classList.toggle('wi-mug', !!on.mug);
       svg.classList.toggle('wi-ghost', !!on.july);
