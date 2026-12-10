@@ -109,7 +109,8 @@ The citations file gives Singh and Prasad's year as 2021 and the Ghaghara study'
 | Run | Commit | Gates | My chapters' checks |
 |---|---|---|---|
 | 48476127570 | 0c5ff725 | all pass (105 figures, 803/803 cited, 0 console, 0 overflow, a11y clean, first load 1.25 MB) | blank column: kabiz opener (fixed in 382ca01f); dark strokes: dawn frame and pole, Fig. 7 swatch (fixed); told twice: `ab7b2a60`, `56c5ab09` with the opening (other lane); small labels 0, small targets 0 |
-| 48478471700 | 382ca01f | RESULT | RESULT |
+| 48478471700 | 382ca01f | all pass (815/815 cited, first load 1.25 MB) | blank columns 0, small labels 0, small targets 0; dark strokes: one fading (Fig. 7's hollow outlines, fixed by dropping their stroke); told twice: the same two with the opening. The screens showed Fig. 63's wide strip under its narrow cards at 360 (chapter 12 had no `ld-wide` toggle), the usar map and tractors stretched to 920 px at 1440, Fig. 11's roofs drawn wrong, Fig. 60's centre caption under "full", Fig. 14's dawn label dark on dark: all fixed in 53d25479 |
+| **48479856390** | **f6055e76** (after merging `deploy/craft/Nizamabad-Black-Pottery` at 22b58b1a, stitched `--strict`) | **all pass**: 105 figures, 800/800 cited, 134 sources, 0 console, 0 overflow, accessibility clean, first load 1.29 MB | blank columns 0, small labels 0, small targets 0; dark strokes 9, none fading in dark (each a stroke on a fixed material fill, the same contrast in light: wet sheen, the black vase's outline, clay edges, cracks, leaf veins, cake rims); told twice: `ab7b2a60`, `56c5ab09` with the opening (for the lead) |
 
 ## What remains
 
