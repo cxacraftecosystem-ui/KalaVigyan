@@ -229,7 +229,7 @@
   "reason": "Government report",
   "apart": false,
   "byline": "P. P. Bhatnagar, Census of India 1961",
-  "year": 2014
+  "year": null
  },
  "https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/techno-file--bisque-firing": {
   "kind": "web article",
@@ -398,7 +398,8 @@
   "group": "Museums and references",
   "reason": "Wikipedia article, continuously revised",
   "apart": false,
-  "byline": "Wikipedia contributors"
+  "byline": "Wikipedia contributors",
+  "hide": true
  },
  "https://en.wikipedia.org/wiki/Nizamabad_black_clay_pottery": {
   "kind": "encyclopedia article",
@@ -422,7 +423,8 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors"
+  "byline": "Wiktionary contributors",
+  "hide": true
  },
  "https://en.wiktionary.org/wiki/भट्ठी": {
   "kind": "dictionary entry",
@@ -430,7 +432,8 @@
   "group": "Museums and references",
   "reason": "Wiktionary entry, continuously revised",
   "apart": false,
-  "byline": "Wiktionary contributors"
+  "byline": "Wiktionary contributors",
+  "hide": true
  },
  "https://gaatha.org/Craft-of-India/khavda-pottery-kutch-gujarat/": {
   "kind": "web article",
@@ -445,9 +448,10 @@
   "kind": "journal article",
   "grade": "A",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Peer-reviewed journal article, CC BY",
   "apart": false,
-  "byline": "Juri Kalita"
+  "byline": "Juri Kalita and Nirmala Devi, History of Science and Technology",
+  "year": 2026
  },
  "https://ia600506.us.archive.org/9/items/black-pottery-of-nizamabad/Black%20Pottery%20Report%20by%20Mahek_djvu.txt": {
   "kind": "student report",
@@ -500,7 +504,8 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "year": 2024
+  "year": 2023,
+  "byline": "S. Basu, S. Das, A. Dey, G. Paul and S. Sahu, Indian Journal of Physiology and Allied Sciences"
  },
  "https://invest.up.gov.in/wp-content/uploads/2021/11/press-release-16nov21-3.pdf": {
   "kind": "government web page",
@@ -573,10 +578,10 @@
   "byline": "Anna O. Shepard, Carnegie Institution of Washington"
  },
  "https://scholar-event.s3.amazonaws.com/uploads/digital_content/asset/13483/Black_Pottery_of_Nizamabad__India_3.pdf": {
-  "kind": "conference paper",
-  "grade": "A",
+  "kind": "conference paper, no venue named",
+  "grade": "C",
   "group": "Scholarship",
-  "reason": "Conference paper",
+  "reason": "A paper posted on a conference platform with no venue, proceedings or review named; the site grades it C",
   "apart": false,
   "byline": "Arman Ovla",
   "year": 2023
@@ -807,7 +812,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "IJFMR",
+  "byline": "Farozan and Deepika Kumari, International Journal for Multidisciplinary Research",
   "year": 2024
  },
  "https://www.ijfmr.com/papers/2025/6/64118.pdf": {
@@ -816,7 +821,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "IJFMR",
+  "byline": "Vinod Wankar, K. Venkat Rao and Manoj Sharma, International Journal for Multidisciplinary Research",
   "year": 2025
  },
  "https://www.ijsdr.org/papers/IJSDR2406092.pdf": {
@@ -825,7 +830,7 @@
   "group": "Scholarship",
   "reason": "Journal article",
   "apart": false,
-  "byline": "Themyaola Luiram, IJSDR",
+  "byline": "LR Worchuirin Kazingmei, International Journal of Scientific Development and Research",
   "year": 2024
  },
  "https://www.incredibleindia.gov.in/en/uttar-pradesh/nizamabad-black-pottery": {
@@ -1426,5 +1431,169 @@
   "apart": true,
   "byline": "Ministry of Commerce and Industry, Rajya Sabha",
   "year": 2026
+ },
+ "https://hst-journal.com/index.php/hst/article/download/833/559": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article, CC BY",
+  "apart": false,
+  "byline": "Juri Kalita and Nirmala Devi, History of Science and Technology",
+  "year": 2026
+ },
+ "https://archive.org/stream/wbsl.3110/3110_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "Talukdars' Agricultural Meeting and Exhibition, Lucknow",
+  "year": 1881
+ },
+ "https://web.archive.org/web/20260303184044/https://womenshistory.si.edu/blog/fragments-ancient-pottery-inspired-maria-martinez": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A museum’s own published account",
+  "apart": false,
+  "byline": "Smithsonian American Women’s History Museum",
+  "year": 2025
+ },
+ "https://museums.iastate.edu/news/blackware-pottery-maria-martinez": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A university museum’s own published account",
+  "apart": false,
+  "byline": "University Museums, Iowa State University",
+  "year": 2020
+ },
+ "https://web.archive.org/web/2026/https://www.metmuseum.org/art/collection/search/736324": {
+  "kind": "museum record",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "A museum’s object record and its audio guide",
+  "apart": false,
+  "byline": "The Metropolitan Museum of Art"
+ },
+ "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book by a named author and publisher, with first-hand documentation of Nizamabad",
+  "apart": false,
+  "byline": "Jane Perryman, A & C Black"
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.351631/2015.351631.Commercial-Directory_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "Department of Industries and Commerce, United Provinces"
+ },
+ "https://archive.org/stream/karnataka-state-archives-RGVlcGFrMTA5NTIy-RGVlcGFrMQ/1911_RKQ112EDBOXNO59Fl4351911Sl15MUL_djvu.txt": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government record",
+  "apart": false,
+  "byline": "Education Department, Mysore; Karnataka State Archives"
+ },
+ "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book or historical primary",
+  "apart": false,
+  "byline": "H. N. Bose, Ceramic Publishing House, Bhagalpur"
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": false,
+  "byline": "Council of Scientific and Industrial Research, ed. B. N. Sastri",
+  "year": null
+ },
+ "https://archive.org/stream/sochara.potteryprofile0000tsbh_f8x5/sochara.potteryprofile0000tsbh_f8x5_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "T. S. Bharde, Khadi and Village Industries Commission",
+  "year": null
+ },
+ "https://archive.org/stream/dli.ministry.02472/9367.E15332_A_Hand_Book_of_Indian_Products_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book or historical primary",
+  "apart": false,
+  "byline": "T. N. Mukharji"
+ },
+ "https://archive.org/stream/crafts-of-varanasi/Crafts%20of%20Varanasi_djvu.txt": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government publication (state tourism department)",
+  "apart": false,
+  "byline": "Uttar Pradesh Tourism"
+ },
+ "https://ijplantenviro.com/index.php/IJPE/article/download/1283/739": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Anjali Singh and Vishal Prasad, International Journal of Plant and Environment",
+  "year": 2020
+ },
+ "https://ijplantenviro.com/index.php/IJPE/article/download/1158/643": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. C. Nainwal and others, International Journal of Plant and Environment",
+  "year": 2016
+ },
+ "https://journal.indiansedimentologists.com/ojs/index.php/1/article/download/348/184": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Ranjan Pratap Singh and others, Journal of the Indian Association of Sedimentologists",
+  "year": 2024
+ },
+ "https://ijfsmr.com/index.php/files/article/download/43/43": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "Abhishek Singh and Dev Brat Mishra, IJFSMR",
+  "year": 2026
+ },
+ "https://scientifictemper.com/index.php/tst/article/download/67/32": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Science",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. B. Ram, A. K. Gautam and Rubee Lata, The Scientific Temper",
+  "year": 2010
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.206830/2015.206830.Dictionary-Of_djvu.txt": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": false,
+  "byline": "George Watt, Government of India",
+  "year": 1891
  }
 }
