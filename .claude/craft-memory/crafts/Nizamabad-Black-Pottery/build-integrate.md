@@ -6,12 +6,12 @@ Branch `craft/Nizamabad-Black-Pottery`, worktree `C:/dev/IIT/kv-nbp`, 2026-12-10
 
 | | Lanes merged (`71b08430`) | After this lane |
 |---|---|---|
-| Cited sentences | 768 | RESULT_SENTENCES |
-| Sources (works) | 117 | RESULT_SOURCES |
-| Numbered figures | 93 (175 figure elements, 51 scripts) | 93 (RESULT_ELEMENTS figure elements, RESULT_SCRIPTS scripts) |
+| Cited sentences | 768 | 791 |
+| Sources (works) | 117 | 140 (99 of its own, 41 from kin pages counted apart) |
+| Numbered figures | 93 (175 figure elements, 51 scripts) | 93 (177 figure elements, 60 scripts) |
 | Facts told in two chapters (`toldTwice`, ids read whole) | 24 | 7, all the masthead's sanctioned retelling |
 | Plain links to figures | 264 | 27, by design: the masthead's list of eight, Fig. 20's fourteen step-track anchors, five links to differ cards |
-| Figures with something the reader does | 51 scripts | RESULT_SCRIPTS scripts, plus Fig. 37's sound, played by the reader's press |
+| Figures with something the reader does | 51 scripts | 60 scripts, plus Fig. 37's sound, played by the reader's press |
 | Credits reading "Photo: Photo:" or "Photo: Still:" | 68 entries | 0 |
 
 Bamboo Root Carving, the best page live: 669 cited sentences, 133 sources, 70 numbered figures.
@@ -76,7 +76,7 @@ Every plain `<a href="#fig-…">words</a>` and every `kv-figref` without `data-f
 
 ## 6. Fig. 37, the ring test
 
-**A clip is played.** No Field Repository recording is used. The Centre's films were searched for a struck pot: every film's sound was read at 16 kHz and scanned for sharp onsets followed by steady partials away from voiced speech (a cepstral voicing measure), and the candidates were looked at as spectrograms and against their frames. Most candidates were speech or the slap of wet clay (step 3). In step 12, cleaning the surfaces for the silver inlay, a man flicks a fired black plate with his finger again and again (frames at 1:36 to 1:41). The second from 1:38.40 to 1:39.40 lies between two spoken phrases. Its `showspectrumpic` spectrogram, looked at before and after filtering, shows five strikes, each a click and a few steady partials (about 2.7, 4.0, 5.2 and 6.3 kHz) decaying within 0.2 s, the room's steady hum below 600 Hz, and no moving formant bands, no syllables: no voice. The earlier window, 1:36.4 to 1:37.4, was rejected: faint moving bands at 400 to 700 Hz there could have been a murmur.
+**A clip is played.** No Field Repository recording is used. The Centre's films were searched for a struck pot: every film's sound was read at 16 kHz and scanned for sharp onsets followed by steady partials away from voiced speech (a cepstral voicing measure), and the candidates were looked at as spectrograms and against their frames. Most candidates were speech or the slap of wet clay (step 3). In step 12, cleaning the surfaces for the silver inlay, a man flicks a fired black plate with his finger again and again (frames at 1:36 to 1:41). The second from 1:38.40 to 1:39.40 lies between two spoken phrases. Its `showspectrumpic` spectrogram, looked at before and after filtering, shows five or six strikes, each a click and a few steady partials (about 2.7, 4.0, 5.2 and 6.3 kHz) decaying within 0.2 s, the room's steady hum below 600 Hz, and no moving formant bands, no syllables: no voice. The earlier window, 1:36.4 to 1:37.4, was rejected: faint moving bands at 400 to 700 Hz there could have been a murmur.
 
 The clip is high-pass filtered at 600 Hz (the hum), faded in and out, raised 13 dB, and encoded twice: Opus in WebM, 5.8 KB, and AAC in MP4, 7.1 KB, mono (`audio/fired-plate-struck-workshop-film.*`). It is a native `<audio controls preload="none">`, loaded only when the reader presses play, captioned with the film, the step and the times, and credited as the film stills are, in the figure and in the data credits. The figure says what it is: a fired black plate, not a pot, struck by a finger; the potter's own test is its cited dek.
 
@@ -97,14 +97,19 @@ The page cited 117 works against Bamboo's 133. Published facts the site held but
 - **Fig. 88:** two new threads to Blue Pottery (CSIR's lead-free body and glaze; the Rajya Sabha answer that blue pottery is not an ODOP product) and Bulandshahr's own words on Khurja.
 - **Fig. 67:** the GI Act's authorised user and infringement (Wikisource). **Fig. 61:** Khurja's Doab alluvium. **Fig. 16:** fuller's earth, non-plastic and non-swelling (Indian Bureau of Mines). **Figs. 35 and 36:** water smoking (Digitalfire), quartz's 0.45% expansion and dunting, and cooling under 50 °C an hour (Wikipedia). **Fig. 53:** ATSDR's mercury and zinc, the FDA's warning that no washing removes lead from pottery; **Fig. 56:** silica dust in the pottery industry.
 
-No new fact was proposed: the site held enough. The page now cites RESULT_SOURCES works.
+No new fact was proposed: the site held enough. The page now cites 140 works: 99 of its own and 41 held by the kin pages, which the stitch counts apart. Bamboo cited 133, 116 of its own.
 
 ## 9. What no check measured, and what was fixed
 
-Read in the screens of run 48457361700 at 360 light and dark and 1440 light, in contact sheets and at twice their size, and with a width estimate over every SVG label at 360 (0.5 em a character):
-- **Labels cut off by their own drawing at 360:** Fig. 48's legend line, Fig. 54's five mark names, Fig. 69's "carved, 300 (the work chapter)". Shortened ("Dots: accounts that name it", "1 tip" to "5 cure", "a carved 7-inch pot, 300"). The estimate now flags none.
-- **Strokes lost in dark mode (measured, 6):** Fig. 4's glaze and red layers, Fig. 26's oil film, Fig. 41's new dashed line and grains: theme ink on the panel, the silver on the slip, the fixed black on the clay body.
-RENDER_FINDINGS
+Read in the screens of runs 48457361700, 48458627986 and 48460011164 at 360 light and dark and 1440 light, chapter by chapter in contact sheets and at twice their size where a label looked tight, and with a width estimate over every SVG label at 360 (0.5 em a character, the frame's 12 px labels in a 296 px panel):
+- **Labels cut off by their own drawing at 360** (the estimate): Fig. 48's legend line, Fig. 54's five mark names, Fig. 69's "carved, 300 (the work chapter)". Shortened ("Dots: accounts that name it", "1 tip" to "5 cure", "a carved 7-inch pot, 300"). The estimate now flags none.
+- **Fig. 86's mirror went lopsided** once bidri's new facts were set in its rows: at 360 each bidri cell ran ten lines beside a one-line Nizamabad cell. The rows keep one or two sentences a side, and the new facts run as five notes under the mirror in columns that balance ("The copper in bidri's black", "Wire, not paste", "Seen while cut, oiled after", "A soil tasted", "Why matt"), each linking Nizamabad's own step where it has one.
+- **Fig. 55's labels on their leaders:** "shoulder" and "wrist" sat on their own leader lines, and "a low seat, as in the film" on the wheel's box. The leaders now end beside the words and the caption sits below the drawing; the drawing is capped at 400 px, where at 1440 it had stood over 800 px tall.
+- **Fig. 74's hands read as matchsticks** at 0.09 scale, and "Fire" and "Finish" touched them: the hands are larger and the side labels stand outside the ring.
+- **Fig. 63's hub note** lay over the rays: it sits under the arc now, "at the hub".
+- **Strokes lost in dark mode (measured):** Fig. 4's glaze and red layers, Fig. 26's oil film, Fig. 41's dashed line and grain outlines, Fig. 55's wheel head and dashed chair. Theme ink or none on the panel, the silver on the slip, the fixed black on the clay; the grain outlines 2 px.
+- **The credit prefix** (section 5) and the masthead's two links were checked in the screens.
+- **Seen and left:** Fig. 20's step strip and Fig. 68's checklist read "The slip: Fig. 17" as labels; the what-if cards read "It comes out light: Fig. 45", as Bamboo's cards do.
 
 ## 10. Renders
 
@@ -112,12 +117,25 @@ Quick renders of `craft/Nizamabad-Black-Pottery`, `Craft page`, `quick=true`.
 
 | Run | Commit | Gates | Checks | What it cleared, or showed |
 |---|---|---|---|---|
-RENDERS
+| 48457361700 | `5bffd27d` | all six pass (794 of 794 cited, 140 sources, first load 1.23 MB) | blank columns 0, small labels 0, small targets 0, dark strokes 6, told twice 7 | homes, links, the re-sourced facts, Figs. 12, 36, 37, 41, 46, the kin and law sources; its screens showed the strokes on Figs. 4, 26 and 41 |
+| 48458627986 | `e1cc2dc6` | all six pass (791 cited, 140 sources) | dark strokes 6 (Fig. 55's wheel head and chair, Fig. 4's layers, Fig. 41's grains), told twice 7, the rest 0 | Figs. 55, 63, 74 rebuilt, Figs. 3, 21, 38, 40, 88 interactive, chapter 13's opener, the Sonkh sherd, the differ cards; its screens showed Fig. 86 lopsided at 360, Fig. 55's labels on their leaders and too tall at 1440, Fig. 74's matchstick hands, Fig. 63's hub note on the rays |
+| 48460011164 | `8030fa36` | all six pass | dark strokes 1 (Fig. 41's hollow grains, in a hidden state, 1:1 in both themes), told twice 7, the rest 0 | Figs. 39 and 42 interactive, Fig. 86's notes, Figs. 55, 63 and 74 fixed; its screens showed "Fire" and "Finish" touching Fig. 74's hands |
+| **48461295880** | `4d2b8841` | **all six pass** (791 of 791 cited, 140 sources, no console error, no overflow, accessibility clean at 360 light, 360 dark and 1440 light, first load 1.23 MB) | **told twice 7 (the masthead); blank columns, small labels, small targets and dark strokes 0** | Fig. 41's grain outlines at 2 px, Fig. 74's labels outside the ring, Fig. 55's wrist label, the sound's caption |
+
+Page digest of the last render: `4ad6eeaf87812671`. A dispatch on the branch cancels a run in progress, so each render was let finish before the next push.
 
 ## 11. What remains, and why
 
-REMAINS
+- **Facts told in two chapters: 7**, all the masthead's sanctioned retelling (section 4), named in `state.md`.
+- **Chapters short of their targets**, as the research left them and the lanes named them (English sentences, translations once): clay 44 of 56 (was 37; the rest are the clay family's facts with no quoted source, G01), wheel 23 of 30, shine 14 of 24 (the burnish and the sheen have no published source: `c55380a3` and `bd146fb2` stay uncited, and Figs. 25 and 27 draw them without citing), nakkashi 23 of 28, fire 44 of 45, inlay 21 of 34 (its rest are other chapters' homes, linked), what-if 2 of 14 (by design, its cards name and link), reading 60 of 80. The page's totals beat Bamboo's (791 cited sentences against 669, 140 works against 133, 93 numbered figures against 70), but the reviewer will find chapters 5 to 7 and 10 thinner than Bamboo's carving and Ajrakh's chemistry. Research, not integration, closes them.
+- **Works of its own: 99**, against Bamboo's 116 of its own. The 41 kin records (Bidriware's, Blue Pottery's and Khurja's pages, among them the toxicology and the GI Act) are counted apart by the classes, as their pages hold them.
+- **Fig. 37 plays a fired plate's ring from the Centre's film**, flicked by a finger while the surfaces were cleaned, not the potter's own test of a pot: that sound exists only in a Field Repository recording, which may not be played (the lead's decision). The caption says what it is.
+- **Weak forms the lanes named, not rebuilt here:** Fig. 74's hands are the page's one traced thumb, copied, not six hands traced from their stills; Fig. 77 keeps its dated list, since the split year is Fig. 59's; Fig. 55 is traced by hand from one still at about 45 points, a three-quarter view, not a profile; Fig. 1 and Fig. 35 have no lens (no section of the ware is held, G08).
+- **Interactions not built** (section 7), each figure complete without one.
+- **Picture slots still empty:** P13 (a Nizamabad surahi), P14 (a pond), P15 (mica), P17 (Avantika Dham), P21 (a stone wheel), P26 (a sherd's section), P28 (the oldest dated piece; chapter 13 opens on the Commons picture of the ware instead), P36 (Gorakhpur terracotta).
+- **People:** Deepak Prajapati, named by the films' file names, is shown at work in the oil and inlay stills (Figs. 3, 26, chapter 11's opener). The potter at the electric wheel (Fig. 21, and Fig. 55's tracing) stays unnamed: only a poster names him, and the lead ruled that out. No new picture of a person was added.
+- **For the lead:** fix-001 (`ee571570`) published with sources-differ flags against `3d543291`, `1e87b848`, `075e81c4` and `1b919d43`; it is cited in Fig. 41's note, and the differ board has no card for it. The Hindi and Urdu stay unchecked machine translations (G71). Weight after scrolling is 3.86 MB against the 3 MB budget; the gate reads the first load, 1.23 MB, and passes; recompressing the largest stills is the lever if a reviewer asks.
 
 ## Tokens and minutes
 
-TOKENS
+About 1 hour 50 minutes of wall time on 2026-12-10, from about 07:32 to 09:20 IST by the machine's clock, one agent, no subagents, four quick renders. Tokens: roughly 1.5 million read (the skill, lessons, brief, five lanes' notes, the storyboard's sections, pictures, the chapters' markup, about thirty contact sheets, crops and spectrograms) and about 110,000 written; the session's own meter is the authority. KalaVigyan: 28 `get_proposal` reads; no source reads and no proposals. Sound: the films' audio scanned locally with the scratchpad's imageio-ffmpeg build.
