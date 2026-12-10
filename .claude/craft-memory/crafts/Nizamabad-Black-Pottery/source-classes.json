@@ -1649,5 +1649,37 @@
   "apart": false,
   "byline": "Census of India 1951, Uttar Pradesh",
   "year": 1955
+ },
+ "https://archive.org/stream/dli.csl.2370/2370_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "Cottage Industries Sub-Committee, United Provinces"
+ },
+ "https://kleijhsbr.researchcommons.org/journal/vol19/iss2/3": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "R. P. Babladi, N. S. Nalini and M. S. Vidhya, Indian Journal of Health Sciences and Biomedical Research KLEU"
+ },
+ "https://web.archive.org/web/20260713222238/https://ir.vidyasagar.ac.in/handle/123456789/6970": {
+  "kind": "journal article",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "University journal article",
+  "apart": false,
+  "byline": "D. Arora, N. De, S. K. Sau and H. Mahata, Indian Journal of Biological Sciences, Vidyasagar University"
+ },
+ "https://ruhsjhs.in/articleDetails.php?artid=TXpBdw==": {
+  "kind": "journal article",
+  "grade": "A",
+  "group": "Scholarship",
+  "reason": "Peer-reviewed journal article",
+  "apart": false,
+  "byline": "RUHS Journal of Health Sciences"
  }
 }
