@@ -323,5 +323,43 @@
   "title": "Black-on-Black Jar, San Ildefonso Pueblo, 1919–20 (2016.738.2)",
   "byline": "The Metropolitan Museum of Art",
   "href": "https://www.metmuseum.org/art/collection/search/736324"
+ },
+ "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt": {
+  "title": "Traditional Pottery of India",
+  "byline": "Jane Perryman, A & C Black, London",
+  "year": 2000
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.351631/2015.351631.Commercial-Directory_djvu.txt": {
+  "title": "Commercial Directory",
+  "byline": "Department of Industries and Commerce, United Provinces",
+  "year": 1941
+ },
+ "https://archive.org/stream/karnataka-state-archives-RGVlcGFrMTA5NTIy-RGVlcGFrMQ/1911_RKQ112EDBOXNO59Fl4351911Sl15MUL_djvu.txt": {
+  "title": "Report on the Allahabad Exhibition of December 1910",
+  "byline": "Education Department, Mysore (file 435), Karnataka State Archives",
+  "year": 1911
+ },
+ "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt": {
+  "title": "Modern Pottery Manufacture",
+  "byline": "H. N. Bose, Ceramic Publishing House, Bhagalpur",
+  "year": 1942
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt": {
+  "title": "The Wealth of India: Industrial Products, Part 2",
+  "byline": "Council of Scientific and Industrial Research, ed. B. N. Sastri"
+ },
+ "https://archive.org/stream/sochara.potteryprofile0000tsbh_f8x5/sochara.potteryprofile0000tsbh_f8x5_djvu.txt": {
+  "title": "Pottery Profile",
+  "byline": "T. S. Bharde, Directorate of Village Pottery Industry, Khadi and Village Industries Commission"
+ },
+ "https://archive.org/stream/dli.ministry.02472/9367.E15332_A_Hand_Book_of_Indian_Products_djvu.txt": {
+  "title": "A Hand-book of Indian Products (Art-manufactures and Raw Materials)",
+  "byline": "T. N. Mukharji, Calcutta",
+  "year": 1883
+ },
+ "https://archive.org/stream/crafts-of-varanasi/Crafts%20of%20Varanasi_djvu.txt": {
+  "title": "Crafts of Varanasi",
+  "byline": "Uttar Pradesh Tourism",
+  "year": 2018
  }
 }

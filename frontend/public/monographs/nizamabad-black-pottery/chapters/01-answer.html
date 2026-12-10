@@ -3,9 +3,11 @@
 .kv-mast:has(+ #answer) .plate .ph img { display: block; width: 100%; height: auto; }
 @media (min-width: 1024px) {
 .kv-mast:has(+ #answer) .plate .ph { aspect-ratio: 3 / 4; }
-.kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; }
+.kv-mast:has(+ #answer) .plate .ph img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; }
 }
 .kv-mast:has(+ #answer) .mast-parts { margin-top: var(--space-6); }
+.kv-mast:has(+ #answer) .mast-act { margin: 20px 0 0; }
+.kv-mast:has(+ #answer) .mast-act [aria-pressed="true"] { border-color: var(--indigo); background: var(--indigo-wash); color: var(--indigo-hover); }
 .kv-mast:has(+ #answer) .mast-parts ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-4); margin-top: var(--space-2); }
 .kv-mast:has(+ #answer) .mast-parts li { min-width: 0; border-top: 1px solid var(--rule); }
 .kv-mast:has(+ #answer) .mast-parts li:nth-last-child(-n+2) { border-bottom: 1px solid var(--rule); }
@@ -16,18 +18,20 @@
 #answer .nbp-vase path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 #answer .v-body { stroke-width: 1.2px; stroke: var(--dye-nbp-line); }
 #answer .v-black .v-body, #answer .v-black .v-mouth { fill: var(--dye-nbp-black); }
+#answer .v-black .v-body { stroke: var(--dye-nbp-silver); stroke-width: 2.4px; }
 #answer .v-black .v-lip, #answer .v-black .v-mouth, #answer .v-black .v-band { fill: none; stroke: var(--dye-nbp-silver); stroke-width: 1px; }
 #answer .v-black .v-mouth { fill: var(--dye-nbp-black); }
 #answer .v-clay .v-body { fill: var(--dye-nbp-clay); }
 #answer .v-clay .v-lip, #answer .v-clay .v-mouth { fill: none; stroke: var(--dye-nbp-black); stroke-width: 1px; }
-#answer .v-red .v-body { fill: url(#fig-close-the-lid-xh); }
-#answer .v-red .v-lip, #answer .v-red .v-mouth { fill: none; stroke: var(--ink-2); stroke-width: 1px; }
+#answer .v-red .v-body { fill: url(#fig-close-the-lid-red); stroke: var(--dye-red-ochre); stroke-width: 2.2px; }
+#answer .v-red .v-lip, #answer .v-red .v-mouth { fill: none; stroke: var(--dye-lime); stroke-width: 1px; }
 #fig-close-the-lid .an-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 #fig-close-the-lid .an-row > * { min-width: 0; }
 #fig-close-the-lid .an-draw svg { display: block; width: 100%; height: auto; max-width: 440px; margin-inline: auto; }
 #fig-close-the-lid .an-photo { max-width: 300px; margin-inline: auto; }
-#fig-close-the-lid .xh-ground { fill: var(--raised); }
-#fig-close-the-lid .xh-line { stroke: var(--rule-strong); stroke-width: 1; }
+#fig-close-the-lid .red-ground { fill: var(--dye-nbp-clay); }
+#fig-close-the-lid .red-line { stroke: var(--dye-red-ochre); stroke-width: 2.2; }
+#fig-close-the-lid .an-key .sw { display: inline-block; width: 1.4em; height: 0.9em; margin-inline-end: 0.35em; vertical-align: -0.1em; border: 1px solid var(--dye-red-ochre); background: repeating-linear-gradient(45deg, var(--dye-red-ochre) 0 2px, var(--dye-nbp-clay) 2px 4px); }
 #fig-close-the-lid .earth { fill: var(--sunk); }
 #fig-close-the-lid .earth-line { stroke: var(--ink-3); stroke-width: 0.8px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; }
 #fig-close-the-lid .ground-line { fill: none; stroke: var(--dye-nbp-line); stroke-width: 1.2px; vector-effect: non-scaling-stroke; }
@@ -60,12 +64,13 @@
 <div class="main">
 <p class="chapter-no in-main">Chapter <span data-ch-no></span></p>
 <h2 class="t-h2" id="answer-h">Close the lid, and the clay that fires red comes out black</h2>
-<p class="t-lede"><span class="s" data-src="b0de1b0e">A survey of village potters called Nizamabad’s slip the secret of its lustrous red and black pottery: after oxidation a slipped pot comes out red, and under reduction firing the same slip may give it a shining black.</span> <span class="s" data-src="cd2b686a">In one news report, the half-finished pots are coated with a glaze of clay and local plant matter, polished with mustard oil to a mirror finish, and fired in a sealed iron vessel with cow dung, straw and wood chips.</span></p>
+<p class="t-lede"><span class="s" data-src="cca7886a">The Centre’s written process for its 2026 workshop fires the engraved pots inside a large clay pot, with goat-dung cakes called siai beneath and around it, and the dense smoke of the dung in the sealed space turns them deep black (<a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a>).</span></p>
+<details class="differs"><summary>Sources differ: the vessel, the heat and the slip</summary><div class="differs-body"><p><span class="s" data-src="cd2b686a">A 2025 news report fires the pots instead in a sealed iron vessel with cow dung, straw and wood chips, after a glaze of clay and plant matter and a mustard-oil polish.</span> <a href="#fig-differ-kiln">What is the kiln?</a></p><p><span class="s" data-src="1b919d43">A 2025 review says the black comes from no coating but from an airtight kiln, the aanva, at around 600 °C.</span> <a href="#fig-differ-temperature">How hot is the firing?</a></p><p><span class="s" data-src="b0de1b0e">A 1966 survey calls the slip the secret: a slipped pot comes out red after oxidation, and the same slip may give it a shining black under reduction.</span> <a href="#fig-differ-red">Black, or black and red?</a></p></div></details>
 </div>
 <aside class="margin note" aria-label="Sources in this passage"><ul data-notes></ul></aside>
 </div>
 <div class="spread">
-<figure class="kv-fig wide" id="fig-close-the-lid" data-state="sealed" data-script="/monographs/nizamabad-black-pottery/figures/fig-close-the-lid.js" data-facts="366c1697 d7e5806b cca7886a a8976548 6210c2c8 d21e6e77" aria-labelledby="fig-close-the-lid-t">
+<figure class="kv-fig wide" id="fig-close-the-lid" data-state="open" data-script="/monographs/nizamabad-black-pottery/figures/fig-close-the-lid.js" data-facts="366c1697 d7e5806b cca7886a a8976548 6210c2c8 d21e6e77" aria-labelledby="fig-close-the-lid-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-close-the-lid-t">One clay, one variable: air in, it fires red; lid shut, it fires black</h3>
@@ -77,8 +82,8 @@
 <div class="an-draw">
 <svg viewBox="0 0 328 420" data-fit role="img" aria-labelledby="fig-close-the-lid-st fig-close-the-lid-sd">
 <title id="fig-close-the-lid-st">The same vase three ways, and the matka that decides between red and black</title>
-<desc id="fig-close-the-lid-sd">Above, the vase traced from a Nizamabad pot three times on one baseline: dried and buff, called kachcha; fired with the air let in, red, drawn cross-hatched because no photograph of such a pot is sampled; and fired sealed, black with a silver band added after the firing. Below, the matka in section, set in its pit with dung cakes around it, goat dung among the pots inside, and a lid. With the lid shut and sealed with clay, the smoke stays inside and the pots come out black. With the lid off, air gets in and the smoke escapes, and the pots come out red.</desc>
-<defs><pattern id="fig-close-the-lid-xh" width="6" height="6" patternUnits="userSpaceOnUse"><rect class="xh-ground" width="6" height="6"/><path class="xh-line" d="M0 0 L6 6 M6 0 L0 6"/></pattern>
+<desc id="fig-close-the-lid-sd">Above, the vase traced from a Nizamabad pot three times on one baseline: dried and buff, called kachcha; fired open to the air, drawn hatched in red ochre, because the record calls such ware reddish brown and no photograph of one is sampled; and fired sealed, black with its silver band added after the firing. Below, the matka in section, set in its pit with dung cakes around it, goat dung among the pots inside, and a lid. At rest the lid is off: air gets in, the smoke escapes, and the pots come out reddish brown. Sealed with clay, the smoke stays inside and the pots come out black.</desc>
+<defs><pattern id="fig-close-the-lid-red" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="red-ground" width="4" height="4"/><path class="red-line" d="M0 0 V4"/></pattern>
 <clipPath id="fig-close-the-lid-clip"><path transform="translate(164 228) scale(1.25)" d="M-26 8 C-40 14 -53 30 -53 50 C-53 76 -36 98 -16 100 L16 100 C36 98 53 76 53 50 C53 30 40 14 26 8 Z"/></clipPath></defs>
 <g class="nbp-vase v-clay" transform="translate(56.0 18.7) scale(0.560)"><path class="v-body" d="M0 0 C3.2 0 6.7 0 9.7 0.4 C12.8 0.8 16.2 1.5 18.3 2.5 C20.4 3.6 21.7 5.2 22.4 6.8 C23.2 8.4 23.1 10.6 22.7 12.1 C22.4 13.6 21.1 14.9 20.4 15.9 C19.7 16.8 18.8 17.6 18.5 17.9 C18.9 18.4 19.8 19.5 21.1 20.8 C22.5 22 24.7 23.6 26.5 25.5 C28.4 27.5 30.3 30 32.1 32.5 C33.9 35 35.7 37.7 37.3 40.6 C39 43.6 40.6 47 41.8 50.2 C43 53.3 43.8 57 44.4 59.7 C44.9 62.3 45.1 63.4 45.1 66 C45.1 68.7 44.8 72.4 44.5 75.6 C44.2 78.7 43.9 81.9 43.3 85.1 C42.8 88.3 42 91.4 41.2 94.6 C40.4 97.8 39.7 101 38.7 104.1 C37.8 107.3 36.7 110.5 35.4 113.7 C34.2 116.8 32.7 120 31.2 123.2 C29.6 126.4 27.8 129.4 26.1 132.7 C24.4 136 22.8 140.3 21.1 143 C19.5 145.8 18.2 147.7 16.1 149.2 C13.9 150.7 11.1 151.5 8.4 152 C5.8 152.6 2.8 152.5 0 152.5 C-2.8 152.5 -5.8 152.6 -8.4 152 C-11.1 151.5 -13.9 150.7 -16.1 149.2 C-18.2 147.7 -19.5 145.8 -21.1 143 C-22.8 140.3 -24.4 136 -26.1 132.7 C-27.8 129.4 -29.6 126.4 -31.2 123.2 C-32.7 120 -34.2 116.8 -35.4 113.7 C-36.7 110.5 -37.8 107.3 -38.7 104.1 C-39.7 101 -40.4 97.8 -41.2 94.6 C-42 91.4 -42.8 88.3 -43.3 85.1 C-43.9 81.9 -44.2 78.7 -44.5 75.6 C-44.8 72.4 -45.1 68.7 -45.1 66 C-45.1 63.4 -44.9 62.3 -44.4 59.7 C-43.8 57 -43 53.3 -41.8 50.2 C-40.6 47 -39 43.6 -37.3 40.6 C-35.7 37.7 -33.9 35 -32.1 32.5 C-30.3 30 -28.4 27.5 -26.5 25.5 C-24.7 23.6 -22.5 22 -21.1 20.8 C-19.8 19.5 -18.9 18.4 -18.5 17.9 C-18.8 17.6 -19.7 16.8 -20.4 15.9 C-21.1 14.9 -22.4 13.6 -22.7 12.1 C-23.1 10.6 -23.2 8.4 -22.4 6.8 C-21.7 5.2 -20.4 3.6 -18.3 2.5 C-16.2 1.5 -12.8 0.8 -9.7 0.4 C-6.7 0 -3.2 0 0 0Z"/><path class="v-lip" d="M-18.5 17.9Q0 20.6 18.5 17.9"/><path class="v-mouth" d="M-11.4 2.5A11.4 1.9 0 1 0 11.4 2.5A11.4 1.9 0 1 0 -11.4 2.5Z"/></g>
 <g class="nbp-vase v-red" transform="translate(164.0 18.7) scale(0.560)"><path class="v-body" d="M0 0 C3.2 0 6.7 0 9.7 0.4 C12.8 0.8 16.2 1.5 18.3 2.5 C20.4 3.6 21.7 5.2 22.4 6.8 C23.2 8.4 23.1 10.6 22.7 12.1 C22.4 13.6 21.1 14.9 20.4 15.9 C19.7 16.8 18.8 17.6 18.5 17.9 C18.9 18.4 19.8 19.5 21.1 20.8 C22.5 22 24.7 23.6 26.5 25.5 C28.4 27.5 30.3 30 32.1 32.5 C33.9 35 35.7 37.7 37.3 40.6 C39 43.6 40.6 47 41.8 50.2 C43 53.3 43.8 57 44.4 59.7 C44.9 62.3 45.1 63.4 45.1 66 C45.1 68.7 44.8 72.4 44.5 75.6 C44.2 78.7 43.9 81.9 43.3 85.1 C42.8 88.3 42 91.4 41.2 94.6 C40.4 97.8 39.7 101 38.7 104.1 C37.8 107.3 36.7 110.5 35.4 113.7 C34.2 116.8 32.7 120 31.2 123.2 C29.6 126.4 27.8 129.4 26.1 132.7 C24.4 136 22.8 140.3 21.1 143 C19.5 145.8 18.2 147.7 16.1 149.2 C13.9 150.7 11.1 151.5 8.4 152 C5.8 152.6 2.8 152.5 0 152.5 C-2.8 152.5 -5.8 152.6 -8.4 152 C-11.1 151.5 -13.9 150.7 -16.1 149.2 C-18.2 147.7 -19.5 145.8 -21.1 143 C-22.8 140.3 -24.4 136 -26.1 132.7 C-27.8 129.4 -29.6 126.4 -31.2 123.2 C-32.7 120 -34.2 116.8 -35.4 113.7 C-36.7 110.5 -37.8 107.3 -38.7 104.1 C-39.7 101 -40.4 97.8 -41.2 94.6 C-42 91.4 -42.8 88.3 -43.3 85.1 C-43.9 81.9 -44.2 78.7 -44.5 75.6 C-44.8 72.4 -45.1 68.7 -45.1 66 C-45.1 63.4 -44.9 62.3 -44.4 59.7 C-43.8 57 -43 53.3 -41.8 50.2 C-40.6 47 -39 43.6 -37.3 40.6 C-35.7 37.7 -33.9 35 -32.1 32.5 C-30.3 30 -28.4 27.5 -26.5 25.5 C-24.7 23.6 -22.5 22 -21.1 20.8 C-19.8 19.5 -18.9 18.4 -18.5 17.9 C-18.8 17.6 -19.7 16.8 -20.4 15.9 C-21.1 14.9 -22.4 13.6 -22.7 12.1 C-23.1 10.6 -23.2 8.4 -22.4 6.8 C-21.7 5.2 -20.4 3.6 -18.3 2.5 C-16.2 1.5 -12.8 0.8 -9.7 0.4 C-6.7 0 -3.2 0 0 0Z"/><path class="v-lip" d="M-18.5 17.9Q0 20.6 18.5 17.9"/><path class="v-mouth" d="M-11.4 2.5A11.4 1.9 0 1 0 11.4 2.5A11.4 1.9 0 1 0 -11.4 2.5Z"/></g>
@@ -87,9 +92,9 @@
 <rect class="now when-sealed" x="237" y="110" width="70" height="3"/>
 <text class="lab strong" x="56" y="132" text-anchor="middle">Kachcha</text>
 <text class="lab" x="56" y="148" text-anchor="middle">dried, unfired</text>
-<text class="lab strong" x="164" y="132" text-anchor="middle">Air let in</text>
-<text class="lab" x="164" y="148" text-anchor="middle">red</text>
-<text class="lab strong" x="272" y="132" text-anchor="middle">Lid sealed</text>
+<text class="lab strong" x="164" y="132" text-anchor="middle">Fired open</text>
+<text class="lab" x="164" y="148" text-anchor="middle">reddish brown</text>
+<text class="lab strong" x="272" y="132" text-anchor="middle">Fired sealed</text>
 <text class="lab" x="272" y="148" text-anchor="middle">black</text>
 <line class="rule-div" x1="0" y1="166" x2="328" y2="166"/>
 <rect class="earth" x="0" y="236" width="84" height="184"/><rect class="earth" x="244" y="236" width="84" height="184"/><rect class="earth" x="84" y="374" width="160" height="46"/>
@@ -116,11 +121,11 @@
 <li><b>C</b> siai, goat dung, down among the pots</li>
 <li><b>D</b> the matka, a large clay pot</li>
 <li><b>E</b> smoke: trapped when sealed, lost when open</li>
-<li><b>×</b> cross-hatch: red as the sources tell it, no photograph sampled</li>
+<li><span class="sw" aria-hidden="true"></span>red-ochre hatch: reddish brown, as the record tells it; no Nizamabad pot fired open has been photographed, so no colour is sampled</li>
 </ul>
 <div class="an-ctl" role="toolbar" aria-label="The lid" aria-controls="fig-close-the-lid">
-<button type="button" aria-pressed="false" data-state="open">Let the air in</button>
-<button type="button" aria-pressed="true" data-state="sealed">Seal the lid</button>
+<button type="button" aria-pressed="true" data-state="open">Let the air in</button>
+<button type="button" aria-pressed="false" data-state="sealed">Seal the lid</button>
 </div>
 </div>
 <figure class="plate an-photo" id="pic-nbp-opened-matka">
@@ -131,8 +136,7 @@
 </div>
 <div class="fig-notes">
 <div><h4>Kachcha, then pakka</h4><p><span class="s" data-src="d7e5806b">After shaping, the pieces are baked: unfired clay is called kachcha, uncooked, and fired clay becomes pakka, cooked.</span></p></div>
-<div><h4>The same move elsewhere</h4><p><span class="s" data-src="a8f5e4ff">San Ildefonso Pueblo’s potters fire their blackware in an earthen pit and smother the fire with powdered dung, which cuts the oxygen without lowering the heat and blackens the clay.</span></p></div>
-<div><h4>Not a coating</h4><p><span class="s" data-src="1b919d43">A 2025 review says the pots take their black not from any coating but from firing in an airtight kiln, the aanva, at around 600 °C.</span></p></div>
+<div><h4>Black, or reddish brown</h4><p><span class="s" data-src="42ca3bc6">The United Provinces’ Commercial Directory says Nizamabad’s red-brown pottery is fired the ordinary way, while the black is oiled first and fired in boxes of straw and husk.</span> <span class="s" data-src="a407aef1">Mukharji’s handbook of 1883 gives the ground as black or red, ornamented with a white silvery paint.</span></p></div>
 <div><h4>Further in</h4><ul class="an-links"><li><a class="kv-figref inline" href="#fig-build-matka" data-fig-ref></a> builds the matka layer by layer.</li><li><a class="kv-figref inline" href="#fig-two-blacks" data-fig-ref></a> shows the two blacks inside the clay.</li><li><a class="kv-figref inline" href="#fig-groove-filled" data-fig-ref></a> fills the band with its silver.</li></ul></div>
 </div>
 </div></div>

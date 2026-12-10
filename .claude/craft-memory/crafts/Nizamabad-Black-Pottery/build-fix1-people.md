@@ -47,7 +47,17 @@ Lane people, 2026-12-10, alone on `craft-lane/nbp-people` (worktree `C:/dev/IIT/
 
 ## Research added, by chapter (cited sentences / works, round 1 → now)
 
-To be filled from the last render (see "Quick renders").
+| Ch. | Round 1 | Now | Target |
+|---|---|---|---|
+| 13 History | 48 / 27 | 48 / 27 (a Wikipedia sentence out, the 1881 papers in) | 48 / 20 |
+| 14 Market | 70 / 34 | 72 / 38 | 50 / 20 |
+| 15 People | 58 / 28 | 63 / 33 (8 of them the Hindi of voice cards) | 50 / 18 |
+| 16 What if | 2 / 7 | 14 / 18 | 14 / 17 |
+| 17 Kin | 75 / 40 | 52 / 39 (27 cut to the comparison, 4 museum sentences in) | 36 / 31 |
+| 18 Reading | 104 / 30 | 104 / 32 | 80 / 25 |
+| Differ board | 48 / 46 | 48 / 48 | 44 / 44 |
+
+**The page's works of its own:** 104 in the source list, 7 of them encyclopaedia entries (other lanes' chapters), so 97 without them, CAMEO and Digitalfire each counted once: A 16, B 58, C 23. Round 1's 99 came to about 85 by the same count; the thirteen interviews, which the stitch had folded into four by date, give nine of the gain, and three new museums and the 1881 papers the rest.
 
 ## Sources for the lead
 
@@ -57,6 +67,8 @@ None outside my files: the new sources' classes and titles are already in `sourc
 
 - **fire, `10-inlay.html`:** `d63e2c29` cites only Wikipedia's Nizamabad black clay pottery; re-cite or cut it (D1). Fig. 50's `desc` names "Vikash Prajapati"; Fig. 26's and chapter 10's captions are the two the brief allows.
 - **wheel, `07-nakkashi.html`:** Fig. 30's `desc` says "a small pot by Vikash Prajapati" (D4: no maker's name in figure labels).
+- **wheel, `07-nakkashi.html`:** Fig. 31's dek still reads "In Ram Jatan’s account to Ceramics Technical" (D4): "In a Nizamabad potter’s account to Ceramics Technical".
+- **fire, `08-fire.html`:** Fig. 38 still names "the master craftsperson Ramjatan" (D4).
 - **wheel, `02-work.html`:** the 7-inch pot's prices (`91208f46`) are drawn in Fig. 69, the figure that shows price by finish; Fig. 2 could link it (D74).
 
 ## Quick renders
@@ -65,7 +77,7 @@ None outside my files: the new sources' classes and titles are already in `sourc
 
 ## What remains, and why
 
-- D14: the what-if has 13 cited sentences and 18 works against 14 and 17. Six potters' reasons were refused as not new (NOVELTY), so most "Elsewhere" notes come from kin wares.
+- D14 is at target (14 sentences, 18 works), but six of the potters' own reasons were refused as not new (NOVELTY), so most "Elsewhere" notes come from kin wares, not from Nizamabad's potters.
 - New works A or B: three museums are new (Smithsonian, Iowa State, the Met), plus the fire lane's 1881 papers placed here. The brief asked for four of this lane's own; the fourth searched for (DEPC's Azamgarh export plan, india.gov.in, NABARD's GI page, Platts) could not be read by the gate.
 - D95: no fact quotes ओखली, उपला, कंडा, सुतुवा, घोंट or छोलनी in Devanagari, so the glossary keeps its stated rule (Devanagari only where a source prints the word).
 

@@ -1442,12 +1442,12 @@
   "year": 2026
  },
  "https://archive.org/stream/wbsl.3110/3110_djvu.txt": {
-  "kind": "exhibition papers",
+  "kind": "government report",
   "grade": "B",
   "group": "Government records",
-  "reason": "Published papers and proceedings of a public exhibition at Lucknow, 1881",
+  "reason": "Government report",
   "apart": false,
-  "byline": "Talukdars of Oudh, London Printing Press, Lucknow",
+  "byline": "Talukdars' Agricultural Meeting and Exhibition, Lucknow",
   "year": 1881
  },
  "https://web.archive.org/web/20260303184044/https://womenshistory.si.edu/blog/fragments-ancient-pottery-inspired-maria-martinez": {
@@ -1475,5 +1475,71 @@
   "reason": "A museum’s object record and its audio guide",
   "apart": false,
   "byline": "The Metropolitan Museum of Art"
+ },
+ "https://archive.org/stream/traditionalpotte00jane/traditionalpotte00jane_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book by a named author and publisher, with first-hand documentation of Nizamabad",
+  "apart": false,
+  "byline": "Jane Perryman, A & C Black"
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.351631/2015.351631.Commercial-Directory_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "Department of Industries and Commerce, United Provinces"
+ },
+ "https://archive.org/stream/karnataka-state-archives-RGVlcGFrMTA5NTIy-RGVlcGFrMQ/1911_RKQ112EDBOXNO59Fl4351911Sl15MUL_djvu.txt": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government record",
+  "apart": false,
+  "byline": "Education Department, Mysore; Karnataka State Archives"
+ },
+ "https://archive.org/stream/dli.ernet.27857/27857-Modern%20Pottery%20Manufacture_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book or historical primary",
+  "apart": false,
+  "byline": "H. N. Bose, Ceramic Publishing House, Bhagalpur"
+ },
+ "https://archive.org/stream/in.ernet.dli.2015.46095/2015.46095.Wealth-Of-India--Pt-2_djvu.txt": {
+  "kind": "reference work",
+  "grade": "B",
+  "group": "Museums and references",
+  "reason": "Reference work by a named publisher",
+  "apart": false,
+  "byline": "Council of Scientific and Industrial Research, ed. B. N. Sastri",
+  "year": null
+ },
+ "https://archive.org/stream/sochara.potteryprofile0000tsbh_f8x5/sochara.potteryprofile0000tsbh_f8x5_djvu.txt": {
+  "kind": "government report",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government report",
+  "apart": false,
+  "byline": "T. S. Bharde, Khadi and Village Industries Commission",
+  "year": null
+ },
+ "https://archive.org/stream/dli.ministry.02472/9367.E15332_A_Hand_Book_of_Indian_Products_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Scholarly book or historical primary",
+  "apart": false,
+  "byline": "T. N. Mukharji"
+ },
+ "https://archive.org/stream/crafts-of-varanasi/Crafts%20of%20Varanasi_djvu.txt": {
+  "kind": "government web page",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "Government publication (state tourism department)",
+  "apart": false,
+  "byline": "Uttar Pradesh Tourism"
  }
 }

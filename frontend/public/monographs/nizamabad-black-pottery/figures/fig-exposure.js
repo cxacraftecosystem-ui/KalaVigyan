@@ -4,10 +4,8 @@ BP.figure('fig-exposure', function (fig, kit) {
   if (!bar) return;
   var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
   var said = {
-    "breath": "Breath: mercury is highly toxic by inhalation; lead by its dust and fumes.",
-    "skin": "Skin: mercury is highly toxic by skin absorption.",
-    "clothes": "Clothes: in Bhutan's metal workshops, families were exposed through dust on clothing.",
-    "food": "Food: IS 9806 limits the lead and cadmium a ceramic ware may release."
+    "skin": "The thumb: the potters say the filling injures it, and in one account water was added to the paste to remove the risk; nothing is measured.",
+    "food": "The food: IS 9806 limits the lead and cadmium a ceramic ware may release; nothing is measured for Nizamabad."
   };
   bar.hidden = false;
   function rove(active) {
