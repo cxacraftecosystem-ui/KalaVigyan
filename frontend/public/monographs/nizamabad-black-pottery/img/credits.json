@@ -351,6 +351,20 @@
       "retrieved": "2026-12-09",
       "changes": "resized"
     },
+    "workshop-decorative-pot-band-close": {
+      "files": [
+        "workshop-decorative-pot-band-close-500.jpg",
+        "workshop-decorative-pot-band-close-960.jpg"
+      ],
+      "shows": "The silver band of a black pot close up: zigzag borders above and below, a rosette, leaves and a curved bud, 17 September 2026",
+      "author": "the Centre, IIT Kharagpur, 2026; piece by Vikash Prajapati",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1EdvNd3FgJS94gwli9eheVcp0I0HIsR9C/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "cropped from the full-size original to the band; resized"
+    },
     "workshop-decorative-pot-inlaid-band-vikash-prajapati": {
       "files": [
         "workshop-decorative-pot-inlaid-band-vikash-prajapati-500.jpg",
@@ -503,7 +517,7 @@
       "source": "https://drive.google.com/file/d/1kZ8HeGli9m6be9YX-0h0C-AzFBeMllVn/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 1:21.250 of the film's step 6 (carving and engraving, nakkashi); resized"
+      "changes": "frame at 1:21.250 of the film's step 6 (carving and engraving, nakkashi); cropped to the hands and the vase, leaving out the person; resized"
     },
     "workshop-film-clay-coated-matka-on-grass": {
       "files": [
@@ -545,7 +559,7 @@
       "source": "https://drive.google.com/file/d/1ZU-E7aUfG87iUO43b3c3eI_OZGI1AsaS/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:53.025 of the film's step 4 (kabiz coating); resized"
+      "changes": "frame at 0:53.025 of the film's step 4 (kabiz coating); cropped to the hands and the work, leaving out the person; resized"
     },
     "workshop-film-dropper-bottle-and-metal-on-plate": {
       "files": [
@@ -631,6 +645,20 @@
       "retrieved": "2026-12-09",
       "changes": "frame at 6:42.500 of the electric furnace film, step 3; resized"
     },
+    "workshop-film-electric-wheel-and-motor": {
+      "files": [
+        "workshop-film-electric-wheel-and-motor-500.jpg",
+        "workshop-film-electric-wheel-and-motor-960.jpg"
+      ],
+      "shows": "The workshop's electric wheel: a cone of clay spinning on its head, its switches, and the motor beneath, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
+      "licence": "IIT Kharagpur project documentation",
+      "licenceUrl": null,
+      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
+      "via": "the Centre's project Drive",
+      "retrieved": "2026-12-10",
+      "changes": "frame at 31:44.5 of the film's step 1 (soil refining, filtering and shaping); cropped to the wheel; resized"
+    },
     "workshop-film-elephant-money-bank-silvered": {
       "files": [
         "workshop-film-elephant-money-bank-silvered-500.jpg",
@@ -699,7 +727,7 @@
       "source": "https://drive.google.com/file/d/1jo37MUNWGt437fslF_H2fXPsPBzFUqrU/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:46.700 of the film's step 6 (carving, engraving, nakkashi, continued); resized"
+      "changes": "frame at 0:46.700 of the film's step 6 (carving, engraving, nakkashi, continued); cropped to the hands, the tool and the bottle, leaving out the person; resized"
     },
     "workshop-film-inlaid-vase-and-plain-bottle": {
       "files": [
@@ -827,33 +855,19 @@
       "retrieved": "2026-12-09",
       "changes": "frame at 0:03.275 of the natural furnace film, step 2; resized"
     },
-    "workshop-film-pot-held-in-cloth": {
+    "workshop-film-oil-rubbed-into-slipped-pot": {
       "files": [
-        "workshop-film-pot-held-in-cloth-500.jpg",
-        "workshop-film-pot-held-in-cloth-960.jpg"
+        "workshop-film-oil-rubbed-into-slipped-pot-500.jpg",
+        "workshop-film-oil-rubbed-into-slipped-pot-960.jpg"
       ],
-      "shows": "A potter holds a small unfired pot in a cloth beside the electric wheel, the workshop's poster behind him",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
+      "shows": "Hands rub mustard oil into a slipped brown pot, a cloth hanging below, September 2026",
+      "author": "the Centre's 2026 workshop film, IIT Kharagpur",
       "licence": "IIT Kharagpur project documentation",
       "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1HQuBp6aAPvrkSXd-U1VqIjNSsSbYGRq5/view",
+      "source": "https://drive.google.com/file/d/1WV-PuvjxAoixCdg-94NEEGvojuXvWUB-/view",
       "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 0:04.600 of the film's step 2 (trimming, surface smoothing, polishing); resized"
-    },
-    "workshop-film-potter-at-electric-wheel": {
-      "files": [
-        "workshop-film-potter-at-electric-wheel-500.jpg",
-        "workshop-film-potter-at-electric-wheel-960.jpg"
-      ],
-      "shows": "A potter seated at an electric wheel shapes a pot; small thrown pots stand on a board beside him",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1afrbITLAgAPJvegvqbvmGKHEAn24vUH0/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 10:39.425 of the film's step 1 (soil refining, filtering and shaping); cropped; resized"
+      "retrieved": "2026-12-10",
+      "changes": "frame at 0:14.3 of the film's step 5 (oil coating and polishing); cropped to the hands and the pot, leaving out the face; resized"
     },
     "workshop-film-pounding-in-small-mortar": {
       "files": [
@@ -925,20 +939,6 @@
       "retrieved": "2026-12-09",
       "changes": "frame at 0:03.550 of the film's step 8 (sealing the matka lid for smoke trapping); the same footage as the natural furnace film's step 4; resized"
     },
-    "workshop-film-shaping-top-of-clay-cone": {
-      "files": [
-        "workshop-film-shaping-top-of-clay-cone-500.jpg",
-        "workshop-film-shaping-top-of-clay-cone-960.jpg"
-      ],
-      "shows": "A potter's hands work the top of a tall cone of clay on the electric wheel; a bucket of water and clay trimmings beside it",
-      "author": "a still from the Centre's 2026 workshop film, IIT Kharagpur",
-      "licence": "IIT Kharagpur project documentation",
-      "licenceUrl": null,
-      "source": "https://drive.google.com/file/d/1wrKZJKzEwbJiCj_CVlu6aUcFB4gUjQNg/view",
-      "via": "the Centre's project Drive",
-      "retrieved": "2026-12-09",
-      "changes": "frame at 0:12.950 of the film's step 2 (trimming, surface smoothing, rubbing and polishing); cropped; resized"
-    },
     "workshop-film-silvery-granules-on-plate": {
       "files": [
         "workshop-film-silvery-granules-on-plate-500.jpg",
@@ -1007,7 +1007,7 @@
       "source": "https://drive.google.com/file/d/1BGknUAlhGZB4nTnd1U6ojPTbF9FBrfQc/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:26.475 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped; resized"
+      "changes": "frame at 0:26.475 of the film's step 9 (initiation of firing and covering with ceramic cloth); cropped to the fire, leaving out the person; resized"
     },
     "workshop-film-thrown-pots-on-stand": {
       "files": [
@@ -1049,7 +1049,7 @@
       "source": "https://drive.google.com/file/d/16Qtn7XOGivesBZz55BGwFGpMzvtjqpFR/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:13.900 of the film's step 2 (trimming and surface smoothing); resized"
+      "changes": "frame at 0:13.900 of the film's step 2 (trimming and surface smoothing); cropped to the hands and the work, leaving out the person; resized"
     },
     "workshop-film-vase-silvered-over-pattern": {
       "files": [
@@ -1077,7 +1077,7 @@
       "source": "https://drive.google.com/file/d/1ZonuN2jV8VHFwldvKYmUqN93bhL-XUTr/view",
       "via": "the Centre's project Drive",
       "retrieved": "2026-12-09",
-      "changes": "frame at 0:44.150 of the film's step 12 (cleaning the surfaces for the silver inlay); resized"
+      "changes": "frame at 0:44.150 of the film's step 12 (cleaning the surfaces for the silver inlay); cropped to the hands and the work, leaving out the person; resized"
     },
     "workshop-flower-vase-vikash-prajapati": {
       "files": [

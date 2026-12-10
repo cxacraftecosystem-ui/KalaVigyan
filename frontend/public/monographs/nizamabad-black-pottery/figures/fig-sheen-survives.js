@@ -5,9 +5,8 @@ BP.figure('fig-sheen-survives', function (fig, kit) {
   if (!input) return;
   var words = [
     'Rubbed and oiled, before the fire: the brown slip carries its gloss.',
-    'Out of the sealed fire: black, the gloss still on it.',
-    'Oiled and baked again after the smoke firing: black and glossy.',
-    'Hotter: no source measures where the sheen is lost.'
+    'Out of the sealed fire: black, and shining with no glaze, as the sources say.',
+    'Oiled and baked again after the smoke firing: a shine put on again, hatched.'
   ];
   input.addEventListener('input', function () {
     var at = String(input.value);
