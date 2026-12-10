@@ -6,6 +6,7 @@ Prepared by the pictures lane, 9 December 2026. Every file is in `img/` with its
 
 ## Read this first
 
+- **Credits, as stitched (integration lane, 10 December 2026).** The stitch writes "Photo:" before every author, so `img/credits.json` authors carry no prefix: film stills read "a still from the Centre's 2026 workshop film, IIT Kharagpur", the Centre's photographs "the Centre, IIT Kharagpur, 2026", with "; piece by …" where the Drive names the maker. The lines below give the credits as first written.
 - **Credits.** Film stills: "Still: the Centre's 2026 workshop film, IIT Kharagpur". The Centre's photographs: "Photo: the Centre, IIT Kharagpur, 2026", preceded by "Piece by …" only where the Drive's file name names the maker. The Field Repository's tool photographs carry the record's credit: "Photo: Deepak Prajapati, Vivek Kumar Prajapati, Vikash Prajapati, via Field Repository" (`author` holds the names). Each still's `changes` gives its frame time and the film it came from; `source` is that film's Drive address.
 - **No sampled frame shows an end card, logo or burned-in caption,** so nothing needed cropping for logos. They are phone clips, most of them portrait (1080×1920).
 - **Who is named.** No still names anyone. Two things the lead may use: (1) the two Debajyoti films' file names say "Deepak (Adding mustard oil on the pots for shining)" and "Deepak (Lead+Zinc+Mercury addition …)", so the oil and inlay-on-the-money-bank stills show the potter the file calls Deepak; (2) behind the potter at the wheel in step 2, the workshop poster carries a photograph that resembles him and, where his head does not hide it (1:37 and 1:56 of `Trimming, surface smoothing, polishing 2 continue.mp4`), the name "Vivek Prajapati"; in `workshop-film-pot-held-in-cloth` his head hides the name. The captions name neither; the lead decides.
@@ -148,6 +149,10 @@ Step 1 digs the pit; step 2 shows the empty matka set in it among dung cakes, th
 - **`workshop-film-electric-fired-pots-on-floor`** (`-500.jpg` 500×889, 31 KB; `-960.jpg` 960×1707, 85 KB). Pots from the electric kiln on the floor: black outsides, some with reddish-brown insides. Still: the Centre's 2026 workshop film, IIT Kharagpur; IIT Kharagpur project documentation, via the Centre's project Drive. Changes: frame at 2:27.600 of the electric furnace film, step 4; resized.
 
 Step 1 loads slipped pots and a steel bowl into an electric muffle kiln (its plate reads "Electroheat, Naskar"); step 2 is the control panel being switched on; step 3 the kiln running; step 4 unloading. **Step 4 shows a steel bowl of crumbled dung inside the kiln among the pots**: combustibles fired in the electric kiln (G15's saggar question). Its pots come out black outside, several reddish-brown inside. The controller frame reads 388 over 450 (no unit on the display); a page that states a temperature needs a fact.
+
+## The sound (Fig. 37, integration lane)
+
+- **`audio/fired-plate-struck-workshop-film.webm`** (Opus, mono, 5.8 KB) and **`.m4a`** (AAC, mono, 7.1 KB): one second, 1:38.40 to 1:39.40, of the film's step 12 (`Cleaning the surfaces for silver inlay work 12.mp4`, Drive https://drive.google.com/file/d/1ZonuN2jV8VHFwldvKYmUqN93bhL-XUTr/view), in which a man flicks a fired black plate with his finger five times. High-pass filtered at 600 Hz (the room's low hum), faded in and out, raised 13 dB. Its spectrogram shows five strikes, each a click and a few steady partials (about 2.7, 4.0, 5.2 and 6.3 kHz) decaying, and no moving formant bands: no voice. The clip is loaded only when the reader presses play (`preload="none"`), credited in the figure and in the data credits as the Centre's film. No Field Repository recording is played (the lead's decision).
 
 ## The storyboard's slots
 

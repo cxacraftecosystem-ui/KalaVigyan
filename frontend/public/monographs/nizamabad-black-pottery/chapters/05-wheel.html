@@ -1,6 +1,11 @@
 <section class="kv-ch" id="wheel" data-label="Wheel and kharad" data-rail="Wheel" aria-labelledby="wheel-h">
 <style>
 #fig-fourteen-steps .fig-credit, #fig-toolkit-grids .fig-credit { font: 400 var(--text-label)/1.4 var(--font-ui); color: var(--ink-2); }
+#fig-stone-to-electric .lt-keys { margin-block: var(--space-3); }
+#fig-stone-to-electric .lt-keys button { min-height: var(--target); min-width: var(--target); justify-content: center; }
+#fig-stone-to-electric .lt-keys[hidden] { display: none; }
+#fig-stone-to-electric .lt-dim { opacity: 0.2; }
+@media (prefers-reduced-motion: no-preference) { :root:not([data-reduced-motion="true"]) #fig-stone-to-electric [data-part] { transition: opacity var(--dur-state) var(--ease-out); } }
 #fig-fourteen-steps .fs-track { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 var(--space-3); padding: 0; list-style: none; }
 #fig-fourteen-steps .fs-track a { display: grid; place-items: center; min-width: var(--target); min-height: var(--target); border: 1px solid var(--rule-strong); border-radius: var(--radius-control); background: var(--raised); color: var(--ink-1); font: 600 var(--text-label)/1 var(--font-ui); font-variant-numeric: lining-nums tabular-nums; text-decoration: none; }
 #fig-fourteen-steps .fs-track a:hover { background: var(--sunk); }
@@ -146,7 +151,7 @@
 </div>
 
 <div class="spread">
-<figure class="kv-fig wide" id="fig-stone-to-electric" aria-labelledby="fig-stone-to-electric-t">
+<figure class="kv-fig wide" id="fig-stone-to-electric" data-script="/monographs/nizamabad-black-pottery/figures/fig-stone-to-electric.js" aria-labelledby="fig-stone-to-electric-t">
 <figcaption>
 <p class="fig-no">Fig. <b data-fig-no></b></p>
 <h3 class="chart-title" id="fig-stone-to-electric-t">A block of fired clay on a stone pivot, then a wheel with a motor</h3>
@@ -154,8 +159,9 @@
 </figcaption>
 <div class="fig-body"><div class="fig-dn">
 <div class="fig-drawing">
+<div class="fig-key lt-keys" role="toolbar" aria-label="Show then or now" hidden><button type="button" aria-pressed="true" data-v="all" data-say="The stone wheel of then beside the electric wheel of now.">Both</button><button type="button" aria-pressed="false" data-v="then" data-say="Then: a solid block of fired clay on a pivot set in stone, turned by hand.">Then</button><button type="button" aria-pressed="false" data-v="now" data-say="Now: an electric wheel, at the Centre’s 2026 workshop.">Now</button></div>
 <div class="se-panels">
-<div>
+<div data-part="then">
 <p class="se-h">Then: turned by hand</p>
 <svg viewBox="0 0 328 250" data-fit role="img" aria-labelledby="fig-stone-to-electric-st fig-stone-to-electric-sd"><title id="fig-stone-to-electric-st">The block wheel cut through, on its pivot</title><desc id="fig-stone-to-electric-sd">A solid block wheel of fired clay, with a socket carved underneath, rests on a pivot fixed to the floor on a stone. A lump of clay sits on top. The statement of case gives no sizes, so none are drawn to scale.</desc>
 <path class="se-ground" d="M10 214 H318"/>
@@ -173,7 +179,7 @@
 <text class="lab" x="24" y="244">drawn to no scale</text>
 </svg>
 </div>
-<div>
+<div data-part="now">
 <p class="se-h">Now: an electric wheel</p>
 <figure class="plate" id="pic-nbp-electric-wheel"><div class="ph"><img src="/monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-500.jpg" srcset="/monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-500.jpg 500w, /monographs/nizamabad-black-pottery/img/workshop-film-potter-at-electric-wheel-960.jpg 960w" sizes="(min-width: 768px) 300px, 100vw" width="960" height="1587" alt="A potter seated at an electric wheel shapes a pot; small thrown pots stand on a board beside him." loading="lazy" decoding="async"></div><figcaption><p class="cap">At the Centre’s workshop, every wheel in the film is electric.</p><p class="credit" data-credit="workshop-film-potter-at-electric-wheel"></p></figcaption></figure>
 </div>
