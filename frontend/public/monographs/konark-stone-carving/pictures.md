@@ -282,3 +282,7 @@ His name card is in the frame. A second named carver, Draupadi Gedi, is named by
 - **The Buddha head of 18 November** (`workshop-buddha-head-front-hands` and its companions) is credited "Photo: the Centre, IIT Kharagpur, 2026", with no maker named. A ring and a watch are not a record.
 - **The young carver's hands.** The two stills of the young carver's hands and foot are dropped. Her age is not recorded, and the page shows no one whose age is not known, not even in part.
 - **The film's maker.** The film stills' credit adds "filmed by Epictetus Photography", as the film's end card names it.
+
+## The lead's decision before release (2026-12-10)
+
+- **`workshop-film-two-carvers-hands-pale-block` deleted** (both files and its credit): review round 5 found that it shows a woman's bangled wrist, sari and lap, either the named woman or a young carver whose age is unrecorded. No chapter used it; an unused picture in a public folder is still published, so it goes.
