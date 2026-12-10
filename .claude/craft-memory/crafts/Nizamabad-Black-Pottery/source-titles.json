@@ -96,7 +96,9 @@
   "title": "Pottery Techniques in Peasant India"
  },
  "https://archive.org/stream/in.ernet.dli.2015.32152/2015.32152.Official-Report-Of-The-Calcutta-International-Exhibition-1883-84--Vol1_djvu.txt": {
-  "title": "Official Report of the Calcutta International Exhibition, 1883-84, Vol. I"
+  "title": "Official Report of the Calcutta International Exhibition, 1883-84, vols. I and II",
+  "byline": "Bengal Secretariat Press, Calcutta",
+  "year": 1885
  },
  "https://timesofindia.indiatimes.com/city/lucknow/azamgarhs-black-pottery-a-nine-year-journey-of-revival-through-gi-recognition-and-export-support/articleshow/133293289.cms": {
   "title": "Azamgarh’s black pottery: a nine-year journey of revival through GI recognition and exports"
@@ -379,7 +381,7 @@
  },
  "https://ijfsmr.com/index.php/files/article/download/43/43": {
   "title": "Seasonal Dynamics of Physico-Chemical Characteristics and Water Quality Index of the River Ghaghara at Azamgarh, Uttar Pradesh, India",
-  "byline": "Abhishek Singh and Dev Brat Mishra",
+  "byline": "Abhishek Singh and Dev Brat Mishra, International Journal of Frontier Science and Multidisciplinary Research",
   "year": 2026
  },
  "https://scientifictemper.com/index.php/tst/article/download/67/32": {
@@ -388,9 +390,9 @@
   "year": 2010
  },
  "https://archive.org/stream/in.ernet.dli.2015.206830/2015.206830.Dictionary-Of_djvu.txt": {
-  "title": "A Dictionary of the Economic Products of India, vol. V (Linum to Oyster)",
-  "byline": "George Watt",
-  "year": 1891
+  "title": "A Dictionary of the Economic Products of India, vols. II (Cabbage to Cyperus, 1889) and V (Linum to Oyster, 1891)",
+  "byline": "George Watt, Government of India",
+  "year": 1889
  },
  "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {
   "title": "A preliminary study of rotation velocity regulation in pottery wheel-throwing: fieldwork with Indian potters using the low-inertia kick-wheel",
@@ -403,5 +405,36 @@
   "byline": "Gandon, Nonaka, Endler, Coyle and Bootsma, PLOS ONE",
   "year": 2020,
   "href": "https://doi.org/10.1371/journal.pone.0239362"
+ },
+ "https://archive.org/details/DictionaryOfTheEconomicProductsOfIndia2": {
+  "title": "A Dictionary of the Economic Products of India, vols. II (Cabbage to Cyperus, 1889) and V (Linum to Oyster, 1891)",
+  "byline": "George Watt, Government of India",
+  "year": 1889
+ },
+ "https://archive.org/details/in.ernet.dli.2015.32153": {
+  "title": "Official Report of the Calcutta International Exhibition, 1883-84, vols. I and II",
+  "byline": "Bengal Secretariat Press, Calcutta",
+  "year": 1885
+ },
+ "https://journals.ansfoundation.org/index.php/jans/article/download/2535/1995": {
+  "title": "Assessment of Indian cooking practices and cookwares on nutritional security: A review",
+  "byline": "Sarthak Saxena and others, Journal of Applied and Natural Science, 13 (1)",
+  "year": 2021,
+  "href": "https://doi.org/10.31018/jans.v13i1.2535"
+ },
+ "https://archive.org/stream/imperialgazettee06greauoft/imperialgazettee06greauoft_djvu.txt": {
+  "title": "The Imperial Gazetteer of India, new edition, vol. VI: Argaon to Bardwan (Azamgarh District)",
+  "byline": "Clarendon Press, Oxford, for the Secretary of State for India in Council",
+  "year": 1908
+ },
+ "https://archive.org/stream/tribescastesofno03croo/tribescastesofno03croo_djvu.txt": {
+  "title": "The Tribes and Castes of the North-Western Provinces and Oudh, vol. III (Kumhar)",
+  "byline": "W. Crooke, Office of the Superintendent of Government Printing, Calcutta",
+  "year": 1896
+ },
+ "https://archive.org/stream/ArtsAndCraftsOfIndiaAndPakistan/Arts%20and%20crafts%20of%20India%20and%20Pakistan_djvu.txt": {
+  "title": "The Arts and Crafts of India and Pakistan",
+  "byline": "Shanti Swarup, D. B. Taraporevala Sons, Bombay",
+  "year": 1957
  }
 }

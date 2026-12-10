@@ -529,9 +529,9 @@
   "kind": "journal article",
   "grade": "A",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Peer-reviewed journal article (Journal of Applied and Natural Science, Applied and Natural Science Foundation)",
   "apart": false,
-  "byline": "S. Saxena and others",
+  "byline": "Sarthak Saxena and others, Journal of Applied and Natural Science, 13 (1)",
   "year": 2021
  },
  "https://law.resource.org/pub/in/bis/S02/is.9806.2001.pdf": {
@@ -808,27 +808,27 @@
  },
  "https://www.ijfmr.com/papers/2024/2/18045.pdf": {
   "kind": "journal article",
-  "grade": "A",
+  "grade": "B",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Paper in a general multidisciplinary journal outside DOAJ, Scopus and Web of Science: named-author scholarship, graded B as a conference paper is",
   "apart": false,
   "byline": "Farozan and Deepika Kumari, International Journal for Multidisciplinary Research",
   "year": 2024
  },
  "https://www.ijfmr.com/papers/2025/6/64118.pdf": {
   "kind": "journal article",
-  "grade": "A",
+  "grade": "B",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Paper in a general multidisciplinary journal outside DOAJ, Scopus and Web of Science: named-author scholarship, graded B as a conference paper is",
   "apart": false,
   "byline": "Vinod Wankar, K. Venkat Rao and Manoj Sharma, International Journal for Multidisciplinary Research",
   "year": 2025
  },
  "https://www.ijsdr.org/papers/IJSDR2406092.pdf": {
   "kind": "journal article",
-  "grade": "A",
+  "grade": "B",
   "group": "Scholarship",
-  "reason": "Journal article",
+  "reason": "Paper in a general multidisciplinary journal outside DOAJ, Scopus and Web of Science: named-author scholarship, graded B as a conference paper is",
   "apart": false,
   "byline": "LR Worchuirin Kazingmei, International Journal of Scientific Development and Research",
   "year": 2024
@@ -1571,11 +1571,11 @@
  },
  "https://ijfsmr.com/index.php/files/article/download/43/43": {
   "kind": "journal article",
-  "grade": "A",
-  "group": "Science",
-  "reason": "Peer-reviewed journal article",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "Paper in a general multidisciplinary journal outside DOAJ, Scopus and Web of Science: named-author scholarship, graded B as a conference paper is",
   "apart": false,
-  "byline": "Abhishek Singh and Dev Brat Mishra, IJFSMR",
+  "byline": "Abhishek Singh and Dev Brat Mishra, International Journal of Frontier Science and Multidisciplinary Research",
   "year": 2026
  },
  "https://scientifictemper.com/index.php/tst/article/download/67/32": {
@@ -1594,7 +1594,7 @@
   "reason": "Reference work by a named publisher",
   "apart": false,
   "byline": "George Watt, Government of India",
-  "year": 1891
+  "year": 1889
  },
  "https://amu.hal.science/hal-03475151v1/file/Gandon%20Rotation%20Speed.pdf": {
   "kind": "journal article",
@@ -1613,5 +1613,32 @@
   "apart": false,
   "byline": "Enora Gandon, Tetsushi Nonaka, John A. Endler, Thelma Coyle and Reinoud J. Bootsma, PLOS ONE",
   "year": 2020
+ },
+ "https://archive.org/stream/imperialgazettee06greauoft/imperialgazettee06greauoft_djvu.txt": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "The Government of India's imperial gazetteer, published under the authority of the Secretary of State",
+  "apart": false,
+  "byline": "Clarendon Press, Oxford, for the Secretary of State for India in Council",
+  "year": 1908
+ },
+ "https://archive.org/stream/tribescastesofno03croo/tribescastesofno03croo_djvu.txt": {
+  "kind": "government record",
+  "grade": "B",
+  "group": "Government records",
+  "reason": "A government ethnographic survey printed by the Superintendent of Government Printing",
+  "apart": false,
+  "byline": "W. Crooke, Office of the Superintendent of Government Printing, Calcutta",
+  "year": 1896
+ },
+ "https://archive.org/stream/ArtsAndCraftsOfIndiaAndPakistan/Arts%20and%20crafts%20of%20India%20and%20Pakistan_djvu.txt": {
+  "kind": "scholarly book",
+  "grade": "B",
+  "group": "Scholarship",
+  "reason": "A book by a named author from a named publisher; the archive copy is the Central Archaeological Library's",
+  "apart": false,
+  "byline": "Shanti Swarup, D. B. Taraporevala Sons, Bombay",
+  "year": 1957
  }
 }

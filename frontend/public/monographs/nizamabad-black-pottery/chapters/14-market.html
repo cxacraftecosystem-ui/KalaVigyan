@@ -37,6 +37,7 @@
 #fig-price-ruler .pr-three { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 #fig-price-ruler .pr-three > svg { width: 100%; height: auto; max-width: 440px; margin-inline: auto; display: block; }
 #fig-price-ruler .pr-card { fill: #ECEAE3; }
+@media (max-width: 639px) { #fig-price-ruler .ax.pr-minor { display: none; } }
 #fig-price-ruler .pr-ink { fill: var(--dye-nbp-black); }
 #fig-price-ruler .pr-guide { stroke: var(--chart-grid); stroke-width: 1px; vector-effect: non-scaling-stroke; }
 #fig-price-ruler .pr-range { fill: var(--chart-series); }
@@ -196,9 +197,9 @@
 <rect class="band" x="259.4" y="178.0" width="45.4" height="12"/>
 <line class="ax-l" x1="184" y1="202" x2="318" y2="202"/>
 <line class="ax-l" x1="184.0" y1="202" x2="184.0" y2="207"/><text class="ax" x="184.0" y="220" text-anchor="middle">50</text>
-<line class="ax-l" x1="206.7" y1="202" x2="206.7" y2="207"/><text class="ax" x="206.7" y="220" text-anchor="middle">100</text>
+<line class="ax-l" x1="206.7" y1="202" x2="206.7" y2="207"/><text class="ax pr-minor" x="206.7" y="220" text-anchor="middle">100</text>
 <line class="ax-l" x1="229.4" y1="202" x2="229.4" y2="207"/><text class="ax" x="229.4" y="220" text-anchor="middle">200</text>
-<line class="ax-l" x1="259.4" y1="202" x2="259.4" y2="207"/><text class="ax" x="259.4" y="220" text-anchor="middle">500</text>
+<line class="ax-l" x1="259.4" y1="202" x2="259.4" y2="207"/><text class="ax pr-minor" x="259.4" y="220" text-anchor="middle">500</text>
 <line class="ax-l" x1="304.7" y1="202" x2="304.7" y2="207"/><text class="ax" x="304.7" y="220" text-anchor="middle">2,000</text>
 </svg>
 <svg class="pr-rows" viewBox="0 0 328 228" data-fit role="img" aria-labelledby="fig-price-ruler-at fig-price-ruler-ad"><title id="fig-price-ruler-at">Then, in annas</title><desc id="fig-price-ruler-ad">hukka, 1888: 4; small flower vase, 1883–84: 5; covered cup, 1888: 6; 2 milk jugs, 1895: 7; flower vase, 1888, 1895: 10; large teapot, 1883–84: 12.</desc>
