@@ -77,7 +77,8 @@
   #fig-who-checks .wc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-5); }
 }
 @media (min-width: 1200px) {
-  #fig-gi-459 .gi-ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--space-6); }
+  #fig-gi-459 .gi-ledger { display: block; columns: 2 22rem; column-gap: var(--space-6); column-rule: 1px solid var(--rule); }
+  #fig-gi-459 .gi-ledger > li { break-inside: avoid; }
   #fig-schemes .sc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media print { #market .fig-key, #fig-price-ruler .pr-slide, #fig-who-checks .wc-list { display: none; } #fig-roads-to-buyers .era-then, #fig-roads-to-buyers .era-now { opacity: 1; } }
