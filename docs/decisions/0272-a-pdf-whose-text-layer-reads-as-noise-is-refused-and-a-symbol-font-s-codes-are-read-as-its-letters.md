@@ -8,7 +8,8 @@ layer that still reads as noise is refused, `PARSE_FAILED`, with a detail saying
 extraction engine is added.
 
 Date: 2026-12-04. Status: accepted (the lead's lane brief `fix/pdf-garbled-text`, 2026-12-04, on the
-research lanes' finding that day). It amends [decision 0007](0007-web-search-and-fetcher.md) (what the
+research lanes' finding that day; its pypdf floor superseded by
+[decision 0280](0280-every-package-moves-to-its-latest-release-the-reader-measured-on-cited-sources-first.md)). It amends [decision 0007](0007-web-search-and-fetcher.md) (what the
 fetcher returns for a PDF) and [decision 0260](0260-research-reads-more-and-readers-see-more-the-research-and-source-limits-are-lifted.md)
 (a supplied PDF's text). The contracts are `docs/contracts/research.md` (the fetcher),
 `docs/contracts/knowledge-writes.md` (a supplied source's file) and `docs/contracts/curation.md`
