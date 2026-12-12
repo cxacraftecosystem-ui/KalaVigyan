@@ -49,6 +49,7 @@ __all__ = [
     "read_sources",
     "read_title",
     "stored_source",
+    "unrecorded_fetcher",
 ]
 
 PROPOSAL_ADAPTER = "proposal"
@@ -75,6 +76,12 @@ class _Fetched:
 async def proposal_fetcher() -> AsyncIterator[Fetcher]:
     async with httpx.AsyncClient() as client:
         yield FetcherClient(get_settings().fetcher_url, client, record=web_fetch_recorder(session_scope))
+
+
+@asynccontextmanager
+async def unrecorded_fetcher() -> AsyncIterator[Fetcher]:
+    async with httpx.AsyncClient() as client:
+        yield FetcherClient(get_settings().fetcher_url, client)
 
 
 @asynccontextmanager
