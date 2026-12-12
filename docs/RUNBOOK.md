@@ -116,7 +116,10 @@ reader does, so the run compares it whole; a rest route that fails for the curre
 named (decision 0223). The run's global setup (`e2e/parity/paritySetup.ts`) lists the pages that
 borrow once, before the tests load, so each page that places a borrowed component (and one page of
 each kind that places none) is a test of its own at every width, of at most 10 minutes, and one
-slow page cannot hold the others. Every step on a page is bounded and named
+slow page cannot hold the others. A craft served as its built page (decision 0257) draws its own
+markup and not its document's components, so, like Kutch Ajrakh's authored page, it is listed as
+placing none (`servedAsBuilt` in `e2e/parity/parityBorrowed.ts`, over the folders `next.config.ts`
+rewrites). Every step on a page is bounded and named
 (`e2e/parity/parityVisit.ts`): opening it, each component's drawing check, each comparison and each
 chapter within a minute, its readiness within 75 s, and the scroll through it one screen a step,
 each within 15 s, all within 60 s and at most 400 screens. A page that stalls fails its own test

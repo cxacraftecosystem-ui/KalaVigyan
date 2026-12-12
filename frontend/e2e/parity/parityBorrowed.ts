@@ -1,6 +1,8 @@
 import type { APIRequestContext } from "@playwright/test";
 
+import { builtMonographFolder } from "../../lib/builtMonographs";
 import { COMPONENT_HOMES, type HomeRecord } from "../../lib/componentHomes";
+import { builtMonographs } from "../../next.config";
 import { isPreview, PRODUCTION_ORIGIN } from "../production/preview";
 
 export type SubjectKind = "craft" | "family" | "category";
@@ -15,6 +17,7 @@ const STRUCTURE_KIND = "answer_block";
 const CATALOGUE_PATH = "/api/crafts/catalogue";
 const FETCHES_AT_ONCE = 3;
 const RETRY_WAITS_MS = [2000, 5000, 15000, 30000, 60000];
+const BUILT_PAGES: readonly string[] = builtMonographs();
 
 type DocumentBody = { subjectKind?: string; subjectSlug?: string; shell?: string | null; content?: { components?: DocumentComponent[] } };
 
@@ -26,7 +29,11 @@ export function subjectPath(subject: SubjectKind, slug: string): string {
   return subject === "category" ? `/categories/${slug}` : `/crafts/${slug}`;
 }
 
-export function subjectPage(body: DocumentBody, asked: "craft" | "category", slug: string): SubjectPage | null {
+export function servedAsBuilt(asked: "craft" | "category", slug: string, built: readonly string[] = BUILT_PAGES): boolean {
+  return asked === "craft" && built.includes(builtMonographFolder(slug));
+}
+
+export function subjectPage(body: DocumentBody, asked: "craft" | "category", slug: string, built: readonly string[] = BUILT_PAGES): SubjectPage | null {
   const components = body.content?.components ?? [];
   const kind = body.subjectKind;
   if (kind !== "craft" && kind !== "family" && kind !== "category") return null;
@@ -36,7 +43,7 @@ export function subjectPage(body: DocumentBody, asked: "craft" | "category", slu
     slug,
     subject,
     curated: components.some((component) => component.kind === STRUCTURE_KIND),
-    authored: typeof body.shell === "string",
+    authored: typeof body.shell === "string" || servedAsBuilt(asked, slug, built),
     components: components.map((component) => ({ label: component.label, kind: component.kind, subjects: component.subjects ?? [] }))
   };
 }
