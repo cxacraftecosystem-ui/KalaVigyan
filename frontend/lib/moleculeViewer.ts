@@ -11,12 +11,12 @@ export type MoleculeScene = {
   dispose: () => void;
 };
 export type MoleculeViewer = { show: (element: HTMLElement, sdf: string) => MoleculeScene | null };
-export type SceneViewer = Pick<GLViewer, "rotate" | "zoom" | "spin" | "getCanvas" | "clear">;
+export type SceneViewer = Pick<GLViewer, "rotate" | "zoom" | "spin" | "getCanvas" | "clear" | "destroy">;
 export type HeldListener = { target: EventTarget; type: string; listener: EventListenerOrEventListenerObject; options: boolean | EventListenerOptions | undefined };
 type Adding = EventTarget["addEventListener"];
 
 export const MOLECULE_STYLE = { stick: { radius: 0.14 }, sphere: { scale: 0.24 } } as const;
-export const VIEWER_SPEC = { backgroundAlpha: 0, antialias: true } as const;
+export const VIEWER_SPEC = { backgroundAlpha: 0, antialias: true, autoDestroy: false } as const;
 export const TURN_AXIS = "y";
 export const TILT_AXIS = "x";
 export const TURN_DEGREES_PER_SECOND = 15;
@@ -90,6 +90,7 @@ export function moleculeScene(viewer: SceneViewer, element: HTMLElement, held: r
       viewer.spin(false);
       const canvas = viewer.getCanvas();
       viewer.clear();
+      viewer.destroy();
       release(canvas);
       releaseListeners(held);
       element.replaceChildren();
