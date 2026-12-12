@@ -21,7 +21,7 @@ __all__ = [
 VECTOR_TWIN_SIMILARITY = 0.97
 TWIN_STEM_OVERLAP = 0.8
 NOVELTY_JUDGE_SIMILARITY = 0.75
-NEGATION = re.compile(r"\b(?:not|no|never|none|nor|neither|without|cannot)\b|n't\b", re.IGNORECASE)
+NEGATION = re.compile(r"\b(?:not|no(?!\.\s*\d)|never|none|nor|neither|without|cannot)\b|n't\b", re.IGNORECASE)
 
 
 @dataclass(frozen=True)

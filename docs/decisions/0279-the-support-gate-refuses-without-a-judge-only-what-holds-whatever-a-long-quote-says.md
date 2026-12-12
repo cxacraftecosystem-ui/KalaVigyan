@@ -68,5 +68,9 @@ items 2 and 3 and its consequence on extra quotes. The contract is
 - A fact attributing its words to a person its source quotes but does not name in its record is
   still not stated unless a quote names that person.
 - The bulk re-check and the coverage job can run under a cap of a few dollars.
+- The Kutch Ajrakh dry run after this release (164 facts, USD 0.43, 147 stated) still refused one fact in
+  code as adding a negation: the counter shared with the answer checks and the duplicate gate
+  (`research/gate_thrift.NEGATION`) read the abbreviation in "Geographical Indications Journal No. 188"
+  as the word "no". "No." followed by a number is not a negation; "no 3-day wait" still is.
 - The gate stays OFF for every origin until this release serves; then HOLD, and the bulk re-check
   with `--write`.
