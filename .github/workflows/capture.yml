@@ -26,7 +26,7 @@ permissions:
 jobs:
   capture:
     name: Capture pages and the master board at 360, 834, 1440 and 1920 in light and dark, and in high contrast at 360
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan' && !inputs.figure
+    if: github.repository == 'craftecosystem-ui/KalaVigyan' && !inputs.figure
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     concurrency:
@@ -76,7 +76,7 @@ jobs:
 
   audit:
     name: Lighthouse and axe at 360 and 1440 within the budgets
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan' && inputs.audit && !inputs.figure
+    if: github.repository == 'craftecosystem-ui/KalaVigyan' && inputs.audit && !inputs.figure
     runs-on: ubuntu-26.04
     timeout-minutes: 60
     defaults:
@@ -137,7 +137,7 @@ jobs:
 
   figure:
     name: Capture Kutch Ajrakh's ground figure into the approved page and check it reads and measures as the React page
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan' && inputs.figure
+    if: github.repository == 'craftecosystem-ui/KalaVigyan' && inputs.figure
     runs-on: ubuntu-26.04
     timeout-minutes: 45
     concurrency:

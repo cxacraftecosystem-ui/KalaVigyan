@@ -20,7 +20,7 @@ __all__ = [
     "refuse_ahead_of_api",
 ]
 
-REPOSITORY = "cxacraftecosystem-ui/KalaVigyan"
+REPOSITORY = "craftecosystem-ui/KalaVigyan"
 GITHUB_API = "https://api.github.com"
 API_WORKFLOW = "backend-checks.yml"
 MAIN = "main"

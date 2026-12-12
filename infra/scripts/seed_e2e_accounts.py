@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 REGION = "ap-south-1"
-REPO = "cxacraftecosystem-ui/KalaVigyan"
+REPO = "craftecosystem-ui/KalaVigyan"
 GITHUB_USER = "ankits1802"
 PARAMETER_PATH = "/kalavigyan/e2e"
 ACCOUNTS = {

@@ -16,7 +16,7 @@ concurrency:
 jobs:
   evaluate:
     name: Score the live gate judges and the SUPPORT gate on the labelled cases
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 20
     env:

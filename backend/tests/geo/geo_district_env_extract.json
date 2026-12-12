@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "about": "Rows the Geo ETL wrote, as production holds them, each dataset from the latest of these runs that holds its rows: every row of district 449 (Kachchh) but SoilGrids below 0-5cm, the monthly rows and the yearly rows of CHIRPS, GHCN CAMS and Hansen, keeping the CHIRPS annual_precipitation and GHCN CAMS annual_mean_temperature yearly DISTRICT_MEAN series the craft page draws; and the SoilGrids phh2o 0-5cm DISTRICT_MEAN of the eight other districts the layer golden draws. Read from the runs' geo-district-env artifacts, downloaded on 2026-11-23: the District-Stats CSV files with Python's csv module and the geology rows from district_geology.parquet. Values are the CSV's; the database keeps 6 decimals (DistrictEnvValue.value and DistrictGeology.areaShare), which backend/tests/geo/golden_region.py applies. A row's method is its index in methods.",
   "downloaded": "2026-11-23",
-  "repository": "cxacraftecosystem-ui/KalaVigyan",
+  "repository": "craftecosystem-ui/KalaVigyan",
   "workflow": "Geo ETL",
   "artifact": "geo-district-env",
   "runs": [

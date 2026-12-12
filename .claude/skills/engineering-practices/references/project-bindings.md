@@ -282,7 +282,7 @@ Git. `main` is what ships; a round integrates on its own `round<N>` branch, its 
 requests into it, and the round merges into `main` (Backend checks and the README check run on
 pushes to `main` and the round branches). Commits are authored and committed as ankits1802
 (`ankits1802@gmail.com`) with no co-author trailers. Agents do not commit or push unless the
-owner asks. Only a push to `main` of `cxacraftecosystem-ui/KalaVigyan` (remote `deploy`) deploys:
+owner asks. Only a push to `main` of `craftecosystem-ui/KalaVigyan` (remote `deploy`) deploys:
 Backend checks, then Deploy backend; the web app is built from that `main` through the Vercel
 deploy hook (`docs/contracts/infra.md`), never from Vercel's Git link.
 `ankits1802/science-behind-craft` (remote `origin`) is a mirror and deploys nothing. Text is

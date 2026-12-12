@@ -9,7 +9,7 @@ from app.services.web_build_gate import ApiNotLive, GitHubCommits, refuse_ahead_
 
 LIVE = "1ab422fe" + "0" * 32
 LATER_API = "45ce9a17" + "1" * 32
-RUNS = "/repos/cxacraftecosystem-ui/KalaVigyan/actions/workflows/backend-checks.yml/runs"
+RUNS = "/repos/craftecosystem-ui/KalaVigyan/actions/workflows/backend-checks.yml/runs"
 
 
 def github(answer: Callable[[httpx.Request], httpx.Response], sent: list[httpx.Request]) -> GitHubCommits:
@@ -42,7 +42,7 @@ async def test_the_newest_backend_checks_run_on_a_main_push_names_the_api_main_n
 async def test_the_comparison_asks_whether_the_live_release_holds_that_commit() -> None:
     sent: list[httpx.Request] = []
     assert await github(runs_then("ahead"), sent).includes(LIVE, LATER_API) is True
-    assert sent[0].url.path == f"/repos/cxacraftecosystem-ui/KalaVigyan/compare/{LATER_API}...{LIVE}"
+    assert sent[0].url.path == f"/repos/craftecosystem-ui/KalaVigyan/compare/{LATER_API}...{LIVE}"
     assert await github(runs_then("identical"), []).includes(LIVE, LATER_API) is True
     assert await github(runs_then("behind"), []).includes(LIVE, LATER_API) is False
     assert await github(runs_then("diverged"), []).includes(LIVE, LATER_API) is False

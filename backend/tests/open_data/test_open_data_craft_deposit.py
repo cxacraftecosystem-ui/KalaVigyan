@@ -34,7 +34,7 @@ def test_the_craft_s_metadata_adds_its_name_and_monograph_and_keeps_the_creator_
     assert [(item["identifier"], item["relation"]) for item in CRAFT_METADATA["related_identifiers"]] == [
         ("https://kalavigyan.example/data", "isDocumentedBy"),
         (PAGE, "isDocumentedBy"),
-        ("https://github.com/cxacraftecosystem-ui/KalaVigyan", "isSupplementedBy"),
+        ("https://github.com/craftecosystem-ui/KalaVigyan", "isSupplementedBy"),
     ]
     assert CRAFT_METADATA["description"].startswith(
         "<p>The slice of KalaVigyan&#x27;s knowledge about Kutch Ajrakh"

@@ -2,7 +2,7 @@
 
 Do this once per machine. The same steps let a contributor run it on their own machine, under their own accounts.
 
-1. **Install** Git, the GitHub CLI (`gh`), Node.js and Claude Code. Clone `cxacraftecosystem-ui/KalaVigyan`. The script expects it at `C:\dev\IIT\science-behind-craft`; pass `-Repo` otherwise.
+1. **Install** Git, the GitHub CLI (`gh`), Node.js and Claude Code. Clone `craftecosystem-ui/KalaVigyan`. The script expects it at `C:\dev\IIT\science-behind-craft`; pass `-Repo` otherwise.
 2. **Sign in to Claude Code** with the account that will run the nights (the owner's nightly machine uses its own account): run `claude`, then `/login`.
 3. **Add the KalaVigyan MCP server and sign in once.** Run:
 

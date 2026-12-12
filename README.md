@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/cxacraftecosystem-ui/KalaVigyan/actions/workflows/backend-checks.yml/badge.svg?branch=main" alt="Backend checks">
-  <img src="https://github.com/cxacraftecosystem-ui/KalaVigyan/actions/workflows/frontend-checks.yml/badge.svg?branch=main" alt="Frontend checks">
-  <img src="https://github.com/cxacraftecosystem-ui/KalaVigyan/actions/workflows/hygiene.yml/badge.svg?branch=main" alt="Hygiene">
-  <img src="https://github.com/cxacraftecosystem-ui/KalaVigyan/actions/workflows/readme-check.yml/badge.svg?branch=main" alt="README check">
+  <img src="https://github.com/craftecosystem-ui/KalaVigyan/actions/workflows/backend-checks.yml/badge.svg?branch=main" alt="Backend checks">
+  <img src="https://github.com/craftecosystem-ui/KalaVigyan/actions/workflows/frontend-checks.yml/badge.svg?branch=main" alt="Frontend checks">
+  <img src="https://github.com/craftecosystem-ui/KalaVigyan/actions/workflows/hygiene.yml/badge.svg?branch=main" alt="Hygiene">
+  <img src="https://github.com/craftecosystem-ui/KalaVigyan/actions/workflows/readme-check.yml/badge.svg?branch=main" alt="README check">
 </p>
 
 **KalaVigyan** is a research platform on Indian crafts and the science behind them, built by the

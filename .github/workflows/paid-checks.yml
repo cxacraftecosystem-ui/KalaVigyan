@@ -43,7 +43,7 @@ concurrency:
 jobs:
   check:
     name: Make the chosen narrations, music bed, Gemini image, voice reading, agent turn and Gemini clip on the box and keep each reply
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     env:

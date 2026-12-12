@@ -19,7 +19,7 @@ concurrency:
 jobs:
   generate:
     name: Write a question for each sampled published fact on the box and keep the set
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 150
     env:

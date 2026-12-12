@@ -35,7 +35,7 @@ PUBLISHER = "Zenodo"
 LICENCE_ID = "CC-BY-4.0"
 LICENCE_NAME = "Creative Commons Attribution 4.0 International"
 LICENCE_URL = "https://creativecommons.org/licenses/by/4.0/"
-CODE_URL = "https://github.com/cxacraftecosystem-ui/KalaVigyan"
+CODE_URL = "https://github.com/craftecosystem-ui/KalaVigyan"
 DATA_PATH = "/data"
 SUMMARY = (
     "Cited facts about India's crafts and the science behind them, with the sources they rest on and where "

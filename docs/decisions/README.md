@@ -324,6 +324,7 @@ flowchart LR
 | [0279](0279-the-support-gate-refuses-without-a-judge-only-what-holds-whatever-a-long-quote-says.md) | The SUPPORT gate refuses without a judge only what holds whatever a long quote says, labels each quote with its authors and publisher, and its judges ask for a bounded reply | · |
 | [0280](0280-every-package-moves-to-its-latest-release-the-reader-measured-on-cited-sources-first.md) | Every package moves to its latest release, the reader measured on cited sources first | · |
 | [0281](0281-a-gate-trial-runs-trial-facts-through-the-proposal-gates-read-only-its-judges-answered-from-a-file.md) | A gate trial runs trial facts through the proposal gates read-only, its judges answered from a file | · |
+| [0282](0282-kalavigyan-moves-to-craftecosystem-ui-and-the-deploy-roles-trust-its-new-subject.md) | KalaVigyan moves to craftecosystem-ui, and the deploy roles trust its new subject | · |
 
 ## How this document is kept true
 

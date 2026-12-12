@@ -20,7 +20,7 @@ concurrency:
 jobs:
   client:
     name: Register, sign in with PKCE, list the tools and call one against production
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     defaults:
@@ -93,7 +93,7 @@ jobs:
     name: Open or close the MCP client issue
     needs: client
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' &&
       (needs.client.result == 'success' || needs.client.result == 'failure')
     runs-on: ubuntu-26.04
     timeout-minutes: 5
