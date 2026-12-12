@@ -21,7 +21,7 @@ concurrency:
 jobs:
   evaluate:
     name: Score live retrieval on the hand-written and generated questions
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 75
     outputs:
@@ -171,7 +171,7 @@ jobs:
     name: Open or close the retrieval floor issue
     needs: evaluate
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' &&
       (needs.evaluate.result == 'success' || needs.evaluate.result == 'failure')
     runs-on: ubuntu-26.04
     timeout-minutes: 5

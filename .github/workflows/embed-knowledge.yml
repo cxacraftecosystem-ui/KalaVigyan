@@ -19,7 +19,7 @@ concurrency:
 jobs:
   embed:
     name: Renew every claim, passage and craft vector on the box
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 75
     env:

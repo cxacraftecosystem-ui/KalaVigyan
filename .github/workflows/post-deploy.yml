@@ -39,7 +39,7 @@ env:
 jobs:
   served:
     name: Production serves the pushed commit
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' && !inputs.base_url
+    if: github.repository == 'craftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' && !inputs.base_url
     runs-on: ubuntu-26.04
     timeout-minutes: 50
     permissions:
@@ -137,7 +137,7 @@ jobs:
     name: Key pages and the public MCP tools answer
     needs: served
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' &&
       (github.event_name != 'schedule' || github.event.schedule == '17 3 * * *') &&
       (needs.served.result == 'skipped' || needs.served.outputs.mode == 'latest' || needs.served.outputs.verdict == 'served')
     runs-on: ubuntu-26.04
@@ -206,7 +206,7 @@ jobs:
     name: Open or close the production issues
     needs: [served, pages]
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' && !inputs.base_url
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' && github.event_name != 'pull_request' && !inputs.base_url
     runs-on: ubuntu-26.04
     timeout-minutes: 5
     permissions:
@@ -317,7 +317,7 @@ jobs:
     name: A Professor's MCP fact reaches a signed-out reader, then is retracted
     needs: [served, pages]
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' &&
       github.event_name == 'workflow_run' && needs.served.outputs.verdict == 'served'
     runs-on: ubuntu-26.04
     timeout-minutes: 25

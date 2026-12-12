@@ -28,7 +28,7 @@ jobs:
   served:
     name: Wait until production serves the deployed commit
     if: >-
-      github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      github.repository == 'craftecosystem-ui/KalaVigyan' &&
       github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-26.04
     timeout-minutes: 50
@@ -76,7 +76,7 @@ jobs:
     name: Compare the React monograph and every borrowed component with the approved page
     needs: served
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' &&
       (github.event_name == 'workflow_dispatch' || (needs.served.outputs.built == 'success' && needs.served.outputs.reached == 'yes'))
     runs-on: ubuntu-26.04
     timeout-minutes: 60

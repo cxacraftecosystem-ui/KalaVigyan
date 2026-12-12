@@ -72,7 +72,7 @@ def test_the_metadata_names_the_centre_the_licence_the_site_and_the_code() -> No
     related = {item["identifier"]: item["relation"] for item in METADATA["related_identifiers"]}
     assert related == {
         "https://kalavigyan.example/data": "isDocumentedBy",
-        "https://github.com/cxacraftecosystem-ui/KalaVigyan": "isSupplementedBy",
+        "https://github.com/craftecosystem-ui/KalaVigyan": "isSupplementedBy",
     }
 
 
