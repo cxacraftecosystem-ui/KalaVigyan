@@ -549,7 +549,7 @@ How the sandbox applies the rules:
   PDF whose text layer reads as noise (`research/legible_text.legible_text`, decision 0272), its detail
   saying its fonts map letters to other glyphs, after a symbol font's codes U+F020 to U+F0FF are read as
   their Windows-1252 characters where that makes it text. A font's `/Differences` name its glyphs over
-  the encoding built into its program (pypdf 7.2.0).
+  the encoding built into its program (pypdf 7.3.1).
 
 ### Retrieved text is untrusted (`research/untrusted.py`)
 

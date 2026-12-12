@@ -4,7 +4,7 @@ Live research searches the web through SearXNG on the box, with Brave as the fal
 pages only through a separate fetcher sandbox. The sandbox reads https only, pins addresses, checks
 redirects and robots.txt, caps size and time, and returns extracted text marked untrusted.
 
-Date: 2026-11-16. Status: accepted.
+Date: 2026-11-16. Status: accepted; the versions of item 13 superseded by [0280](0280-every-package-moves-to-its-latest-release-the-reader-measured-on-cited-sources-first.md).
 
 | For | Read |
 |---|---|

@@ -16,7 +16,7 @@ import { CONFORMER_MAX_BYTES, conformerSdf, fetchConformer, MOLFILE_VERSIONS } f
 import { MOLECULE_CONFORMER_PATH } from "@/lib/explainerMatter";
 import type { SectionView } from "@/lib/explainerState";
 import { blockCitations, blockSentences, blockSourceIds, explainerSourceNumbers } from "@/lib/explainerView";
-import { moleculeScene, SPIN_SPEED, TURN_DEGREES_PER_SECOND, type SceneViewer } from "@/lib/moleculeViewer";
+import { moleculeScene, SPIN_SPEED, TURN_DEGREES_PER_SECOND, VIEWER_SPEC, type SceneViewer } from "@/lib/moleculeViewer";
 import { materialRoleText } from "@/lib/processView";
 import {
   carriedKeys,
@@ -221,7 +221,8 @@ test("keyboard readers turn, tilt and zoom a molecule with buttons that drive th
     rotate: (...args: unknown[]) => calls.push(["rotate", ...args]),
     zoom: (...args: unknown[]) => calls.push(["zoom", ...args]),
     getCanvas: () => null,
-    clear: () => undefined
+    clear: () => undefined,
+    destroy: () => undefined
   } as unknown as SceneViewer;
   const scene = moleculeScene(viewer, {} as HTMLElement);
   for (const { move } of MOLECULE_MOVES) moveMolecule(scene, move, false);
@@ -245,6 +246,10 @@ test("keyboard readers turn, tilt and zoom a molecule with buttons that drive th
   expect(/<button[^>]*data-testid="molecule-turn"[^>]*>/.exec(paused)?.[0]).toContain('aria-pressed="false"');
 });
 
+test("a scene alone ends its viewer: 3Dmol.js does not destroy it on removal, and dispose does", () => {
+  expect(VIEWER_SPEC.autoDestroy).toBe(false);
+});
+
 test("a molecule turns slowly once in view and holds still under the pointer, in focus, while explored, paused or under either switch", () => {
   const free = { exploring: false, hovered: false, focused: false };
   expect(moleculeTurns(true, true, true, free)).toBe(true);
@@ -255,7 +260,7 @@ test("a molecule turns slowly once in view and holds still under the pointer, in
   expect(moleculeTurns(true, true, true, { ...free, focused: true })).toBe(false);
   expect(moleculeTurns(true, true, true, { ...free, exploring: true })).toBe(false);
   const calls: unknown[][] = [];
-  const viewer = { rotate: () => undefined, zoom: () => undefined, spin: (...args: unknown[]) => calls.push(["spin", ...args]), getCanvas: () => ({ getContext: () => null }), clear: () => undefined } as unknown as SceneViewer;
+  const viewer = { rotate: () => undefined, zoom: () => undefined, spin: (...args: unknown[]) => calls.push(["spin", ...args]), getCanvas: () => ({ getContext: () => null }), clear: () => undefined, destroy: () => calls.push(["destroy"]) } as unknown as SceneViewer;
   const scene = moleculeScene(viewer, { replaceChildren: () => undefined } as unknown as HTMLElement);
   scene.spin(true);
   scene.spin(false);
@@ -263,7 +268,8 @@ test("a molecule turns slowly once in view and holds still under the pointer, in
   expect(calls).toEqual([
     ["spin", "y", 0.375],
     ["spin", false, 0.375],
-    ["spin", false]
+    ["spin", false],
+    ["destroy"]
   ]);
   expect(SPIN_SPEED * 40).toBe(TURN_DEGREES_PER_SECOND);
   expect(TURN_DEGREES_PER_SECOND).toBe(15);

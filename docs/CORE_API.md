@@ -232,7 +232,8 @@ sources), the `EXPERTS_DIFFER` evidence signal, `processView.materialRoleText(ro
 label for a material's role and kind), `explainerView.blockSourceIds` (citation sources, then
 sources a block cites directly), `lib/conformer` (`conformerSdf`, `fetchConformer`: the conformer
 route, checked as the PubChem adapter checks it), `lib/moleculeViewer` (the one 3Dmol.js
-adapter: `webglAvailable`, `loadMoleculeViewer`, a scene that turns and is disposed),
+adapter: `webglAvailable`, `loadMoleculeViewer`, a scene that turns and is disposed, its dispose
+destroying the viewer, whose own destruction on removal is off),
 `lib/reactionPlayer` (a step's beat and position, the cast and its roles) and `lib/expertPanel` (`sectionRuns`, a
 seat's agreements, the two sides of a difference). Unit specs share `e2e/explainerRender.ts`
 (rendering inside the reading and citation contexts, attribute reads, shrinkable tracks),

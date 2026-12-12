@@ -188,7 +188,7 @@ sequenceDiagram
 
 | Layer | Stack |
 |---|---|
-| Web | Next.js 16, React 19, Tailwind 4, framer-motion 14, 3Dmol.js 2.5, TypeScript 6; the Alum & Indigo design system |
+| Web | Next.js 16, React 19, Tailwind 4, framer-motion 15, 3Dmol.js 3.0, TypeScript 6; the Alum & Indigo design system |
 | API | FastAPI on Python 3.15, SQLAlchemy 2.1 with Alembic and psycopg 3, pgvector, Pint, trafilatura and pypdf, citeproc-py, fpdf2 and python-pptx |
 | Models | Anthropic, Gemini, OpenAI and DeepSeek behind one AI router, ElevenLabs for voice and sound |
 | Data | Postgres 17 on Supabase with pgvector, PostGIS, pg_trgm, unaccent and citext; S3; Redis on the box |
