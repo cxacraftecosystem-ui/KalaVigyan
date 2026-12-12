@@ -4,7 +4,7 @@ import { join } from "node:path";
 
 import { expect, test } from "@playwright/test";
 
-import { apiOrigin, borrowedCases, craftsWithClaims, pageKind, pagesToVisit, sameText, subjectPage, type SubjectPage } from "./parityBorrowed";
+import { apiOrigin, borrowedCases, craftsWithClaims, pageKind, pagesToVisit, sameText, servedAsBuilt, subjectPage, type SubjectPage } from "./parityBorrowed";
 import { gatedDifferences, generatedRoot } from "./parityComponent";
 import { LISTING_FAILED, LISTING_NAME, listedPages, readListing, UNLISTED, writtenListing } from "./parityListing";
 
@@ -21,6 +21,18 @@ test("a document read from the site is a page of its subject, curated when it ca
   expect(subjectPage({ ...body, subjectKind: "category" }, "category", "Textiles")?.path).toBe("/categories/Textiles");
   expect(pageKind(page("Cane", "family", []))).toBe("family");
   expect(subjectPage({ subjectKind: "poster" }, "craft", "X")).toBeNull();
+});
+
+test("a craft served as its built page draws its own markup, so its document's borrowed components are not its cases", () => {
+  const built = ["sanganeri-hand-block-printing"];
+  const body = { subjectKind: "craft", shell: null, content: { components: [{ label: CHAIN, kind: "diagram" }, { label: "sanganeri/blocks/x", kind: "answer_block" }] } };
+  const sanganeri = subjectPage(body, "craft", "Sanganeri-Hand-Block-Printing", built);
+  const bagru = subjectPage(body, "craft", "Bagru-Hand-Block-Print", built);
+  expect(sanganeri).toMatchObject({ curated: true, authored: true });
+  expect(bagru).toMatchObject({ curated: true, authored: false });
+  expect(borrowedCases([sanganeri, bagru].filter((found): found is SubjectPage => found !== null)).map((found) => found.page.slug)).toEqual(["Bagru-Hand-Block-Print"]);
+  expect(servedAsBuilt("category", "Sanganeri-Hand-Block-Printing", built)).toBe(false);
+  expect(servedAsBuilt("craft", "Sanganeri-Hand-Block-Printing", [])).toBe(false);
 });
 
 test("each borrowed component is checked once per kind of page, and every kind of page is visited", () => {
