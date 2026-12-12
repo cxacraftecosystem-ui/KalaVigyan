@@ -1,7 +1,6 @@
 import { expect, test } from "@playwright/test";
 
 import {
-  CONTRIBUTION_STATEMENT,
   SOURCE_CRAFTS_MAX,
   closedReading,
   documentHolds,
@@ -92,10 +91,11 @@ test("the closed source is sought on the chosen craft first, then on the listed 
 });
 
 test("the proposal is one test fact of the chosen craft's free field with its own key and the quote", () => {
-  const body = proposalArguments(SLOT, { url: STUDY.url, title: STUDY.title, licence: null }, "a quote of forty characters or more, word for word", "1732");
+  const quote = "A quote of forty characters or more, word for word.";
+  const body = proposalArguments(SLOT, { url: STUDY.url, title: STUDY.title, licence: null }, quote, "1732");
   const [fact] = body.facts as Record<string, unknown>[];
-  expect([fact.craft_slug, fact.field, fact.statement, fact.idempotency_key]).toEqual([SLOT.slug, SLOT.field, CONTRIBUTION_STATEMENT, "release-check:1732"]);
-  expect(/\d/u.test(CONTRIBUTION_STATEMENT)).toBe(false);
+  expect([fact.craft_slug, fact.field, fact.statement, fact.idempotency_key]).toEqual([SLOT.slug, SLOT.field, quote, "release-check:1732"]);
+  expect(fact.sources).toEqual([{ url: STUDY.url, title: STUDY.title, licence: null, quotes: [{ text: quote }] }]);
   expect(queuedProposal({ items: [{ accepted: true, ticket: { proposalId: "p1" } }] })).toEqual({ id: "p1", problems: [] });
   expect(queuedProposal({ items: [{ accepted: false, problem: "terms needed" }] }).problems).toEqual(["propose_facts did not queue the fact: terms needed"]);
 });

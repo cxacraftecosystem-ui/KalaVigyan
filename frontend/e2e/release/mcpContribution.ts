@@ -1,7 +1,6 @@
 type Json = Record<string, unknown>;
 
 export const CONTRIBUTION_SCOPE = "read contribute";
-export const CONTRIBUTION_STATEMENT = "KalaVigyan release check, withdrawn within minutes: the cited page states the words quoted from it.";
 export const RETRACTION_REASON = "A release check's test fact, withdrawn once a signed-out reader was seen to read it.";
 export const QUOTE_MIN_CHARS = 40;
 export const QUOTE_MAX_CHARS = 240;
@@ -94,7 +93,7 @@ export function proposalArguments(slot: ContributionSlot, source: SourceChoice, 
       {
         craft_slug: slot.slug,
         field: slot.field,
-        statement: CONTRIBUTION_STATEMENT,
+        statement: quote,
         sources: [{ url: source.url, title: source.title, licence: source.licence, quotes: [{ text: quote }] }],
         idempotency_key: `${KEY_PREFIX}${key}`
       }

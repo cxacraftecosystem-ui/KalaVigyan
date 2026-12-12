@@ -45,7 +45,6 @@ const PROPOSAL_WAIT_MS = 4 * 60_000;
 const PAGE_WAIT_MS = 6 * 60_000;
 const FINISHED = new Set(["DONE", "FAILED"]);
 const PROFESSOR_SECRETS = "Set E2E_PROFESSOR_EMAIL, E2E_PROFESSOR_PASSWORD and E2E_PROFESSOR_TOTP_SECRET: only a Professor's fact is published at once";
-const FACT_QUERY = "release check withdrawn";
 const UNLISTED_TRIED_MAX = 12;
 const READ_PAGES: readonly PageKind[] = ["document", "record"];
 const NO_SLOT = "no public craft has a page that is not authored and a field that holds no fact";
@@ -143,7 +142,7 @@ async function proposed(run: Run, { slot, listing }: Choice): Promise<Proposal> 
 }
 
 async function readerFacts(run: Run, slot: ContributionSlot): Promise<Json> {
-  return tool(run, "get_facts", { craft_slug: slot.slug, field: slot.field, query: FACT_QUERY, limit: 20 }, false);
+  return tool(run, "get_facts", { craft_slug: slot.slug, field: slot.field, limit: 20 }, false);
 }
 
 async function pageHolds(run: Run, slot: Slot, claimId: string): Promise<boolean> {
