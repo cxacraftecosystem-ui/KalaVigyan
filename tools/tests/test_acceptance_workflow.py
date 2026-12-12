@@ -33,7 +33,7 @@ def test_the_workflow_parses_and_runs_only_when_dispatched_by_hand() -> None:
     triggers = workflow()[True]
     assert set(triggers) == {"workflow_dispatch"}
     assert workflow()["permissions"] == {"contents": "read"}
-    assert workflow()["jobs"]["run"]["if"] == "github.repository == 'cxacraftecosystem-ui/KalaVigyan'"
+    assert workflow()["jobs"]["run"]["if"] == "github.repository == 'craftecosystem-ui/KalaVigyan'"
 
 
 def test_the_inputs_are_the_craft_the_request_the_cap_and_the_model_with_the_brief_s_defaults() -> None:

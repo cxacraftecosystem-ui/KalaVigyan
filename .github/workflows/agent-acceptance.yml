@@ -34,7 +34,7 @@ concurrency:
 jobs:
   run:
     name: A contributor's AI builds a page over MCP from one line, and the run keeps what it made
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 180
     env:

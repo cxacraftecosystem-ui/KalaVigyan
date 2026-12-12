@@ -31,7 +31,7 @@ concurrency:
 jobs:
   evaluate:
     name: Ask the evaluation questions and score each answer
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 260
     outputs:
@@ -154,7 +154,7 @@ jobs:
     name: Open or close the answer floor issue
     needs: evaluate
     if: >-
-      !cancelled() && github.repository == 'cxacraftecosystem-ui/KalaVigyan' &&
+      !cancelled() && github.repository == 'craftecosystem-ui/KalaVigyan' &&
       (needs.evaluate.result == 'success' || needs.evaluate.result == 'failure')
     runs-on: ubuntu-26.04
     timeout-minutes: 5

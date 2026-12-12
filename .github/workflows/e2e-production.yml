@@ -25,7 +25,7 @@ env:
 jobs:
   production:
     name: Drive production at every width
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 130
     defaults:

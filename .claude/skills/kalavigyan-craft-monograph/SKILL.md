@@ -26,7 +26,7 @@ Read decisions 0100, 0105 and 0106 in `docs/decisions/` for how Ajrakh was built
 
 Each run takes one craft forward as far as its budget allows. It leaves the craft's memory so the next run, on any machine, carries on.
 
-1. **Sync.** `git fetch` the KalaVigyan repository (`cxacraftecosystem-ui/KalaVigyan`) and pull `main`.
+1. **Sync.** `git fetch` the KalaVigyan repository (`craftecosystem-ui/KalaVigyan`) and pull `main`.
 2. **Resume or claim.**
    - A craft is claimed when a branch named `craft/<Slug>` exists on GitHub; the slug is the craft's KalaVigyan slug.
    - If you hold a claim whose `.claude/craft-memory/crafts/<Slug>/state.md` is not `DONE`, resume it.

@@ -25,13 +25,13 @@ variable "repo_slug" {
 variable "github_repo" {
   description = "owner/name of the repository allowed to assume the deploy role."
   type        = string
-  default     = "cxacraftecosystem-ui/KalaVigyan"
+  default     = "craftecosystem-ui/KalaVigyan"
 }
 
 variable "github_oidc_subject_repo" {
-  description = "Repository part of the GitHub OIDC sub claim; the cxacraftecosystem-ui organisation issues immutable subjects (owner@id/name@id)."
+  description = "Repository part of the GitHub OIDC sub claim; the craftecosystem-ui organisation issues immutable subjects (owner@id/name@id)."
   type        = string
-  default     = "cxacraftecosystem-ui@293924172/KalaVigyan@1459150589"
+  default     = "craftecosystem-ui@368204334/KalaVigyan@1459150589"
 }
 
 variable "github_deploy_ref" {

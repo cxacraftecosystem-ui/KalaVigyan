@@ -20,12 +20,12 @@ This page lists what is provisioned, how to deploy, and how to roll back. It hol
 | HTTPS API | `https://d89rsltpszebp.cloudfront.net`, CloudFront `E3J72POLWOPQ8T`, origin `kalavigyan-ec2-origin`, http-only to the origin, header `X-Origin-Verify`, CachingDisabled + AllViewerExceptHostHeader, PriceClass_200 |
 | Media bucket | `kalavigyan-media-626159998512`: private, public access blocked, versioned, SSE-S3, TLS-only policy, CORS for `https://kalavigyan.vercel.app` + localhost:3000 |
 | Terraform state | `s3://kalavigyan-tfstate-626159998512/kalavigyan/infra.tfstate` (versioned, private, S3 lockfile). DR's and FR's state are not touched. |
-| IAM | user `kalavigyan-media` (API's S3 key), role + instance profile `kalavigyan-box`, role `kalavigyan-deploy` (GitHub OIDC, `repo:cxacraftecosystem-ui/KalaVigyan:ref:refs/heads/main` only) |
+| IAM | user `kalavigyan-media` (API's S3 key), role + instance profile `kalavigyan-box`, role `kalavigyan-deploy` (GitHub OIDC, `repo:craftecosystem-ui/KalaVigyan:ref:refs/heads/main` only) |
 | Parameter Store | `/kalavigyan/env/*` (SecureString, one parameter per env key, the box's source of truth). `/kalavigyan/db-password` (Supabase DB password backup) |
 | CloudWatch Logs | `/kalavigyan/kv-api`, `kv-worker`, `kv-fetcher`, `kv-contributions`, `kv-renderer`, `nginx-access`, `nginx-error`, each kept 30 days; the box role may write them (inline policy `kalavigyan-box-logs`). See Logs |
 | Database | Supabase project `science-behind-craft`, ref `inqbqiqspgvhfamupwuc`, org `pifvglrcqwrizapmooik`, ap-south-1, Postgres 17.11 on Small compute (`max_connections` 90). Session pooler `aws-1-ap-south-1.pooler.supabase.com:5432`, user `postgres.inqbqiqspgvhfamupwuc`, pool size 45 (raised by the owner from 30 on 2026-11-23; `max_client_conn` 400); see Connection budget |
 | Web | Vercel project `kalavigyan` (`prj_5hRNy7S9CS4fkhVVBRW5mbmAAUSd`), team `team_pcTf4Alb2DCIwq2IZcdu00dS`, root `frontend`, Node 26.x, no Git link, `https://kalavigyan.vercel.app` |
-| Repository | `github.com/cxacraftecosystem-ui/KalaVigyan` (deploys); mirror `github.com/ankits1802/science-behind-craft` (public, no deploys) |
+| Repository | `github.com/craftecosystem-ui/KalaVigyan` (deploys); mirror `github.com/ankits1802/science-behind-craft` (public, no deploys) |
 
 ### On the box
 
@@ -339,7 +339,7 @@ Every secret and every repository variable is in GitHub and in Parameter Store (
 | Google OAuth client | Add `https://kalavigyan.vercel.app` to the client's Authorized JavaScript origins |
 | `YAHOO_CLIENT_ID`, `YAHOO_CLIENT_SECRET`, `NEXT_PUBLIC_YAHOO_CLIENT_ID` | Register the Yahoo app and set the three names as in Yahoo sign-in, below. Until then there is no "Continue with Yahoo" button. |
 
-To change a secret: `gh secret set NAME --repo cxacraftecosystem-ui/KalaVigyan`, then run **Deploy backend** (re-run its newest run: a run whose commit is older than the release production serves is refused before it copies anything, decision 0186). The deploy copies changed GitHub secrets into Parameter Store and re-renders the box `.env`. For config that is not a GitHub secret:
+To change a secret: `gh secret set NAME --repo craftecosystem-ui/KalaVigyan`, then run **Deploy backend** (re-run its newest run: a run whose commit is older than the release production serves is refused before it copies anything, decision 0186). The deploy copies changed GitHub secrets into Parameter Store and re-renders the box `.env`. For config that is not a GitHub secret:
 
 ```bash
 aws ssm put-parameter --region ap-south-1 --name /kalavigyan/env/NAME --type SecureString --overwrite --cli-input-json file://value.json
@@ -383,7 +383,7 @@ Decision 0026. The backend redeems Yahoo's code with the client secret, so the s
    - OAuth Client Type: Confidential Client.
    - API Permissions: OpenID Connect Permissions, with Email and Profile ticked. Without Email the ID token carries no verified address and every sign-in is refused.
    - Create the app and keep the page open: it shows the Client ID (Consumer Key) and Client Secret (Consumer Secret).
-2. Backend first: `gh secret set YAHOO_CLIENT_ID --repo cxacraftecosystem-ui/KalaVigyan` and `gh secret set YAHOO_CLIENT_SECRET --repo cxacraftecosystem-ui/KalaVigyan` (paste each value at the prompt, never on the command line), then run **Deploy backend**. It copies both into Parameter Store and the box `.env`. `GET https://kalavigyan.vercel.app/api/auth/config` then answers `yahooEnabled: true`.
+2. Backend first: `gh secret set YAHOO_CLIENT_ID --repo craftecosystem-ui/KalaVigyan` and `gh secret set YAHOO_CLIENT_SECRET --repo craftecosystem-ui/KalaVigyan` (paste each value at the prompt, never on the command line), then run **Deploy backend**. It copies both into Parameter Store and the box `.env`. `GET https://kalavigyan.vercel.app/api/auth/config` then answers `yahooEnabled: true`.
 3. Then the web: add `NEXT_PUBLIC_YAHOO_CLIENT_ID` (the same Client ID, Encrypted, Production and Preview) to the Vercel project, or re-run `seed_secrets.py`, which sets it from Parameter Store once both Yahoo values are there. Redeploy the web app: the value is read at build time. The login page now shows "Continue with Yahoo".
 4. Check: sign in with a Yahoo address that is on the access roster. An address not on the roster becomes a PENDING request, exactly as with Google.
 
@@ -637,7 +637,7 @@ An Admin or Master Admin with two-step verification on can review from their AI 
 
 A dispatch without `publish=true` goes to the sandbox; `publish=true` publishes on Zenodo and needs `ZENODO_TOKEN` (the run stops before sending anything without it). The Zenodo token never reaches the box. A published version is never rebuilt.
 
-A craft release (decision 0130): give `craft` its exact slug, for Kutch Ajrakh `Kutch-Ajrakh` (`gh workflow run open-data.yml -R cxacraftecosystem-ui/KalaVigyan --ref main -f craft=Kutch-Ajrakh`, unticked so it goes to the sandbox). Its first run opens a new Zenodo record with its own concept DOI; later runs for the same craft add versions to it, never to the whole-knowledge record. An unknown or merged slug stops the run at `latest`, before anything is sent. Until the owner says otherwise (2026-11-22: "do not publish anything yet, just sandbox it"), craft releases run on the sandbox only.
+A craft release (decision 0130): give `craft` its exact slug, for Kutch Ajrakh `Kutch-Ajrakh` (`gh workflow run open-data.yml -R craftecosystem-ui/KalaVigyan --ref main -f craft=Kutch-Ajrakh`, unticked so it goes to the sandbox). Its first run opens a new Zenodo record with its own concept DOI; later runs for the same craft add versions to it, never to the whole-knowledge record. An unknown or merged slug stops the run at `latest`, before anything is sent. Until the owner says otherwise (2026-11-22: "do not publish anything yet, just sandbox it"), craft releases run on the sandbox only.
 
 ### Contributions at scale (round 7)
 
@@ -779,7 +779,7 @@ and drop the tables they added with their rows. In production `backend/migration
 Before the first river load, once: the owner applies `infra/terraform` (it adds the role `kalavigyan-river-load`, its policy and the output `river_load_role_arn`) and sets the repository variable, by re-running `infra/scripts/seed_secrets.py` or directly:
 
 ```bash
-gh variable set AWS_RIVER_LOAD_ROLE_ARN --repo cxacraftecosystem-ui/KalaVigyan --body "$(terraform -chdir=infra/terraform output -raw river_load_role_arn)"
+gh variable set AWS_RIVER_LOAD_ROLE_ARN --repo craftecosystem-ui/KalaVigyan --body "$(terraform -chdir=infra/terraform output -raw river_load_role_arn)"
 ```
 
 The `load-rivers` job stops with a named error when the variable is unset.
@@ -788,17 +788,17 @@ After the backend deploy that carries migration `0016_river_reaches` (decision 0
 
 1. River lines and basin topologies: datasets `riverlines`, load on (states and shards do not apply).
    ```bash
-   gh workflow run geo-etl.yml --repo cxacraftecosystem-ui/KalaVigyan -f datasets=riverlines -f load=true
+   gh workflow run geo-etl.yml --repo craftecosystem-ui/KalaVigyan -f datasets=riverlines -f load=true
    ```
    The `rivers` job's summary gives the reaches, basins and the largest file; `load-rivers` prints the topologies uploaded and the rows written. Check: `GET /api/rivers/<mainRiv>` for a basin of `RiverBasin` answers 200 with an `ETag`. Re-running is safe: a file already stored under its digest is not uploaded again, and a changed file goes to a new key; once the rows are committed, every file under `media/rivers/` that no basin of the load names is deleted (`load_rivers.delete_superseded`, decision 0160), and a delete the bucket refuses fails the job after the rows are in. The delete needs the role's `s3:DeleteObject`: the owner applies `infra/terraform` once before the first river load after that change.
 2. Rainfall and temperature, 1981 to last year, with their trends (decision 0065): after the backend deploy that carries migration `0021_climate_trend_stats` (the load writes the stats `TREND_PER_DECADE` and `TREND_P_VALUE`, which the database refuses before it). Datasets `chirps,ghcncams`, states `all`, shards `24`, load on, prune on.
    ```bash
-   gh workflow run geo-etl.yml --repo cxacraftecosystem-ui/KalaVigyan -f datasets=chirps,ghcncams -f states=all -f shards=24 -f load=true -f prune=true
+   gh workflow run geo-etl.yml --repo craftecosystem-ui/KalaVigyan -f datasets=chirps,ghcncams -f states=all -f shards=24 -f load=true -f prune=true
    ```
    `chirps` runs on 24 shards (45 annual and 540 monthly files a shard, about four times the old ten-year run, so each shard stays well inside the 350-minute limit) and writes the CHIRPS dataset row over `1981-<last year>`: the yearly series, the annual and twelve monthly normals and the trend of every district with all years. `ghcncams` is one job whatever the shards: it downloads the GHCN CAMS file (about 190 MB) once and writes each district's yearly mean temperature, normal and trend over the same years. `prune` deletes each loaded district's older rows of the two datasets, so the ten-year normals of the last CHIRPS load (`2016-2025`) do not linger beside the new ones. Then the seasons blocks credit the rainfall as a monthly normal over `1981-<last year>`, and the climate builder finds trends once `climate_risk` is built. Checks, read-only on the box: `select count(distinct v."districtLgd") from "DistrictEnvValue" v join "EnvDataset" d on d.id = v."datasetId" where d.code = 'CHIRPS_3_0' and v.variable = 'monthly_precipitation' and v."depthOrPeriod" like d.period || '-%'` should be 752, and `select d.code, count(distinct v."districtLgd") from "DistrictEnvValue" v join "EnvDataset" d on d.id = v."datasetId" where d.code in ('CHIRPS_3_0', 'GHCN_CAMS_T2M') and v.stat = 'TREND_PER_DECADE' and v."depthOrPeriod" = d.period group by d.code` should give 752 for CHIRPS and, for GHCN CAMS, 752 less the districts the run summary lists under `districtsWithoutCells` (a district with no 0.5 degree land cell, such as an island). Then replace the placeholder Kachchh trend in `shared/explainer.phase-d.golden.json` with the loaded row (`docs/TECH_DEBT.md`, decision 0062).
 3. The districts each reach crosses, and groundwater (decision 0153): after the backend deploy that carries migration `0077_state_and_reach_districts`, which adds `RiverReachDistrict`. Until this load the table is empty and `rivers_loaded` is false, so no new region story is built and a stored one lights its districts at the source with no stretch. Datasets `riverlines,groundwater`, load on.
    ```bash
-   gh workflow run geo-etl.yml --repo cxacraftecosystem-ui/KalaVigyan -f datasets=riverlines,groundwater -f load=true
+   gh workflow run geo-etl.yml --repo craftecosystem-ui/KalaVigyan -f datasets=riverlines,groundwater -f load=true
    ```
    The `rivers` job writes each basin file with each reach's districts, the river names (`river-names`, which installs `osmium-tool` and reads the Geofabrik India extract into the runner's temporary folder, never the cache) and the reach districts; `load-rivers` uploads the changed topologies and replaces `RiverBasin`, `RiverReach` and `RiverReachDistrict`. The groundwater extract reads `DATA_GOV_IN_API_KEY` (GitHub secret; Parameter Store `/kalavigyan/env/DATA_GOV_IN_API_KEY`). GitHub's runners could not connect to `api.data.gov.in` on 2026-11-23 (run 45088759547, `ConnectionError`; the address answers from India), so until the portal answers them the `groundwater` part fails and only `riverlines` loads: dispatch `-f datasets=riverlines -f load=true` for the river load alone. Check, read-only on the box: `select count(*), count(distinct "hyrivId") from "RiverReachDistrict"` matches the job summary's reach districts and is non-zero. The river names are not loaded: the two `river_names.*.json` files of the run's `geo-river-lines` artifact are copied unchanged into `backend/app/data/rivers/` in a reviewed change (`docs/DATA_SOURCES.md`, River names).
 
@@ -911,7 +911,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   production serving the newest main commit, or did that commit reach
   main less than 90 minutes ago, counted from its newest run of Backend checks, Deploy backend or
   Deploy web app?), in full daily at 03:17
-  UTC, and by hand: `gh workflow run post-deploy.yml -R cxacraftecosystem-ui/KalaVigyan -f
+  UTC, and by hand: `gh workflow run post-deploy.yml -R craftecosystem-ui/KalaVigyan -f
   commit=<sha>`. It reads 20 key pages and the public MCP tools, and keeps two issues: `Production is
   not serving main` and `Production pages or MCP tools are failing`, each closed when its check
   passes. After Deploy backend only (`E2E_SIGN_IN_PROBE`), it also starts one Expert answer with the
@@ -931,7 +931,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   run itself, works on the request until it stops or reaches the cap. Nothing is proposed, published
   or reviewed; the connection is revoked at the end. Run it after a release that touches the MCP
   path, from main:
-  `gh workflow run agent-acceptance.yml -R cxacraftecosystem-ui/KalaVigyan --ref main -f
+  `gh workflow run agent-acceptance.yml -R craftecosystem-ui/KalaVigyan --ref main -f
   craft=Sanganeri-Hand-Block-Printing -f request="Deepen this craft's page to the KalaVigyan bar." -f
   cap=25 -f model=claude-opus-5-5` (every input has that default, so a bare dispatch runs it). A run
   costs at most about its cap in API spend (above 1 and at most 40 US dollars; the loop stops before
@@ -949,7 +949,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   `E2E_PROFESSOR_*` and the variable `API_BASE_URL`.
 - **Retrieval evaluation** (`retrieval-eval.yml`): runs `app.scripts.eval_retrieval` on the box,
   weekly and by hand, from main only (the deploy role trusts main):
-  `gh workflow run retrieval-eval.yml -R cxacraftecosystem-ui/KalaVigyan --ref main` (`-f cap=<USD>`
+  `gh workflow run retrieval-eval.yml -R craftecosystem-ui/KalaVigyan --ref main` (`-f cap=<USD>`
   lowers the judge's spend, at most 1 US dollar). It scores the hand-written and generated questions
   in the reranked and the fused order against `backend/app/data/eval/floors.json`, one Voyage rerank
   per question, and keeps the issue `Retrieval fell below its floor`; a run whose rerank failed warns
@@ -960,7 +960,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   summary in `EvalRun`, which the admin `evaluations` report over MCP reads (decision 0176); the full
   report stays the workflow's artifact.
 - **Gate judge evaluation** (`judge-eval.yml`): runs `app.scripts.eval_judges` on the box every night
-  at 01:37 UTC and by hand from main: `gh workflow run judge-eval.yml -R cxacraftecosystem-ui/KalaVigyan
+  at 01:37 UTC and by hand from main: `gh workflow run judge-eval.yml -R craftecosystem-ui/KalaVigyan
   --ref main`. Judge calls score the duplicate and novelty judges on the labelled cases in
   `backend/app/data/eval/judge_cases.json` and fail below its floors (decision 0149); the summary lists
   each case judged otherwise than labelled. The same run scores a section's faithfulness
@@ -1027,6 +1027,18 @@ fixture or the category page (`docs/contracts/category-page.md`).
   is `HOLD`, once dry:
   `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.recheck_support --max-usd 5"`,
   then with `--write` once its `byFact` list is read; facts not stated wait for people in review.
+- **Gate trial** (decision 0281): `python -m app.scripts.gate_trial <facts.jsonl> --pages <folder>
+  --max-usd <USD> [--replies <replies.jsonl> --pending <pending.jsonl>]` puts each trial fact
+  (`{ref, kind, proposal, without}` a line, `proposal` a `FactProposal`) through the proposal gates in
+  a read-only transaction, with the facts in `without` left out of the held facts, keeps each page in
+  `--pages` as first read, writes nothing to the store and prints `{startedAt, facts, judge, pending,
+  spentUsd, byFact [{ref, kind, refusedAt, heldAt, error, gates}]}`. Without `--replies` the production
+  judges answer. With it, each judge request is answered from that file and one it lacks goes to
+  `--pending`; on this machine `python tools/gate_trial_judges.py <pending.jsonl> <replies.jsonl>`
+  answers them with Claude Code (`--with claude-code --model claude-opus-5-5`, the default), or
+  `--with gemini` or `--with openai` with `GEMINI_API_KEY` or `OPENAI_API_KEY` set; copy the replies to
+  the box and run the trial again until `pending` is 0. Run it as the service user, like the re-checks
+  above, with the facts, pages and replies in a folder that user can read and write.
 - **The SUPPORT gate's modes** (decision 0278): Settings hub, "Facts their quotes state", one choice
   per origin (Our research, Contributors, Outside agents) of Off, Hold for review or Refuse, kept as
   `knowledge.support_gate` and audited `settings.support_gate_updated`; or `PUT /api/knowledge/support-gate`
@@ -1035,7 +1047,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   before it has stopped, and choose `REFUSE` only after the bulk re-check's verdicts match a labelled
   sample.
 - **Generated retrieval questions** (`eval-questions.yml`): by hand only, from main:
-  `gh workflow run eval-questions.yml -R cxacraftecosystem-ui/KalaVigyan --ref main` (`-f cap=<USD>`,
+  `gh workflow run eval-questions.yml -R craftecosystem-ui/KalaVigyan --ref main` (`-f cap=<USD>`,
   3 by default). It writes a question for each sampled published fact on the box and keeps the set as
   the `eval-questions-<run id>` artifact; commit its `retrieval_questions.json` as
   `backend/app/data/eval/generated/retrieval_questions.json`. A later run reuses the kept questions
@@ -1052,7 +1064,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   less 0.05 in the same change.
 - **Paid voice and media checks** (`paid-checks.yml`, decision 0154): by hand only, from main, once
   the owner has approved the spend (US$5 on 2026-11-22):
-  `gh workflow run paid-checks.yml -R cxacraftecosystem-ui/KalaVigyan --ref main -f cap=5`. On the box
+  `gh workflow run paid-checks.yml -R craftecosystem-ui/KalaVigyan --ref main -f cap=5`. On the box
   it makes one English and one Hindi narration, a 10 s music bed, a Gemini image, a Gemini voice
   reading and one agent turn (a Master Admin voice session bound to the conversation it opens,
   ended and deleted after one question), each estimated first and skipped when the total would pass
@@ -1065,7 +1077,7 @@ fixture or the category page (`docs/contracts/category-page.md`).
   each finding); commit the replies as the fixtures `docs/TECH_DEBT.md` names.
 - **Re-embed knowledge** (`embed-knowledge.yml`): by hand only, from main, once after a release that
   changes the embedding stamp's recipe (decision 0129):
-  `gh workflow run embed-knowledge.yml -R cxacraftecosystem-ui/KalaVigyan --ref main` (`-f seconds=`,
+  `gh workflow run embed-knowledge.yml -R craftecosystem-ui/KalaVigyan --ref main` (`-f seconds=`,
   60 to 3300, 1800 by default). It runs `embed_craft_descriptors` and then `embed_knowledge` on the box
   until every claim and passage vector carries the current stamp or the time is spent; the daily
   Coverage enrichment embeds what is left. About 2.6 million tokens (0.52 US dollars) on 2026-11-22.
@@ -1165,13 +1177,13 @@ The account is `e2e-researcher@kalavigyan.example`: Researcher (Deep allowed, no
    ```
 2. Store the address and the same password as GitHub secrets, pasting each value at the prompt:
    ```bash
-   gh secret set E2E_EMAIL --repo cxacraftecosystem-ui/KalaVigyan
-   gh secret set E2E_PASSWORD --repo cxacraftecosystem-ui/KalaVigyan
+   gh secret set E2E_EMAIL --repo craftecosystem-ui/KalaVigyan
+   gh secret set E2E_PASSWORD --repo craftecosystem-ui/KalaVigyan
    ```
 3. Dispatch it (Actions, **E2E production**, Run workflow, or):
    ```bash
-   gh workflow run e2e-production.yml --repo cxacraftecosystem-ui/KalaVigyan
-   gh workflow run e2e-production.yml --repo cxacraftecosystem-ui/KalaVigyan -f questions=true
+   gh workflow run e2e-production.yml --repo craftecosystem-ui/KalaVigyan
+   gh workflow run e2e-production.yml --repo craftecosystem-ui/KalaVigyan -f questions=true
    ```
 
 ### Professor and Admin E2E accounts
@@ -1191,7 +1203,7 @@ Professor and Admin screens (`/lessons`, `/admin`, at 1440 light) run only when 
    ```
 3. Once a backend deploy has shipped `app.scripts.provision_e2e_role_accounts`, dispatch **E2E accounts** (`.github/workflows/e2e-accounts.yml`, dispatch only, from `main`). It runs the script on the box as `kalavigyan` over SSM, and no secret is in the command. The script reads the four parameters with the box's instance role, not the media user's keys in the `.env`. It refuses a parameter that is missing or not SecureString, a password outside 12 to 200 characters, and a secret that is not base32 or is under 16 bytes; then nothing is changed. Otherwise it creates or resets both accounts: role, password, verified email, ACTIVE roster row, two-step on with that secret, lockouts cleared, sessions ended. It touches only the two reserved addresses, takes no arguments, and prints `{ok, accounts: [{email, role, outcome, twoStep}]}` to `deploy/logs/e2e-accounts/<run id>/`.
    ```bash
-   gh workflow run e2e-accounts.yml --repo cxacraftecosystem-ui/KalaVigyan --ref main
+   gh workflow run e2e-accounts.yml --repo craftecosystem-ui/KalaVigyan --ref main
    ```
 4. Dispatch **E2E production** as above. The role screens sign in with the password, then type the current code made from the TOTP secret.
 
@@ -1209,13 +1221,13 @@ The run refuses any site but production and this project's previews, `https://ka
    `seed_secrets.py` writes them only with `--preview-cors`; a run without it leaves them as they are. The API builds `https://kalavigyan-[a-z0-9]{9}-cxacraftecosystem-8028s-projects\.vercel\.app` from them and accepts nothing else on `vercel.app`; one without the other stops the API at start. Delete both parameters and deploy to stop accepting previews.
 2. Let the run past Vercel's deployment protection. In the Vercel project, Settings, Deployment Protection, Protection Bypass for Automation, create a secret, then store it as a GitHub secret, pasting the value at the prompt:
    ```bash
-   gh secret set VERCEL_AUTOMATION_BYPASS_SECRET --repo cxacraftecosystem-ui/KalaVigyan
+   gh secret set VERCEL_AUTOMATION_BYPASS_SECRET --repo craftecosystem-ui/KalaVigyan
    ```
    The run sends it once, as `x-vercel-protection-bypass` with `x-vercel-set-bypass-cookie`, to the preview origin only, and the browser keeps Vercel's bypass cookie. Without it a protected preview answers 401 and the run warns.
 
 Then dispatch with the preview's deployment URL (a preview uses the production API, through the Preview env vars `seed_secrets.py` sets):
 ```bash
-gh workflow run e2e-production.yml --repo cxacraftecosystem-ui/KalaVigyan -f base_url=https://kalavigyan-<id>-cxacraftecosystem-8028s-projects.vercel.app
+gh workflow run e2e-production.yml --repo craftecosystem-ui/KalaVigyan -f base_url=https://kalavigyan-<id>-cxacraftecosystem-8028s-projects.vercel.app
 ```
 The media bucket's CORS lists only production and localhost, so media a script fetches is refused on a preview.
 

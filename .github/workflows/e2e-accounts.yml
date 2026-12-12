@@ -14,7 +14,7 @@ concurrency:
 jobs:
   provision:
     name: Provision the Professor and Admin E2E accounts on the box
-    if: github.repository == 'cxacraftecosystem-ui/KalaVigyan'
+    if: github.repository == 'craftecosystem-ui/KalaVigyan'
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     env:
