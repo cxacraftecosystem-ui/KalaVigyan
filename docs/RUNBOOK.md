@@ -1027,6 +1027,18 @@ fixture or the category page (`docs/contracts/category-page.md`).
   is `HOLD`, once dry:
   `cd /opt/kalavigyan/current/backend && sudo runuser -u kalavigyan -- bash -c "set -a; . /opt/kalavigyan/.env; set +a; exec ./.venv/bin/python -m app.scripts.recheck_support --max-usd 5"`,
   then with `--write` once its `byFact` list is read; facts not stated wait for people in review.
+- **Gate trial** (decision 0281): `python -m app.scripts.gate_trial <facts.jsonl> --pages <folder>
+  --max-usd <USD> [--replies <replies.jsonl> --pending <pending.jsonl>]` puts each trial fact
+  (`{ref, kind, proposal, without}` a line, `proposal` a `FactProposal`) through the proposal gates in
+  a read-only transaction, with the facts in `without` left out of the held facts, keeps each page in
+  `--pages` as first read, writes nothing to the store and prints `{startedAt, facts, judge, pending,
+  spentUsd, byFact [{ref, kind, refusedAt, heldAt, error, gates}]}`. Without `--replies` the production
+  judges answer. With it, each judge request is answered from that file and one it lacks goes to
+  `--pending`; on this machine `python tools/gate_trial_judges.py <pending.jsonl> <replies.jsonl>`
+  answers them with Claude Code (`--with claude-code --model claude-opus-5-5`, the default), or
+  `--with gemini` or `--with openai` with `GEMINI_API_KEY` or `OPENAI_API_KEY` set; copy the replies to
+  the box and run the trial again until `pending` is 0. Run it as the service user, like the re-checks
+  above, with the facts, pages and replies in a folder that user can read and write.
 - **The SUPPORT gate's modes** (decision 0278): Settings hub, "Facts their quotes state", one choice
   per origin (Our research, Contributors, Outside agents) of Off, Hold for review or Refuse, kept as
   `knowledge.support_gate` and audited `settings.support_gate_updated`; or `PUT /api/knowledge/support-gate`

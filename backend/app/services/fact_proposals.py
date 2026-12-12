@@ -41,7 +41,9 @@ __all__ = [
     "ProposalAdapters",
     "ProposalRun",
     "embed_sources",
+    "gated_proposal",
     "judge_ladder",
+    "proposal_candidate",
     "propose_fact",
     "propose_fact_run",
     "role_now",
@@ -104,7 +106,7 @@ async def propose_fact_run(
     )
     mode = (await app_settings.support_switch(session)).mode(origin)
     held = SqlHeldFacts(session, subject)
-    run = await _gated(_candidate(proposal, subject), read, adapters, held, support_mode=mode)
+    run = await gated_proposal(proposal_candidate(proposal, subject), read, adapters, held, support_mode=mode)
     switch = await app_settings.review_switch(session)
     tiered = _placed(run, switch, origin, role=role, tier=standing.tier, ticket=ticket)
     note = placement_note(origin, tiered, run, role)
@@ -126,7 +128,7 @@ async def propose_fact_run(
     return ProposalRun(reply=_reply(claim_id, written, tiered, differ, readers), kept_sources=tuple(kept))
 
 
-def _candidate(proposal: FactProposal, subject: FactSubject) -> Candidate:
+def proposal_candidate(proposal: FactProposal, subject: FactSubject) -> Candidate:
     return Candidate(
         ref=PROPOSAL_REF,
         statement=proposal.statement,
@@ -135,7 +137,7 @@ def _candidate(proposal: FactProposal, subject: FactSubject) -> Candidate:
     )
 
 
-async def _gated(
+async def gated_proposal(
     candidate: Candidate,
     read: Sequence[ReadSource],
     adapters: ProposalAdapters,
