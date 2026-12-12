@@ -963,8 +963,10 @@ fixture or the category page (`docs/contracts/category-page.md`).
   each case judged otherwise than labelled. The same run scores a section's faithfulness
   (decision 0250) and the SUPPORT gate whole on its labelled statements (decision 0278).
 - **MCP contribution round trip** (the `contribution` job of `post-deploy.yml`): after a release is
-  served, the Professor E2E account (`E2E_PROFESSOR_*` secrets) proposes a marked test fact through
-  MCP quoting a page with no open licence, checks that `get_facts`, the field's coverage count and the
+  served, the Professor E2E account (`E2E_PROFESSOR_*` secrets) proposes a test fact through MCP
+  quoting a page with no open licence, whose statement is the quote itself, so the SUPPORT gate passes it
+  in code under any mode (decision 0278; a marked statement its quote does not state was held for review
+  under HOLD, and a held draft cannot be retracted), checks that `get_facts`, the field's coverage count and the
   craft page show it to a signed-out reader without the quote, retracts it and checks it is gone. The
   craft and field are chosen when it runs (decision 0251): the first craft page in slug order that is
   not authored and holds no fact in some field (`GET /api/crafts/coverage`), at its first such field,
