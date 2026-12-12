@@ -14,6 +14,7 @@ from app.research.fact_support import (
     rejudged,
     words_in_quote,
 )
+from app.research.sentence_support import negation_count
 from app.research.support_modes import (
     SupportSwitch,
     SupportSwitchUpdate,
@@ -54,6 +55,13 @@ def test_a_statement_adding_a_denial_no_quote_holds_is_refused_without_a_judge()
         "its quotes do not state it as it stands, so no judge was asked: the sentence holds 1 negation(s) "
         f"where its quotes hold 0 to 0; {FIX}"
     ]
+
+
+def test_a_number_abbreviation_is_no_negation() -> None:
+    assert negation_count("It was advertised in Geographical Indications Journal No. 188 and no. 7.") == 0
+    assert negation_count("No mordant is used, and there is no 3-day wait.") == 2
+    statement = "The application was advertised as accepted in Geographical Indications Journal No. 188."
+    assert quick_support(ask(statement, "The application was advertised in Journal 188 as accepted.")) is None
 
 
 def test_a_negation_its_quote_holds_and_the_statement_lacks_is_left_to_the_judge() -> None:
