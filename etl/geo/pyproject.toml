@@ -5,24 +5,24 @@ description = "Per-district environment statistics from open datasets for KalaVi
 requires-python = ">=3.14"
 dependencies = [
     "numpy>=2.5.5",
-    "pandas>=3.1.1",
+    "pandas>=3.1.2",
     "pyarrow>=26.0.1",
     "shapely>=2.2.0",
     "pyproj>=3.8.0",
-    "geopandas>=1.2.0",
+    "geopandas>=1.2.1",
     "pyogrio>=0.13.0",
     "rasterio>=1.5.2",
     "exactextract>=0.3.0",
     "requests>=2.34.2",
     "defusedxml>=0.7.1",
-    "psycopg[binary]>=3.3.9",
-    "boto3>=1.44.7",
+    "psycopg[binary]>=3.3.10",
+    "boto3>=1.44.23",
 ]
 
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
 ]
 
 [build-system]
