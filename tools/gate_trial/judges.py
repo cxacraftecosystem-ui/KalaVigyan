@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import subprocess
 import tempfile
 import urllib.request
@@ -23,6 +24,7 @@ __all__ = [
     "answerer",
     "claude_code_argv",
     "claude_code_reply",
+    "claude_executable",
     "gemini_body",
     "gemini_reply",
     "openai_body",
@@ -38,6 +40,9 @@ HTTP_TIMEOUT_SECONDS = 300
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 OPENAI_URL = "https://api.openai.com/v1/chat/completions"
 GEMINI_KEY, OPENAI_KEY = "GEMINI_API_KEY", "OPENAI_API_KEY"
+CLAUDE_BIN = "CLAUDE_BIN"
+NPM_SHIMS = (".cmd", ".bat")
+NPM_CLAUDE_EXE = Path("node_modules") / "@anthropic-ai" / "claude-code" / "bin" / "claude.exe"
 
 Request = Mapping[str, Any]
 Answerer = Callable[[Request], str]
@@ -185,9 +190,22 @@ def _claude_code(model: str, run: Runner) -> Answerer:
     return answer
 
 
+def claude_executable(found: str | None, chosen: str | None = None) -> str:
+    if chosen:
+        return chosen
+    if found is None:
+        raise JudgeFailed("claude is not on the PATH; set CLAUDE_BIN to its executable")
+    if Path(found).suffix.lower() in NPM_SHIMS:
+        native = Path(found).parent / NPM_CLAUDE_EXE
+        if native.exists():
+            return str(native)
+    return found
+
+
 def _run(argv: list[str], stdin: str) -> str:
+    executable = claude_executable(shutil.which(argv[0]), os.environ.get(CLAUDE_BIN))
     done = subprocess.run(
-        argv,
+        [executable, *argv[1:]],
         input=stdin,
         capture_output=True,
         text=True,

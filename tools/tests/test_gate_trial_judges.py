@@ -15,6 +15,7 @@ from gate_trial.judges import (
     answer_pending,
     answerer,
     claude_code_reply,
+    claude_executable,
     gemini_body,
     openai_body,
     replied_keys,
@@ -99,3 +100,15 @@ def test_answered_requests_are_skipped_answers_appended_and_failures_left_pendin
     assert replied_keys(replies) == {"k0", "k1"}
     written = json.loads(replies.read_text(encoding="utf-8").splitlines()[1])
     assert written == {"key": "k1", "text": '{"same": true}', "model": "claude-opus-5-5 via Claude Code"}
+
+
+def test_the_npm_shim_runs_the_claude_executable_beside_it_and_a_chosen_one_wins(tmp_path: Path) -> None:
+    shim = tmp_path / "claude.CMD"
+    native = tmp_path / "node_modules" / "@anthropic-ai" / "claude-code" / "bin" / "claude.exe"
+    native.parent.mkdir(parents=True)
+    native.write_bytes(b"")
+    assert claude_executable(str(shim)) == str(native)
+    assert claude_executable("/usr/local/bin/claude") == "/usr/local/bin/claude"
+    assert claude_executable(str(shim), "/opt/claude") == "/opt/claude"
+    with pytest.raises(JudgeFailed, match="CLAUDE_BIN"):
+        claude_executable(None)
